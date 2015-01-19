@@ -26,15 +26,28 @@
 - FBA optimized version with 4 player support
 
 ## Installation
+You can install the retroboxOS on a fat32 formatted sd card. 
+Use a card formater software from https://www.sdcard.org/downloads/formatter_4/ on Windows and MacOSX, or gparted on linux.
+
+Download retroboxOS.zip from the last retroboxOS release at https://github.com/digitalLumberjack/retrobox-os/releases 
+
+Now unzip the retroboxOS.zip file, and copy all unzipped files to your sd.
+
+Then boot your RPi and install the retroboxOS !
 
 ## Manuals
+### English
+### Français
+
 
 ## retroboxOS detailled
+More informations on retroboxOS here : [retroboxOS detailled]
 
 ## Compilation
+Compilation and modifications informations here : [retroboxOS compilation]
 
 ## Bug reports && enhancements
-
+Bug reports && enhancements informations here : [retroboxOS bugs]
 
 
 
