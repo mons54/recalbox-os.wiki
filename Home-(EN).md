@@ -1,6 +1,6 @@
 # Welcome to the retrobox-os wiki!
 
-## Presentation
+## Introduction
 **retroboxOS** is an operating system created for the raspberryPI, a mini computer based on ARM achitecture.
 **retroboxOS** is the operating system of the retrobox, an out-of-the-box emulation console. See http://www.retrobox.fr for more informations.
 
