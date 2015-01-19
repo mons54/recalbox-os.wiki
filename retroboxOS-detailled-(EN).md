@@ -1,6 +1,6 @@
 # retroboxOS detailled
 
-retroboxOS is an open source operating system. It's a linux based distribution, optimized for the ARM processor of the RaspberryPI. 
+**retroboxOS** is an open source operating system. It's a linux based distribution, optimized for the ARM processor of the RaspberryPI. 
 
 ## Buildroot
 retroboxOS is compiled with buildroot.
