@@ -11,7 +11,7 @@ It creates a minimal embedded linux system, corresponding exactly at what you wa
 This is why you have no package manager on retroboxOS, no compilator, no headers ect...
 
 ## Projects
-retroboxOS is composed by 3 projects : 
+retroboxOS is the main project, that aggregate the 3 sub-projects composing the system :
 
 - **retrobox-buildroot** : 
 https://github.com/digitalLumberjack/retrobox-buildroot (branch retrobox)  
