@@ -8,7 +8,7 @@ Don't forget that the `createRetroboxOS.sh` script, available in each [release](
 ## I - Compilation process
 The first thing to do is to compile retrobox-buildroot project.  
 Then you will have a choice :  
-- compile the retrobox-rescue system and use it one to install retrobox-os.
+- compile the retrobox-rescue system and use it to install retrobox-os.
 - manually create partitions on your sd card and install retroboxOS directly (not covered in this tutorial)
 
 ## II - retrobox-buildroot
