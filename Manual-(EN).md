@@ -48,18 +48,18 @@ The first thing you have to do is to connect the retrobox to the TV with the HDM
 
 To power on the retrobox, just plug the micro USB power cable in. 
 
-To shut down the system : push on the  button and choose “QUIT” and “SHUTDOWN SYSTEM”.
+To shut down the system : push on the  button and choose “QUIT” and “SHUTDOWN SYSTEM”.  
 You can then unplug the alimentation cable.
 
 ### II - Controllers
 The retrobox comes with two wireless controllers. USB controllers and Playsation 3 DualShock are compatible.
 
 #### A - Introduction
-Retrobox controllers are DualShock3 controller types, 10 buttons.
+Retrobox controllers are DualShock3 controller types, 10 buttons.  
 You must charge controllers directly on the usb power. Plug the controller on the retrobox only to associate your controller with your retrobox.
 
 #### B - Charge
-Controllers charge directly on the usb power. Plug an usb cable into the usb adaptator and the miniUSB into the controller. When the 4 led blink, the controller is charging.
+Controllers charge directly on the usb power. Plug an usb cable into the usb adaptator and the miniUSB into the controller. When the 4 led blink, the controller is charging.  
 The controller is fully charged when the led are still.
 
 #### C - Association
@@ -71,7 +71,7 @@ You can add usb controllers on the retrobox.
 
 Most of models are compatible.
 
-After you plug your usb controller, press START with a retrobox controller (or ENTER on the keyboard) and select “Configure Inputs”
+After you plug your usb controller, press START with a retrobox controller (or ENTER on the keyboard) and select “Configure Inputs”.
 
 Then follow instructions.
 
@@ -86,15 +86,16 @@ Back on the configuration screen, assign the controller to a player. Your contro
 
 #### E - Buttons mapping
 
-For 6 buttons controllers (snes, psx, arcade etc) the buttons are mapped to corresponding buttons on the original controller. For 2 buttons controllers (nes, pcengine, gameboy etc) the usable buttons are B and A 
+For 6 buttons controllers (snes, psx, arcade etc) the buttons are mapped to corresponding buttons on the original controller.   
+For 2 buttons controllers (nes, pcengine, gameboy etc) the usable buttons are B and A.
 
 #### F - Keyboard mapping
-If you totally failed at the controller configuration, you can wire an usb keyboard to the retrobox.
+If you totally failed at the controller configuration, you can wire an usb keyboard to the retrobox.  
 Enter is START, Space is SELECT, Q is BACK, S is OK
 
 ### III - EmulationStation
 
-When you start the retrobox system, the frontend emulationstation shows up.
+When you start the retrobox system, the frontend emulationstation shows up.  
 You can select your systems and launch your games from here.
 
 The first screen is the system screen : 
@@ -133,7 +134,8 @@ You can save more than one state per game if you change the save slot.
 
 #### B - Special commands
 When you are in game, special commands are available : 
-A - SNES - MEGADRIVE - NES - MASTERSYSTEM - PSX - ATARI2600 - MSX - PCENGINE - GAMEBOY
+A - SNES - MEGADRIVE - NES - MASTERSYSTEM - PSX - ATARI2600 - MSX - PCENGINE - GAMEBOY  
+
 Push hotkey on the controller and one of the following: 
 
 Y -> Save State  
@@ -164,7 +166,7 @@ You can access all retrobox shared folders :
 
 
 #### A - Add your games
-Just copy the files in the corresponding folder.
+Just copy the files in the corresponding folder.  
 You must unzip your downloaded files before copying it.
 
 Here is the list of supported files :
@@ -185,7 +187,7 @@ Don’t hesitate to share your favorite games in the retrobox forum !
 http://blog.retrobox.fr/forums/ 
 
 #### B - Screenshots
-Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in the “screenshots” directory, you can access on the network.
+Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in the “screenshots” directory, you can access on the network.  
 Share your best screenshots with us on http://blog.retrobox.fr/forums/ 
 
 #### C - Save your saves
