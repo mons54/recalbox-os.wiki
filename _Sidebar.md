@@ -1,10 +1,10 @@
 **English**
 - [[Home|Home-(EN)]]
-- [[Installation|Installation-EN]]
-- [[Manual|Manual---EN]]
+- [[Installation|Installation-(EN)]]
+- [[Manual|Manual-(EN)]]
 - [[retroboxOS detailled|]]
-- [[Compilation & Modifications|]]
-- [[Bug report|]]
+- [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
+- [[Bug report|Bug-report-(EN)]]
 
 
 **Français**
