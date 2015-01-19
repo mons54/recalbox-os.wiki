@@ -30,4 +30,4 @@ https://github.com/digitalLumberjack/retrobox-emulationstation/tree/retrobox-bui
 Based on the Aloshi awesome emulationstation 2, the frontend has been a little modified to have ogg bg music, language selection, update support and controller configuration.
 
 
-Now jump to [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
+If you want to go deeper, and learn how to compile and modify retroboxOS, jump to [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
