@@ -20,14 +20,11 @@ You could compile this project, then copy output files to a manually formatted S
 
 - **retrobox-rescue** : 
 https://github.com/digitalLumberjack/retrobox-rescue (branch retrobox)  
-Based on the awesome NOOBS from rpi team, the retrobox rescue allows you to easily install retroboxOS and have a rescue partition, allowing reinstallation of the system.  
-If you wire an ethernet cable, it will check if a new version is available from the net, before installing SD card version.  
-When you compile this project, it will create a bunch of files that you will have to copy on your SD card, formatted in FAT32. To those files you will have to add created archives from the compilation of retrobox-buildroot.  
-Don't forget there is a script that can do that for you : See [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
+Based on the awesome NOOBS from rpi team, the retrobox rescue allows you to easily install retroboxOS and have a rescue partition on your SD card. It's an other minimal OS, that will download retroboxOS, format your SD card, and install the system for you.  
+It will check if a new version is available from the net, before installing SD card version. 
 
 - **retrobox-emulationstation** : 
 https://github.com/digitalLumberjack/retrobox-emulationstation/tree/retrobox-buildroot  
 Based on the Aloshi awesome emulationstation 2, the frontend has been a little modified to have ogg bg music, language selection, update support and controller configuration.
-
 
 If you want to go deeper, and learn how to compile and modify retroboxOS, jump to [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
