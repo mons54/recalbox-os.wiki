@@ -5,53 +5,30 @@
 
 http://www.retrobox.fr
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Introduction
-1 - First use
-2 - Controllers
-I - Introduction
-II - Charge
-III - Association
-IV - Add an usb controller
-V - Buttons mapping
-VI - Keyboard mapping
-3 - EmulationStation
-4 - During the game
-I - Saves
-II - Special commands
-A - SNES - MEGADRIVE - NES - MASTERSYSTEM - PSX - ATARI2600 - MSX - PCENGINE - GAMEBOY
-B - Gameboy Advance
-C - FBA
-5 - Updates
-6 - Network features
-I - Add your games
-II - Screenshots
-III - Save your saves
-8 - Troubleshooting
-I - Controllers :
-II - Other
-III - Hard reset
+- 1 - First use
+- 2 - Controllers
+ - I - Introduction
+ - II - Charge
+ - III - Association
+ - IV - Add an usb controller
+ - V - Buttons mapping
+ - VI - Keyboard mapping
+- 3 - EmulationStation
+- 4 - During the game
+ - I - Saves
+ -II - Special commands
+  -A - SNES - MEGADRIVE - NES - MASTERSYSTEM - PSX - ATARI2600 - MSX - PCENGINE - GAMEBOY
+  -B - Gameboy Advance
+  -C - FBA
+- 5 - Updates
+- 6 - Network features
+ - I - Add your games
+ - II - Screenshots
+ - III - Save your saves
+- 8 - Troubleshooting
+ - I - Controllers
+ - II - Other
+ - III - Hard reset
 
 
 
@@ -276,7 +253,6 @@ If you want to reset the system, plug an usb keyboard and press Shift at startup
 
 
 
-
 
 
 
