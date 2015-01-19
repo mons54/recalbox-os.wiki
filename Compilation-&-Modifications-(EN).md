@@ -3,6 +3,10 @@
 So here we are. You want to compile the retroboxOS. Maybe you even want to add you own components to the OS.
 Be sure you understand the different projects composing the retroboxOS : [[retroboxOS detailled|retroboxOS-detailled-(EN)]]
 
+The following will show you how to compile the projects, and create the retroboxOS sd card manually. If you just want to play, jump to [[Installation|Installation-(EN)]].
+
+Don't forget that the `createRetroboxOS.sh` script, available in each [release](https://github.com/digitalLumberjack/retrobox-os/releases) of retroboxOS, can do the work for you too :)
+
 ## I - Compilation process
 The first thing to do is to compile retrobox-buildroot project.  
 Then you will have a choice :  
