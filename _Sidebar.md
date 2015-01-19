@@ -1,6 +1,6 @@
 **English**
 - [[Home|Home---EN]]
-- [[Installation|Installation---EN]]
+- [[Installation|Installation-EN]]
 - [[Manual|Manual---EN]]
 - [[retroboxOS detailled|]]
 - [[Compilation & Modifications|]]
