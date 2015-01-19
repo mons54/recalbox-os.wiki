@@ -212,4 +212,4 @@ Try to activate the overscan in the retrobox menu "System Settings".
 Use your tv remote to find the image menu, and set the image size to “1:1 pixel” or “full”. If it doesn’t work, you must activate overscan in the config.txt of the system.
 
 ### C - Hard reset
-If you want to reset the system, plug an usb keyboard and press Shift at startup. You can reinstall retroboxOS from here. All your data will be erased.
+- If you want to reset the system, plug an usb keyboard and press Shift at startup. You can reinstall retroboxOS from here. All your data will be erased.
