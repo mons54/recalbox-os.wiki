@@ -63,7 +63,7 @@ Controllers charge directly on the usb power. Plug an usb cable into the usb ada
 The controller is fully charged when the led are still.
 
 #### C - Association
-In order to associate a controller to the retrobox, plug a controller on the retrobox and wait 10 seconds. You can now unplug the controller and press the  button.
+In order to associate a controller to the retrobox, plug a controller on the retrobox and wait 10 seconds. You can now unplug the controller and press the Home button.
 
 
 #### D - Add an usb controller
@@ -76,10 +76,9 @@ After you plug your usb controller, press START with a retrobox controller (or E
 Then follow instructions.
 
 Buttons names are based on the Super Nintendo controller :
-
+![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/snes-controller.jpg)
 
  
-
 Back on the configuration screen, assign the controller to a player. Your controller is now configured !
 
 
@@ -100,14 +99,12 @@ You can select your systems and launch your games from here.
 
 The first screen is the system screen : 
 
+![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/emulationstation.jpg)
 
 
 It shows all systems available.
 
-
-Each system display a list of games when you select one with :
-
-
+When you select a system with A, the screen change and show all available games.
 
 When the game is running, go to the section During the game to see how you can go back to the frontend.
 
@@ -159,9 +156,14 @@ After the update, the system will reboot.
 ### VI - Network features
 If you plug an ethernet cable on the retrobox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the retrobox :
 
+![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau.jpg)
+
 
 
 You can access all retrobox shared folders : 
+
+![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau-retrobox.jpg)
+
 
 
 
