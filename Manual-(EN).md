@@ -5,80 +5,77 @@
 
 http://www.retrobox.fr
 
-- 1 - First use
-- 2 - Controllers
- - I - Introduction
- - II - Charge
- - III - Association
- - IV - Add an usb controller
- - V - Buttons mapping
- - VI - Keyboard mapping
-- 3 - EmulationStation
-- 4 - During the game
- - I - Saves
- -II - Special commands
-  -A - SNES - MEGADRIVE - NES - MASTERSYSTEM - PSX - ATARI2600 - MSX - PCENGINE - GAMEBOY
-  -B - Gameboy Advance
-  -C - FBA
-- 5 - Updates
-- 6 - Network features
- - I - Add your games
- - II - Screenshots
- - III - Save your saves
-- 8 - Troubleshooting
- - I - Controllers
- - II - Other
- - III - Hard reset
+- I - First use
+- II - Controllers
+ - A - Introduction
+ - B - Charge
+ - C - Association
+ - D - Add an usb controller
+ - E - Buttons mapping
+ - F - Keyboard mapping
+- III - EmulationStation
+- IV - During the game
+ - A - Saves
+ - B - Special commands
+- V - Updates
+- VI - Network features
+ - A - Add your games
+ - B - Screenshots
+ - C - Save your saves
+- VII - Troubleshooting
+ - A - Controllers
+ - B - Other
+ - C - Hard reset
 
 
 
-Introduction
+### Introduction
 The retrobox is a system that will allow you to play retro games easily.
 
 It runs on a mini computer called RaspberryPi, and use a batch of optimized emulators.
 
-1 - First use
+### I - First use
 The retrobox package contains:
-A retrobox
-HDMI cable
-micro USB cable
-USB 2 ports power
-USB -> mini USB with two usb ports
-Two wireless controllers
-MicroSD->SD adaptator
+- A retrobox
+- HDMI cable
+- micro USB cable
+- USB 2 ports power
+- USB -> mini USB with two usb ports
+- Two wireless controllers
+- MicroSD->SD adaptator
 
 The first thing you have to do is to connect the retrobox to the TV with the HDMI cable. 
 
 To power on the retrobox, just plug the micro USB power cable in. 
 
-To shut down the system : push on the  button and choose “QUIT” and “SHUTDOWN SYSTEM” 
+To shut down the system : push on the  button and choose “QUIT” and “SHUTDOWN SYSTEM”.
+You can then unplug the alimentation cable.
 
-You can now unplug the alimentation cable.
-2 - Controllers
-The retrobox comes with two wireless controllers
+### II - Controllers
+The retrobox comes with two wireless controllers. USB controllers and Playsation 3 DualShock are compatible.
 
-I - Introduction
+#### A - Introduction
 Retrobox controllers are DualShock3 controller types, 10 buttons.
 You must charge controllers directly on the usb power. Plug the controller on the retrobox only to associate your controller with your retrobox.
 
-II - Charge
+#### B - Charge
 Controllers charge directly on the usb power. Plug an usb cable into the usb adaptator and the miniUSB into the controller. When the 4 led blink, the controller is charging.
 The controller is fully charged when the led are still.
 
-III - Association
+#### C - Association
 In order to associate a controller to the retrobox, plug a controller on the retrobox and wait 10 seconds. You can now unplug the controller and press the  button.
 
 
-IV - Add an usb controller
+#### D - Add an usb controller
 You can add usb controllers on the retrobox.
 
 Most of models are compatible.
 
-After you plug your usb controller, press with a retrobox controller (or enter on the keyboard) and select “Configure Inputs”
+After you plug your usb controller, press START with a retrobox controller (or ENTER on the keyboard) and select “Configure Inputs”
 
-Then follow intructions.
+Then follow instructions.
 
-Buttons names are based on the Snes controller :
+Buttons names are based on the Super Nintendo controller :
 
 
  
@@ -87,16 +84,15 @@ Back on the configuration screen, assign the controller to a player. Your contro
 
 
 
-V - Buttons mapping
+#### E - Buttons mapping
 
-For 6 buttons controllers (snes psx arcade etc) the buttons are mapped to corresponding buttons on the original controller. For 2 buttons controllers (nes, pcengine, gameboy etc) the usable buttons are   and 
+For 6 buttons controllers (snes, psx, arcade etc) the buttons are mapped to corresponding buttons on the original controller. For 2 buttons controllers (nes, pcengine, gameboy etc) the usable buttons are B and A 
 
-VI - Keyboard mapping
+#### F - Keyboard mapping
 If you totally failed at the controller configuration, you can wire an usb keyboard to the retrobox.
 Enter is START, Space is SELECT, Q is BACK, S is OK
-
 
-3 - EmulationStation
+### III - EmulationStation
 
 When you start the retrobox system, the frontend emulationstation shows up.
 You can select your systems and launch your games from here.
@@ -112,38 +108,22 @@ Each system display a list of games when you select one with :
 
 
 
-When the game is running, go to the section Pendant le jeu to see how you can go back to the frontend.
+When the game is running, go to the section During the game to see how you can go back to the frontend.
 
 
+**Frontend commands :**
+
+A -> Select  
+B -> Back  
+Start -> Menu  
+Select -> Options  
+R -> Next Page   
+L -> Previous Page  
 
 
+### IV - During the game
 
-
-Frontend commands :
-
-Select
-
-Back
-
-Menu
-
-Options
-
-Next Page 
-
-Previous Page
-
-
-
-                                
-
-
-
-
-
-4 - During the game
-
-I - Saves 
+#### A - Saves 
 PSX, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx et pcengine emulators allow save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
 
 With save states, you will never have to seek for a savepoint again !
@@ -151,117 +131,82 @@ With save states, you will never have to seek for a savepoint again !
 You can save more than one state per game if you change the save slot.
 
 
-II - Special commands
+#### B - Special commands
 When you are in game, special commands are available : 
 A - SNES - MEGADRIVE - NES - MASTERSYSTEM - PSX - ATARI2600 - MSX - PCENGINE - GAMEBOY
-Push  or “P3” button (hotkey) on the controller and one of the following: 
+Push hotkey on the controller and one of the following: 
 
-Save State
-+
-Load State
-+
-Quit
-+
-Menu
-+
-Save Slot -1
-+
-Save Slot +1
-+
-Screenshot
-+
-Speedup game
-+
-
-B - Gameboy Advance
-Press  +  to access menu. 
-Then select “Quit Gpsp” and push  
-C - FBA
-In FBA, press  to add a credit and quit with  :
- + 
+Y -> Save State  
+X -> Load State  
+Select -> Quit  
+Start -> Menu  
+Up -> Save Slot -1  
+Down -> Save Slot +1  
+L1 -> Screenshot  
+Right -> Speedup game  
 
 
-5 - Updates
-The retrobox update can be done in the frontend menu. Plug an ethernet cable on the retrobox, press  and select “UPDATE” with  .
+In FBA and Mame, press Select to add a credit.
+
+### V - Updates
+The retrobox update can be done in the frontend menu. Plug an ethernet cable on the retrobox, press Start and select “UPDATE” with A.
 
 After the update, the system will reboot.
 
-
-6 - Network features
+
+### VI - Network features
 If you plug an ethernet cable on the retrobox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the retrobox :
 
 
 
-You can acces all retrobox shared folders : 
+You can access all retrobox shared folders : 
 
 
 
-I - Add your games
+#### A - Add your games
 Just copy the files in the corresponding folder.
 You must unzip your downloaded files before copying it.
 
-
-
-
-
-
-
-
 Here is the list of supported files :
 
-Nes : .nes
-MasterSystem : .sms
-Super Nes : .smc .sfc
-Megadrive : .md
-Playstation : .img .iso .bin
-Game Boy Advance : .gba
-Mame : .zip
-Atari 2600 : .a26
-MSX : .mx1 .mx2
-PcEngine : .pce
-GameBoy : .gb .gbc
+Nes : `.nes`  
+MasterSystem : `.sms`  
+Super Nes : `.smc` `.sfc`  
+Megadrive : `.md` 
+Playstation : `.img` `.iso` `.bin`  
+Game Boy Advance : `.gba`  
+Mame : `.zip`  
+Atari 2600 : `.a26` `.bin`  
+MSX : `.mx1` `.mx2` `.rom`  
+PcEngine : `.pce` `.iso`  
+GameBoy : `.gb` `.gbc`  
 
 Don’t hesitate to share your favorite games in the retrobox forum !
 http://blog.retrobox.fr/forums/ 
-II - Screenshots
-Press +  in mame, psx, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx and pcengine emulators to take a screenshot. The png file is saved in the “screenshots” directory, you can access on the network.
+
+#### B - Screenshots
+Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in the “screenshots” directory, you can access on the network.
 Share your best screenshots with us on http://blog.retrobox.fr/forums/ 
 
-III - Save your saves
+#### C - Save your saves
 The “sauvegardes” folder share by te retrobox contains all saves and saved states. You can copy all the files if you want to secure them.
 
 
-8 - Troubleshooting
+### VII - Troubleshooting
 
-I - Controllers :
+### A - Controllers :
 
-The controller is blinking but does not associate 
+- The controller is blinking but does not associate   
 Plug a controller on the retrobox and wait 10 seconds. You can now unplug the controller and press the  button.
 
-The controller seems dead
+- The controller seems dead  
 You must reset the controller by pressing a little button behind the controller in a little hole, with a paperclip.
 
-II - Other
+### B - Other
 
-Black border, image too big
-Use your tv remote to find the image menu, and set the image size to “1:1 pixel” or “full”. If it doesn’t work, you must activate overscan in the config.txt of the system. The configuration in the frontend is coming soon)
+- Black border, image too big  
+Try to activate the overscan in the retrobox menu "System Settings".  
+Use your tv remote to find the image menu, and set the image size to “1:1 pixel” or “full”. If it doesn’t work, you must activate overscan in the config.txt of the system.
 
-III - Hard reset
+### C - Hard reset
 If you want to reset the system, plug an usb keyboard and press Shift at startup. You can reinstall retroboxOS from here. All your data will be erased.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
