@@ -3,7 +3,7 @@
 **retroboxOS** is an open source operating system. It's a linux based distribution, optimized for the ARM processor of the RaspberryPI. 
 
 ## Buildroot
-retroboxOS is compiled with buildroot.
+**retroboxOS** is compiled with buildroot.
 
 Buildroot is a simple, efficient and easy-to-use tool to generate embedded Linux systems through cross-compilation. It compile all retroboxOS system and software from source, and create the archives that will be copied to your SD file at the installation.
 
@@ -11,7 +11,7 @@ It creates a minimal embedded linux system, corresponding exactly at what you wa
 This is why you have no package manager on retroboxOS, no compilator, no headers ect...
 
 ## Projects
-retroboxOS is the main project, that aggregate the 3 sub-projects composing the system :
+**retroboxOS** is the main project, that aggregate the 3 sub-projects composing the system :
 
 - **retrobox-buildroot** : 
 https://github.com/digitalLumberjack/retrobox-buildroot (branch retrobox)  
