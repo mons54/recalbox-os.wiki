@@ -1,9 +1,9 @@
 **English**
 - [[Home|Home---EN]]
-- Manual
-- retroboxOS detailled
-- Compilation & Modifications
-- Bug report
+- [[Manual|Manual---EN]]
+- [[retroboxOS detailled|]]
+- [[Compilation & Modifications|]]
+- [[Bug report|]]
 
 
 **Français**
