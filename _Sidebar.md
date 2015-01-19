@@ -2,7 +2,7 @@
 - [[Home|Home-(EN)]]
 - [[Installation|Installation-(EN)]]
 - [[Manual|Manual-(EN)]]
-- [[retroboxOS detailled|etroboxOS-detailled-(EN)]]
+- [[retroboxOS detailled|retroboxOS-detailled-(EN)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
 - [[Bug report|Bug-report-(EN)]]
 
