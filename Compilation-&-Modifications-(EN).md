@@ -1,5 +1,3 @@
-# Compilation & Modifications
-
 So here we are. You want to compile the retroboxOS. Maybe you even want to add you own components to the OS.
 Be sure you understand the different projects composing the retroboxOS : [[retroboxOS detailled|retroboxOS-detailled-(EN)]]
 
