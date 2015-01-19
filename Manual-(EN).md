@@ -156,14 +156,13 @@ After the update, the system will reboot.
 ### VI - Network features
 If you plug an ethernet cable on the retrobox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the retrobox :
 
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau.jpg)
+![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau-retrobox.jpg)
 
 
 
 You can access all retrobox shared folders : 
 
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau-retrobox.jpg)
-
+![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau.jpg)
 
 
 
