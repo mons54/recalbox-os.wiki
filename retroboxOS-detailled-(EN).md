@@ -26,3 +26,10 @@ https://github.com/digitalLumberjack/retrobox-emulationstation/tree/retrobox-bui
 Based on the Aloshi awesome emulationstation 2, the frontend has been a little modified to have ogg bg music, language selection, update support and controller configuration.
 
 If you want to go deeper, and learn how to compile and modify retroboxOS, jump to [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
+
+## Partitions
+The retroboxOS is set up to run on 3 partitions : 
+- The first partition of type FAT32, named BOOT, mounted on /boot on the system, contains all boot files
+- The second partition of type EXT4, named root, mounted on / on the system, contains all the system
+- The third partition of type FAT32, named SHARE, mounted on /retrobox/share on the system, contains all roms, bios, saves and screenshots.
+
