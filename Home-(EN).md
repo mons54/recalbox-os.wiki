@@ -6,7 +6,7 @@
 
 **retroboxOS** uses many awesome existing components, like [EmulationStation2](https://github.com/Aloshi/EmulationStation) as frontend, [piFBA](https://github.com/digitalLumberjack/pifba) and [Retroarch](https://github.com/libretro/RetroArch) as emulators, [RaspberryPI NOOBS](https://github.com/raspberrypi/noobs) as installation/recovery system.
 
-**retroboxOS** can be described in one word : EASY. We want to provide a very user friendly system. No file configuration, no ssh terminal. Install and play. The dark side of this, is we have to make some chose for you. For example, there is only one emulator per system, the one we thinks it's the best.
+**retroboxOS** can be described in one word : EASY. We want to provide a very user friendly system. No file configuration, no ssh terminal. Install and play. The dark side of this, is we have to make some choices for you. For example, there is only one emulator per system, the one we thinks it's the best.
 
 
 
