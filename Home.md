@@ -1,5 +1,3 @@
-Welcome to the retrobox-os wiki!
+Welcome to the retrobox-os wiki! : [[English wiki|Home---EN]]
 
-English wiki [[Home|Home---EN]]
-
-Wiki Français [[Accueil||Accueil--FR]]
+Bienvenue sur le wiki de retroboxOS : [[Wiki Français||Accueil--FR]]
