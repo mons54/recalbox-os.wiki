@@ -5,6 +5,7 @@
 - [[retroboxOS detailled|retroboxOS-detailled-(EN)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
 - [[Bug report|Bug-report-(EN)]]
+- [[Translation|Translation-(EN)]]
 
 
 **Français**
