@@ -1,5 +1,5 @@
 **English**
-- Home
+- [[Home|Home---EN]]
 - Manual
 - retroboxOS detailled
 - Compilation & Modifications
