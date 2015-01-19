@@ -1,5 +1,5 @@
 **English**
-- [[Home|Home---EN]]
+- [[Home|Home-(EN)]]
 - [[Installation|Installation-EN]]
 - [[Manual|Manual---EN]]
 - [[retroboxOS detailled|]]
