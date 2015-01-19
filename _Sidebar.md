@@ -7,8 +7,8 @@
 
 
 **Français**
-- Accueil
-- Notice
-- retroboxOS en détails
-- Compilation & Modifications
-- Bug report
+- [[Accueil|]]
+- [[Notice|]]
+- [[retroboxOS en détails|]]
+- [[Compilation & Modifications|]]
+- [[Bug report|]]
