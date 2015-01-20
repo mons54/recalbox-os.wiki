@@ -15,7 +15,7 @@ Then you will have a choice :
 ### A - Compilation
 To compile retrobox buildroot, install following dependencies : 
 ```
-sudo apt-get install build-essential git libncurses5-dev
+sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools 
 ```
 Then clone the repository and select the retrobox branch
 ```
@@ -69,6 +69,7 @@ If you installed retrobox-buildroot dependencies, just clone and compile the ret
 git clone https://github.com/digitallumberjack/retrobox-rescue
 cd retrobox-rescue
 git checkout retrobox
+lupdate -no-obsolete recovery/recovery.pro
 ./BUILDME.sh
 ```
 
