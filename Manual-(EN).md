@@ -5,172 +5,172 @@
 
 http://www.retrobox.fr
 
-- I - First use
-- II - Controllers
- - A - Introduction
- - B - Charge
- - C - Association
- - D - Add an usb controller
- - E - Buttons mapping
- - F - Keyboard mapping
+- I - Primeira utilização
+- II - Controles
+ - A - Introdução
+ - B - Carga de bateria
+ - C - Associação
+ - D - Adicionando um controle USB
+ - E - Mapeando botões
+ - F - Mapeando teclado
 - III - EmulationStation
-- IV - During the game
+- IV - Durante o jogo
  - A - Saves
- - B - Special commands
-- V - Updates
-- VI - Network features
- - A - Add your games
+ - B - Comandos especiais
+- V - Atualizações
+- VI - Características de rede
+ - A - Adicionando seus jogos
  - B - Screenshots
- - C - Save your saves
-- VII - Troubleshooting
- - A - Controllers
- - B - Other
+ - C - Salvando seus saves
+- VII - Solução de problemas
+ - A - Controles
+ - B - Outros
  - C - Hard reset
 
 
 
-### Introduction
-The retrobox is a system that will allow you to play retro games easily.
+### Introdução
+O retrobox é um sistema que permitirá que voce jogos retro facilmente.
 
-It runs on a mini computer called RaspberryPi, and use a batch of optimized emulators.
+Ele é executado num mini computador chamado RaspberryPi, e utiliza um grupo de emuladores otimizados.
 
-### I - First use
-The retrobox package contains:
-- A retrobox
-- HDMI cable
-- micro USB cable
-- USB 2 ports power
-- USB -> mini USB with two usb ports
-- Two wireless controllers
-- MicroSD->SD adaptator
+### I - Primeira utilização
+O pacote retrobox contém:
+- Um retrobox
+- Cabo HDMI
+- Cabo micro USB
+- Duas portas USB
+- Conversor USB -> mini USB com duas portas USB
+- Dois controles sem fio
+- E um adaptador MicroSD -> SD
 
-The first thing you have to do is to connect the retrobox to the TV with the HDMI cable. 
+A primeira coisa que voce deve fazer é conectar o retrobox na televisão com o cabo HDMI. 
 
-To power on the retrobox, just plug the micro USB power cable in. 
+Para ligar o retrobox, conecte o cabo de força micro USB nele. 
 
-To shut down the system : push on the  button and choose “QUIT” and “SHUTDOWN SYSTEM”.  
-You can then unplug the alimentation cable.
+Para desligar o sistema : aperte o botão Menu e escolha a opção “SAIR” e “DESLIGAR O SISTEMA”.  
+Voce pode então desconectar o cabo de força da placa.
 
-### II - Controllers
-The retrobox comes with two wireless controllers. USB controllers and Playsation 3 DualShock are compatible.
+### II - Controles
+O retrobox vem com dois controles sem fio. Controle USB e controles de Playsation 3 são compatíveis.
 
-#### A - Introduction
-Retrobox controllers are DualShock3 controller types, 10 buttons.  
-You must charge controllers directly on the usb power. Plug the controller on the retrobox only to associate your controller with your retrobox.
+#### A - Introdução
+Os controles do Retrobox são similares ao controle de Playstation 3, 10 botões.  
+Voce deve carregá-los diretamente num cabo de força USB. Conecte o controle no retrobox apenas para associar seu controle com seu retrobox.
 
-#### B - Charge
-Controllers charge directly on the usb power. Plug an usb cable into the usb adaptator and the miniUSB into the controller. When the 4 led blink, the controller is charging.  
-The controller is fully charged when the led are still.
+#### B - Carga
+Os controles carregam diretamente no cabo de força USB. Conecte um cabo usb num adaptador usb e o miniUSB no controle. Quando os quatro leds piscarem, o controle estará carregando.  
+O controle estará carregado quando os leds estiverem apagados.
 
-#### C - Association
-In order to associate a controller to the retrobox, plug a controller on the retrobox and wait 10 seconds. You can now unplug the controller and press the Home button.
+#### C - Associação
+Como forma de associar um controle ao retrobox, conecte o controle no retrobox e espere 10 segundos. Voce pode desconectar o controle e apertar o botão Home.
 
 
-#### D - Add an usb controller
-You can add usb controllers on the retrobox.
+#### D - Adicionando um controle usb
+Voce pode adicionar controles usb no retrobox.
 
-Most of models are compatible.
+A maioria dos modelos são compatíveis.
 
-After you plug your usb controller, press START with a retrobox controller (or ENTER on the keyboard) and select “Configure Inputs”.
+Depois de plugar seu controle usb, aperte o START com o controle retrobox (ou ENTER no teclado) e selecione a opção “Configuração de controles”.
 
-Then follow instructions.
+Então siga as instruções.
 
-Buttons names are based on the Super Nintendo controller :
+Os nomes dos botões são baseados no controle de Super Nintendo :
 ![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/snes-controller.jpg)
 
  
-Back on the configuration screen, assign the controller to a player. Your controller is now configured !
+Volte para a tela de configuração, atribua o controle para um jogador. Seu controle agora está configurado !
 
 
 
-#### E - Buttons mapping
+#### E - Mapeando botões
 
-For 6 buttons controllers (snes, psx, arcade etc) the buttons are mapped to corresponding buttons on the original controller.   
-For 2 buttons controllers (nes, pcengine, gameboy etc) the usable buttons are B and A.
+Para controles de 6 botões (snes, psx, arcade etc) os botões são mapeados para corresponder ao controle original.   
+Para controles de 2 botões (nes, pcengine, gameboy etc) os botões utilizáveis são B e A.
 
-#### F - Keyboard mapping
-If you totally failed at the controller configuration, you can wire an usb keyboard to the retrobox.  
-Enter is START, Space is SELECT, Q is BACK, S is OK
+#### F - Mapeando teclado
+Se voce falhou totalmente na configuração dos controles, voce pode conectar um teclado usb no retrobox.  
+Enter é START, Barra de espaço é SELECT, Q é VOLTAR, S é OK
 
 ### III - EmulationStation
 
-When you start the retrobox system, the frontend emulationstation shows up.  
-You can select your systems and launch your games from here.
+Quando voce iniciar o sistema retrobox, a interface gráfica emulationstation aparecerá.  
+Voce pode selecionar seus sistemas e carregar os jogos a partir dela.
 
-The first screen is the system screen : 
+A primeira tela é a tela de sistema : 
 
 ![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/emulationstation.jpg)
 
 
-It shows all systems available.
+Ela mostrará todos os sistemas disponíveis.
 
-When you select a system with A, the screen change and show all available games.
+Quando voce selecionar um sistema com o A, a tela mudará e mostrará todos os jogos disponíveis do sistema escolhido.
 
-When the game is running, go to the section During the game to see how you can go back to the frontend.
+Quando o jogo está sendo executado, vá para a seção 'Durante o jogo' para ver como voltar para a interface gráfica.
 
 
-**Frontend commands :**
+**Comandos da interface gráfica :**
 
 A -> Select  
-B -> Back  
+B -> Voltar  
 Start -> Menu  
-Select -> Options  
-R -> Next Page   
-L -> Previous Page  
+Select -> Opções  
+R -> Página seguinte
+L -> Página anterior  
 
 
-### IV - During the game
+### IV - Durante o jogos
 
 #### A - Saves 
-PSX, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx et pcengine emulators allow save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
+Os emuladores de PSX, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx e pcengine permitem o uso de save state. Um save state é um salvamento rápido de um jogo e permite que voce recarregue o jogo daquele exato ponto.
 
-With save states, you will never have to seek for a savepoint again !
+Com save states, voce nunca mais precisará procurar por savepoints novamente !
 
-You can save more than one state per game if you change the save slot.
+Voce pode salvar mais de um save state por jogo se voce mudar o slot de salvamento.
 
 
-#### B - Special commands
-When you are in game, special commands are available : 
+#### B - Comandos especiais
+Quando voce está num jogo, os comandos especiais disponíveis são : 
 A - SNES - MEGADRIVE - NES - MASTERSYSTEM - PSX - ATARI2600 - MSX - PCENGINE - GAMEBOY  
 
-Push hotkey on the controller and one of the following: 
+Aperte o hotkey mais um dos botões listados abaixo para executar os seguintes comandos: 
 
-Y -> Save State  
-X -> Load State  
-Select -> Quit  
-Start -> Menu  
-Up -> Save Slot -1  
-Down -> Save Slot +1  
+Y -> Salva um save state
+X -> Carrega um save state  
+Select -> Sair do jogo
+Start -> Menu do RetroArch
+Up -> Decresce um slot de salvamento
+Down -> Incremente um slot de salvamento
 L1 -> Screenshot  
-Right -> Speedup game  
+Right -> Acelera o jogo
 
 
-In FBA and Mame, press Select to add a credit.
+No FBA e Mame, apertar o Select adiciona crédito no jogo.
 
-### V - Updates
-The retrobox update can be done in the frontend menu. Plug an ethernet cable on the retrobox, press Start and select “UPDATE” with A.
+### V - Atualizações
+A atualização do retrobox pode ser feita no menu da interface gráfica. Conecte um cabo de rede no retrobox, aperte o Start e então selecione 'Atualizar sistema' com o botão A.
 
-After the update, the system will reboot.
+Depois da atualização, o sistema será reiniciado.
 
 
-### VI - Network features
-If you plug an ethernet cable on the retrobox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the retrobox :
+### VI - Características de rede
+Se voce conectar um cabo de rede no retrobox, ele compartilhará arquivos com sua rede local. No seu computador, entre em Redes no Windows Explorer e selecione o retrobox :
 
 ![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau-retrobox.jpg)
 
 
 
-You can access all retrobox shared folders : 
+Voce pode acessar todas as pastas compartilhadas do retrobox : 
 
 ![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau.jpg)
 
 
 
-#### A - Add your games
-Just copy the files in the corresponding folder.  
-You must unzip your downloaded files before copying it.
+#### A - Adicionando seus jogos
+Copie os arquivos para a pasta correspondente.  
+Voce deve extrair seus arquivos baixados antes de copiá-los.
 
-Here is the list of supported files :
+Lista de extensões suportadas por sistema :
 
 Nes : `.nes`  
 MasterSystem : `.sms`  
@@ -184,32 +184,32 @@ MSX : `.mx1` `.mx2` `.rom`
 PcEngine : `.pce` `.iso`  
 GameBoy : `.gb` `.gbc`  
 
-Don’t hesitate to share your favorite games in the retrobox forum !
+Não hesite em compartilhar seus jogos favoritos no fórum do retrobox !
 http://blog.retrobox.fr/forums/ 
 
 #### B - Screenshots
-Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in the “screenshots” directory, you can access on the network.  
-Share your best screenshots with us on http://blog.retrobox.fr/forums/ 
+Aperte Hotkey + L1 nos emuladores para tirar uma screenshot. O arquivo de extensão png é salvo na pasta “screenshots”, voce pode acessá-la através da rede.  
+Compartilhe seus melhores screenshots conosco em http://blog.retrobox.fr/forums/ 
 
-#### C - Save your saves
-The “sauvegardes” folder share by te retrobox contains all saves and saved states. You can copy all the files if you want to secure them.
+#### C - Salvando seus saves
+A pasta “sauvegardes” compartilhada com o retrobox contém todos os saves e save states. Voce pode copiá-los se voce quer guardá-los em algum local seguro.
 
 
-### VII - Troubleshooting
+### VII - Solução de problemas
 
-### A - Controllers :
+### A - Controles :
 
-- The controller is blinking but does not associate   
-Plug a controller on the retrobox and wait 10 seconds. You can now unplug the controller and press the  button.
+- O controle está piscando mas não está associado
+Conecte o controle no retrobox e espere 10 segundos. Voce pode agora desconectar o controle e apertar o botão Home.
 
-- The controller seems dead  
-You must reset the controller by pressing a little button behind the controller in a little hole, with a paperclip.
+- O controle parece morto
+Voce deve reiniciar o controle perssionando um pequeno botão atrás do controle num pequeno buraco com um clips de papel.
 
-### B - Other
+### B - Outros
 
-- Black border, image too big  
-Try to activate the overscan in the retrobox menu "System Settings".  
-Use your tv remote to find the image menu, and set the image size to “1:1 pixel” or “full”. If it doesn’t work, you must activate overscan in the config.txt of the system.
+- Bordas pretas e imagem grande demais
+Tente ativar o Overscan no menu do retrobox na opção "System Settings".  
+Utilize o controle remoto de sua televisão para procurar o menu de imagem, e ajuste o tamanho da tela para “1:1 pixel” ou “Completa”. Se não funcionar, voce deve ativar o overscan no arquivo config.txt do sistema.
 
 ### C - Hard reset
-- If you want to reset the system, plug an usb keyboard and press Shift at startup. You can reinstall retroboxOS from here. All your data will be erased.
+- Se voce quiser reiniciar o sistema, conecte um teclado usb e aperte a tecla Shift no processo de boot da placa. Voce pode reinstalar o retroboxOS a partir desse processo. Todos os seus dados serão excluídos.
