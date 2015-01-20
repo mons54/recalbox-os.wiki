@@ -1,8 +1,8 @@
-If you find a bug or have a good idea for the frontend please post an issue on :  
+Se voce encontrou um bug ou tem uma boa ideia para a interface gráfica poste sua questão em:
 https://github.com/digitalLumberjack/retrobox-emulationstation/issues
 
-For emulators and system :  
+Para emuladores e sistemas :  
 https://github.com/digitalLumberjack/retrobox-buildroot/issues
 
-For the rescue system :  
+Para o sistema de recuperação :  
 https://github.com/digitalLumberjack/retrobox-rescue/issues
