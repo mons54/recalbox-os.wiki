@@ -7,6 +7,14 @@
 - [[Bug report|Bug-report-(EN)]]
 - [[Translation|Translation-(EN)]]
 
+**Português**
+- [[Home|Home-(PT)]]
+- [[Instalação|Instalação-(PT)]]
+- [[Manual|Manual-(PT)]]
+- [[retroboxOS detalhado|retroboxOS-detalhado-(PT)]]
+- [[Compilação & Modificações|Compilação-&-Modificações-(PT)]]
+- [[Reportar bugs|Reportar-bugs-(PT)]]
+- [[Tradução|Tradução-(PT)]]
 
 **Français**
 - [[Accueil|]]
