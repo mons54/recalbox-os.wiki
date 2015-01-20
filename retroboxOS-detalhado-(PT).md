@@ -8,7 +8,7 @@ Buildroot é uma ferramenta simples, eficiente e fácil de usar para criar siste
 Ele cria um sistema incorporado Linux mínimo, correspondendo exatamento ao que voce quer que seu sistema tenha.
 É por isso que o retroboxOS não possui gerenciador de pacotes, compiladores, cabeçalhos, etc...
 
-## Projects
+## Projetos
 **retroboxOS** é o principal projeto, que agrega 3 sub-projetos compondo o sistema :
 
 - **retrobox-buildroot** : 
@@ -27,9 +27,9 @@ Baseado no incrível emulationstation 2 desenvolvido por Aloshi, a interface gr�
 
 Se voce quiser se aprofundar e aprender como compilar e modificar o retroboxOS, vá em [[Compilação & Modificações|Compilação-&-Modificações-(PT)]]
 
-## Partitions
-The retroboxOS is set up to run on 3 partitions : 
-- The first partition of type FAT32, named BOOT, mounted on /boot on the system, contains all boot files
-- The second partition of type EXT4, named root, mounted on / on the system, contains all the system
-- The third partition of type FAT32, named SHARE, mounted on /retrobox/share on the system, contains all roms, bios, saves and screenshots.
+## Partições
+O retroboxOS é configurado para rodar 3 partições : 
+- A primeira partição do tipo FAT32, chamada de BOOT, montada em /boot no sistema, que contém todos os arquivos do processo de boot
+- A segunda partição do tipo EXT4, chamada de root, montada em / no sistema, que contém todo o sistema
+- A terceira partição do tipo FAT32, chamada de SHARE, montada em /retrobox/share no sistema, contendo todas as roms, bios, saves e screenshots.
 
