@@ -197,7 +197,7 @@ The “sauvegardes” folder share by te retrobox contains all saves and saved s
 
 ### VII - Troubleshooting
 
-### A - Controllers :
+#### A - Controllers :
 
 - The controller is blinking but does not associate   
 Plug a controller on the retrobox and wait 10 seconds. You can now unplug the controller and press the  button.
@@ -205,11 +205,11 @@ Plug a controller on the retrobox and wait 10 seconds. You can now unplug the co
 - The controller seems dead  
 You must reset the controller by pressing a little button behind the controller in a little hole, with a paperclip.
 
-### B - Other
+#### B - Other
 
 - Black border, image too big  
 Try to activate the overscan in the retrobox menu "System Settings".  
 Use your tv remote to find the image menu, and set the image size to “1:1 pixel” or “full”. If it doesn’t work, you must activate overscan in the config.txt of the system.
 
-### C - Hard reset
+#### C - Hard reset
 - If you want to reset the system, plug an usb keyboard and press Shift at startup. You can reinstall retroboxOS from here. All your data will be erased.
