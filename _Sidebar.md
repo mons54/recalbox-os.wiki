@@ -17,4 +17,4 @@
 - [[Tradução|Tradução-(PT)]]
 
 **Français**
-- [[Notice|Notice-(EN)]]
+- [[Notice|Notice-(FR)]]
