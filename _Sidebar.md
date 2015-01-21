@@ -17,9 +17,4 @@
 - [[Tradução|Tradução-(PT)]]
 
 **Français**
-- [[Accueil|]]
-- [[Installation|Installation---FR]]
-- [[Notice|]]
-- [[retroboxOS en détails|]]
-- [[Compilation & Modifications|]]
-- [[Bug report|]]
+- [[Notice|Notice-(EN)]]
