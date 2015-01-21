@@ -186,15 +186,15 @@ GameBoy : `.gb` `.gbc`
 Si vous voulez partager vos jeux préférés, rendez-vous sur http://blog.retrobox.fr/forums/ dans le forum retrobox et participez avec nous aux mises à jour ! 
 
 #### B - Captures d’écran
-En appuyant sur + dans les émulateurs mame, psx, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx et pcengine vous pourrez faire une capture d’écran. La capture est ensuite placé dans le dossier “screenshots” accessible depuis le réseau. N’hésitez pas à venir partager sur nos forums vos meilleurs scores et vos meilleurs shots !
+En appuyant sur Hotkey + L1 dans les émulateurs vous pourrez faire une capture d’écran. La capture est ensuite placé dans le dossier “screenshots” accessible depuis le réseau. N’hésitez pas à venir partager sur nos forums vos meilleurs scores et vos meilleurs shots !
 
 #### C - Faire une copie de ses sauvegardes
 Sur le réseau la retrobox partage un dossier “sauvegardes”. Ce dossier vous donne accès a toutes les sauvegarde des emulateurs. Vous pouvez donc transférer vos anciennes sauvegardes ou faire une copie de ce dossier pour avoir l'esprit tranquille...
 
 
 ### VII - La triche !
-Dans le menu de RetroArch (émulateurs classic arcade, psx, nes, mastersystem, megadrive supernes, gameboy, atari2600, msx et pcengine) accessible en appuyant sur + allez dans Settings -> General Options et mettez Rewind sur ON, essayez ensuite dans le jeux de faire la combinaison suivante, surtout quand vous êtes en mauvaise posture : 
-+
+Dans le menu de RetroArch accessible en appuyant sur Hotkey + Start allez dans Settings -> General Options et mettez Rewind sur ON, essayez ensuite dans le jeux de faire la combinaison suivante, surtout quand vous êtes en mauvaise posture : 
+Hotkey + Gauche
 
 
 
@@ -202,38 +202,21 @@ Dans le menu de RetroArch (émulateurs classic arcade, psx, nes, mastersystem, m
 
 #### A - Problèmes avec la manette :
 
-La manette clignote mais ne se synchronise pas
-Branchez le double câble USB sur deux ports USB de la retrobox, et branchez la manette sur l’autre extrémité du câble. Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton 
+- La manette PS3 clignote mais ne se synchronise pas  
+Branchez le double câble USB sur deux ports USB de la retrobox, et branchez la manette sur l’autre extrémité du câble. Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton Home 
 
-La manette ne clignote plus ou ne se synchronise pas
+- La manette ne clignote plus ou ne se synchronise pas  
 Il faut réinitialiser la manette, utilisez un trombone pour appuyer sur le bouton situé derrière la manette, à l'intérieur du petit trou, à droite de la visse du milieu. 
-Appuyez ensuite sur le bouton 
+Appuyez ensuite sur le bouton Home
 
 #### B - Autres problèmes
 
-Il manque les coins de l’image sur la TV
+- Il manque les coins de l’image sur la TV  
 Utilisez la télécommande de la télévision pour accéder aux paramètres d’affichage. Il régler l’affichage sur  “1:1 pixel” ou “tout afficher“ pour que la tv ne perde pas une partie de l’image.
+Sinon allez dans le menu de la retrobox, dans les Options Systeme, et activez l'overscan.
 
 #### C - Ma retrobox ne fonctionne plus
-En cas de vraie galère, placer la carte SD de la retrobox dans votre ordinateur pour sauvegarder vos roms, sauvegardes et screenshots.
+- En cas de vraie galère, placer la carte SD de la retrobox dans votre ordinateur pour sauvegarder vos roms, sauvegardes et screenshots.  
 Ensuite, branchez un clavier usb et un cable réseau sur la retrobox, et maintenez la touche MAJ en allumant la console. Un menu apparaît. Il vous suffit de sélectionner retroboxOS avec la touche ESPACE et de lancer l’installation avec la touche i
 Attention cette procédure réinitialise la retrobox à ses valeurs d’usine. Toutes les données seront effacés.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
