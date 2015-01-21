@@ -1,0 +1,267 @@
+#retrobox 2.8.0
+#Notice v1
+
+![](http://blog.retrobox.fr/wp-content/uploads/2015/01/retrobox-etiquette-250px.png)
+
+http://www.retrobox.fr
+
+Introduction
+- I - Première utilisation
+- II - Les Manettes
+ - A - Présentation
+ - B - Recharge
+ - C - Synchronisation
+ - D - Ajouter une manette USB
+ - E - Mapping des boutons
+ - F - La manette est déréglée !
+- III - EmulationStation
+- IV - Pendant le jeu
+ - A - Sauvegarde
+ - B - Commandes spéciales
+   - 1 - Tous les émulateurs
+    - 2 - FBA
+- V - Mises à jour
+- VI - Fonctionnalités réseau
+ - A - Ajouter ses propres jeux
+ - B - Captures d’écran
+ - C - Faire une copie de ses sauvegardes
+- VI - La triche !
+- VIII - Problèmes
+ - A - Problèmes avec la manette :
+ - B - Autres problèmes
+ - C - Ma retrobox ne fonctionne plus
+
+
+
+Introduction
+La retrobox est un système permettant de retrouver le plaisir de joueur aux jeux retro old school, de façon simple et conviviale.
+
+Elle tourne sur mini ordinateur appelé RaspberryPi, et utilise un ensemble d’émulateurs optimisés pour ce dernier.
+
+### I - Première utilisation
+Le package de la retrobox contient les éléments suivant :
+- La retrobox
+- Un câble HDMI
+- Un câble d’alimentation micro USB
+- Un adaptateur secteur USB 2 ports
+- Un câble USB -> mini USB avec deux ports USB
+- Deux manettes sans fil
+- Un adaptateur microSD -> SD
+
+Lorsque vous voulez connecter la retrobox sur un téléviseur, reliez tout d’abord la retrobox avec la télévision à l’aide du câble HDMI.
+
+Pour allumer la retrobox, il vous reste à brancher son alimentation : prenez le câble micro USB et branchez le port USB sur un des ports de l’adaptateur secteur, et le port micro USB sur la retrobox. 
+Pour l'éteindre, appuyez sur le bouton  de la manette et choisissez “QUITTER” et “ETEINDRE LE SYSTEME”
+Vous pouvez ensuite débrancher l’alimentation dès que l’écran est en veille.
+
+### II - Les Manettes
+La retrobox est fournie avec deux manettes sans fils.
+
+#### A - Présentation
+Les manettes fournies sont des manettes 10 boutons type DualShock 3.
+Les manettes se rechargent directement sur le secteur. Ne les branchez sur la retrobox que pour les synchroniser. Ne les branchez pas sur votre PC, sur votre PS3 ou sur tout autre périphérique. Ceci entraînerait une désynchronisation de la manette.
+
+#### B - Recharge
+Les manettes se rechargent directement sur le secteur. Branchez un des deux embouts USB du câble USB sur le chargeur secteur, et le mini USB sur la manette. Les 4 leds de la manette clignotent lentement lorsqu’elle se recharge, et sont fixes lorsque la manette est entièrement rechargée.
+
+#### C - Synchronisation
+Pour resynchroniser une manette à la retrobox, branchez les deux embouts USB du câble USB sur deux ports USB de la retrobox, et branchez la manette sur l’autre extrémité du câble. 
+Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton 
+
+#### D - Ajouter une manette USB
+Il est possible d’ajouter une manette ou un stick arcade en USB sur la retrobox. 
+
+La plupart des modèles sont compatibles. Pour cela, après avoir branché votre manette ou stick USB, utilisez une manette retrobox pour appuyer sur , allez dans le menu “Configurer les manettes” et sélectionnez “Configurer une manette”.
+
+
+Comme indiqué, restez ensuite appuyé sur un bouton de la manette à configurer, et configurez les touches une à une.
+
+Le nom des touches est basé sur le boutons de la Super Nintendo : 
+
+
+ 
+
+De retour à l'écran de configuration des manettes, sélectionnez dans la liste une manette pour le joueur un et/ou deux et c’est terminé, les émulateurs sont configurés !
+
+
+#### E - Mapping des bouttons
+Nous avons essayé de faire correspondre au maximum les boutons de la manette retrobox avec ceux des manettes originale des consoles. Par exemple pour la Super Nintendo, qui possede 6 boutons plus Start et Select, les quatre boutons frontaux de la manette correspondent parfaitement  aux boutons de la manette originale, et  et  sont utilisés pour les gachettes.
+
+Pour les manettes à deux boutons (nes, master system, pc engine etc…) ce sont les boutons  et  qui sont utilisés. 
+
+#### F - La manette est déréglée !
+Si vous avez totalement déréglée la manette, vous pouvez brancher un clavier USB sur la retrobox et appuyer sur Entrée pour accéder au menu, et sur S pour entrer dans un menu. Vous pouvez donc re-configurer la manette de la sorte.
+
+
+### III - EmulationStation
+
+Lorsque vous allumez la retrobox, vous accédez au Frontend Emulationstation qui vous permet de lancer vos jeux, de régler certaines options ou de mettre à jour la retrobox.
+
+Le premier écran est celui des Systèmes : 
+
+
+
+Il liste les consoles et systèmes disponibles. 
+
+
+Chaque système propose une liste de jeux ou d’outils que vous pouvez lancer en appuyant sur la touche :
+
+
+
+Une fois le jeu lancé, reportez vous à la section Pendant le jeu pour connaître les options disponibles.
+Pour l'éteindre, appuyez sur le bouton  de la manette et choisissez “QUITTER” et “ETEINDRE LE SYSTEME”
+
+
+
+
+Les commandes du frontend :
+
+Sélectionner
+
+Retour
+
+Menu
+
+Options
+
+Page Suivante
+
+Page Précédente
+
+
+
+                                
+
+
+
+
+
+### IV - Pendant le jeu
+
+#### A - Sauvegarde 
+Les émulateurs psx, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx et pcengine permettent de faire une sauvegarde d’état. C’est une sauvegarde rapide qui enregistre l’état du jeu à l’instant ou vous appuyez sur la combinaison de touche correspondante.
+Avec ce système plus besoin d’aller chercher un point de sauvegarde ou de recommencer les jeux depuis le début !
+
+Vous pouvez utiliser ce que l’on appelle des Slots pour sauvegarder l’état du jeu. Un Slot est juste un emplacement de sauvegarde. 
+Vous pouvez par exemple sauvegarder votre progression sur le Slot 0, puis si vous entrez dans un niveau difficile, utiliser le Slot 1 lorsque vous sauvegardez. De cette façon, si vous voulez sortir du niveau, vous avez toujours la possibilité de charger le Slot 0.
+
+#### B - Commandes spéciales
+Lorsque vous êtes dans le jeu, des commandes spéciales sont disponibles : 
+A - SNES - MEGADRIVE - NES - MASTERSYSTEM - PSX - ATARI2600 - MSX - PCENGINE - GAMEBOY
+Appuyez en même temps sur le bouton Home  ou “P3” situé au milieu de la manette et sur un des boutons suivant : 
+
+Sauvegarde Rapide
++
+Chargement Rapide
++
+Quitter
++
+Menu
++
+Slot de sauvegarde -1
++
+Slot de sauvegarde +1
++
+Capture d’écran
++
+Accélérer le jeu
++
+
+
+#### C - FBA
+Dans fba, utilisez la touche  pour ajouter un crédit, et quittez avec la combinaison :
+ + 
+
+
+### V - Mises à jour
+La mise a jour de la retrobox se fait via le menu accessible en appuyant sur . Branchez un câble réseau sur la retrobox, sélectionnez “Mettre à jour la retrobox” et appuyez sur 
+
+Le système redémarre après la mise à jour !
+
+
+### VI - Fonctionnalités réseau
+Lorsque vous branchez un câble réseau sur la retrobox celle ci partage automatiquement des dossiers sur le réseau. Sur votre ordinateur, allez dans l’onglet “Réseau” de l’exploreur Windows et sélectionnez la retrobox :
+
+
+
+Vous accédez ensuite aux dossiers partagés par la retrobox : 
+
+
+
+#### A - Ajouter ses propres jeux
+Il vous suffit de copier vos nouveaux fichiers dans les dossiers correspondants au système de la rom. Il est préférable de décompresser les fichiers avant de les copier. Pour la Super Nintendo par exemple, les .zip contiennent des .sfc ou des .smc, ce sont ces fichiers qui sont à copier.
+
+
+
+
+
+
+
+Voici la liste des extensions supportées :
+
+Nes : .nes
+MasterSystem : .sms
+Super Nes : .smc .sfc
+Megadrive : .md
+Playstation : .img .iso .bin
+Game Boy Advance : .gba
+Mame : .zip
+Atari 2600 : .a26
+MSX : .mx1 .mx2
+PcEngine : .pce
+GameBoy : .gb .gbc
+
+Si vous voulez partager vos jeux préférés, rendez-vous sur http://blog.retrobox.fr/forums/ dans le forum retrobox et participez avec nous aux mises à jour ! 
+
+#### B - Captures d’écran
+En appuyant sur + dans les émulateurs mame, psx, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx et pcengine vous pourrez faire une capture d’écran. La capture est ensuite placé dans le dossier “screenshots” accessible depuis le réseau. N’hésitez pas à venir partager sur nos forums vos meilleurs scores et vos meilleurs shots !
+
+#### C - Faire une copie de ses sauvegardes
+Sur le réseau la retrobox partage un dossier “sauvegardes”. Ce dossier vous donne accès a toutes les sauvegarde des emulateurs. Vous pouvez donc transférer vos anciennes sauvegardes ou faire une copie de ce dossier pour avoir l'esprit tranquille...
+
+
+### VII - La triche !
+Dans le menu de RetroArch (émulateurs classic arcade, psx, nes, mastersystem, megadrive supernes, gameboy, atari2600, msx et pcengine) accessible en appuyant sur + allez dans Settings -> General Options et mettez Rewind sur ON, essayez ensuite dans le jeux de faire la combinaison suivante, surtout quand vous êtes en mauvaise posture : 
++
+
+
+
+### VIII - Problèmes
+
+#### A - Problèmes avec la manette :
+
+La manette clignote mais ne se synchronise pas
+Branchez le double câble USB sur deux ports USB de la retrobox, et branchez la manette sur l’autre extrémité du câble. Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton 
+
+La manette ne clignote plus ou ne se synchronise pas
+Il faut réinitialiser la manette, utilisez un trombone pour appuyer sur le bouton situé derrière la manette, à l'intérieur du petit trou, à droite de la visse du milieu. 
+Appuyez ensuite sur le bouton 
+
+#### B - Autres problèmes
+
+Il manque les coins de l’image sur la TV
+Utilisez la télécommande de la télévision pour accéder aux paramètres d’affichage. Il régler l’affichage sur  “1:1 pixel” ou “tout afficher“ pour que la tv ne perde pas une partie de l’image.
+
+#### C - Ma retrobox ne fonctionne plus
+En cas de vraie galère, placer la carte SD de la retrobox dans votre ordinateur pour sauvegarder vos roms, sauvegardes et screenshots.
+Ensuite, branchez un clavier usb et un cable réseau sur la retrobox, et maintenez la touche MAJ en allumant la console. Un menu apparaît. Il vous suffit de sélectionner retroboxOS avec la touche ESPACE et de lancer l’installation avec la touche i
+Attention cette procédure réinitialise la retrobox à ses valeurs d’usine. Toutes les données seront effacés.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
