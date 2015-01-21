@@ -122,7 +122,7 @@ L -> Previous Page
 ### IV - During the game
 
 #### A - Saves 
-PSX, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx et pcengine emulators allow save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
+PSX, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx and pcengine emulators allow save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
 
 With save states, you will never have to seek for a savepoint again !
 
@@ -199,8 +199,8 @@ The “sauvegardes” folder share by te retrobox contains all saves and saved s
 
 #### A - Controllers :
 
-- The controller is blinking but does not associate   
-Plug a controller on the retrobox and wait 10 seconds. You can now unplug the controller and press the  button.
+- The PS3 controller is blinking but does not associate   
+Plug a controller on the retrobox and wait 10 seconds. You can now unplug the controller and press the Home button.
 
 - The controller seems dead  
 You must reset the controller by pressing a little button behind the controller in a little hole, with a paperclip.
