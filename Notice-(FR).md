@@ -18,8 +18,6 @@ Introduction
 - IV - Pendant le jeu
  - A - Sauvegarde
  - B - Commandes spéciales
-   - 1 - Tous les émulateurs
-    - 2 - FBA
 - V - Mises à jour
 - VI - Fonctionnalités réseau
  - A - Ajouter ses propres jeux
@@ -29,7 +27,7 @@ Introduction
 - VIII - Problèmes
  - A - Problèmes avec la manette :
  - B - Autres problèmes
- - C - Ma retrobox ne fonctionne plus
+ - C - Ma retrobox ne fonctionne plus
 
 
 
@@ -77,7 +75,7 @@ La plupart des modèles sont compatibles. Pour cela, après avoir branché votre
 Comme indiqué, restez ensuite appuyé sur un bouton de la manette à configurer, et configurez les touches une à une.
 
 Le nom des touches est basé sur le boutons de la Super Nintendo : 
-
+![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/snes-controller.jpg)
 
  
 
@@ -85,9 +83,9 @@ De retour à l'écran de configuration des manettes, sélectionnez dans la liste
 
 
 #### E - Mapping des bouttons
-Nous avons essayé de faire correspondre au maximum les boutons de la manette retrobox avec ceux des manettes originale des consoles. Par exemple pour la Super Nintendo, qui possede 6 boutons plus Start et Select, les quatre boutons frontaux de la manette correspondent parfaitement  aux boutons de la manette originale, et  et  sont utilisés pour les gachettes.
+Nous avons essayé de faire correspondre au maximum les boutons de la manette retrobox avec ceux des manettes originale des consoles. Par exemple pour la Super Nintendo, qui possede 6 boutons plus Start et Select, les quatre boutons frontaux de la manette correspondent parfaitement aux boutons de la manette originale, L et R sont utilisés pour les gachettes.
 
-Pour les manettes à deux boutons (nes, master system, pc engine etc…) ce sont les boutons  et  qui sont utilisés. 
+Pour les manettes à deux boutons (nes, master system, pc engine etc…) ce sont les boutons A et B qui sont utilisés. 
 
 #### F - La manette est déréglée !
 Si vous avez totalement déréglée la manette, vous pouvez brancher un clavier USB sur la retrobox et appuyer sur Entrée pour accéder au menu, et sur S pour entrer dans un menu. Vous pouvez donc re-configurer la manette de la sorte.
@@ -98,13 +96,14 @@ Si vous avez totalement déréglée la manette, vous pouvez brancher un clavier 
 Lorsque vous allumez la retrobox, vous accédez au Frontend Emulationstation qui vous permet de lancer vos jeux, de régler certaines options ou de mettre à jour la retrobox.
 
 Le premier écran est celui des Systèmes : 
+![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/emulationstation.jpg)
 
 
 
 Il liste les consoles et systèmes disponibles. 
 
 
-Chaque système propose une liste de jeux ou d’outils que vous pouvez lancer en appuyant sur la touche :
+Chaque système propose une liste de jeux ou d’outils que vous pouvez lancer en appuyant sur la touche A.
 
 
 
@@ -116,30 +115,18 @@ Pour l'éteindre, appuyez sur le bouton  de la manette et choisissez “QUITTER�
 
 Les commandes du frontend :
 
-Sélectionner
-
-Retour
-
-Menu
-
-Options
-
-Page Suivante
-
-Page Précédente
-
-
-
-                                
-
-
-
+A -> Sélectionner  
+B -> Retour  
+Start -> Menu  
+Select -> Options  
+R -> Page Suivante   
+L -> Page Précédente 
 
 
 ### IV - Pendant le jeu
 
 #### A - Sauvegarde 
-Les émulateurs psx, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx et pcengine permettent de faire une sauvegarde d’état. C’est une sauvegarde rapide qui enregistre l’état du jeu à l’instant ou vous appuyez sur la combinaison de touche correspondante.
+Les émulateurs psx, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx, sg1000, gba et pcengine permettent de faire une sauvegarde d’état. C’est une sauvegarde rapide qui enregistre l’état du jeu à l’instant ou vous appuyez sur la combinaison de touche correspondante.
 Avec ce système plus besoin d’aller chercher un point de sauvegarde ou de recommencer les jeux depuis le début !
 
 Vous pouvez utiliser ce que l’on appelle des Slots pour sauvegarder l’état du jeu. Un Slot est juste un emplacement de sauvegarde. 
@@ -147,31 +134,19 @@ Vous pouvez par exemple sauvegarder votre progression sur le Slot 0, puis si vou
 
 #### B - Commandes spéciales
 Lorsque vous êtes dans le jeu, des commandes spéciales sont disponibles : 
-A - SNES - MEGADRIVE - NES - MASTERSYSTEM - PSX - ATARI2600 - MSX - PCENGINE - GAMEBOY
-Appuyez en même temps sur le bouton Home  ou “P3” situé au milieu de la manette et sur un des boutons suivant : 
 
-Sauvegarde Rapide
-+
-Chargement Rapide
-+
-Quitter
-+
-Menu
-+
-Slot de sauvegarde -1
-+
-Slot de sauvegarde +1
-+
-Capture d’écran
-+
-Accélérer le jeu
-+
+Appuyez en même temps sur le bouton Hotkey (par défaut Home ou “P3” situé au milieu de la manette) et sur un des boutons suivant : 
 
+Y -> Sauvegarder l'état  
+X -> Charger l'état
+Select -> Quitter  
+Start -> Menu  
+Up -> Save Slot -1  
+Down -> Save Slot +1  
+L1 -> Screenshot  
+Right -> Accélérer le jeu  
 
-#### C - FBA
-Dans fba, utilisez la touche  pour ajouter un crédit, et quittez avec la combinaison :
- + 
-
+Dans FBA et Mame, utilisez la touche SELECT pour ajouter un crédit.
 
 ### V - Mises à jour
 La mise a jour de la retrobox se fait via le menu accessible en appuyant sur . Branchez un câble réseau sur la retrobox, sélectionnez “Mettre à jour la retrobox” et appuyez sur 
@@ -181,10 +156,12 @@ Le système redémarre après la mise à jour !
 
 ### VI - Fonctionnalités réseau
 Lorsque vous branchez un câble réseau sur la retrobox celle ci partage automatiquement des dossiers sur le réseau. Sur votre ordinateur, allez dans l’onglet “Réseau” de l’exploreur Windows et sélectionnez la retrobox :
+![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau-retrobox.jpg)
 
 
 
 Vous accédez ensuite aux dossiers partagés par la retrobox : 
+![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau.jpg)
 
 
 
@@ -192,24 +169,19 @@ Vous accédez ensuite aux dossiers partagés par la retrobox :
 Il vous suffit de copier vos nouveaux fichiers dans les dossiers correspondants au système de la rom. Il est préférable de décompresser les fichiers avant de les copier. Pour la Super Nintendo par exemple, les .zip contiennent des .sfc ou des .smc, ce sont ces fichiers qui sont à copier.
 
 
-
-
-
-
-
 Voici la liste des extensions supportées :
 
-Nes : .nes
-MasterSystem : .sms
-Super Nes : .smc .sfc
-Megadrive : .md
-Playstation : .img .iso .bin
-Game Boy Advance : .gba
-Mame : .zip
-Atari 2600 : .a26
-MSX : .mx1 .mx2
-PcEngine : .pce
-GameBoy : .gb .gbc
+Nes : `.nes`  
+MasterSystem : `.sms`  
+Super Nes : `.smc` `.sfc`  
+Megadrive : `.md` 
+Playstation : `.img` `.iso` `.bin`  
+Game Boy Advance : `.gba`  
+Mame : `.zip`  
+Atari 2600 : `.a26` `.bin`  
+MSX : `.mx1` `.mx2` `.rom`  
+PcEngine : `.pce` `.iso`  
+GameBoy : `.gb` `.gbc`
 
 Si vous voulez partager vos jeux préférés, rendez-vous sur http://blog.retrobox.fr/forums/ dans le forum retrobox et participez avec nous aux mises à jour ! 
 
