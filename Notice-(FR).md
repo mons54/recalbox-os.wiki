@@ -1,7 +1,7 @@
 #recalbox 2.8.0
 #Notice v1
 
-![](http://blog.recalbox.fr/wp-content/uploads/2015/01/recalbox-etiquette-250px.png)
+![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
 http://www.recalbox.fr
 
