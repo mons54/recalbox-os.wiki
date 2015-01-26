@@ -1,4 +1,4 @@
-Here is the list of software used in retroboxOS : 
+Here is the list of software used in recalboxOS :
 - Linux
 - Buildroot
 - qtsixa
@@ -10,5 +10,5 @@ Here is the list of software used in retroboxOS :
 
 
 
-Here is the list of homebrews distributed with retroboxOS :
+Here is the list of homebrews distributed with recalboxOS :
 - TODO

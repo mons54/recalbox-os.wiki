@@ -1,8 +1,8 @@
 If you find a bug or have a good idea for the frontend please post an issue on :  
-https://github.com/digitalLumberjack/retrobox-emulationstation/issues
+https://github.com/digitalLumberjack/recalbox-emulationstation/issues
 
 For emulators and system :  
-https://github.com/digitalLumberjack/retrobox-buildroot/issues
+https://github.com/digitalLumberjack/recalbox-buildroot/issues
 
 For the rescue system :  
-https://github.com/digitalLumberjack/retrobox-rescue/issues
+https://github.com/digitalLumberjack/recalbox-rescue/issues

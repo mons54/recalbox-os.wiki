@@ -1,9 +1,9 @@
-#retrobox 2.8.0
+#recalbox 2.8.0
 #Notice v1
 
-![](http://blog.retrobox.fr/wp-content/uploads/2015/01/retrobox-etiquette-250px.png)
+![](http://blog.recalbox.fr/wp-content/uploads/2015/01/recalbox-etiquette-250px.png)
 
-http://www.retrobox.fr
+http://www.recalbox.fr
 
 Introduction
 - I - Première utilisation
@@ -27,18 +27,18 @@ Introduction
 - VIII - Problèmes
  - A - Problèmes avec la manette :
  - B - Autres problèmes
- - C - Ma retrobox ne fonctionne plus
+ - C - Ma recalbox ne fonctionne plus
 
 
 
 Introduction
-La retrobox est un système permettant de retrouver le plaisir de joueur aux jeux retro old school, de façon simple et conviviale.
+La recalbox est un système permettant de retrouver le plaisir de joueur aux jeux retro old school, de façon simple et conviviale.
 
 Elle tourne sur mini ordinateur appelé RaspberryPi, et utilise un ensemble d’émulateurs optimisés pour ce dernier.
 
 ### I - Première utilisation
-Le package de la retrobox contient les éléments suivant :
-- La retrobox
+Le package de la recalbox contient les éléments suivant :
+- La recalbox
 - Un câble HDMI
 - Un câble d’alimentation micro USB
 - Un adaptateur secteur USB 2 ports
@@ -46,36 +46,36 @@ Le package de la retrobox contient les éléments suivant :
 - Deux manettes sans fil
 - Un adaptateur microSD -> SD
 
-Lorsque vous voulez connecter la retrobox sur un téléviseur, reliez tout d’abord la retrobox avec la télévision à l’aide du câble HDMI.
+Lorsque vous voulez connecter la recalbox sur un téléviseur, reliez tout d’abord la recalbox avec la télévision à l’aide du câble HDMI.
 
-Pour allumer la retrobox, il vous reste à brancher son alimentation : prenez le câble micro USB et branchez le port USB sur un des ports de l’adaptateur secteur, et le port micro USB sur la retrobox. 
+Pour allumer la recalbox, il vous reste à brancher son alimentation : prenez le câble micro USB et branchez le port USB sur un des ports de l’adaptateur secteur, et le port micro USB sur la recalbox.
 Pour l'éteindre, appuyez sur le bouton  de la manette et choisissez “QUITTER” et “ETEINDRE LE SYSTEME”
 Vous pouvez ensuite débrancher l’alimentation dès que l’écran est en veille.
 
 ### II - Les Manettes
-La retrobox est fournie avec deux manettes sans fils.
+La recalbox est fournie avec deux manettes sans fils.
 
 #### A - Présentation
 Les manettes fournies sont des manettes 10 boutons type DualShock 3.
-Les manettes se rechargent directement sur le secteur. Ne les branchez sur la retrobox que pour les synchroniser. Ne les branchez pas sur votre PC, sur votre PS3 ou sur tout autre périphérique. Ceci entraînerait une désynchronisation de la manette.
+Les manettes se rechargent directement sur le secteur. Ne les branchez sur la recalbox que pour les synchroniser. Ne les branchez pas sur votre PC, sur votre PS3 ou sur tout autre périphérique. Ceci entraînerait une désynchronisation de la manette.
 
 #### B - Recharge
 Les manettes se rechargent directement sur le secteur. Branchez un des deux embouts USB du câble USB sur le chargeur secteur, et le mini USB sur la manette. Les 4 leds de la manette clignotent lentement lorsqu’elle se recharge, et sont fixes lorsque la manette est entièrement rechargée.
 
 #### C - Synchronisation
-Pour resynchroniser une manette à la retrobox, branchez les deux embouts USB du câble USB sur deux ports USB de la retrobox, et branchez la manette sur l’autre extrémité du câble. 
+Pour resynchroniser une manette à la recalbox, branchez les deux embouts USB du câble USB sur deux ports USB de la recalbox, et branchez la manette sur l’autre extrémité du câble.
 Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton 
 
 #### D - Ajouter une manette USB
-Il est possible d’ajouter une manette ou un stick arcade en USB sur la retrobox. 
+Il est possible d’ajouter une manette ou un stick arcade en USB sur la recalbox.
 
-La plupart des modèles sont compatibles. Pour cela, après avoir branché votre manette ou stick USB, utilisez une manette retrobox pour appuyer sur , allez dans le menu “Configurer les manettes” et sélectionnez “Configurer une manette”.
+La plupart des modèles sont compatibles. Pour cela, après avoir branché votre manette ou stick USB, utilisez une manette recalbox pour appuyer sur , allez dans le menu “Configurer les manettes” et sélectionnez “Configurer une manette”.
 
 
 Comme indiqué, restez ensuite appuyé sur un bouton de la manette à configurer, et configurez les touches une à une.
 
 Le nom des touches est basé sur le boutons de la Super Nintendo : 
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/snes-controller.jpg)
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
  
 
@@ -83,20 +83,20 @@ De retour à l'écran de configuration des manettes, sélectionnez dans la liste
 
 
 #### E - Mapping des bouttons
-Nous avons essayé de faire correspondre au maximum les boutons de la manette retrobox avec ceux des manettes originale des consoles. Par exemple pour la Super Nintendo, qui possede 6 boutons plus Start et Select, les quatre boutons frontaux de la manette correspondent parfaitement aux boutons de la manette originale, L et R sont utilisés pour les gachettes.
+Nous avons essayé de faire correspondre au maximum les boutons de la manette recalbox avec ceux des manettes originale des consoles. Par exemple pour la Super Nintendo, qui possede 6 boutons plus Start et Select, les quatre boutons frontaux de la manette correspondent parfaitement aux boutons de la manette originale, L et R sont utilisés pour les gachettes.
 
 Pour les manettes à deux boutons (nes, master system, pc engine etc…) ce sont les boutons A et B qui sont utilisés. 
 
 #### F - La manette est déréglée !
-Si vous avez totalement déréglée la manette, vous pouvez brancher un clavier USB sur la retrobox et appuyer sur Entrée pour accéder au menu, et sur S pour entrer dans un menu. Vous pouvez donc re-configurer la manette de la sorte.
+Si vous avez totalement déréglée la manette, vous pouvez brancher un clavier USB sur la recalbox et appuyer sur Entrée pour accéder au menu, et sur S pour entrer dans un menu. Vous pouvez donc re-configurer la manette de la sorte.
 
 
 ### III - EmulationStation
 
-Lorsque vous allumez la retrobox, vous accédez au Frontend Emulationstation qui vous permet de lancer vos jeux, de régler certaines options ou de mettre à jour la retrobox.
+Lorsque vous allumez la recalbox, vous accédez au Frontend Emulationstation qui vous permet de lancer vos jeux, de régler certaines options ou de mettre à jour la recalbox.
 
 Le premier écran est celui des Systèmes : 
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/emulationstation.jpg)
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
 
 
 
@@ -149,19 +149,19 @@ Right -> Accélérer le jeu
 Dans FBA et Mame, utilisez la touche SELECT pour ajouter un crédit.
 
 ### V - Mises à jour
-La mise a jour de la retrobox se fait via le menu accessible en appuyant sur . Branchez un câble réseau sur la retrobox, sélectionnez “Mettre à jour la retrobox” et appuyez sur 
+La mise a jour de la recalbox se fait via le menu accessible en appuyant sur . Branchez un câble réseau sur la recalbox, sélectionnez “Mettre à jour la recalbox” et appuyez sur
 
 Le système redémarre après la mise à jour !
 
 
 ### VI - Fonctionnalités réseau
-Lorsque vous branchez un câble réseau sur la retrobox celle ci partage automatiquement des dossiers sur le réseau. Sur votre ordinateur, allez dans l’onglet “Réseau” de l’exploreur Windows et sélectionnez la retrobox :
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau-retrobox.jpg)
+Lorsque vous branchez un câble réseau sur la recalbox celle ci partage automatiquement des dossiers sur le réseau. Sur votre ordinateur, allez dans l’onglet “Réseau” de l’exploreur Windows et sélectionnez la recalbox :
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau-recalbox.jpg)
 
 
 
-Vous accédez ensuite aux dossiers partagés par la retrobox : 
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau.jpg)
+Vous accédez ensuite aux dossiers partagés par la recalbox :
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau.jpg)
 
 
 
@@ -183,13 +183,13 @@ MSX : `.mx1` `.mx2` `.rom`
 PcEngine : `.pce` `.iso`  
 GameBoy : `.gb` `.gbc`
 
-Si vous voulez partager vos jeux préférés, rendez-vous sur http://blog.retrobox.fr/forums/ dans le forum retrobox et participez avec nous aux mises à jour ! 
+Si vous voulez partager vos jeux préférés, rendez-vous sur http://blog.recalbox.fr/forums/ dans le forum recalbox et participez avec nous aux mises à jour !
 
 #### B - Captures d’écran
 En appuyant sur Hotkey + L1 dans les émulateurs vous pourrez faire une capture d’écran. La capture est ensuite placé dans le dossier “screenshots” accessible depuis le réseau. N’hésitez pas à venir partager sur nos forums vos meilleurs scores et vos meilleurs shots !
 
 #### C - Faire une copie de ses sauvegardes
-Sur le réseau la retrobox partage un dossier “sauvegardes”. Ce dossier vous donne accès a toutes les sauvegarde des emulateurs. Vous pouvez donc transférer vos anciennes sauvegardes ou faire une copie de ce dossier pour avoir l'esprit tranquille...
+Sur le réseau la recalbox partage un dossier “sauvegardes”. Ce dossier vous donne accès a toutes les sauvegarde des emulateurs. Vous pouvez donc transférer vos anciennes sauvegardes ou faire une copie de ce dossier pour avoir l'esprit tranquille...
 
 
 ### VII - La triche !
@@ -203,7 +203,7 @@ Hotkey + Gauche
 #### A - Problèmes avec la manette :
 
 - La manette PS3 clignote mais ne se synchronise pas  
-Branchez le double câble USB sur deux ports USB de la retrobox, et branchez la manette sur l’autre extrémité du câble. Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton Home 
+Branchez le double câble USB sur deux ports USB de la recalbox, et branchez la manette sur l’autre extrémité du câble. Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton Home
 
 - La manette ne clignote plus ou ne se synchronise pas  
 Il faut réinitialiser la manette, utilisez un trombone pour appuyer sur le bouton situé derrière la manette, à l'intérieur du petit trou, à droite de la visse du milieu. 
@@ -213,10 +213,10 @@ Appuyez ensuite sur le bouton Home
 
 - Il manque les coins de l’image sur la TV  
 Utilisez la télécommande de la télévision pour accéder aux paramètres d’affichage. Il régler l’affichage sur  “1:1 pixel” ou “tout afficher“ pour que la tv ne perde pas une partie de l’image.
-Sinon allez dans le menu de la retrobox, dans les Options Systeme, et activez l'overscan.
+Sinon allez dans le menu de la recalbox, dans les Options Systeme, et activez l'overscan.
 
-#### C - Ma retrobox ne fonctionne plus
-- En cas de vraie galère, placer la carte SD de la retrobox dans votre ordinateur pour sauvegarder vos roms, sauvegardes et screenshots.  
-Ensuite, branchez un clavier usb et un cable réseau sur la retrobox, et maintenez la touche MAJ en allumant la console. Un menu apparaît. Il vous suffit de sélectionner retroboxOS avec la touche ESPACE et de lancer l’installation avec la touche i
-Attention cette procédure réinitialise la retrobox à ses valeurs d’usine. Toutes les données seront effacés.
+#### C - Ma recalbox ne fonctionne plus
+- En cas de vraie galère, placer la carte SD de la recalbox dans votre ordinateur pour sauvegarder vos roms, sauvegardes et screenshots.
+Ensuite, branchez un clavier usb et un cable réseau sur la recalbox, et maintenez la touche MAJ en allumant la console. Un menu apparaît. Il vous suffit de sélectionner recalboxOS avec la touche ESPACE et de lancer l’installation avec la touche i
+Attention cette procédure réinitialise la recalbox à ses valeurs d’usine. Toutes les données seront effacés.
 

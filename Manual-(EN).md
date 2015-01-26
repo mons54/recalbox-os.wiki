@@ -1,9 +1,9 @@
-# retrobox 2.8.0
+# recalbox 2.8.0
 ## Manual v1
 
-![](http://blog.retrobox.fr/wp-content/uploads/2015/01/retrobox-etiquette-250px.png)
+![](http://blog.recalbox.fr/wp-content/uploads/2015/01/recalbox-etiquette-250px.png)
 
-http://www.retrobox.fr
+http://www.recalbox.fr
 
 - I - First use
 - II - Controllers
@@ -30,13 +30,13 @@ http://www.retrobox.fr
 
 
 ### Introduction
-The retrobox is a system that will allow you to play retro games easily.
+The recalbox is a system that will allow you to play retro games easily.
 
 It runs on a mini computer called RaspberryPi, and use a batch of optimized emulators.
 
 ### I - First use
-The retrobox package contains:
-- A retrobox
+The recalbox package contains:
+- A recalbox
 - HDMI cable
 - micro USB cable
 - USB 2 ports power
@@ -44,39 +44,39 @@ The retrobox package contains:
 - Two wireless controllers
 - MicroSD->SD adaptator
 
-The first thing you have to do is to connect the retrobox to the TV with the HDMI cable. 
+The first thing you have to do is to connect the recalbox to the TV with the HDMI cable.
 
-To power on the retrobox, just plug the micro USB power cable in. 
+To power on the recalbox, just plug the micro USB power cable in.
 
 To shut down the system : push on the  button and choose “QUIT” and “SHUTDOWN SYSTEM”.  
 You can then unplug the alimentation cable.
 
 ### II - Controllers
-The retrobox comes with two wireless controllers. USB controllers and Playsation 3 DualShock are compatible.
+The recalbox comes with two wireless controllers. USB controllers and Playsation 3 DualShock are compatible.
 
 #### A - Introduction
-Retrobox controllers are DualShock3 controller types, 10 buttons.  
-You must charge controllers directly on the usb power. Plug the controller on the retrobox only to associate your controller with your retrobox.
+Recalbox controllers are DualShock3 controller types, 10 buttons.
+You must charge controllers directly on the usb power. Plug the controller on the recalbox only to associate your controller with your recalbox.
 
 #### B - Charge
 Controllers charge directly on the usb power. Plug an usb cable into the usb adaptator and the miniUSB into the controller. When the 4 led blink, the controller is charging.  
 The controller is fully charged when the led are still.
 
 #### C - Association
-In order to associate a controller to the retrobox, plug a controller on the retrobox and wait 10 seconds. You can now unplug the controller and press the Home button.
+In order to associate a controller to the recalbox, plug a controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
 
 
 #### D - Add an usb controller
-You can add usb controllers on the retrobox.
+You can add usb controllers on the recalbox.
 
 Most of models are compatible.
 
-After you plug your usb controller, press START with a retrobox controller (or ENTER on the keyboard) and select “Configure Inputs”.
+After you plug your usb controller, press START with a recalbox controller (or ENTER on the keyboard) and select “Configure Inputs”.
 
 Then follow instructions.
 
 Buttons names are based on the Super Nintendo controller :
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/snes-controller.jpg)
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
  
 Back on the configuration screen, assign the controller to a player. Your controller is now configured !
@@ -89,17 +89,17 @@ For 6 buttons controllers (snes, psx, arcade etc) the buttons are mapped to corr
 For 2 buttons controllers (nes, pcengine, gameboy etc) the usable buttons are B and A.
 
 #### F - Keyboard mapping
-If you totally failed at the controller configuration, you can wire an usb keyboard to the retrobox.  
+If you totally failed at the controller configuration, you can wire an usb keyboard to the recalbox.
 Enter is START, Space is SELECT, Q is BACK, S is OK
 
 ### III - EmulationStation
 
-When you start the retrobox system, the frontend emulationstation shows up.  
+When you start the recalbox system, the frontend emulationstation shows up.
 You can select your systems and launch your games from here.
 
 The first screen is the system screen : 
 
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/emulationstation.jpg)
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
 
 
 It shows all systems available.
@@ -148,21 +148,21 @@ Right -> Speedup game
 In FBA and Mame, press Select to add a credit.
 
 ### V - Updates
-The retrobox update can be done in the frontend menu. Plug an ethernet cable on the retrobox, press Start and select “UPDATE” with A.
+The recalbox update can be done in the frontend menu. Plug an ethernet cable on the recalbox, press Start and select “UPDATE” with A.
 
 After the update, the system will reboot.
 
 
 ### VI - Network features
-If you plug an ethernet cable on the retrobox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the retrobox :
+If you plug an ethernet cable on the recalbox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the recalbox :
 
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau-retrobox.jpg)
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau-recalbox.jpg)
 
 
 
-You can access all retrobox shared folders : 
+You can access all recalbox shared folders :
 
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau.jpg)
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau.jpg)
 
 
 
@@ -184,15 +184,15 @@ MSX : `.mx1` `.mx2` `.rom`
 PcEngine : `.pce` `.iso`  
 GameBoy : `.gb` `.gbc`  
 
-Don’t hesitate to share your favorite games in the retrobox forum !
-http://blog.retrobox.fr/forums/ 
+Don’t hesitate to share your favorite games in the recalbox forum !
+http://blog.recalbox.fr/forums/
 
 #### B - Screenshots
 Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in the “screenshots” directory, you can access on the network.  
-Share your best screenshots with us on http://blog.retrobox.fr/forums/ 
+Share your best screenshots with us on http://blog.recalbox.fr/forums/
 
 #### C - Save your saves
-The “sauvegardes” folder share by te retrobox contains all saves and saved states. You can copy all the files if you want to secure them.
+The “sauvegardes” folder share by te recalbox contains all saves and saved states. You can copy all the files if you want to secure them.
 
 
 ### VII - Troubleshooting
@@ -200,7 +200,7 @@ The “sauvegardes” folder share by te retrobox contains all saves and saved s
 #### A - Controllers :
 
 - The PS3 controller is blinking but does not associate   
-Plug a controller on the retrobox and wait 10 seconds. You can now unplug the controller and press the Home button.
+Plug a controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
 
 - The controller seems dead  
 You must reset the controller by pressing a little button behind the controller in a little hole, with a paperclip.
@@ -208,8 +208,8 @@ You must reset the controller by pressing a little button behind the controller 
 #### B - Other
 
 - Black border, image too big  
-Try to activate the overscan in the retrobox menu "System Settings".  
+Try to activate the overscan in the recalbox menu "System Settings".
 Use your tv remote to find the image menu, and set the image size to “1:1 pixel” or “full”. If it doesn’t work, you must activate overscan in the config.txt of the system.
 
 #### C - Hard reset
-- If you want to reset the system, plug an usb keyboard and press Shift at startup. You can reinstall retroboxOS from here. All your data will be erased.
+- If you want to reset the system, plug an usb keyboard and press Shift at startup. You can reinstall recalboxOS from here. All your data will be erased.

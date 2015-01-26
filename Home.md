@@ -1,5 +1,5 @@
-Welcome to the retrobox-os wiki! : [[English Wiki|Home-(EN)]]
+Welcome to the recalbox-os wiki! : [[English Wiki|Home-(EN)]]
 
 Manuel dispo en Français : [[Notice|Notice-(FR)]]
 
-Bem-vindo ao wiki do retrobox-os ! : [[Português Wiki|Home-(PT)]]
+Bem-vindo ao wiki do recalbox-os ! : [[Português Wiki|Home-(PT)]]

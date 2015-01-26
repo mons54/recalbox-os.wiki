@@ -1,12 +1,12 @@
-# Welcome to the retrobox-os wiki!
+# Welcome to the recalbox-os wiki!
 
 ## Introduction
-**retroboxOS** is an operating system created for the raspberryPI, a mini computer based on ARM achitecture.
-**retroboxOS** is the operating system of the retrobox, an out-of-the-box emulation console. See http://www.retrobox.fr for more informations.
+**recalboxOS** is an operating system created for the raspberryPI, a mini computer based on ARM achitecture.
+**recalboxOS** is the operating system of the recalbox, an out-of-the-box emulation console. See http://www.recalbox.fr for more informations.
 
-**retroboxOS** uses many awesome existing components, like [EmulationStation2](https://github.com/Aloshi/EmulationStation) as frontend, [piFBA](https://github.com/digitalLumberjack/pifba) and [Retroarch](https://github.com/libretro/RetroArch) as emulators, [RaspberryPI NOOBS](https://github.com/raspberrypi/noobs) as installation/recovery system.
+**recalboxOS** uses many awesome existing components, like [EmulationStation2](https://github.com/Aloshi/EmulationStation) as frontend, [piFBA](https://github.com/digitalLumberjack/pifba) and [Retroarch](https://github.com/libretro/RetroArch) as emulators, [RaspberryPI NOOBS](https://github.com/raspberrypi/noobs) as installation/recovery system.
 
-**retroboxOS** can be described in one word : EASY. We want to provide a very user friendly system. No file configuration, no ssh terminal. Install and play. The dark side of this, is we have to make some choices for you. For example, there is only one emulator per system, the one we thinks it's the best.
+**recalboxOS** can be described in one word : EASY. We want to provide a very user friendly system. No file configuration, no ssh terminal. Install and play. The dark side of this, is we have to make some choices for you. For example, there is only one emulator per system, the one we thinks it's the best.
 
 
 

@@ -1,9 +1,9 @@
-# retrobox 2.8.0
+# recalbox 2.8.0
 ## Manual v1
 
-![](http://blog.retrobox.fr/wp-content/uploads/2015/01/retrobox-etiquette-250px.png)
+![](http://blog.recalbox.fr/wp-content/uploads/2015/01/recalbox-etiquette-250px.png)
 
-http://www.retrobox.fr
+http://www.recalbox.fr
 
 - I - Primeira utilização
 - II - Controles
@@ -30,13 +30,13 @@ http://www.retrobox.fr
 
 
 ### Introdução
-O retrobox é um sistema que permitirá que voce jogos retro facilmente.
+O recalbox é um sistema que permitirá que voce jogos retro facilmente.
 
 Ele é executado num mini computador chamado RaspberryPi, e utiliza um grupo de emuladores otimizados.
 
 ### I - Primeira utilização
-O pacote retrobox contém:
-- Um retrobox
+O pacote recalbox contém:
+- Um recalbox
 - Cabo HDMI
 - Cabo micro USB
 - Duas portas USB
@@ -44,39 +44,39 @@ O pacote retrobox contém:
 - Dois controles sem fio
 - E um adaptador MicroSD -> SD
 
-A primeira coisa que voce deve fazer é conectar o retrobox na televisão com o cabo HDMI. 
+A primeira coisa que voce deve fazer é conectar o recalbox na televisão com o cabo HDMI.
 
-Para ligar o retrobox, conecte o cabo de força micro USB nele. 
+Para ligar o recalbox, conecte o cabo de força micro USB nele.
 
 Para desligar o sistema : aperte o botão Menu e escolha a opção “SAIR” e “DESLIGAR O SISTEMA”.  
 Voce pode então desconectar o cabo de força da placa.
 
 ### II - Controles
-O retrobox vem com dois controles sem fio. Controle USB e controles de Playsation 3 são compatíveis.
+O recalbox vem com dois controles sem fio. Controle USB e controles de Playsation 3 são compatíveis.
 
 #### A - Introdução
-Os controles do Retrobox são similares ao controle de Playstation 3, 10 botões.  
-Voce deve carregá-los diretamente num cabo de força USB. Conecte o controle no retrobox apenas para associar seu controle com seu retrobox.
+Os controles do Recalbox são similares ao controle de Playstation 3, 10 botões.
+Voce deve carregá-los diretamente num cabo de força USB. Conecte o controle no recalbox apenas para associar seu controle com seu recalbox.
 
 #### B - Carga
 Os controles carregam diretamente no cabo de força USB. Conecte um cabo usb num adaptador usb e o miniUSB no controle. Quando os quatro leds piscarem, o controle estará carregando.  
 O controle estará carregado quando os leds estiverem apagados.
 
 #### C - Associação
-Como forma de associar um controle ao retrobox, conecte o controle no retrobox e espere 10 segundos. Voce pode desconectar o controle e apertar o botão Home.
+Como forma de associar um controle ao recalbox, conecte o controle no recalbox e espere 10 segundos. Voce pode desconectar o controle e apertar o botão Home.
 
 
 #### D - Adicionando um controle usb
-Voce pode adicionar controles usb no retrobox.
+Voce pode adicionar controles usb no recalbox.
 
 A maioria dos modelos são compatíveis.
 
-Depois de plugar seu controle usb, aperte o START com o controle retrobox (ou ENTER no teclado) e selecione a opção “Configuração de controles”.
+Depois de plugar seu controle usb, aperte o START com o controle recalbox (ou ENTER no teclado) e selecione a opção “Configuração de controles”.
 
 Então siga as instruções.
 
 Os nomes dos botões são baseados no controle de Super Nintendo :
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/snes-controller.jpg)
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
  
 Volte para a tela de configuração, atribua o controle para um jogador. Seu controle agora está configurado !
@@ -89,17 +89,17 @@ Para controles de 6 botões (snes, psx, arcade etc) os botões são mapeados par
 Para controles de 2 botões (nes, pcengine, gameboy etc) os botões utilizáveis são B e A.
 
 #### F - Mapeando teclado
-Se voce falhou totalmente na configuração dos controles, voce pode conectar um teclado usb no retrobox.  
+Se voce falhou totalmente na configuração dos controles, voce pode conectar um teclado usb no recalbox.
 Enter é START, Barra de espaço é SELECT, Q é VOLTAR, S é OK
 
 ### III - EmulationStation
 
-Quando voce iniciar o sistema retrobox, a interface gráfica emulationstation aparecerá.  
+Quando voce iniciar o sistema recalbox, a interface gráfica emulationstation aparecerá.
 Voce pode selecionar seus sistemas e carregar os jogos a partir dela.
 
 A primeira tela é a tela de sistema : 
 
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/emulationstation.jpg)
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
 
 
 Ela mostrará todos os sistemas disponíveis.
@@ -148,21 +148,21 @@ Right -> Acelera o jogo
 No FBA e Mame, apertar o Select adiciona crédito no jogo.
 
 ### V - Atualizações
-A atualização do retrobox pode ser feita no menu da interface gráfica. Conecte um cabo de rede no retrobox, aperte o Start e então selecione 'Atualizar sistema' com o botão A.
+A atualização do recalbox pode ser feita no menu da interface gráfica. Conecte um cabo de rede no recalbox, aperte o Start e então selecione 'Atualizar sistema' com o botão A.
 
 Depois da atualização, o sistema será reiniciado.
 
 
 ### VI - Características de rede
-Se voce conectar um cabo de rede no retrobox, ele compartilhará arquivos com sua rede local. No seu computador, entre em Redes no Windows Explorer e selecione o retrobox :
+Se voce conectar um cabo de rede no recalbox, ele compartilhará arquivos com sua rede local. No seu computador, entre em Redes no Windows Explorer e selecione o recalbox :
 
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau-retrobox.jpg)
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau-recalbox.jpg)
 
 
 
-Voce pode acessar todas as pastas compartilhadas do retrobox : 
+Voce pode acessar todas as pastas compartilhadas do recalbox :
 
-![](https://github.com/digitalLumberjack/retrobox-os/blob/master/wiki/images/partagereseau.jpg)
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau.jpg)
 
 
 
@@ -184,15 +184,15 @@ MSX : `.mx1` `.mx2` `.rom`
 PcEngine : `.pce` `.iso`  
 GameBoy : `.gb` `.gbc`  
 
-Não hesite em compartilhar seus jogos favoritos no fórum do retrobox !
-http://blog.retrobox.fr/forums/ 
+Não hesite em compartilhar seus jogos favoritos no fórum do recalbox !
+http://blog.recalbox.fr/forums/
 
 #### B - Screenshots
 Aperte Hotkey + L1 nos emuladores para tirar uma screenshot. O arquivo de extensão png é salvo na pasta “screenshots”, voce pode acessá-la através da rede.  
-Compartilhe seus melhores screenshots conosco em http://blog.retrobox.fr/forums/ 
+Compartilhe seus melhores screenshots conosco em http://blog.recalbox.fr/forums/
 
 #### C - Salvando seus saves
-A pasta “sauvegardes” compartilhada com o retrobox contém todos os saves e save states. Voce pode copiá-los se voce quer guardá-los em algum local seguro.
+A pasta “sauvegardes” compartilhada com o recalbox contém todos os saves e save states. Voce pode copiá-los se voce quer guardá-los em algum local seguro.
 
 
 ### VII - Solução de problemas
@@ -200,7 +200,7 @@ A pasta “sauvegardes” compartilhada com o retrobox contém todos os saves e 
 ### A - Controles :
 
 - O controle está piscando mas não está associado
-Conecte o controle no retrobox e espere 10 segundos. Voce pode agora desconectar o controle e apertar o botão Home.
+Conecte o controle no recalbox e espere 10 segundos. Voce pode agora desconectar o controle e apertar o botão Home.
 
 - O controle parece morto
 Voce deve reiniciar o controle perssionando um pequeno botão atrás do controle num pequeno buraco com um clips de papel.
@@ -208,8 +208,8 @@ Voce deve reiniciar o controle perssionando um pequeno botão atrás do controle
 ### B - Outros
 
 - Bordas pretas e imagem grande demais
-Tente ativar o Overscan no menu do retrobox na opção "System Settings".  
+Tente ativar o Overscan no menu do recalbox na opção "System Settings".
 Utilize o controle remoto de sua televisão para procurar o menu de imagem, e ajuste o tamanho da tela para “1:1 pixel” ou “Completa”. Se não funcionar, voce deve ativar o overscan no arquivo config.txt do sistema.
 
 ### C - Hard reset
-- Se voce quiser reiniciar o sistema, conecte um teclado usb e aperte a tecla Shift no processo de boot da placa. Voce pode reinstalar o retroboxOS a partir desse processo. Todos os seus dados serão excluídos.
+- Se voce quiser reiniciar o sistema, conecte um teclado usb e aperte a tecla Shift no processo de boot da placa. Voce pode reinstalar o recalboxOS a partir desse processo. Todos os seus dados serão excluídos.
