@@ -179,6 +179,7 @@ Megadrive : `.md`
 Playstation : `.img` `.iso` `.bin`  
 Game Boy Advance : `.gba`  
 Mame : `.zip`  
+FBA : `.zip`  
 Atari 2600 : `.a26` `.bin`  
 MSX : `.mx1` `.mx2` `.rom`  
 PcEngine : `.pce` `.iso`  
