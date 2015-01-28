@@ -65,7 +65,7 @@ Les manettes se rechargent directement sur le secteur. Branchez un des deux embo
 
 #### C - Synchronisation
 Pour resynchroniser une manette à la recalbox, branchez les deux embouts USB du câble USB sur deux ports USB de la recalbox, et branchez la manette sur l’autre extrémité du câble.
-Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton 
+Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton HOME
 
 #### D - Ajouter une manette USB
 Il est possible d’ajouter une manette ou un stick arcade en USB sur la recalbox.
@@ -108,7 +108,7 @@ Chaque système propose une liste de jeux ou d’outils que vous pouvez lancer e
 
 
 
-Une fois le jeu lancé, reportez vous à la section Pendant le jeu pour connaître les options disponibles.
+Une fois le jeu lancé, reportez vous à la section *Pendant le jeu* pour connaître les options disponibles.
 Pour l'éteindre, appuyez sur le bouton  de la manette et choisissez “QUITTER” et “ETEINDRE LE SYSTEME”
 
 
@@ -127,7 +127,7 @@ L -> Page Précédente
 ### IV - Pendant le jeu
 
 #### A - Sauvegarde 
-Les émulateurs psx, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx, sg1000, gba et pcengine permettent de faire une sauvegarde d’état. C’est une sauvegarde rapide qui enregistre l’état du jeu à l’instant ou vous appuyez sur la combinaison de touche correspondante.
+Les émulateurs permettent de faire une sauvegarde d’état. C’est une sauvegarde rapide qui enregistre l’état du jeu à l’instant ou vous appuyez sur la combinaison de touche correspondante.
 Avec ce système plus besoin d’aller chercher un point de sauvegarde ou de recommencer les jeux depuis le début !
 
 Vous pouvez utiliser ce que l’on appelle des Slots pour sauvegarder l’état du jeu. Un Slot est juste un emplacement de sauvegarde. 
@@ -139,7 +139,7 @@ Lorsque vous êtes dans le jeu, des commandes spéciales sont disponibles :
 Appuyez en même temps sur le bouton Hotkey (par défaut Home ou “P3” situé au milieu de la manette) et sur un des boutons suivant : 
 
 Y -> Sauvegarder l'état  
-X -> Charger l'état
+X -> Charger l'état  
 Select -> Quitter  
 Start -> Menu  
 Up -> Save Slot -1  
@@ -150,7 +150,7 @@ Right -> Accélérer le jeu
 Dans FBA et Mame, utilisez la touche SELECT pour ajouter un crédit.
 
 ### V - Mises à jour
-La mise a jour de la recalbox se fait via le menu accessible en appuyant sur . Branchez un câble réseau sur la recalbox, sélectionnez “Mettre à jour la recalbox” et appuyez sur
+La mise a jour de la recalbox se fait via le menu accessible en appuyant sur START. Branchez un câble réseau sur la recalbox, sélectionnez “Mettre à jour la recalbox” et appuyez sur
 
 Le système redémarre après la mise à jour !
 
@@ -182,7 +182,9 @@ Mame : `.zip`
 Atari 2600 : `.a26` `.bin`  
 MSX : `.mx1` `.mx2` `.rom`  
 PcEngine : `.pce` `.iso`  
-GameBoy : `.gb` `.gbc`
+GameBoy : `.gb` `.gbc`  
+Sega SG1000 : `.sg`
+Sega CD : `.cue`
 
 Si vous voulez partager vos jeux préférés, rendez-vous sur http://blog.recalbox.fr/forums/ dans le forum recalbox et participez avec nous aux mises à jour !
 
