@@ -108,7 +108,7 @@ It shows all systems available.
 
 When you select a system with A, the screen change and show all available games.
 
-When the game is running, go to the section During the game to see how you can go back to the frontend.
+When the game is running, go to the section *During the game* to see how you can go back to the frontend.
 
 
 **Frontend commands :**
@@ -124,7 +124,7 @@ L -> Previous Page
 ### IV - During the game
 
 #### A - Saves 
-PSX, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx and pcengine emulators allow save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
+Emulators allow save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
 
 With save states, you will never have to seek for a savepoint again !
 
@@ -132,8 +132,7 @@ You can save more than one state per game if you change the save slot.
 
 
 #### B - Special commands
-When you are in game, special commands are available : 
-A - SNES - MEGADRIVE - NES - MASTERSYSTEM - PSX - ATARI2600 - MSX - PCENGINE - GAMEBOY  
+When you are in game, special commands are available.  
 
 Push hotkey on the controller and one of the following: 
 
@@ -181,10 +180,13 @@ Megadrive : `.md`
 Playstation : `.img` `.iso` `.bin`  
 Game Boy Advance : `.gba`  
 Mame : `.zip`  
+FBA : `.zip`  
 Atari 2600 : `.a26` `.bin`  
 MSX : `.mx1` `.mx2` `.rom`  
 PcEngine : `.pce` `.iso`  
 GameBoy : `.gb` `.gbc`  
+Sega SG1000 : `.sg`
+Sega CD : `.cue`
 
 Don’t hesitate to share your favorite games in the recalbox forum !
 http://blog.recalbox.fr/forums/
