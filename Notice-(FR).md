@@ -220,7 +220,7 @@ Sinon allez dans le menu de la recalbox, dans les Options Systeme, et activez l'
 - En cas de vraie galère, placer la carte SD de la recalbox dans votre ordinateur pour sauvegarder vos roms, sauvegardes et screenshots.
 Ensuite, branchez un clavier usb et un cable réseau sur la recalbox, et maintenez la touche MAJ en allumant la console. Un menu apparaît. Il vous suffit de sélectionner recalboxOS avec la touche ESPACE et de lancer l’installation avec la touche i
 Attention cette procédure réinitialise la recalbox à ses valeurs d’usine. Toutes les données seront effacés.
-
+
 #### D - Accès ROOT
 - Utilisez le nom d'utilisateur `root` et le mot de passe `recalboxroot` 
 - Vous pouvez vous connecter via ssh à la recalbox. 
