@@ -26,6 +26,8 @@ http://www.recalbox.fr
  - A - Controllers
  - B - Other
  - C - Hard reset
+ - D - Root Access
+
 
 
 
@@ -213,3 +215,8 @@ Use your tv remote to find the image menu, and set the image size to “1:1 pixe
 
 #### C - Hard reset
 - If you want to reset the system, plug an usb keyboard and press Shift at startup. You can reinstall recalboxOS from here. All your data will be erased.
+
+#### D - Root Access
+- Use the username `root` and the password `recalboxroot` 
+- You can connect through ssh to the recalbox. 
+- You can access a terminal by quitting emulationstation with F4 and then press ALT+F2.  
