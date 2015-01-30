@@ -138,8 +138,8 @@ Push hotkey on the controller and one of the following:
 
 Y -> Save State  
 X -> Load State  
-Select -> Quit  
-Start -> Menu  
+Start -> Quit  
+B -> Menu  
 Up -> Save Slot -1  
 Down -> Save Slot +1  
 L1 -> Screenshot  
