@@ -137,8 +137,8 @@ Aperte o hotkey mais um dos botões listados abaixo para executar os seguintes c
 
 Y -> Salva um save state
 X -> Carrega um save state  
-Select -> Sair do jogo
-Start -> Menu do RetroArch
+Start -> Sair do jogo
+B -> Menu do RetroArch
 Up -> Decresce um slot de salvamento
 Down -> Incremente um slot de salvamento
 L1 -> Screenshot  
