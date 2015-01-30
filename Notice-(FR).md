@@ -140,8 +140,8 @@ Appuyez en même temps sur le bouton Hotkey (par défaut Home ou “P3” situé
 
 Y -> Sauvegarder l'état  
 X -> Charger l'état  
-Select -> Quitter  
-Start -> Menu  
+Start -> Quitter  
+B -> Menu  
 Up -> Save Slot -1  
 Down -> Save Slot +1  
 L1 -> Screenshot  
