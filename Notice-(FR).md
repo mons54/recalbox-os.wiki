@@ -14,6 +14,7 @@ Introduction
  - D - Ajouter une manette USB
  - E - Mapping des boutons
  - F - La manette est déréglée !
+ - G - Boutons sur GPIO
 - III - EmulationStation
 - IV - Pendant le jeu
  - A - Sauvegarde
@@ -90,6 +91,14 @@ Pour les manettes à deux boutons (nes, master system, pc engine etc…) ce sont
 
 #### F - La manette est déréglée !
 Si vous avez totalement déréglée la manette, vous pouvez brancher un clavier USB sur la recalbox et appuyer sur Entrée pour accéder au menu, et sur S pour entrer dans un menu. Vous pouvez donc re-configurer la manette de la sorte.
+
+#### G - Boutons sur GPIO
+Vous pouvez connecter vos boutons et joysticks arcade directement sur les GPIO du raspberry Pi.
+Activez les Manettes GPIO dans le menu de configuration des manettes et branchez vos bouttons en suivant ce schema : 
+
+![](https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi/raw/master/wiki/images/mk_joystick_arcade_GPIOsb+.png)
+
+Plus d'infos sur https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
 
 
 ### III - EmulationStation
