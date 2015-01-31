@@ -13,6 +13,7 @@ http://www.recalbox.fr
  - D - Add an usb controller
  - E - Buttons mapping
  - F - Keyboard mapping
+ - G - GPIO controllers
 - III - EmulationStation
 - IV - During the game
  - A - Saves
@@ -94,6 +95,13 @@ For 2 buttons controllers (nes, pcengine, gameboy etc) the usable buttons are B 
 If you totally failed at the controller configuration, you can wire an usb keyboard to the recalbox.
 Enter is START, Space is SELECT, Q is BACK, S is OK
 
+#### G - GPIO controllers
+You can connect your arcade joysticks and buttons directly on raspberry GPIOs. Activate the GPIO controllers in "Input Settings" and connect your controls following this scheme.
+
+![](https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi/raw/master/wiki/images/mk_joystick_arcade_GPIOsb+.png)
+
+More info on https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
+
 ### III - EmulationStation
 
 When you start the recalbox system, the frontend emulationstation shows up.
