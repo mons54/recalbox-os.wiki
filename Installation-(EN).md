@@ -6,3 +6,5 @@ Download recalboxOS.zip from the last recalboxOS release at https://github.com/d
 Now unzip the recalboxOS.zip file, and copy all unzipped files to your sd.
 
 Then boot your RPi and install the recalboxOS !
+
+Next : read the [[Manual|Manual-(EN)]]
