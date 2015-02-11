@@ -51,11 +51,14 @@ The first thing you have to do is to connect the recalbox to the TV with the HDM
 
 To power on the recalbox, just plug the micro USB power cable in.
 
+If you want to configure directly an usb controller, plug an usb keyboard and see [Add an usb controller](#d---add-an-usb-controller)
+
 To shut down the system : push on the  button and choose “QUIT” and “SHUTDOWN SYSTEM”.  
 You can then unplug the alimentation cable.
 
 ### II - Controllers
 The recalbox comes with two wireless controllers. USB controllers and Playsation 3 DualShock are compatible.
+
 
 #### A - Introduction
 Recalbox controllers are DualShock3 controller types, 10 buttons.
@@ -76,7 +79,7 @@ Most of models are compatible.
 
 After you plug your usb controller, press START with a recalbox controller (or ENTER on the keyboard) and select “Configure Inputs”.
 
-Then follow instructions.
+Then follow instructions. If you don't have a button you can use as the HotKey, map it to Select.
 
 Buttons names are based on the Super Nintendo controller :
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
