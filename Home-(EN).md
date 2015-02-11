@@ -24,6 +24,7 @@
 - French, English and Portugues, maybe other to come if you participate.
 - Frontend based on Aloshi great EmulationStation2
 - FBA optimized version with 4 player support
+- Use RPi GPIOs as controllers
 
 
 Next : [[Installation|Installation-(EN)]]
