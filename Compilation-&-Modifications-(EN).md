@@ -29,7 +29,7 @@ And launch make to compile the system
 make
 ```
 
-At the en of the compilation, you will have 3 things to remind :  
+At the end of the compilation, you will have 3 things to remind :  
 - the file output/images/rootfs.tar.xs is your root filesystem.
 - the files output/images/rpi-firmware and output/images/zImage (the kernel) are your recalbox boot partition.
 - the files in output/target/recalbox/share will be your share partition
@@ -54,13 +54,15 @@ $ ls package/recalbox-emulationstation/
 Config.in  recalbox-emulationstation2-000-cmakelist.patch  recalbox-emulationstation2.mk
 ```
 
-The Config.in will be used by buildroot to get information on the package, dependencies, messages etc...
+The `Config.in` will be used by buildroot to get information on the package, dependencies, messages etc...
 
 All .patch files will be executed before compilation.
 
 The mk file contains the commands to configure, build, and install the software.
 
-Be sure to double check your variables name in files. For the restThe buildroot documentation is very clear : http://buildroot.uclibc.org/downloads/manual/manual.html
+Once you have copied and modified your package, edit the file `package/Config.in`. It lists all available packages for the menuconfig. Add your new package to this file and then run `make menuconfig` from the project root. You will see your new package in the target package list !
+
+Be sure to double check your variables name in files. For the rest, the buildroot documentation is very clear : http://buildroot.uclibc.org/downloads/manual/manual.html
 
 ## II - recalbox-rescue
 ### A - Compilation
