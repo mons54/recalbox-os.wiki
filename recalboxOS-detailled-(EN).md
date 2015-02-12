@@ -33,3 +33,23 @@ The recalboxOS is set up to run on 3 partitions :
 - The second partition of type EXT4, named root, mounted on / on the system, contains all the system
 - The third partition of type FAT32, named SHARE, mounted on /recalbox/share on the system, contains all roms, bios, saves and screenshots.
 
+
+## Emulators 
+Here is the list of recalboxOS emulators with theirs systems : 
+- **FBA** : piFBA ported to raspberry pi by Squid (https://code.google.com/p/pifba/) and modified by digitalLumberjack (https://github.com/digitalLumberjack/pifba)
+- retroarch created by twinaphex (https://github.com/libretro/RetroArch)
+- **Atari 2600** : libretro-stella (https://github.com/libretro/stella-libretro)
+- **NES** :  libretro-fceu-next (https://github.com/libretro/fceu-next)
+- **Game Boy/Game Boy color** : libretro-gambatte (https://github.com/libretro/gambatte-libretro)
+- **Game Boy Advance** : libretro-gpsp (https://github.com/libretro/gpsp)
+- **Super Nintendo** : libretro-pocketsnes (https://github.com/libretro/pocketsnes-libretro)
+- **Master System** : libretro-picodrive (https://github.com/libretro/picodrive)
+- **Megadrive (Genesis)** : libretro-picodrive (https://github.com/libretro/picodrive)
+- **iMame4all** : libretro-imame4all (https://github.com/libretro/imame4all-libretro)
+- **PCEngine/PCEngine CD** : libretro-beetle-pce-fast (https://github.com/libretro/beetle-pce-fast-libretro)
+- **MSX1/2** : libretro-fmsx (https://github.com/libretro/fmsx-libretro)
+- **Playstation** : libretro-pcsx-rearmed (https://github.com/libretro/pcsx_rearmed)
+- **Sega SG1000** : libretro-genesis-plus-gx (https://github.com/libretro/Genesis-Plus-GX)
+- **Sega CD** : libretro-picodrive (https://github.com/libretro/picodrive)
+- **Sega 32x** : libretro-picodrive (https://github.com/libretro/picodrive)
+- **Famicom Disk System** : libretro-nestopia (https://github.com/libretro/nestopia)
