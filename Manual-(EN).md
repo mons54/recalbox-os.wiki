@@ -1,4 +1,4 @@
-# recalbox 2.8.0
+# recalbox 3.1.2
 ## Manual v1
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
@@ -6,14 +6,16 @@
 http://www.recalbox.fr
 
 - I - First use
-- II - Controllers
- - A - Introduction
- - B - Charge
- - C - Association
- - D - Add an usb controller
- - E - Buttons mapping
- - F - Keyboard mapping
- - G - GPIO controllers
+- II - Configuration
+ - A - Controllers
+   - 1 - Introduction
+    - 2 - Association
+    - 3 - Add an usb controller
+    - 4 - Buttons mapping
+    - 5 - Keyboard mapping
+    - 6 - GPIO controllers
+ - B - System settings
+ - C - Sound settings
 - III - EmulationStation
 - IV - During the game
  - A - Saves
@@ -30,22 +32,17 @@ http://www.recalbox.fr
  - D - Root Access
 
 
-
-
 ### Introduction
 The recalbox is a system that will allow you to play retro games easily.
 
 It runs on a mini computer called RaspberryPi, and use a batch of optimized emulators.
 
 ### I - First use
-The recalbox package contains:
-- A recalbox
+The necessary package :
+- A raspberry PI 1 or 2
 - HDMI cable
-- micro USB cable
-- USB 2 ports power
-- USB -> mini USB with two usb ports
-- Two wireless controllers
-- MicroSD->SD adaptator
+- micro USB power cable >1.5AMP
+- USB or PS3 controller
 
 The first thing you have to do is to connect the recalbox to the TV with the HDMI cable.
 
@@ -56,28 +53,26 @@ If you want to configure directly an usb controller, plug an usb keyboard and se
 To shut down the system : push on the  button and choose “QUIT” and “SHUTDOWN SYSTEM”.  
 You can then unplug the alimentation cable.
 
-### II - Controllers
+### II - Configuration
+
 The recalbox comes with two wireless controllers. USB controllers and Playsation 3 DualShock are compatible.
 
 
-#### A - Introduction
-Recalbox controllers are DualShock3 controller types, 10 buttons.
+#### A - Controllers
+##### 1 - PS3 controllers
+PS3 dualshock and Shanwan controllers are supported. You must have a bluetooth dongle to use your controller wireless.
 You must charge controllers directly on the usb power. Plug the controller on the recalbox only to associate your controller with your recalbox.
 
-#### B - Charge
-Controllers charge directly on the usb power. Plug an usb cable into the usb adaptator and the miniUSB into the controller. When the 4 led blink, the controller is charging.  
-The controller is fully charged when the led are still.
 
-#### C - Association
+##### 2 - Association
 In order to associate a controller to the recalbox, plug a controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
 
-
-#### D - Add an usb controller
+##### 3 - Add an usb controller
 You can add usb controllers on the recalbox.
 
 Most of models are compatible.
 
-After you plug your usb controller, press START with a recalbox controller (or ENTER on the keyboard) and select “Configure Inputs”.
+After you plug your usb controller, press START with an already configured controller (or ENTER on the keyboard) and select “Configure Inputs”.
 
 Then follow instructions. If you don't have a button you can use as the HotKey, map it to Select.
 
@@ -88,22 +83,30 @@ Buttons names are based on the Super Nintendo controller :
 Back on the configuration screen, assign the controller to a player. Your controller is now configured !
 
 
-
-#### E - Buttons mapping
+##### 4 - Buttons mapping
 
 For 6 buttons controllers (snes, psx, arcade etc) the buttons are mapped to corresponding buttons on the original controller.   
 For 2 buttons controllers (nes, pcengine, gameboy etc) the usable buttons are B and A.
 
-#### F - Keyboard mapping
+##### 5 - Keyboard mapping
 If you totally failed at the controller configuration, you can wire an usb keyboard to the recalbox.
 Enter is START, Space is SELECT, Q is BACK, S is OK
 
-#### G - GPIO controllers
+##### 6 - GPIO controllers
 You can connect your arcade joysticks and buttons directly on raspberry GPIOs. Activate the GPIO controllers in "Input Settings" and connect your controls following this scheme.
 
 ![](https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi/raw/master/wiki/images/mk_joystick_arcade_GPIOsb+.png)
 
 More info on https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
+
+#### B - System Settings
+By pressing start and selecting the first entry, you will be able to change some system settings.
+You can set the overscan on and off, to avoid black borders or image loss on some tv.
+You can set the smooth setting to on or off. All games are impacted.
+You can change the overclock of your RPi1. The overclock speed order is NONE < HIGH < TURBO < EXTREM
+
+#### C - Sound settings
+You can select the system volume and the output device in the sound settings. Select jack to force analog output.
 
 ### III - EmulationStation
 
