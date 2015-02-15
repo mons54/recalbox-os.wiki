@@ -6,6 +6,7 @@
 - [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
 - [[Bug report|Bug-report-(EN)]]
 - [[Translation|Translation-(EN)]]
+- [[Peripheral Compatibility|Compatibility-(EN)]]
 
 **Português**
 - [[Home|Home-(PT)]]
