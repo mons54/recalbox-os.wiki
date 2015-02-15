@@ -1,0 +1,11 @@
+Feel free to add or edit this page to create a compatibility database for recalboxOS !
+
+### Controllers
+- Playstation 3 Sixaxis : :white_check_mark:
+- Playstation 3 DualShock 3 : :white_check_mark:
+- Playstation 3 ShanwWan Clone : :white_check_mark:
+- Playstation 3 GASIA Clone : :x:
+- XBox360 USB : :white_check_mark:
+
+### Bluetooth Dongle
+- Logilink BT0007A : :white_check_mark:
