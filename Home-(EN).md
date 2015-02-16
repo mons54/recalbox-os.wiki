@@ -12,7 +12,7 @@
 
 ### FEATURES ###
 
-- Supports Atari 2600, NES, Game Boy, Game Boy color, Game Boy Advance, Super Nintendo, Master System, Megadrive (Genesis), FBA (subset), iMame4all (subset), PCEngine, MSX1/2, PSX (experimental)
+- Supports Atari 2600, NES, Game Boy, Game Boy color, Game Boy Advance, Super Nintendo, Master System, Megadrive (Genesis), FBA (subset), iMame4all (subset), PCEngine, MSX1/2, PSX, Sega Cd, Sega 32X, Sega SG1000
 - Build with buildroot, so the root file system is only 100MB compressed.
 - Rescue system based on NOOBS : reinstall directly from your sd card or get the last version from the net
 - Online update
