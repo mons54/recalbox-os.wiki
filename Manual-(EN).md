@@ -1,4 +1,4 @@
-# recalbox 3.1.2
+# recalbox 3.1.4
 ## Manual v1
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
@@ -23,8 +23,9 @@ http://www.recalbox.fr
 - V - Updates
 - VI - Network features
  - A - Add your games
- - B - Screenshots
- - C - Save your saves
+ - B - Scummvm Games
+ - C - Screenshots
+ - D - Save your saves
 - VII - Troubleshooting
  - A - Controllers
  - B - Other
@@ -205,11 +206,20 @@ Sega CD : `.cue`
 Don’t hesitate to share your favorite games in the recalbox forum !
 http://blog.recalbox.fr/forums/
 
-#### B - Screenshots
+#### B - Scummvm games
+When you add a Scummvm game, it must be an uncompressed folder. In this folder, you will have to add a single file, named [gameshortname].scummvm
+
+You can find shortnames for all supported games at http://scummvm.org/compatibility/
+
+For example, if you copied the folder "Broken Sword 1" in the scummvm directory. In this folder create a file nammed sword1.scummvm
+
+Your game will appear in the frontend, and you will be able to change it's metadata if you want to display a good name. 
+
+#### C - Screenshots
 Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in the “screenshots” directory, you can access on the network.  
 Share your best screenshots with us on http://blog.recalbox.fr/forums/
 
-#### C - Save your saves
+#### D - Save your saves
 The “sauvegardes” folder share by te recalbox contains all saves and saved states. You can copy all the files if you want to secure them.
 
 
