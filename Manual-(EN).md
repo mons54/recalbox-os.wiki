@@ -234,7 +234,7 @@ By pressing X button on your controller, you can launch Kodi Media Center, aka X
 
 To quit XBMC, select "QUIT" in the program, and you will come back to recalboxOS.
 
-### VII - Troubleshooting
+### VIII - Troubleshooting
 
 #### A - Controllers :
 
