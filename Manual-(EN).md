@@ -16,6 +16,7 @@ http://www.recalbox.fr
     - 6 - GPIO controllers
  - B - System settings
  - C - Sound settings
+ - D - Network settings
 - III - EmulationStation
 - IV - During the game
  - A - Saves
@@ -26,7 +27,8 @@ http://www.recalbox.fr
  - B - Scummvm Games
  - C - Screenshots
  - D - Save your saves
-- VII - Troubleshooting
+- VII - Kodi Media Center
+- VIII - Troubleshooting
  - A - Controllers
  - B - Other
  - C - Hard reset
@@ -108,6 +110,11 @@ You can change the overclock of your RPi1. The overclock speed order is NONE < H
 
 #### C - Sound settings
 You can select the system volume and the output device in the sound settings. Select jack to force analog output.
+
+#### D - Network settings
+You can active the wifi and set your network configuration in the network settings.  
+Type the SSID of your network and the network key with a keyboard.  
+When you validate, the wifi is acivated.
 
 ### III - EmulationStation
 
@@ -222,6 +229,10 @@ Share your best screenshots with us on http://blog.recalbox.fr/forums/
 #### D - Save your saves
 The “sauvegardes” folder share by te recalbox contains all saves and saved states. You can copy all the files if you want to secure them.
 
+### VII - Kodi Media Center
+By pressing X button on your controller, you can launch Kodi Media Center, aka XBMC. You can also access XBMC by pressing start and launching it from the menu.
+
+To quit XBMC, select "QUIT" in the program, and you will come back to recalboxOS.
 
 ### VII - Troubleshooting
 
