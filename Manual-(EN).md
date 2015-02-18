@@ -106,7 +106,7 @@ More info on https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
 By pressing start and selecting the first entry, you will be able to change some system settings.
 You can set the overscan on and off, to avoid black borders or image loss on some tv.
 You can set the smooth setting to on or off. All games are impacted.
-You can change the overclock of your RPi1. The overclock speed order is NONE < HIGH < TURBO < EXTREM
+You can change the overclock of your RPi1. The overclock speed order is NONE < HIGH < TURBO < EXTREM. Extrem may void your warranty but is the only one that will give you really good perf on all emulators.
 
 #### C - Sound settings
 You can select the system volume and the output device in the sound settings. Select jack to force analog output.
