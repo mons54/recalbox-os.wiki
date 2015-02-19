@@ -21,8 +21,9 @@ http://www.recalbox.fr
 - V - Atualizações
 - VI - Características de rede
  - A - Adicionando seus jogos
- - B - Screenshots
- - C - Salvando seus saves
+ - B - Jogos do Scummvm
+ - C - Screenshots
+ - D - Salvando seus saves
 - VII - Solução de problemas
  - A - Controles
  - B - Outros
@@ -196,11 +197,21 @@ GameBoy : `.gb` `.gbc`
 Não hesite em compartilhar seus jogos favoritos no fórum do recalbox !
 http://blog.recalbox.fr/forums/
 
-#### B - Screenshots
+B - Jogos de Scummvm
+
+Quando voce adicionar um jogo de Scummvm, é necessário descompactar os arquivos para uma pasta. Nessa pasta voce deverá incluir um arquivo com o nome [gameshortname].scummvm
+
+Voce poderá encontrar os shortnames para todos os jogos suportados no site http://scummvm.org/compatibility/
+
+Por exemplo, se voce copiar a pasta "Broken Sword 1" dentro da pasta scummvm, será necessário criar um arquivo, dentro dessa pasta, chamado sword1.scummvm
+
+Seu jogo aparecerá na interface gráfica e voce poderá modificar seus metadados caso queira mostrar o nome completo do jogo.
+
+#### C - Screenshots
 Aperte Hotkey + L1 nos emuladores para tirar uma screenshot. O arquivo de extensão png é salvo na pasta “screenshots”, voce pode acessá-la através da rede.  
 Compartilhe seus melhores screenshots conosco em http://blog.recalbox.fr/forums/
 
-#### C - Salvando seus saves
+#### D - Salvando seus saves
 A pasta “sauvegardes” compartilhada com o recalbox contém todos os saves e save states. Voce pode copiá-los se voce quer guardá-los em algum local seguro.
 
 
