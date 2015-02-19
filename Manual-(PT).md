@@ -13,7 +13,7 @@ http://www.recalbox.fr
  - D - Adicionando um controle USB
  - E - Mapeando botões
  - F - Mapeando teclado
- - G - GPIO controllers
+ - G - Controles GPIO
 - III - EmulationStation
 - IV - Durante o jogo
  - A - Saves
@@ -94,13 +94,12 @@ Para controles de 2 botões (nes, pcengine, gameboy etc) os botões utilizáveis
 Se voce falhou totalmente na configuração dos controles, voce pode conectar um teclado usb no recalbox.
 Enter é START, Barra de espaço é SELECT, Q é VOLTAR, S é OK
 
-#### G - GPIO controllers
-You can connect your arcade joysticks and buttons directly on raspberry GPIOs. Activate the GPIO controllers in "Input Settings" and connect your controls following this scheme.
+#### G - Controles GPIO
+Voce pode conectar seus controles e botões diretamente na GPIO do Raspberry Pi. Ative os controles GPIO na seção "Opções de controles" e conecte seus controles seguindo o esquema abaixo.
 
 ![](https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi/raw/master/wiki/images/mk_joystick_arcade_GPIOsb+.png)
 
-More info on https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
-
+Mais informações em https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
 
 ### III - EmulationStation
 
