@@ -11,4 +11,5 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Logilink BT0007A : :white_check_mark:
 
 ### Wifi Dongle
+- Edimax EW-7811UN : :white_check_mark:
 
