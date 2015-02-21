@@ -14,6 +14,7 @@ http://www.recalbox.fr
     - 4 - Buttons mapping
     - 5 - Keyboard mapping
     - 6 - GPIO controllers
+    - 7 - Configure Retroarch
  - B - System settings
  - C - Sound settings
  - D - Network settings
@@ -101,6 +102,10 @@ You can connect your arcade joysticks and buttons directly on raspberry GPIOs. A
 ![](https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi/raw/master/wiki/images/mk_joystick_arcade_GPIOsb+.png)
 
 More info on https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
+
+##### 7 - Configure Retroarch
+You can access retroarch configuration menu with *Hotkey* + *B*
+If you want to configure retroarch and save the config, you can select the "Save Settings on Exit" in the retroarch menu. After that, all configuration you make in rgui will be saved.
 
 #### B - System Settings
 By pressing start and selecting the first entry, you will be able to change some system settings.
