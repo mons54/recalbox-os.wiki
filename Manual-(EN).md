@@ -174,6 +174,7 @@ Right -> Speedup game
 
 
 In FBA and Mame, press Select to add a credit.
+In Mame, if you Hotkey is Select, you will have to quit with R1 + Start (in order to have select as coin)``
 
 ### V - Updates
 The recalbox update can be done in the frontend menu. Plug an ethernet cable on the recalbox, press Start and select “UPDATE” with A.
