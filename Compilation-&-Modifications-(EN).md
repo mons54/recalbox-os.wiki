@@ -17,15 +17,17 @@ To compile recalbox buildroot, install following dependencies :
 ```
 sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools 
 ```
-Then clone the repository and select the recalbox branch
+Then clone the repository and select the recalbox branch (or recalbox-rpi2)
 ```
+branch=recalbox
 git clone https://github.com/digitalLumberjack/recalbox-buildroot.git
 cd recalbox-buildroot
-git checkout recalbox
+git checkout $branch
 ```
 
 And launch make to compile the system 
 ```
+make ${branch}_defconfig
 make
 ```
 
