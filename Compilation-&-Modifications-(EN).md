@@ -105,13 +105,13 @@ cp "recalbox-buildroot/output/images/rootfs.tar.xz" "SDCONTENT/os/recalboxOS/roo
 Let's create and copy the boot : 
 
 ```
-tar -cvf "SDCONTENT/os/recalboxOS/boot.tar" -C "recalbox-buildroot/output/images/rpi-firmware/" "../zImage" `ls recalbox-buildroot/output/images/rpi-firmware/`
+tar -cvf "SDCONTENT/os/recalboxOS/boot.tar" -C "${branch}/output/images/rpi-firmware/" "../zImage" `ls ${branch}/output/images/rpi-firmware/`
 xz "SDCONTENT/os/recalboxOS/boot.tar"
 ```
 
 And finally let's create the share : 
 ```
-tar -cvf "SDCONTENT/os/recalboxOS/share.tar" -C "recalbox-buildroot/output/target/recalbox/share/" `ls recalbox-buildroot/output/target/recalbox/share/`
+tar -cvf "SDCONTENT/os/recalboxOS/share.tar" -C "${branch}/output/target/recalbox/share/" `ls ${branch}/output/target/recalbox/share/`
 xz "SDCONTENT/os/recalboxOS/share.tar"
 ```
 
