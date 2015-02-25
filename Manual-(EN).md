@@ -108,10 +108,11 @@ You can access retroarch configuration menu with *Hotkey* + *B*
 If you want to configure retroarch and save the config, you can select the "Save Settings on Exit" in the retroarch menu. After that, all configuration you make in rgui will be saved.
 
 #### B - System Settings
-By pressing start and selecting the first entry, you will be able to change some system settings.
-You can set the overscan on and off, to avoid black borders or image loss on some tv.
-You can set the smooth setting to on or off. All games are impacted.
-You can change the overclock of your RPi1. The overclock speed order is NONE < HIGH < TURBO < EXTREM. Extrem may void your warranty but is the only one that will give you really good perf on all emulators.
+By pressing start and selecting the first entry, you will be able to change some system settings.  
+You can set the overscan on and off, to avoid black borders or image loss on some tv.  
+You can set the smooth setting to on or off. All games are impacted.  
+You can change the overclock of your RPi1. The overclock speed order is NONE < HIGH < TURBO < EXTREM. Extrem may void your warranty but is the only one that will give you really good perf on all emulators.  
+You can select the ratio of games (16/9 or 4/3).
 
 #### C - Sound settings
 You can select the system volume and the output device in the sound settings. Select jack to force analog output.
@@ -119,7 +120,7 @@ You can select the system volume and the output device in the sound settings. Se
 #### D - Network settings
 You can active the wifi and set your network configuration in the network settings.  
 Type the SSID of your network and the network key with a keyboard.  
-When you validate, the wifi is acivated.
+When you validate, the wifi is activated.
 
 ### III - EmulationStation
 
