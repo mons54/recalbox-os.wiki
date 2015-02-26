@@ -6,6 +6,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Playstation 3 ShanwWan Clone : :white_check_mark:
 - Playstation 3 GASIA Clone : :x:
 - XBox360 USB : :white_check_mark:
+- XBox360 Wireless : :white_check_mark:
 
 ### Bluetooth Dongle
 - Logilink BT0007A : :white_check_mark:
