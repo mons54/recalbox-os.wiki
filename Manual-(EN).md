@@ -5,7 +5,7 @@
 
 http://www.recalbox.fr
 
-- I - First use
+- I - [First use](#first-use)
 - II - Configuration
  - A - Controllers
    - 1 - Introduction
@@ -39,9 +39,9 @@ http://www.recalbox.fr
 ### Introduction
 The recalbox is a system that will allow you to play retro games easily.
 
-It runs on a mini computer called RaspberryPi, and use a batch of optimized emulators.
+It runs on a mini computer called the RaspberryPi, and uses a batch of optimized emulators.
 
-### I - First use
+### <a name='first-use'></a>I - First use
 The necessary package :
 - A raspberry PI 1 or 2
 - HDMI cable
@@ -52,19 +52,19 @@ The first thing you have to do is to connect the recalbox to the TV with the HDM
 
 To power on the recalbox, just plug the micro USB power cable in.
 
-If you want to configure directly an usb controller, plug an usb keyboard and see [Add an usb controller](#d---add-an-usb-controller)
+If you want to configure directly an USB controller, plug in a USB keyboard and see [Add an usb controller](#d---add-an-usb-controller)
 
-To shut down the system : push on the  button and choose “QUIT” and “SHUTDOWN SYSTEM”.  
-You can then unplug the alimentation cable.
+To shut down the system : push on the start button and choose “QUIT” and “SHUTDOWN SYSTEM”.  
+You can then unplug the power cable.
 
 ### II - Configuration
 
-The recalbox comes with two wireless controllers. USB controllers and Playsation 3 DualShock are compatible.
+The recalbox comes with two wireless controllers. USB controllers and PlayStation 3 DualShock are compatible.
 
 
 #### A - Controllers
 ##### 1 - PS3 controllers
-PS3 dualshock and Shanwan controllers are supported. You must have a bluetooth dongle to use your controller wireless.
+PS3 dualshock and Xbox controllers are supported. You must have a bluetooth dongle to use a wireless controller.
 You must charge controllers directly on the usb power. Plug the controller on the recalbox only to associate your controller with your recalbox.
 
 
@@ -72,7 +72,7 @@ You must charge controllers directly on the usb power. Plug the controller on th
 In order to associate a controller to the recalbox, plug a controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
 
 ##### 3 - Add an usb controller
-You can add usb controllers on the recalbox.
+You can add USB controllers on the recalbox.
 
 Most of models are compatible.
 
@@ -205,8 +205,8 @@ Here is the list of supported files :
 Nes : `.nes`  
 MasterSystem : `.sms`  
 Super Nes : `.smc` `.sfc`  
-Megadrive : `.md` 
-Playstation : `.img` `.iso` `.bin`  
+Megadrive : `.md`
+PlayStation : `.img` `.iso` `.bin`  
 Game Boy Advance : `.gba`  
 Mame : `.zip`  
 FBA : `.zip`  
@@ -234,7 +234,7 @@ Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in th
 Share your best screenshots with us on http://blog.recalbox.fr/forums/
 
 #### D - Save your saves
-The “sauvegardes” folder share by te recalbox contains all saves and saved states. You can copy all the files if you want to secure them.
+The “sauvegardes” folder share contains all saves and saved states. You can copy all the files if you want to secure them.
 
 ### VII - Kodi Media Center
 By pressing X button on your controller, you can launch Kodi Media Center, aka XBMC. You can also access XBMC by pressing start and launching it from the menu.
