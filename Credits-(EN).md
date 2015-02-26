@@ -1,14 +1,14 @@
-Here is the list of software used in recalboxOS :
-- Linux
-- Buildroot
-- qtsixa
-- retroarch
-- piFBA
-- emulationstation
-- SDL2
+##Here is the list of software used in recalboxOS :
 
+Builroot : http://buildroot.uclibc.org/
 
+EmulationStation : http://emulationstation.org/
 
+Emulators :
+* retroarch cores : http://www.libretro.com/
+* piFBA : https://code.google.com/p/pifba/
+* mupen64 : https://github.com/mupen64plus/
 
-Here is the list of homebrews distributed with recalboxOS :
-- TODO
+Kodi Media Player : http://kodi.tv/
+
+Qtsixa : http://qtsixa.sourceforge.net/
