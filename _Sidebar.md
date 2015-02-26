@@ -7,6 +7,7 @@
 - [[Bug report|Bug-report-(EN)]]
 - [[Translation|Translation-(EN)]]
 - [[Peripheral Compatibility|Compatibility-(EN)]]
+- [[Credits|Credits-(EN)]]
 
 **Português**
 - [[Home|Home-(PT)]]
