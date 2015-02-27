@@ -1,4 +1,4 @@
-# Bienvenu sur le wiki de recalboxOS !
+# Bienvenue sur le wiki de recalboxOS !
 
 ## Introduction
 
