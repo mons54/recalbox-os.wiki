@@ -24,4 +24,4 @@
 - Version de FBA optimisée avec support de 4 joueurs
 - Utilisez les RPI GPIOs comme contrôleurs de jeu.
 
-Suivant : Installation
+Suivant : [[Installation|Installation-(FR)]]
