@@ -16,6 +16,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Sitecom CN-512 v1 001: :white_check_mark:
 - Billionton USBBT02-B-DX: :x:
 - CSR Ltd Bluetooth Dongle (HCI mode): :x:
+- D-Link DBT-122 Dongle Bluetooth 1.2 :white_check_mark:
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
