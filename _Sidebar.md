@@ -20,4 +20,5 @@
 
 **Français**
 - [[Home|Home-(FR)]]
+- [[Installation|Installation-(FR)]]
 - [[Notice|Notice-(FR)]]
