@@ -23,4 +23,5 @@
 - [[Installation|Installation-(FR)]]
 - [[Notice|Notice-(FR)]]
 - [[recalboxOS détaillé|recalboxOS détaillé-(FR)]]
+- [[Compilation & Modifications|Compilation-&-Modifications-(FR)]]
 - [[Signalement de bugs|Signalement de bugs-(FR)]]
