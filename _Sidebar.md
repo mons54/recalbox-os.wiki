@@ -19,4 +19,5 @@
 - [[Tradução|Tradução-(PT)]]
 
 **Français**
+- [[Home|Home-(FR)]]
 - [[Notice|Notice-(FR)]]
