@@ -1,5 +1,5 @@
 Welcome to the recalbox-os wiki! : [[English Wiki|Home-(EN)]]
 
-Manuel dispo en Français : [[Notice|Notice-(FR)]]
+Bienvenu sur le wiki de recalboxOS ! : [[Wiki Français|Home-(FR)]]
 
 Bem-vindo ao wiki do recalbox-os ! : [[Português Wiki|Home-(PT)]]
