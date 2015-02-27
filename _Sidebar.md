@@ -22,5 +22,5 @@
 - [[Home|Home-(FR)]]
 - [[Installation|Installation-(FR)]]
 - [[Notice|Notice-(FR)]]
-- [[recalboxOS détaillé|recalboxOS détaillé - (FR)]]
-- [[Signalement de bugs|Signalement de bugs - (FR)]]
+- [[recalboxOS détaillé|recalboxOS détaillé-(FR)]]
+- [[Signalement de bugs|Signalement de bugs-(FR)]]
