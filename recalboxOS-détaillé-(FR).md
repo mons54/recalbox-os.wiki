@@ -12,9 +12,9 @@ Il crée un système Linux embarqué minimale, correspondant exactement ce que v
 
 **recalboxOS** est le projet principal, qui regroupent les trois sous-projets qui composent le système:
 
--**recalbox-buildroot **: https://github.com/digitalLumberjack/recalbox-buildroot (branche **recalbox**) Le projet recalbox-buildroot est le système de buildroot. Il créé l'ensemble Linux os qui sera exécuté par la recalbox. Vous pouvez compiler ce projet, puis copier les fichiers obtenu sur une carte SD formaté manuellement en fat32 afin démarrer le système sur un raspberrypi. Mais il y a une meilleur façon de faire qui se nome recalbox-rescue.
+-**recalbox-buildroot** : https://github.com/digitalLumberjack/recalbox-buildroot (branche recalbox) Le projet recalbox-buildroot est le système de buildroot. Il créé l'ensemble Linux os qui sera exécuté par la recalbox. Vous pouvez compiler ce projet, puis copier les fichiers obtenu sur une carte SD formaté manuellement en fat32 afin démarrer le système sur un raspberrypi. Mais il y a une meilleur façon de faire qui se nome recalbox-rescue.
 
--**recalbox-rescue** : https://github.com/digitalLumberjack/recalbox-rescue (branche **recalbox**) 
+-**recalbox-rescue** : https://github.com/digitalLumberjack/recalbox-rescue (branche recalbox) 
 Basé sur l'impressionnant NOOBS de la team rpi, le projet recal-box permet d'installer facilement **recalboxOS** et d'avoir une partition de secours sur votre carte SD. C'est un autre système d'exploitation minimal, qui téléchargera recalboxOS, formatera votre carte SD et installera le système pour vous. Avant d'installer recalboxOS, il vérifiera sur internet si une nouvelle version est disponible.
 
 -**recalbox-emulstation** : https://github.com/digitalLumberjack/recalbox-emulationstation/tree/recalbox-buildroot
