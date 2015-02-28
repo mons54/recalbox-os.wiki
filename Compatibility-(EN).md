@@ -6,7 +6,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Playstation 3 ShanwWan Clone : :white_check_mark:
 - Playstation 3 GASIA Clone : :x:
 - Logitech Wireless Gamepad F710 :  :white_check_mark: 
-- retroUSB SNES pad : :white_check_mark:
+- RetroUSB SNES pad : :white_check_mark:
 - XBox360 USB : :white_check_mark:
 - XBox360 Wireless : :white_check_mark:
 
