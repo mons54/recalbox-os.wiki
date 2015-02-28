@@ -17,6 +17,8 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Billionton USBBT02-B-DX: :x:
 - CSR Ltd Bluetooth Dongle (HCI mode): :x:
 - D-Link DBT-122 Dongle Bluetooth 1.2 :white_check_mark:
+- Essentiel B Micro dongle bluetooth 2.0 :x:
+- Belkin Mini Bluetooth v4.0 Adapter :white_check_mark: 
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
