@@ -34,7 +34,7 @@ make
 At the end of the compilation, you will have 3 things to remind :  
 - the file output/images/rootfs.tar.xs is your root filesystem.
 - the files output/images/rpi-firmware and output/images/zImage (the kernel) are your recalbox boot partition.
-- the files in output/target/recalbox/share will be your share partition
+- the files in output/target/recalbox/share will be your share partition.
 See below.
 
 ### B - Modification
@@ -111,7 +111,7 @@ xz "SDCONTENT/os/recalboxOS/boot.tar"
 
 And finally let's create the share : 
 ```
-tar -cvf "SDCONTENT/os/recalboxOS/share.tar" -C "${branch}/output/target/recalbox/share/" `ls ${branch}/output/target/recalbox/share/`
+tar -cvf "SDCONTENT/os/recalboxOS/share.tar" -C "${branch}/board/recalbox/share/" `ls ${branch}/board/recalbox/share/`
 xz "SDCONTENT/os/recalboxOS/share.tar"
 ```
 
