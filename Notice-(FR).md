@@ -206,7 +206,7 @@ Sur le réseau la recalbox partage un dossier “sauvegardes”. Ce dossier vous
 
 
 ### VII - La triche !
-Dans le menu de RetroArch accessible en appuyant sur Hotkey + Start allez dans Settings -> General Options et mettez Rewind sur ON, essayez ensuite dans le jeux de faire la combinaison suivante, surtout quand vous êtes en mauvaise posture : 
+Dans le menu de RetroArch accessible en appuyant sur Hotkey + B allez dans Settings -> General Options et mettez Rewind sur ON, essayez ensuite dans le jeux de faire la combinaison suivante, surtout quand vous êtes en mauvaise posture : 
 Hotkey + Gauche
 
 
