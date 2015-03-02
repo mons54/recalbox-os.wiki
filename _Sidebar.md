@@ -2,6 +2,7 @@
 - [[Home|Home-(EN)]]
 - [[Installation|Installation-(EN)]]
 - [[Manual|Manual-(EN)]]
+- [[recalbox.conf|recalbox.conf-(EN)]]
 - [[recalboxOS detailled|recalboxOS-detailled-(EN)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
 - [[Bug report|Bug-report-(EN)]]
