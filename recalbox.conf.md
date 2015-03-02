@@ -61,4 +61,12 @@ Here is the default file :
 ;enable_gamecon=1
 ## gamecon_args
 ;gamecon_args=map=1
+
+# ------------ E - Language and keyboard ------------ #
+## Set the language of the system : fr_FR, en_US, en_GB, de_DE etc...
+;language=en_US
+## set the keyboard layout : fr, us, de etc... (see in /usr/share/keymaps/)
+;kb_layout=us
 ```
+
+
