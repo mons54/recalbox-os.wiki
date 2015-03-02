@@ -1,10 +1,15 @@
 The recalbox share on the network a directory named `system` that contains a file named `recalbox.conf`
 
-This file permit you to modify some option not available in emulationstation.
+This file permit you to modify some option not available in emulationstation. 
 
-You can use it to hide kodi, or start kodi on system startup.
-
-You can enable joystick drivers as marqs DB9 and gamecon.
+What is available : 
+- hide kodi in emulationstation
+- start kodi on system startup
+- enable GPIO joystick drivers as mk_arcade, marqs DB9 and gamecon.
+- set wifi ssid and key
+- set audio output
+- set language (override es settings)
+- set keyboard layout
 
 Just remove the ; on the options you want to enable, and change the value corresponding to what you need.
 
