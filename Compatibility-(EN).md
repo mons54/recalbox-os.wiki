@@ -25,3 +25,4 @@ Feel free to add or edit this page to create a compatibility database for recalb
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
+- TP-Link TL-WN725N Nano WiFi N 150 Mbps :x: 
