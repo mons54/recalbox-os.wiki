@@ -1,8 +1,8 @@
-The recalbox share on the network a directory named `system` that contains a file named recalbox.conf
+The recalbox share on the network a directory named `system` that contains a file named `recalbox.conf`
 
 This file permit you to modify some option not available in emulationstation.
 
-You can use it to hide kodi, or start kodi on recalboxstart.
+You can use it to hide kodi, or start kodi on system startup.
 
 You can enable joystick drivers as marqs DB9 and gamecon.
 
