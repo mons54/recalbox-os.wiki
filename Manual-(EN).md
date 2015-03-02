@@ -8,7 +8,7 @@ http://www.recalbox.fr
 - I - [First use](#first-use)
 - II - Configuration
  - A - Controllers
-   - 1 - Introduction
+   - 1 - Wireless controllers
     - 2 - Association
     - 3 - Add an usb controller
     - 4 - Buttons mapping
@@ -34,6 +34,7 @@ http://www.recalbox.fr
  - B - Other
  - C - Hard reset
  - D - Root Access
+- IX - recalbox.conf
 
 
 ### Introduction
@@ -63,13 +64,13 @@ The recalbox comes with two wireless controllers. USB controllers and PlayStatio
 
 
 #### A - Controllers
-##### 1 - PS3 controllers
+##### 1 - Wireless controllers
 PS3 dualshock and Xbox controllers are supported. You must have a bluetooth dongle to use a wireless controller.
 You must charge controllers directly on the usb power. Plug the controller on the recalbox only to associate your controller with your recalbox.
 
 
 ##### 2 - Association
-In order to associate a controller to the recalbox, plug a controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
+In order to associate a PS3 controller to the recalbox, plug a controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
 
 ##### 3 - Add an usb controller
 You can add USB controllers on the recalbox.
@@ -97,11 +98,13 @@ If you totally failed at the controller configuration, you can wire an usb keybo
 Enter is START, Space is SELECT, Q is BACK, S is OK
 
 ##### 6 - GPIO controllers
-You can connect your arcade joysticks and buttons directly on raspberry GPIOs. Activate the GPIO controllers in "Input Settings" and connect your controls following this scheme.
+You can connect your arcade joysticks and buttons directly on raspberry GPIOs. Activate the GPIO controllers with the [[recalbox.conf|recalbox.conf-(EN)]] file.
 
 ![](https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi/raw/master/wiki/images/mk_joystick_arcade_GPIOsb+.png)
 
 More info on https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
+
+Marqs DB9 and gamecon drivers are supported too. See [[recalbox.conf|recalbox.conf-(EN)]]
 
 ##### 7 - Configure Retroarch
 You can access retroarch configuration menu with *Hotkey* + *B*
@@ -121,6 +124,8 @@ You can select the system volume and the output device in the sound settings. Se
 You can active the wifi and set your network configuration in the network settings.  
 Type the SSID of your network and the network key with a keyboard.  
 When you validate, the wifi is activated.
+A known bug is you cannot enter all the character you need for the SSID or the Key. 
+Configure dictly your wifi from [[recalbox.conf|recalbox.conf-(EN)]]
 
 ### III - EmulationStation
 
@@ -264,3 +269,7 @@ Use your tv remote to find the image menu, and set the image size to “1:1 pixe
 - Use the username `root` and the password `recalboxroot` 
 - You can connect through ssh to the recalbox. 
 - You can access a terminal by quitting emulationstation with F4 and then press ALT+F2.  
+
+### IX - recalbox.conf
+The file `recalbox.conf` shared in the samba `system` directory is used to modify other settings that will not appear in the frontend.
+See [[recalbox.conf|recalbox.conf-(EN)]]
