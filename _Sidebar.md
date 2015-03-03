@@ -23,6 +23,7 @@
 - [[Home|Home-(FR)]]
 - [[Installation|Installation-(FR)]]
 - [[Notice|Notice-(FR)]]
+- [[recalbox.conf|recalbox.conf-(FR)]]
 - [[recalboxOS détaillé|recalboxOS détaillé-(FR)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(FR)]]
 - [[Signalement de bugs|Signalement de bugs-(FR)]]
