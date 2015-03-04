@@ -19,6 +19,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - CSR Ltd Bluetooth Dongle (HCI mode): :x:
 - D-Link DBT-122 Dongle Bluetooth 1.2 :white_check_mark:
 - Essentiel B Micro dongle bluetooth 2.0 :x:
+- USB Bluetooth ESSENTIELB USB Bluetooth 4.0 : :white_check_mark:
 - Belkin Mini Bluetooth v4.0 Adapter :white_check_mark: 
 - Trust Ultra Small Bluetooth 2 USB Adapter 10m BT-2400p (15542) :white_check_mark: 
 
