@@ -7,6 +7,8 @@
 - [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
 - [[Bug report|Bug-report-(EN)]]
 - [[Translation|Translation-(EN)]]
+- Mini How-To
+   - [[Connect-your-recalbox-to-a-CRT-with-composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
 - [[Peripheral Compatibility|Compatibility-(EN)]]
 - [[Credits|Credits-(EN)]]
 
