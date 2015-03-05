@@ -1,4 +1,5 @@
-Here is the list of mini how-tos that doesn't appear in the Manual :
+Here is the list of mini how-tos.
+The tricks beside do not appear in the Manual because they are not to be used by the most of us.
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
