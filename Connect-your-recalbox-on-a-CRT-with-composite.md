@@ -1,5 +1,5 @@
 If you want to connect your recalbox on a CRT, you will need a mini-jack to RCA like this one :
-![](http://www.raspberrypi-spy.co.uk/wp-content/uploads/2014/07/Model-B-Plus-Audio-Video-Jack-Diagram.png)
+![](https://cms-assets.tutsplus.com/uploads/users/31/posts/21821/image/4poleAV2.png)
 
 The edit the config.txt file and comment all lines begining with `hdmi_`, and add one of the sdtv_mode supported : 
 ```
@@ -11,3 +11,9 @@ sdtv_mode=3    Brazilian version of PAL – 525/60 rather than 625/50, different
 
 and finally add ``` hdmi_ignore_hotplug=1``` to force composite
 
+
+Your config.txt should looks like : 
+```
+sdtv_mode=2
+hdmi_ignore_hotplug=1
+```
