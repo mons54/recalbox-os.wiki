@@ -8,6 +8,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - Need bluetooth hcitool + hidd
 
 #### Network / Filesystem
+- [[Root access on terminal|Root-access-on-terminal-(EN)]]
 - Need auto mount of usb in place of share partition
 - Need add your own startup script
 
