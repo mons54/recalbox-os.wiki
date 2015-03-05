@@ -1,6 +1,8 @@
 The recalbox share on the network a directory named `system` that contains a file named `recalbox.conf`
 
-This file permit you to modify some option not available in emulationstation. 
+The file is located on the system at /recalbox/share/system/recalbox.conf
+
+This file allows you to modify some options not available in emulationstation. 
 
 What is available : 
 - hide kodi in emulationstation
@@ -13,7 +15,7 @@ What is available :
 - set keyboard layout
 - enable xboxdrv replacing the kernel driver
 - disable update checking
-- change ingmae resolution
+- change ingame resolution
 
 Just remove the ; on the options you want to enable, and change the value corresponding to what you need.
 
