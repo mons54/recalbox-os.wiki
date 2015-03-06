@@ -6,6 +6,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Playstation 3 ShanwWan Clone : :white_check_mark:
 - Playstation 3 GASIA Clone : :x:
 - Playstation 3 BigBen interactive BB4259 :white_check_mark:
+- Playstation 4 DualShock 4 : :white_check_mark:
 - Logitech Wireless Gamepad F710 :  :white_check_mark: 
 - RetroUSB SNES pad : :white_check_mark:
 - XBox360 USB : :white_check_mark:
@@ -24,6 +25,8 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Belkin Mini Bluetooth v4.0 Adapter :white_check_mark: 
 - Trust Ultra Small Bluetooth 2 USB Adapter 10m BT-2400p (15542) :white_check_mark: 
 - Nano USB to Bluetooth Dongle V2.0 (dynamode): :x: 
+- ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) :white_check_mark: 
+
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
