@@ -30,4 +30,6 @@ Feel free to add or edit this page to create a compatibility database for recalb
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
+- EDUP EP-N8508 USB Nano WiFi 150Mbps : :white_check_mark:
+- TP-Link TL-WN722N High Gain Wireless USB Adapter :x: 
 - TP-Link TL-WN725N Nano WiFi N 150 Mbps :x: 
