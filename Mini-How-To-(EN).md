@@ -3,11 +3,12 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
-
+- [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
 #### Controllers
 - Need bluetooth hcitool + hidd
 
 #### Network / Filesystem
+- [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
 - [[Root access on terminal|Root-access-on-terminal-(EN)]]
 - Need auto mount of usb in place of share partition
 - Need add your own startup script
