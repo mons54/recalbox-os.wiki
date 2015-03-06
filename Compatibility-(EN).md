@@ -8,6 +8,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Playstation 3 BigBen interactive BB4259 :white_check_mark:
 - Playstation 4 DualShock 4 (USB): :white_check_mark:
 - Logitech Wireless Gamepad F710 :  :white_check_mark: 
+- Buffalo Classic USB Gamepad : :white_check_mark:
 - RetroUSB SNES pad : :white_check_mark:
 - XBox360 USB : :white_check_mark:
 - XBox360 Wireless : :white_check_mark:
