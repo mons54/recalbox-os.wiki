@@ -1,12 +1,13 @@
 Feel free to add or edit this page to create a compatibility database for recalboxOS !
 
 ### Controllers
-- Playstation 3 Sixaxis : :white_check_mark:
-- Playstation 3 DualShock 3 : :white_check_mark:
-- Playstation 3 ShanwWan Clone : :white_check_mark:
-- Playstation 3 GASIA Clone : :x:
-- Playstation 3 BigBen interactive BB4259 :white_check_mark:
-- Playstation 4 DualShock 4 (USB): :white_check_mark:
+- PlayStation 3 Sixaxis : :white_check_mark:
+- PlayStation 3 DualShock 3 : :white_check_mark:
+- PlayStation 3 ShanwWan Clone : :white_check_mark:
+- PlayStation 3 GASIA Clone : :x:
+- PlayStation 3 BigBen interactive BB4259 :white_check_mark:
+- PlayStation 4 DualShock 4 (USB): :white_check_mark:
+- MadCatz wireless FightPad for PlayStation 3 (with 2.4Ghz RF USB dongle) :white_check_mark:
 - Logitech Wireless Gamepad F710 :  :white_check_mark: 
 - Buffalo Classic USB Gamepad : :white_check_mark:
 - RetroUSB SNES pad : :white_check_mark:
