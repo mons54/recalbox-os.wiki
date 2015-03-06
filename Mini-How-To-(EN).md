@@ -4,6 +4,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
 - [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
+
 #### Controllers
 - Need bluetooth hcitool + hidd
 
