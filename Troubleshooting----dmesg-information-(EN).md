@@ -7,6 +7,7 @@
 
 
 Here a sample of a Wifi Dongle:
+
      [    2.817251] usb 1-1.4: new high-speed USB device number 5 using dwc_otg
      [    2.918993] usb 1-1.4: New USB device found, idVendor=7392, idProduct=7811
      [    2.919019] usb 1-1.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
