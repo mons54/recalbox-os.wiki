@@ -14,3 +14,6 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Auto mount of usb in place of share partition|Auto-mount-of-usb-in-place-of-share-partition-(EN)]]
 - [[Add your own startup script]]
 
+#### Troubleshooting Information
+- [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
+- [[Loaded Kernel modules|Troubleshooting-loaded-kernel-modules-(EN)]]
