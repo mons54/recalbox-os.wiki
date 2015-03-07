@@ -12,5 +12,5 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
 - [[Root access on terminal|Root-access-on-terminal-(EN)]]
 - [[auto mount of usb in place of share partition  (EN)]]
-- Need add your own startup script
+- [[Add your own startup script]]
 
