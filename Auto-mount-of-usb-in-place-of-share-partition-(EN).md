@@ -36,7 +36,8 @@ Now edit the mount point in the file /etc/fstab :
 
 Push key **i** for edit
 
-Add a # to comment the line `/dev/mmcblk0p7 on /recalbox/share type vfat (rw,relatime,fmask=0022,dmask=0022,c odepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro)`
+Add a # to comment the line :   
+`/dev/mmcblk0p7 on /recalbox/share type vfat (rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro)`
 
 
 Like this :
@@ -51,4 +52,4 @@ And add the new line that will mount your device on /recalbox/share :
 
 Press **Escape** press key **:** press key **wq** press **Entrer** to save and quit.
 
-**reboot**
+You can now **reboot**
