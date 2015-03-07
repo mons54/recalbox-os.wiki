@@ -28,6 +28,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Trust Ultra Small Bluetooth 2 USB Adapter 10m BT-2400p (15542) :white_check_mark: 
 - Nano USB to Bluetooth Dongle V2.0 (dynamode): :x: 
 - ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) :white_check_mark: 
+- Trust nano Bluetooth universal 4.0 Adapter :white_check_mark: 
 
 
 ### Wifi Dongle
