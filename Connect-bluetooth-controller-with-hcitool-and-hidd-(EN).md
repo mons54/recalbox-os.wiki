@@ -1,4 +1,6 @@
-You can connect your bluetooth controller manually. [Get a root access](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)
+You can connect your bluetooth controller manually. 
+
+You will need to [get a root access](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)
 
 Put your bluetooth controller in association mode, and type : 
 `hcitool scan`
