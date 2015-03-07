@@ -1,7 +1,9 @@
 On keyboard
 
 Tape F4 
+
 ALT+F2
+
 Need root access : LOGIN(root) Password (recalboxroot)
 
 `hcitool scan`
