@@ -6,7 +6,8 @@ You will need to [get a root access](https://github.com/digitalLumberjack/recalb
 
 Use the command `mount` to see mounted volumes : 
 
-```rootfs on / type rootfs (rw)
+```
+rootfs on / type rootfs (rw)
 /dev/root on / type ext4 (rw,relatime,data=ordered)
 devtmpfs on /dev type devtmpfs (rw,relatime,size=242096k,nr_inodes=60524,mode=75 5)
 proc on /proc type proc (rw,relatime)
@@ -14,9 +15,9 @@ devpts on /dev/pts type devpts (rw,relatime,gid=5,mode=620,ptmxmode=000)
 tmpfs on /dev/shm type tmpfs (rw,relatime,mode=777)
 tmpfs on /tmp type tmpfs (rw,relatime)
 sysfs on /sys type sysfs (rw,relatime)
-/dev/mmcblk0p7 on /recalbox/share type vfat (rw,relatime,fmask=0022,dmask=0022,c odepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro)`
-/dev/mmcblk0p5 on /boot type vfat (rw,relatime,fmask=0022,dmask=0022,codepage=43 7,iocharset=ascii,shortname=mixed,errors=remount-ro)
-/dev/sda1 on /media/usb0 type vfat (rw,sync,nodev,noexec,noatime,nodiratime,fmas k=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro _
+/dev/mmcblk0p7 on /recalbox/share type vfat (rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro)
+/dev/mmcblk0p5 on /boot type vfat (rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro)
+/dev/sda1 on /media/usb0 type vfat rw,sync,nodev,noexec,noatime,nodiratime,fmas=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro _
 ```
 
 Search where the key is mounted, it will be a line like that : 
@@ -25,7 +26,7 @@ Search where the key is mounted, it will be a line like that :
 
 Copy all data from SAHRE partition to USB Key :
 
-```cp -rv /recalbox/share/* /media/usb0/```
+`cp -rv /recalbox/share/* /media/usb0/`
 
 It could take a long time depending of the size of your rom collection.
 
@@ -40,7 +41,7 @@ Add a # to comment the line `/dev/mmcblk0p7 on /recalbox/share type vfat (rw,rel
 
 Like this :
 
-`#/dev/mmcblk0p7 on /recalbox/share type vfat (rw,relatime,fmask=0022,dmask=0022,c odepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro)`
+`#/dev/mmcblk0p7 on /recalbox/share type vfat (rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro)`
 
 
 And add the new line that will mount your device on /recalbox/share :
