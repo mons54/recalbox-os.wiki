@@ -7,12 +7,12 @@
 
 
 Here a sample of a Wifi Dongle:
-    [    2.817251] usb 1-1.4: new high-speed USB device number 5 using dwc_otg
-    [    2.918993] usb 1-1.4: New USB device found, idVendor=7392, idProduct=7811
-    [    2.919019] usb 1-1.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
-    [    2.919030] usb 1-1.4: Product: 802.11n WLAN Adapter
-    [    2.919041] usb 1-1.4: Manufacturer: Realtek
-    [    2.919052] usb 1-1.4: SerialNumber: 00e04c000001
+     [    2.817251] usb 1-1.4: new high-speed USB device number 5 using dwc_otg
+     [    2.918993] usb 1-1.4: New USB device found, idVendor=7392, idProduct=7811
+     [    2.919019] usb 1-1.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+     [    2.919030] usb 1-1.4: Product: 802.11n WLAN Adapter
+     [    2.919041] usb 1-1.4: Manufacturer: Realtek
+     [    2.919052] usb 1-1.4: SerialNumber: 00e04c000001
 
 
 
