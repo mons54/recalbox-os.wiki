@@ -17,3 +17,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 #### Troubleshooting Information
 - [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
 - [[Loaded Kernel modules|Troubleshooting-loaded-kernel-modules-(EN)]]
+- Logfiles
+  - recalbox.log
+  - generateconfig.log
+  - controllers.log
