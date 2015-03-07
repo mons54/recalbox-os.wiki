@@ -6,6 +6,7 @@
 6. now you can copy & paste the needed information to the forum post or github issue
 
 
+
 Here a sample of a Wifi Dongle:
 
      [    2.817251] usb 1-1.4: new high-speed USB device number 5 using dwc_otg
