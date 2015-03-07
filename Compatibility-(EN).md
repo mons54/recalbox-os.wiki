@@ -13,6 +13,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - RetroUSB SNES pad : :white_check_mark:
 - XBox360 USB : :white_check_mark:
 - XBox360 Wireless : :white_check_mark:
+- Xbox controller from original Xbox with USB modification : :white_check_mark:
 
 
 ### Bluetooth Dongle
