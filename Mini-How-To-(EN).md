@@ -13,6 +13,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Root access on terminal|Root-access-on-terminal-(EN)]]
 - [[Auto mount of usb in place of share partition|Auto-mount-of-usb-in-place-of-share-partition-(EN)]]
 - [[Add your own startup script]]
+- [[Manual IP settings|Manual-IP-settings-(EN)]]
 
 #### Troubleshooting Information
 - [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
