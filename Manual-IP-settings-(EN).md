@@ -8,8 +8,9 @@ Search the line containing the interface you want to modify (ethX for ethernet, 
 auto eth0
 iface eth0 inet dhcp
 ```
- 
-And replace with the static ip settings
+
+So let us modify eth0 ip.  
+Replace with the static ip settings : 
 ```
 auto eth0
 iface eth0 inet static
@@ -17,3 +18,5 @@ iface eth0 inet static
         netmask 255.255.255.0
         gateway 192.168.1.254
 ```
+
+Now reload the settings with : `ifdown eth0 && ifup eth0`
