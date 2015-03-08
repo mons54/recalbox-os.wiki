@@ -13,6 +13,7 @@ What is available :
 - set audio output
 - set language (override es settings)
 - set keyboard layout
+- set time zone
 - enable xboxdrv replacing the kernel driver
 - disable update checking
 - change ingame resolution
@@ -91,6 +92,9 @@ Here is the default file :
 ;language=en_US
 ## set the keyboard layout : fr, en, de, us, es
 ;kb_layout=us
+## Set you local time
+## select your timezone from : ls /usr/share/zoneinfo/
+;time_zone=Europe/Paris
 
 
 
@@ -106,6 +110,8 @@ Here is the default file :
 ## mode 5: 1920x1080 @ 60Hz 16:9, clock:74MHz interlaced
 ## mode 4: 1280x720 @ 60Hz 16:9, clock:74MHz progressive
 ;game_hdmi_mode=5
+
+
 ```
 
 
