@@ -6,7 +6,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
 
 #### Controllers
-- [[Connect bluetooth controller with hcitool + hidd|Connect-bluetooth-controller-with-hcitool-and-hidd-manually-(EN)]]
+- [[Connect bluetooth controller with hcitool and hidd manually|Connect-bluetooth-controller-with-hcitool-and-hidd-manually-(EN)]]
 
 #### Network / Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
