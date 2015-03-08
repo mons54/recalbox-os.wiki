@@ -1,0 +1,19 @@
+In order to select a fixed ip for your recalbox, you will have to edit the file `/etc/network/interfaces`. 
+  
+[Get a root access](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) and edit the file with : 
+`nano /etc/network/interfaces`
+
+Search the line containing the interface you want to modify (ethX for ethernet, wlanX for wifi) : 
+```
+auto eth0
+iface eth0 inet dhcp
+```
+ 
+And replace with the static ip settings
+```
+auto eth0
+iface eth0 inet static
+        address 192.168.1.7
+        netmask 255.255.255.0
+        gateway 192.168.1.254
+```
