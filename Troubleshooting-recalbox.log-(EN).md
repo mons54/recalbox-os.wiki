@@ -1,5 +1,5 @@
 1. First get root access (see [[Link|Root-access-on-terminal-(EN)]])
-2. to get the last 100 lines from the recalbox.log execute `tail -100 /root/recalbox.lo
+2. to get the last 100 lines from the recalbox.log execute `tail -100 /root/recalbox.log`
 
 
 Here a sample an recalbox.log output with the last 10 lines:
