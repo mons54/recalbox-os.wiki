@@ -3,7 +3,7 @@ If you want to connect your recalbox on a CRT, you will need a mini-jack to RCA 
 
 Be aware that on camcorders cables Video output might be on Right Audio plug (red).
 
-The edit the config.txt file and comment all lines begining with `hdmi_`, and add one of the sdtv_mode supported : 
+The edit the config.txt file and **comment all lines begining with `hdmi_`**, and add one of the sdtv_mode supported : 
 ```
 sdtv_mode=0    Normal NTSC   
 sdtv_mode=1    Japanese version of NTSC – no pedestal  
