@@ -8,8 +8,8 @@ http://www.recalbox.fr
 - I - [First use](#first-use)
 - II - Configuration
  - A - Controllers
-   - 1 - Wireless controllers
-    - 2 - Association
+   - 1 - PS3 controllers
+    - 2 - XBox 360 controllers
     - 3 - Add an usb controller
     - 4 - Buttons mapping
     - 5 - Keyboard mapping
@@ -64,13 +64,17 @@ The recalbox comes with two wireless controllers. USB controllers and PlayStatio
 
 
 #### A - Controllers
-##### 1 - Wireless controllers
-PS3 dualshock and Xbox controllers are supported. You must have a bluetooth dongle to use a wireless controller.
+PS3 dualshock and Xbox controllers are supported wireless.
+##### 1 - PS3 controllers
+You must have a bluetooth dongle to use a PS3 wireless controller.
 You must charge controllers directly on the usb power. Plug the controller on the recalbox only to associate your controller with your recalbox.
-
-
-##### 2 - Association
 In order to associate a PS3 controller to the recalbox, plug a controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
+
+
+##### 2 - XBox 360 controllers
+If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) to have the full support.
+
+Then reboot with your controller plugged, and play.
 
 ##### 3 - Add an usb controller
 You can add USB controllers on the recalbox.
