@@ -22,3 +22,5 @@ So you want to mount the remote directory on boot, to replace the /recalbox/shar
 //192.168.1.10/share /recalbox/share cifs user=samba,password=password,uid=0,gid=0,rw 0 0
 ```
 adapting it to your credentials.
+
+Tip : if you have a space in a name of a directory, replace it with `\040` in fstab.
