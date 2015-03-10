@@ -13,6 +13,10 @@ Ce qui est disponible :
 - définir la sortie audio
 - définir la langue (écrase les réglages emulationstation)
 - définir l'agencement du clavier (fr, us, de, etc.)
+- Définir le fuseau horaire
+- Activer le driver xboxdrv à la place du driver générique du noyau
+- Désactiver la vérification automatique de mises à jour disponibles
+- Changer la résolution en jeu
 
 Il suffit de retirer le ; devant les options que vous souhaitez activer, et modifier la valeur correspondant à ce que vous avez besoin.
 
@@ -48,35 +52,60 @@ Voici le fichier par défaut :
 ;audio_output=auto
 
 
+# ------------ D - XBOX Controllers ------------ #
+## Xbox controllers are already supported, but xboxdrv can solve some compatibility issues
+## Disable this if you use ps3 controllers
+;enable_xbox_drv=0
+## set the amount of controllers to use with xboxdrv
+;xboxdrv_nb_controls=2
 
-# ------------ D - Controllers ------------ #
+
+
+# ------------ E - GPIO Controllers ------------ #
 ## If one of the enable_[controller] is set to 1, set the other to 0
 
 ## GPIO Controllers
 ## enable controllers on GPIO (mk_arcard_joystick_rpi)
-;enable_mk_gpio=1
+;enable_mk_gpio=0
 ## mk_gpio arguments (map=1 for only one gpio controller)
 ;mk_gpio_args=map=1,2
 
 
 ## DB9 Controllers
 ## enable db9 drivers
-;enable_db9=1
+;enable_db9=0
 ## db9 arguments
 ;db9_args=map=1
 
 ## gamecon controllers
 ## enable gamecon controllers,
-;enable_gamecon=1
+;enable_gamecon=0
 ## gamecon_args
 ;gamecon_args=map=1
 
-# ------------ E - Language and keyboard ------------ #
-## Set the language of the system : fr_FR, en_US, en_GB, de_DE etc...
-;language=en_US
-## set the keyboard layout : fr, us, de etc... (see in /usr/share/keymaps/)
-;kb_layout=us
-```
 
+# ------------ F - Language and keyboard ------------ #
+## Set the language of the system : fr_FR, en_US, en_GB, de_DE etc...
+;language=fr_FR
+## set the keyboard layout : fr, us, de etc... (see in /usr/share/keymaps/)
+;kb_layout=fr
+## Set you local time
+## select your timezone from : ls /usr/share/zoneinfo/
+;time_zone=Europe/Paris
+
+
+
+# ------------ G - UPDATES ------------ #
+## automatically check for updates at start
+;enable_updates_check=1
+
+
+
+# ------------ H - GAMES RESOLUTION ------------ #
+## set game resolution for emulators
+## select your mode from the command : tvservice -m CEA
+## mode 5: 1920x1080 @ 60Hz 16:9, clock:74MHz interlaced
+## mode 4: 1280x720 @ 60Hz 16:9, clock:74MHz progressive
+;game_hdmi_mode=5
 
 
