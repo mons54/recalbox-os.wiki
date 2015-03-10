@@ -86,9 +86,9 @@ Voici le fichier par défaut :
 
 # ------------ F - Language and keyboard ------------ #
 ## Set the language of the system : fr_FR, en_US, en_GB, de_DE etc...
-;language=fr_FR
+;language=en_US
 ## set the keyboard layout : fr, us, de etc... (see in /usr/share/keymaps/)
-;kb_layout=fr
+;kb_layout=us
 ## Set you local time
 ## select your timezone from : ls /usr/share/zoneinfo/
 ;time_zone=Europe/Paris
