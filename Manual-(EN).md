@@ -60,7 +60,7 @@ You can then unplug the power cable.
 
 ### II - Configuration
 
-The recalbox comes with two wireless controllers. USB controllers and PlayStation 3 DualShock are compatible.
+The recalbox comes with two wireless controllers. USB controllers, Xbox 360 and PlayStation 3 DualShock are compatible.
 
 
 #### A - Controllers
