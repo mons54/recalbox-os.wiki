@@ -10,4 +10,4 @@ Then boot your RPi and install the recalboxOS !
 If you are on a RPi 1 model B or B+, you might want to overclock your RPi to have best performance possible. Go in the System Setting menu and change your overclock settings.    
 I use the highest overclock, "EXTREM" setting on all my RPi1, which may void your warranty but is unbelievably smoother in games than any other configuration.
 
-Next : read the [[Manual|Manual-(EN)]]
+Next : read the [[Manual|Manual-(EN)]] and the [[Mini How-To|Mini-How-To-(EN)]] 
