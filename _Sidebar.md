@@ -28,3 +28,4 @@
 - [[recalboxOS détaillé|recalboxOS détaillé-(FR)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(FR)]]
 - [[Signalement de bugs|Signalement de bugs-(FR)]]
+- [[Mini How-To|Mini-How-To-(FR)]]
