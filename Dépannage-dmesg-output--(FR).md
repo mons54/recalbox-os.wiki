@@ -22,7 +22,7 @@ Voici un exemple d'un Dongle Wifi:
 
 Voici un exemple avec un Dongle Bluetooth ayant un firmware manquant : 
 
-`
+
 [  194.192286] usb 1-1.4: new full-speed USB device number 4 using dwc_otg
 
 [  194.297324] usb 1-1.4: New USB device found, idVendor=0cf3, idProduct=3000
