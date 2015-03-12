@@ -20,7 +20,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne doivent pas être uti
 - [[Paramètres IP Manuel | Manuel-IP-Paramètres (FR)]]
 
 #### Informations de dépannage
-- [[Dmesg | Dépannage-dmesg-output- (EN)]]
+- [[Dmesg | Dépannage-dmesg-output- (FR)]]
 - [[Chargement des Modules de noyau | Dépannage-chargé-kernel-ModulaireVidéo (FR)]]
 - Logfiles
   - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
