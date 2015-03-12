@@ -8,4 +8,4 @@ cp /root/.emulationstation/themes/simplesvg/ /root/.emulationstation/themes/myne
 ```
 Then you can edit the files in mynewtheme directory, changing backgrounds and music.
 
-Then choose your new theme in emulationstation settings.
+Remember to set your new theme in emulationstation settings.
