@@ -1,4 +1,4 @@
-1. Premièrement obtenir un accès root (voir[[Link|Root-access-on-terminal-(EN)]])
+1. Premièrement obtenir un accès root (voir[[Lien|Root-access-on-terminal-(EN)]])
 2. Débrancher votre périphérique usb 
 3. exécuter `dmesg` (ce souvenir de la dernière ligne)
 4. Brancher votre périphérique usb 
