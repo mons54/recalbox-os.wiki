@@ -4,11 +4,11 @@ Vous aurez besoin de [obtenir un accès root] (https://github.com/digitalLumberj
 
 Mettez votre contrôleur Bluetooth en mode d'association, et le type:
 
-`scan` hcitool
+`hcitool scan` 
 
 En retour vous obtenez l'adresse mac du contrôleur:
 
-`aa: bb: cc: dd: ee: ff Nom:Bluetooth HID`
+`aa:bb:cc:dd:ee:ff Nom:Bluetooth HID`
 
 Ensuite, créez la connexion au contrôleur:
 
