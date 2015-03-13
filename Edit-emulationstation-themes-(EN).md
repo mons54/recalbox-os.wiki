@@ -4,7 +4,7 @@ First get a [[root access|Root-access-on-terminal-(EN)]]
 
 To copy the theme directory : 
 ```
-cp /root/.emulationstation/themes/simplesvg/ /root/.emulationstation/themes/mynewtheme
+cp -r /root/.emulationstation/themes/simplesvgs/ /root/.emulationstation/themes/mynewtheme
 ```
 Then you can edit the files in mynewtheme directory, changing backgrounds and music.
 
