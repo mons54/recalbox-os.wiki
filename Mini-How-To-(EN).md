@@ -1,5 +1,8 @@
-Here is the list of mini how-tos.
+Here is the list of mini how-tos.   
 The tricks beside do not appear in the Manual because they are not to be used by the most of us.
+
+#### Games
+- [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
