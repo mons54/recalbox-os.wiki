@@ -10,7 +10,7 @@ Il crée un système Linux embarqué minimale, correspondant exactement ce que v
 
 ## Projets
 
-**recalboxOS** est le projet principal, qui regroupent les trois sous-projets qui composent le système:
+**recalboxOS** est le projet principal, qui regroupe les trois sous-projets qui composent le système:
 
 -**recalbox-buildroot** : https://github.com/digitalLumberjack/recalbox-buildroot (branche recalbox) Le projet recalbox-buildroot est le système de buildroot. Il créé l'ensemble Linux os qui sera exécuté par la recalbox. Vous pouvez compiler ce projet, puis copier les fichiers obtenu sur une carte SD formaté manuellement en fat32 afin démarrer le système sur un raspberrypi. Mais il y a une meilleur façon de faire qui se nome recalbox-rescue.
 
