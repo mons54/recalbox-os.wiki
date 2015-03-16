@@ -20,7 +20,7 @@
 -Musiques de fond sur l'interface.
 - Support intégré des manettes PS3 et des manettes Bluetooth Shanwan (branche une manette, débranche la et joue)
 - Support en Français, Anglais et Portugais et d'autres à venir si vous participez.
--I nterface basée sur EmulStation2 développé par Aloshi.
+- Interface basée sur EmulStation2 développé par Aloshi.
 - Version de FBA optimisée avec support de 4 joueurs
 - Utilisez les RPI GPIOs comme contrôleurs de jeu.
 
