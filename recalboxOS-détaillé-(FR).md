@@ -45,7 +45,7 @@ Voici la liste des émulateurs **recalboxOS** avec les leurs systèmes:
 - **Super Nintendo** : libretro-pocketsnes (https://github.com/libretro/pocketsnes-libretro)
 - **Master System** : libretro-picodrive (https://github.com/libretro/picodrive)
 - **Megadrive (Genesis)** : libretro-picodrive (https://github.com/libretro/picodrive)
-- **iMame4al**l : libretro-imame4all (https://github.com/libretro/imame4all-libretro)
+- **iMame4all** : libretro-imame4all (https://github.com/libretro/imame4all-libretro)
 - **PCEngine/PCEngine CD** : libretro-beetle-pce-fast (https://github.com/libretro/beetle-pce-fast-libretro)
 - **MSX1/2** : libretro-fmsx (https://github.com/libretro/fmsx-libretro)
 - **Playstation** : libretro-pcsx-rearmed (https://github.com/libretro/pcsx_rearmed)
