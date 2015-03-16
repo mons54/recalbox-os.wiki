@@ -1,7 +1,7 @@
 La recalbox partage sur le réseau un répertoire nommé `system`.
 Ce dernier contient un fichier portant le nom de `recalbox.conf`.
 
-Ce fichier est localisé ici : /recalbox/share/system/recalbox.conf
+Ce fichier est localisé ici : `/recalbox/share/system/recalbox.conf`
 
 Il vous permet de modifier quelques options non disponibles dans emulationstation.
 
