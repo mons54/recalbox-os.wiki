@@ -31,6 +31,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Nano USB to Bluetooth Dongle V2.0 (dynamode): :x: 
 - ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) :white_check_mark: 
 - Trust nano Bluetooth universal 4.0 Adapter :white_check_mark: 
+- Asus USB-BT400 Bluetooth 4.0 :white_check_mark: 
 
 
 ### Wifi Dongle
