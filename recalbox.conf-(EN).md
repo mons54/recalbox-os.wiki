@@ -23,7 +23,7 @@ Just remove the ; on the options you want to enable, and change the value corres
 Here is the default file : 
 
 ```
-# WARNING - THOSES VARIABLE OVERRIDE EMULATIONSTATION SETTINGS.
+# WARNING - THOSES VARIABLE OVERRIDE EMULATIONSTATION SETTINGS. 
 
 # System Variable
 # You can configure your recalbox from here
@@ -48,14 +48,14 @@ Here is the default file :
 
 
 # ------------ C - Audio ------------ #
-## Set the audio output
+## Set the audio output 
 ## select between auto, hdmi, jack
 ;audio_output=jack
 
 
 
 # ------------ D - XBOX Controllers ------------ #
-## Xbox controllers are already supported, but xboxdrv can solve some compatibility issues
+## Xbox controllers are already supported, but xboxdrv can solve some compatibility issues 
 ## Disable this if you use ps3 controllers
 ;enable_xbox_drv=0
 ## set the amount of controllers to use with xboxdrv
@@ -80,7 +80,7 @@ Here is the default file :
 ;db9_args=map=1
 
 ## gamecon controllers
-## enable gamecon controllers,
+## enable gamecon controllers, 
 ;enable_gamecon=0
 ## gamecon_args
 ;gamecon_args=map=1
@@ -107,10 +107,16 @@ Here is the default file :
 # ------------ H - GAMES RESOLUTION ------------ #
 ## set game resolution for emulators
 ## select your mode from the command : tvservice -m CEA
-## mode 5: 1920x1080 @ 60Hz 16:9, clock:74MHz interlaced
+## mode 5: 1920x1080 @ 60Hz 16:9, clock:74MHz interlaced 
 ## mode 4: 1280x720 @ 60Hz 16:9, clock:74MHz progressive
 ;game_hdmi_mode=5
 
+
+
+# ------------ I - EMULATORS CHOICES ----------- #
+## If two emulators are available for a platform you can switch here
+## SNES : use pocketsnes (recommended for rpi1), catsfc or snes9x
+;snes_emulator=pocketsnes
 
 ```
 
