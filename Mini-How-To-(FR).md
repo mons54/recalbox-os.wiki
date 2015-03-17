@@ -1,6 +1,9 @@
 Voici la liste de mini tutoriels.
 Ces contenus n'apparaissent pas dans le manuel, car ils ne doivent pas être utilisés par la plupart d'entre nous.
 
+#### Jeux
+- [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
+
 #### Audio / Vidéo
 - [[Connectez votre recalbox au CRT avec un composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
 - [[Connectez votre recalbox à un écran DVI | Connectez-votre-recalbox à un DVI-dépistage (FR)]]
