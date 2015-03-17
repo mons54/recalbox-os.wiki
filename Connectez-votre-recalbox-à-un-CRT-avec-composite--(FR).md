@@ -1,0 +1,20 @@
+Si vous souhaitez connecter votre recalbox sur un CRT, vous aurez besoin d'un mini-jack vers RCA comme celui-ci
+![](https://cms-assets.tutsplus.com/uploads/users/31/posts/21821/image/4poleAV2.png)
+
+Attention, sur les câbles de camescopes, la sortie vidéo pourrait être sur la prise audio droite (rouge).
+
+Modifiez le fichier config.txt en **commentant toutes les lignes commençant par `hdmi_`**, et ajoutant le sdtv_mode supporté:
+```
+sdtv_mode=0    Normal NTSC   
+sdtv_mode=1    Japanese version of NTSC – no pedestal  
+sdtv_mode=2    Normal PAL   
+sdtv_mode=3    Brazilian version of PAL – 525/60 rather than 625/50, different subcarrier
+``` 
+
+Finalement, ajoutez ``` hdmi_ignore_hotplug=1``` pour forcer le composite.
+
+Votre config.txt devrait ressembler à ça :
+```
+sdtv_mode=2
+hdmi_ignore_hotplug=1
+```
