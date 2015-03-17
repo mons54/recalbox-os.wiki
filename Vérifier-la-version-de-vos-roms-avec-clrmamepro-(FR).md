@@ -8,8 +8,8 @@ Premièrement récupérez le fichier .dat correspondant à l'émulateur que vous
 - piFBA : https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/fba_029671_od_release_10_working_roms.dat
 - iMame4All : https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/imame4all.dat
 
-Puis téléchargez et installez clrmamepro  http://mamedev.emulab.it/clrmamepro/ (fonctionne dans wine) et chargez votre fichier .dat dans la section « Profiler ».
+Puis téléchargez et installez clrmamepro  http://mamedev.emulab.it/clrmamepro/ (fonctionne dans wine) et chargez votre fichier .dat dans la section « **Profiler** ».
 
-Allez dans Settings et définissez le « rom path » vers votre répertoire contenant vos roms.
+Allez dans **Settings** et définissez le « rom path » vers votre répertoire contenant vos roms.
 
-Finalement, utilisez le Scanner pour scanner votre répertoires de roms, et vérifiez les logs pour voir quels sont les fichiers manquants.
+Finalement, utilisez le **Scanner** pour scanner votre répertoires de roms, et vérifiez les logs pour voir quels sont les fichiers manquants.
