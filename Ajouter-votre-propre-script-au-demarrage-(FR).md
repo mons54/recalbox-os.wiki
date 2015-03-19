@@ -3,7 +3,7 @@ Tous les scripts de démarrage sont placés dans `/etc/init.d/`. Ils sont execut
 
 La méthode Start sera executé au démarrage, et la méthode Stop à l'extinction.
 
-Suivez ces instructions pour créer votre propre script de démarrage :+1: 
+Suivez ces instructions pour créer votre propre script de démarrage :
 - obtenez un [[accès root|Root-access-on-terminal-(EN)]] dans votre terminal 
 - naviguez dans le répertoire `/etc/init.d` avec la commande
 ```
