@@ -1,9 +1,9 @@
 
-Il est possible d'utiliser un support externe en tant que partition SHARE.
+Il est possible d'utiliser un disque externe en tant que partition SHARE
 
-Cela permet de stocker toutes vos roms, vos médias et vos fichiers personnels sur un gros support.
+Cela permet de stocker toutes vos roms, vos médias et vos fichiers personnels sur un support plus gros, comme une clé USB ou un disque dur externe.
 
-Pour se faire, vous avez besoin d'un [accès root](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) ainsi que d'une clé USB formatté en FAT32.
+Vous allez avoir besoin d'un [accès root](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) ainsi que d'un support formatté en FAT32.
 
 Utilisez la commande `mount` pour voir les volumes montés : 
 
@@ -21,11 +21,11 @@ sysfs on /sys type sysfs (rw,relatime)
 /dev/sda1 on /media/usb0 type vfat rw,sync,nodev,noexec,noatime,nodiratime,fmas=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro _
 ```
 
-Recherchez où la clé est monté, la ligne ressemblera à ceci :
+Repérer la ligne décrivant le montage de votre support externe. Elle devrait ressembler à ceci :
 
 `/dev/sda1 on /media/usb0 type vfat` **<-----**
 
-Copiez toutes les données depuis la partition SHARE sur la clé USB :
+Copiez toutes les données depuis la partition SHARE sur votre support :
 
 `cp -rv /recalbox/share/* /media/usb0/`
 
@@ -42,7 +42,6 @@ Ajoutez un # pour commenter la ligne suivante :
 /dev/mmcblk0p7 on /recalbox/share type vfat (rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro)
 ```
 
-
 Comme ceci :
 
 ```
@@ -53,7 +52,7 @@ Et ajoutez la nouvelle ligne que votre appareil montera sur /recalbox/share :
 
 `/dev/sda1 /recalbox/share vfat defaults,rw 0 0`
 
-Appuyez sur **Echap**, puis sur **:**, puis sur **wq**, et finalement **Entrée** pour sauvegarder les modifications et quitter.
+Appuyez maintenant sur **Echap**, sur **:**,sur **wq**, et finalement sur **Entrée** pour sauvegarder les modifications et quitter.
 
 Vous pouvez maintenant **redémarrer**.
 
