@@ -1,5 +1,5 @@
 
-Il est possible d'utiliser un disque externe en tant que partition SHARE.
+Il est possible d'utiliser un support externe en tant que partition SHARE.
 
 Cela permet de stocker toutes vos roms, vos médias et vos fichiers personnels sur un gros support.
 
