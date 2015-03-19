@@ -36,7 +36,7 @@ The recalboxOS is set up to run on 3 partitions :
 
 ## Emulators 
 Here is the list of recalboxOS emulators with theirs systems : 
-- **FBA** : piFBA ported to raspberry pi by Squid (https://code.google.com/p/pifba/) and modified by digitalLumberjack (https://github.com/digitalLumberjack/pifba) / libretro-fba (https://github.com/libretro/libretro-fba)
+- **FBA** : - piFBA ported to raspberry pi by Squid (https://code.google.com/p/pifba/) and modified by digitalLumberjack (https://github.com/digitalLumberjack/pifba) / libretro-fba (https://github.com/libretro/libretro-fba)
 - retroarch created by twinaphex (https://github.com/libretro/RetroArch)
 - **Atari 2600** : libretro-stella (https://github.com/libretro/stella-libretro)
 - **NES** :  libretro-fceu-next (https://github.com/libretro/fceu-next)
