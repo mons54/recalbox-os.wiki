@@ -15,7 +15,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne doivent pas être uti
 - [[Editer le fichier config.txt | Modifier-la-config.txt-Fichier (FR)]]
 - [[Accès root via Terminal | accès root sur-Terminal- (FR)]]
 - [[Montage automatique de l'USB à la place de partition de partage | Auto-montage-de-usb-en-place-du-part-partitionnement (FR)]]
-- [[Ajoutez votre propre script de démarrage | Ajouter-your-own-startup-Script- (FR)]]
+- [[Ajoutez votre propre script de démarrage | Ajouter-votre-propre-script-au-d%C3%A9marrage- (FR)]]
 - [[Editer les thèmes emulationstation | Editer les thèmes emulationstation (FR)]]
 
 #### Réseau
