@@ -3,6 +3,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne doivent pas être uti
 
 #### Jeux
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
+- [[Ajoutez des bios | Ajoutez des bios (FR)]]
 
 #### Audio / Vidéo
 - [[Connectez votre recalbox au CRT avec un composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
