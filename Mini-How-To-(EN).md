@@ -20,6 +20,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Add your own startup script|Add-your-own-startup-script-(EN)]]
 - [[Edit emulationstation themes|Edit-emulationstation-themes-(EN)]]
 - [[Skip noobs screen|Skip-noobs-screen-(EN)]]
+
 #### Network 
 - [[Mount a remote samba share on system directory|Mount-a-remote-samba-share-on-system-directory-(EN)]]
 - [[Mount the remote recalbox share directory on your linux|Mount-the-remote-recalbox-share-directory-on-your-linux-(EN)]]
