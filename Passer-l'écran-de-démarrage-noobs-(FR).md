@@ -8,5 +8,5 @@ Editez le fichier et ajoutez la ligne suivante :
 boot_partition=5
 ```
 
-Cela évitera l'écran de démarrage noobs et vous booterez directement sur recalboxOS
+Cela évitera l'écran de démarrage noobs et vous booterez directement sur recalboxOS.   
 Si vous voulez réactiver l'écran de noobs, il suffit de supprimer le fichier `autoboot.txt` 
