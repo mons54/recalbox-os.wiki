@@ -18,6 +18,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne doivent pas être uti
 - [[Montage automatique de l'USB à la place de partition de partage | Auto-montage-de-usb-en-place-du-part-partitionnement (FR)]]
 - [[Ajoutez votre propre script de démarrage | Ajouter-votre-propre-script-au-demarrage (FR)]]
 - [[Editer les thèmes emulationstation | Editer les thèmes emulationstation (FR)]]
+- [[Passer l'écran de démarrage noobs | Passer l'écran de démarrage noobs (FR)]]
 
 #### Réseau
 - [[Monter un partage Samba à distance sur le répertoire du système | Monter-a-distance-samba-partage-sur-système- (FR)]]
