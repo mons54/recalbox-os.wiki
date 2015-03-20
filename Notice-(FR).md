@@ -1,4 +1,4 @@
-#recalbox 2.8.0
+#recalbox 3.2.0
 #Notice v1
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
@@ -30,6 +30,7 @@ Introduction
  - B - Autres problèmes
  - C - Ma recalbox ne fonctionne plus
  - D - Accès ROOT
+- IX - recalbox.conf
 
 
 
@@ -237,3 +238,6 @@ Attention cette procédure réinitialise la recalbox à ses valeurs d’usine. T
 - Utilisez le nom d'utilisateur `root` et le mot de passe `recalboxroot` 
 - Vous pouvez vous connecter via ssh à la recalbox. 
 - Vous pouvez accéder directement a un terminal en quittant emulationstation avec F4 et en appuyant sur ALT+F2
+
+### IX - recalbox.conf
+Le fichier `recalbox.conf` partagé via samba dans le répertoire `system` est utilisé pour modifier d'autres paramètres qui n'apparaîtront pas dans l'interface. Voir [[recalbox.conf|recalbox.conf-(FR)]]
