@@ -1,4 +1,4 @@
-Certains émulateurs nécessitent un bios afin d'émuler les jeux correctement. Si vous souhaitez ajouter bios dans votre système, ouvrez le dossier bios partagé en samba ou aller directement à /recalbox/share/bios/
+Certains émulateurs nécessitent un bios afin d'émuler les jeux correctement. Si vous souhaitez ajouter bios dans votre système, ouvrez le dossier bios partagé via samba ou aller directement à /recalbox/share/bios/
 
 Vos noms de bios et crc doivent correspondre à cette liste : 
 
