@@ -3,7 +3,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 #### Games
 - [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
-- [[Add bios|Add-bios-(EN)]]
+- [[Add system bios|Add-system-bios-(EN)]]
 
 
 #### Audio / Video
