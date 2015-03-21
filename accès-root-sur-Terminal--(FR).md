@@ -7,3 +7,4 @@ Tapez : `ssh root@the_recalbox_ip`
 
 - **Accès direct**
 Sur l'interface emulationstation, appuyez sur F4 pour quitter, puis sur Alt + F2 pour obtenir un terminal et utilisez les mêmes identifiants que ci-dessus.
+
