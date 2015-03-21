@@ -24,7 +24,7 @@ Search where the key is mounted, it will be a line like that :
 
 `/dev/sda1 on /media/usb0 type vfat` **<-----**
 
-Copy all data from SAHRE partition to USB Key :
+Copy all data from SHARE partition to USB Key :
 
 `cp -rv /recalbox/share/* /media/usb0/`
 
