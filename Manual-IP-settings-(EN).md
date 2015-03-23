@@ -14,9 +14,12 @@ Replace with the static ip settings :
 ```
 auto eth0
 iface eth0 inet static
-        address 192.168.1.7
-        netmask 255.255.255.0
-        gateway 192.168.1.254
+iface eth0 inet static
+     address 192.168.1.10
+     network 192.168.1.0
+     netmask 255.255.255.0
+     broadcast 192.168.1.255
+     gateway 192.168.1.254
 ```
 
 Now reload the settings with : `ifdown eth0 && ifup eth0`
