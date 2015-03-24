@@ -29,3 +29,4 @@
 - [[Compilation & Modifications|Compilation-&-Modifications-(FR)]]
 - [[Signalement de bugs|Signalement de bugs-(FR)]]
 - [[Mini How-To|Mini-How-To-(FR)]]
+- [[FAQ|FAQ]]
