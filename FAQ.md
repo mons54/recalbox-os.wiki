@@ -2,6 +2,9 @@ Voici la liste des Frequently Asked Questions
 
 #### Emulation Station
 - Comment changer le thème d'Emulation Station ?
-> Touche Entrée → Paramètres interface → Thème (tout en bas) 
+
+>Touche Entrée → Paramètres interface → Thème (tout en bas) 
+
 - Où se situe Emulation Station dans le système de fichiers ?
-> /root/.emulationstation
+
+>/root/.emulationstation
