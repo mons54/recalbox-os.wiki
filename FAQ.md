@@ -12,3 +12,5 @@ Voici la liste des Frequently Asked Questions
 - Où sont situés les thèmes d'Emulation Station ?
 
 >/root/.emulationstation/themes
+
+- Comment couper les musiques ?
