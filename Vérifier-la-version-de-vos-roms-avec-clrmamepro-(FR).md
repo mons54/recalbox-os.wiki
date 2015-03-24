@@ -1,7 +1,7 @@
 piFBA, libretro_fba et iMame4all acceptent tous des versions de roms différentes.
 Pour savoir si vos roms sont compatibles, vous pouvez utiliser clrmamepro.
 
-Ce logiciel va utiliser un fichier .dat qui contient les informations des roms pour une version donnée, et va vérifiez si vos roms correspondent. Il utilise crc sur tous les fichiers dans des archives .zip, et vous dira quels sont les fichiers manquants ou ne correspondants pas.
+Ce logiciel va utiliser un fichier .dat qui contient les informations des roms pour une version donnée, et va vérifier si vos roms correspondent. Il utilise crc sur tous les fichiers dans des archives .zip, et vous dira quels sont les fichiers manquants ou ne correspondants pas.
 
 Premièrement récupérez le fichier .dat correspondant à l'émulateur que vous souhaitez utiliser :
 
