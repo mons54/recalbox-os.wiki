@@ -8,3 +8,7 @@ Voici la liste des Frequently Asked Questions
 - Où se situe Emulation Station dans le système de fichiers ?
 
 >/root/.emulationstation
+
+- Où sont situés les thèmes d'Emulation Station ?
+
+>/root/.emulationstation/themes
