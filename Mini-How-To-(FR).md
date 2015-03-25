@@ -27,7 +27,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne doivent pas être uti
 
 #### Informations de dépannage
 - [[Dmesg | Dépannage-dmesg-output- (FR)]]
-- [[Chargement des Modules de noyau | Dépannage-chargé-kernel-ModulaireVidéo (FR)]]
+- [[Lister les modules chargés |Lister-les-modules-chargés-(FR)]]
 - Logfiles
   - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
   - Generateconfig.log
