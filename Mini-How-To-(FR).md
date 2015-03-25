@@ -13,7 +13,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne doivent pas être uti
 - [[Connectez contrôleur de bluetooth avec hcitool et hidd manuellement | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
 
 #### Système de fichiers
-- [[Editer le fichier config.txt | Modifier-la-config.txt-Fichier (FR)]]
+- [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
 - [[Accès root via Terminal | accès root sur-Terminal- (FR)]]
 - [[Montage automatique de l'USB à la place de partition de partage | Auto-montage-de-usb-en-place-du-part-partitionnement (FR)]]
 - [[Ajoutez votre propre script de démarrage | Ajouter-votre-propre-script-au-demarrage (FR)]]
