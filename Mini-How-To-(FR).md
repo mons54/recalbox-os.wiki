@@ -7,7 +7,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne doivent pas être uti
 
 #### Audio / Vidéo
 - [[Connectez votre recalbox au CRT avec un composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
-- [[Connectez votre recalbox à un écran DVI | Connectez-votre-recalbox à un DVI-dépistage (FR)]]
+- [[Connectez votre recalbox à un écran DVI | Connectez-votre-recalbox à un DVI (FR)]]
 
 #### Contrôleurs
 - [[Connectez contrôleur de bluetooth avec hcitool et hidd manuellement | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
