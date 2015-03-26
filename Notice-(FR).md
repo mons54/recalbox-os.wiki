@@ -217,16 +217,16 @@ Hotkey + Gauche.
 
 #### A - Problèmes avec la manette :
 
-- *La manette PS3 clignote mais ne se synchronise pas.*
+- *La manette PS3 clignote mais ne se synchronise pas.*   
 Branchez le double câble USB sur deux ports USB de la recalbox, et branchez la manette sur l’autre extrémité du câble. Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton Home.
 
-- *La manette ne clignote plus ou ne se synchronise pas.*
+- *La manette ne clignote plus ou ne se synchronise pas.*   
 Il faut réinitialiser la manette. Utilisez un trombone pour appuyer sur le bouton situé derrière la manette, à l'intérieur du petit trou, à droite de la visse du milieu. 
 Appuyez ensuite sur le bouton Home.
 
 #### B - Autres problèmes
 
-- *Il manque les coins de l’image sur la TV.*
+- *Il manque les coins de l’image sur la TV.*   
 Utilisez la télécommande de la télévision pour accéder aux paramètres d’affichage. Il faut régler l’affichage sur  “1:1 pixel” ou “tout afficher“ pour que la TV ne perde pas une partie de l’image.
 Sinon, allez dans le menu de la recalbox, dans les Options Systeme, et activez l'overscan.
 
