@@ -20,7 +20,7 @@
 - fat32 rom partition : compatible with all systems
 - Controller configuration in the frontend : configure once, play everywhere.
 - Background frontend music
-- PS3 and Shanwan Bluetooth built-in support (plug a controller, unplug and play)
+- PS3 and Shanwan Bluetooth built-in support (associate a controller and play)
 - French, English and Portugues, maybe other to come if you participate.
 - Frontend based on Aloshi great EmulationStation2
 - FBA optimized version with 4 player support
