@@ -6,6 +6,6 @@ Maintenant, décompressez le fichier recalboxOS.zip et copiez tous les fichiers 
 
 Il ne vous reste plus qu'à démarrer votre Rpi et installer **recalboxOS** !
 
-Si vous utilisez un Rpi1 modèle B ou B+, vous voudrez peu être overclocker votre Rpi afin d'obtenir les meilleurs performances possible. Allez alors dans le menu Options Système et modifiez le paramètre d'overclock. Personnellement, j'utilise le réglage d'overclock le plus élevé, « EXTREM », sur tous mes Rpi1. Cela a pour effet d'annuler la garantie constructeur du RPi1, mais l'expérience de jeu est nettement plus agréable que celle obtenue avec les autres réglages.
+Si vous utilisez un Rpi1 modèle B ou B+, vous voudrez peut-être overclocker votre Rpi afin d'obtenir les meilleures performances possibles. Allez alors dans le menu Options Système et modifiez le paramètre d'overclock. Personnellement, j'utilise le réglage d'overclock le plus élevé, « EXTREM », sur tous mes Rpi1. Cela a pour effet d'annuler la garantie constructeur du RPi1, mais l'expérience de jeu est nettement plus agréable que celle obtenue avec les autres réglages.
 
 Suivant : Lecture de la [[Notice|Notice-(FR)]]
