@@ -34,10 +34,10 @@ Introduction
 
 
 
-Introduction
+### Introduction
 La recalbox est un système permettant de retrouver le plaisir de joueur aux jeux retro old school, de façon simple et conviviale.
 
-Elle tourne sur mini ordinateur appelé RaspberryPi, et utilise un ensemble d’émulateurs optimisés pour ce dernier.
+Elle tourne sur un mini ordinateur appelé RaspberryPi, et utilise un ensemble d’émulateurs optimisés pour ce dernier.
 
 ### I - Première utilisation
 Le package de la recalbox contient les éléments suivant :
@@ -72,12 +72,12 @@ Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la mane
 #### D - Ajouter une manette USB
 Il est possible d’ajouter une manette ou un stick arcade en USB sur la recalbox.
 
-La plupart des modèles sont compatibles. Pour cela, après avoir branché votre manette ou stick USB, utilisez une manette recalbox pour appuyer sur , allez dans le menu “Configurer les manettes” et sélectionnez “Configurer une manette”.
+La plupart des modèles sont compatibles. Pour cela, après avoir branché votre manette ou stick USB, utilisez une manette recalbox pour appuyer sur START, allez dans le menu “Configurer les manettes” et sélectionnez “Configurer une manette”.
 
 
-Comme indiqué, restez ensuite appuyé sur un bouton de la manette à configurer, et configurez les touches une à une.
+Comme indiqué, maintenez ensuite un bouton de la manette à configurer, et configurez les touches une à une.
 
-Le nom des touches est basé sur le boutons de la Super Nintendo : 
+Le nom des touches est basé sur les boutons de la Super Nintendo : 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
  
@@ -86,16 +86,16 @@ De retour à l'écran de configuration des manettes, sélectionnez dans la liste
 
 
 #### E - Mapping des bouttons
-Nous avons essayé de faire correspondre au maximum les boutons de la manette recalbox avec ceux des manettes originale des consoles. Par exemple pour la Super Nintendo, qui possede 6 boutons plus Start et Select, les quatre boutons frontaux de la manette correspondent parfaitement aux boutons de la manette originale, L et R sont utilisés pour les gachettes.
+Nous avons essayé de faire correspondre au maximum les boutons de la manette recalbox avec ceux des manettes originale des consoles. Par exemple pour la Super Nintendo, qui possède 6 boutons plus Start et Select, les quatre boutons frontaux de la manette correspondent parfaitement aux boutons de la manette originale, L et R sont utilisés pour les gâchettes.
 
-Pour les manettes à deux boutons (nes, master system, pc engine etc…) ce sont les boutons A et B qui sont utilisés. 
+Pour les manettes à deux boutons (nes, master system, pc engine, etc…), ce sont les boutons A et B qui sont utilisés. 
 
 #### F - La manette est déréglée !
-Si vous avez totalement déréglée la manette, vous pouvez brancher un clavier USB sur la recalbox et appuyer sur Entrée pour accéder au menu, et sur S pour entrer dans un menu. Vous pouvez donc re-configurer la manette de la sorte.
+Si vous avez totalement déréglé la manette, vous pouvez brancher un clavier USB sur la recalbox et appuyer sur Entrée pour accéder au menu, et sur S pour entrer dans un menu. Vous pouvez donc re-configurer la manette de la sorte.
 
 #### G - Boutons sur GPIO
-Vous pouvez connecter vos boutons et joysticks arcade directement sur les GPIO du raspberry Pi.
-Activez les Manettes GPIO dans le menu de configuration des manettes et branchez vos bouttons en suivant ce schema : 
+Vous pouvez connecter vos boutons et joysticks arcade directement sur les GPIO du Raspberry Pi.
+Activez les Manettes GPIO dans le menu de configuration des manettes et branchez vos boutons en suivant ce schéma : 
 
 ![](https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi/raw/master/wiki/images/mk_joystick_arcade_GPIOsb+.png)
 
@@ -118,7 +118,7 @@ Chaque système propose une liste de jeux ou d’outils que vous pouvez lancer e
 
 
 
-Une fois le jeu lancé, reportez vous à la section *Pendant le jeu* pour connaître les options disponibles.
+Une fois le jeu lancé, reportez-vous à la section *Pendant le jeu* pour connaître les options disponibles.
 Pour l'éteindre, appuyez sur le bouton  de la manette et choisissez “QUITTER” et “ETEINDRE LE SYSTEME”
 
 
@@ -137,8 +137,8 @@ L -> Page Précédente
 ### IV - Pendant le jeu
 
 #### A - Sauvegarde 
-Les émulateurs permettent de faire une sauvegarde d’état. C’est une sauvegarde rapide qui enregistre l’état du jeu à l’instant ou vous appuyez sur la combinaison de touche correspondante.
-Avec ce système plus besoin d’aller chercher un point de sauvegarde ou de recommencer les jeux depuis le début !
+Les émulateurs permettent de faire une sauvegarde d’état. C’est une sauvegarde rapide qui enregistre l’état du jeu à l’instant ou vous appuyez sur la combinaison de touches correspondante.
+Avec ce système, plus besoin d’aller chercher un point de sauvegarde ou de recommencer les jeux depuis le début !
 
 Vous pouvez utiliser ce que l’on appelle des Slots pour sauvegarder l’état du jeu. Un Slot est juste un emplacement de sauvegarde. 
 Vous pouvez par exemple sauvegarder votre progression sur le Slot 0, puis si vous entrez dans un niveau difficile, utiliser le Slot 1 lorsque vous sauvegardez. De cette façon, si vous voulez sortir du niveau, vous avez toujours la possibilité de charger le Slot 0.
@@ -160,13 +160,13 @@ Right -> Accélérer le jeu
 Dans FBA et Mame, utilisez la touche SELECT pour ajouter un crédit.
 
 ### V - Mises à jour
-La mise a jour de la recalbox se fait via le menu accessible en appuyant sur START. Branchez un câble réseau sur la recalbox, sélectionnez “Mettre à jour la recalbox” et appuyez sur
+La mise à jour de la recalbox se fait via le menu, accessible en appuyant sur START. Branchez un câble réseau sur la recalbox, sélectionnez “Mettre à jour la recalbox” et appuyez sur A.
 
 Le système redémarre après la mise à jour !
 
 
 ### VI - Fonctionnalités réseau
-Lorsque vous branchez un câble réseau sur la recalbox celle ci partage automatiquement des dossiers sur le réseau. Sur votre ordinateur, allez dans l’onglet “Réseau” de l’exploreur Windows et sélectionnez la recalbox :
+Lorsque vous branchez un câble réseau sur la recalbox, celle-ci partage automatiquement des dossiers sur le réseau. Sur votre ordinateur, allez dans l’onglet “Réseau” de l'explorateur Windows et sélectionnez la recalbox :
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau-recalbox.jpg)
 
 
@@ -200,15 +200,16 @@ Sega CD : `.cue`
 Si vous voulez partager vos jeux préférés, rendez-vous sur http://blog.recalbox.fr/forums/ dans le forum recalbox et participez avec nous aux mises à jour !
 
 #### B - Captures d’écran
-En appuyant sur Hotkey + L1 dans les émulateurs vous pourrez faire une capture d’écran. La capture est ensuite placé dans le dossier “screenshots” accessible depuis le réseau. N’hésitez pas à venir partager sur nos forums vos meilleurs scores et vos meilleurs shots !
+En appuyant sur Hotkey + L1 dans les émulateurs, vous pourrez faire une capture d’écran. La capture est ensuite placé dans le dossier “screenshots” accessible depuis le réseau. N’hésitez pas à venir partager sur nos forums vos meilleurs scores et vos meilleurs shots !
 
 #### C - Faire une copie de ses sauvegardes
-Sur le réseau la recalbox partage un dossier “sauvegardes”. Ce dossier vous donne accès a toutes les sauvegarde des emulateurs. Vous pouvez donc transférer vos anciennes sauvegardes ou faire une copie de ce dossier pour avoir l'esprit tranquille...
+Sur le réseau, la recalbox partage un dossier “sauvegardes”. Ce dossier vous donne accès à toutes les sauvegarde des emulateurs. Vous pouvez donc transférer vos anciennes sauvegardes ou faire une copie de ce dossier pour avoir l'esprit tranquille...
 
 
 ### VII - La triche !
-Dans le menu de RetroArch accessible en appuyant sur Hotkey + B allez dans Settings -> General Options et mettez Rewind sur ON, essayez ensuite dans le jeux de faire la combinaison suivante, surtout quand vous êtes en mauvaise posture : 
-Hotkey + Gauche
+Dans le menu de RetroArch, accessible en appuyant sur Hotkey + B, allez dans Settings -> General Options et mettez Rewind sur ON. Essayez ensuite dans les jeux de faire la combinaison suivante, surtout quand vous êtes en mauvaise posture : 
+
+Hotkey + Gauche.
 
 
 
@@ -216,28 +217,27 @@ Hotkey + Gauche
 
 #### A - Problèmes avec la manette :
 
-- La manette PS3 clignote mais ne se synchronise pas  
-Branchez le double câble USB sur deux ports USB de la recalbox, et branchez la manette sur l’autre extrémité du câble. Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton Home
+- *La manette PS3 clignote mais ne se synchronise pas.*
+Branchez le double câble USB sur deux ports USB de la recalbox, et branchez la manette sur l’autre extrémité du câble. Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton Home.
 
-- La manette ne clignote plus ou ne se synchronise pas  
-Il faut réinitialiser la manette, utilisez un trombone pour appuyer sur le bouton situé derrière la manette, à l'intérieur du petit trou, à droite de la visse du milieu. 
-Appuyez ensuite sur le bouton Home
+- *La manette ne clignote plus ou ne se synchronise pas.*
+Il faut réinitialiser la manette. Utilisez un trombone pour appuyer sur le bouton situé derrière la manette, à l'intérieur du petit trou, à droite de la visse du milieu. 
+Appuyez ensuite sur le bouton Home.
 
 #### B - Autres problèmes
 
-- Il manque les coins de l’image sur la TV  
-Utilisez la télécommande de la télévision pour accéder aux paramètres d’affichage. Il régler l’affichage sur  “1:1 pixel” ou “tout afficher“ pour que la tv ne perde pas une partie de l’image.
-Sinon allez dans le menu de la recalbox, dans les Options Systeme, et activez l'overscan.
+- *Il manque les coins de l’image sur la TV.*
+Utilisez la télécommande de la télévision pour accéder aux paramètres d’affichage. Il faut régler l’affichage sur  “1:1 pixel” ou “tout afficher“ pour que la TV ne perde pas une partie de l’image.
+Sinon, allez dans le menu de la recalbox, dans les Options Systeme, et activez l'overscan.
 
 #### C - Ma recalbox ne fonctionne plus
 - En cas de vraie galère, placer la carte SD de la recalbox dans votre ordinateur pour sauvegarder vos roms, sauvegardes et screenshots.
-Ensuite, branchez un clavier usb et un cable réseau sur la recalbox, et maintenez la touche MAJ en allumant la console. Un menu apparaît. Il vous suffit de sélectionner recalboxOS avec la touche ESPACE et de lancer l’installation avec la touche i
-Attention cette procédure réinitialise la recalbox à ses valeurs d’usine. Toutes les données seront effacés.
+Ensuite, branchez un clavier usb et un câble réseau sur la recalbox, et maintenez la touche MAJ en allumant la console. Un menu apparaît. Il vous suffit de sélectionner recalboxOS avec la touche ESPACE et de lancer l’installation avec la touche "i". Attention, cette procédure réinitialise la recalbox à ses valeurs d’usine. Toutes les données seront effacées.
 
 #### D - Accès ROOT
 - Utilisez le nom d'utilisateur `root` et le mot de passe `recalboxroot` 
 - Vous pouvez vous connecter via ssh à la recalbox. 
-- Vous pouvez accéder directement a un terminal en quittant emulationstation avec F4 et en appuyant sur ALT+F2
+- Vous pouvez accéder directement à un terminal en quittant emulationstation avec F4 et en appuyant sur ALT+F2
 
 ### IX - recalbox.conf
-Le fichier `recalbox.conf` partagé via samba dans le répertoire `system` est utilisé pour modifier d'autres paramètres qui n'apparaîtront pas dans l'interface. Voir [[recalbox.conf|recalbox.conf-(FR)]]
+Le fichier `recalbox.conf`, partagé via samba dans le répertoire `system`, est utilisé pour modifier d'autres paramètres qui n'apparaîtront pas dans l'interface. Voir [[recalbox.conf|recalbox.conf-(FR)]]
