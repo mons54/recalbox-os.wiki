@@ -18,7 +18,7 @@
 - Partition des roms au format fat32 : compatible avec tous les systèmes d'exploitation.
 - Configuration de votre contrôleur de jeu directement depuis l'interface : une fois la configuration effectuée elle sera compatible avec tous les émulateurs.
 - Musiques de fond sur l'interface.
-- Support intégré des manettes PS3 et des manettes Bluetooth Shanwan (branche une manette, débranche la et joue)
+- Support intégré des manettes PS3 et des manettes Bluetooth Shanwan (associez une manette, et jouez !)
 - Support en Français, Anglais et Portugais et d'autres à venir si vous participez.
 - Interface basée sur EmulStation2 développé par Aloshi.
 - Version de FBA optimisée avec support de 4 joueurs
