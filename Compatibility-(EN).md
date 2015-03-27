@@ -38,6 +38,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Edimax EW-7811UN : :white_check_mark:
 - EDUP EP-N8508 USB Nano WiFi 150Mbps : :white_check_mark:
 - Hercules HWNUm-300 :x:
+- Netgear WIFI USB N300 Nano WNA3100M :white_check_mark: 
 - TP-Link TL-WN722N High Gain Wireless USB Adapter :x: 
 - TP-Link TL-WN725N Nano WiFi N 150 Mbps :x: 
 - Wi-key 150 :white_check_mark:
