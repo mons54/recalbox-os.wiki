@@ -32,7 +32,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) :white_check_mark: 
 - Trust nano Bluetooth universal 4.0 Adapter :white_check_mark: 
 - Asus USB-BT400 Bluetooth 4.0 :white_check_mark: 
-- ieGeek® Mini USB Bluetooth CSR V4.0 Dongle Dual Mode
+- ieGeek® Mini USB Bluetooth CSR V4.0 Dongle Dual Mode :white_check_mark:
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
@@ -42,4 +42,4 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - TP-Link TL-WN722N High Gain Wireless USB Adapter :x: 
 - TP-Link TL-WN725N Nano WiFi N 150 Mbps :x: 
 - Wi-key 150 :white_check_mark:
-- Belkin N300 F7D2102
+- Belkin N300 F7D2102 :white_check_mark:
