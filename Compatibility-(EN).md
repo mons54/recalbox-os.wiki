@@ -33,6 +33,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Trust nano Bluetooth universal 4.0 Adapter :white_check_mark: 
 - Asus USB-BT400 Bluetooth 4.0 :white_check_mark: 
 - ieGeek® Mini USB Bluetooth CSR V4.0 Dongle Dual Mode :white_check_mark:
+- Trendnet TBW-107UB : :white_check_mark:
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
