@@ -2,7 +2,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 
 ### Controllers
 - PlayStation 3 Sixaxis : :white_check_mark:
-- PlayStation 3 DualShock 3 : :white_check_mark:
+- PlayStation 3 DualShock 3 : :white_check_mark: ark:
 - PlayStation 3 ShanwWan Clone : :white_check_mark:
 - PlayStation 3 GASIA Clone : :x:
 - PlayStation 3 BigBen interactive BB4259 :white_check_mark:
@@ -35,7 +35,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Asus USB-BT400 Bluetooth 4.0 :white_check_mark: 
 - ieGeek® Mini USB Bluetooth CSR V4.0 Dongle Dual Mode :white_check_mark:
 - Trendnet TBW-107UB : :white_check_mark:
-
+- Lindy 52213 Dongle USB 3.0 WiFi Bluetooth :white_check_mark:
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
 - EDUP EP-N8508 USB Nano WiFi 150Mbps : :white_check_mark:
@@ -45,3 +45,4 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - TP-Link TL-WN725N Nano WiFi N 150 Mbps :x: 
 - Wi-key 150 :white_check_mark:
 - Belkin N300 F7D2102 :white_check_mark:
+- Lindy 52213 Dongle USB 3.0 WiFi Bluetooth :white_check_mark:
