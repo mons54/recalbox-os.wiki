@@ -2,7 +2,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 
 ### Controllers
 - PlayStation 3 Sixaxis : :white_check_mark:
-- PlayStation 3 DualShock 3 : :white_check_mark: ark:
+- PlayStation 3 DualShock 3 : :white_check_mark:
 - PlayStation 3 ShanwWan Clone : :white_check_mark:
 - PlayStation 3 GASIA Clone : :x:
 - PlayStation 3 BigBen interactive BB4259 :white_check_mark:
