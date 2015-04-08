@@ -34,3 +34,5 @@
 **Español**
 - [[Home|Home-(ES)]]
 - [[Instalación|Instalación-(ES)]]
+- [[Manual|Manual-(ES)]]
+- [[recalbox.conf|recalbox.conf-(ES)]]
