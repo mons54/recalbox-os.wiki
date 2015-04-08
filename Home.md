@@ -3,3 +3,5 @@ Welcome to the recalbox-os wiki! : [[English Wiki|Home-(EN)]]
 Bienvenue sur le wiki de recalboxOS ! : [[Wiki Français|Home-(FR)]]
 
 Bem-vindo ao wiki do recalbox-os ! : [[Português Wiki|Home-(PT)]]
+
+¡Bienvenido al wiki de recalbox-os! : [[Wiki español|Home-(ES)]]
