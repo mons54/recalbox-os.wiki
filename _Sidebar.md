@@ -30,3 +30,7 @@
 - [[Signalement de bugs|Signalement de bugs-(FR)]]
 - [[Mini How-To|Mini-How-To-(FR)]]
 - [[FAQ|FAQ]]
+
+**Español**
+- [[Home|Home-(ES)]]
+- [[Instalación|Instalación-(ES)]]
