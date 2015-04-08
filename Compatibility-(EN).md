@@ -9,6 +9,8 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - PlayStation 3 HORI Real Arcade Pro. 3 :white_check_mark:
 - PlayStation 4 DualShock 4 (USB): :white_check_mark:
 - MadCatz wireless FightPad for PlayStation 3 (with 2.4GHz RF USB dongle) :white_check_mark:
+- Logitech Cordless Rumblepad 2 (with 2.4GHz RF USB dongle) : :white_check_mark: 
+- Logitech Gamepad F310 (USB) : :white_check_mark: 
 - Logitech Wireless Gamepad F710 :  :white_check_mark: 
 - Buffalo Classic USB Gamepad : :white_check_mark:
 - RetroUSB SNES pad : :white_check_mark:
@@ -17,6 +19,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Xbox controller from original Xbox with USB modification : :white_check_mark:
 - Slickblue(TM) Wireless Bluetooth Game Pad Controller For Sony Playstation 3 :x:
 - Official Wii Classic Controller Pro w/ Mayflash USB Converter :white_check_mark: 
+
 
 ### Bluetooth Dongle
 - Logilink BT0007A : :white_check_mark:
