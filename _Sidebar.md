@@ -38,3 +38,8 @@
 - [[recalbox.conf|recalbox.conf-(ES)]]
 - [[recalboxOS al detalle|recalboxOS-al-detalle-(ES)]]
 - [[Compilación y modificaciones|Compilación-y-modificaciones-(ES)]]
+- [[Reportar errores|Reportar-errores-(ES)]]
+- [[Traducción|Traducción-(ES)]]
+- [[Mini COMO|Mini-COMO-(ES)]]
+- [[Periféricos compatibles|Periféricos-compatibles-(ES)]]
+- [[Créditos|Créditos-(ES)]]
