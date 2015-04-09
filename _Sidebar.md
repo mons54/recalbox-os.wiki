@@ -36,3 +36,5 @@
 - [[Instalación|Instalación-(ES)]]
 - [[Manual|Manual-(ES)]]
 - [[recalbox.conf|recalbox.conf-(ES)]]
+- [[recalboxOS al detalle|recalboxOS-al-detalle-(ES)]]
+- [[Compilación y modificaciones|Compilación-y-modificaciones-(ES)]]
