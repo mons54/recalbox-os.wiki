@@ -1,6 +1,6 @@
 **To clone** your SD card and have a full backup of your recalbox you can use this softwares :
 
-- **Windows** : Win32 Disk Imager with the READ function http://sourceforge.net/projects/win32diskimager/
+- **Windows** : [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/) with the READ function
 - **MacOS x** : ApplePi-Baker
 - **Linux** : use the DD command in terminal (more information below)
 
