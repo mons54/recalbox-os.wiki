@@ -1,0 +1,39 @@
+First, thanks to [NeB](http://blog.recalbox.com/forums/users/neb/) for this how-to!   
+You 'll found his french version on the [forum](http://blog.recalbox.com/forums/topic/tuto-scraper-ses-jeux-depuis-son-pc-plus-efficacement/).   
+<br><br>
+You can scrape your games using your computer. This method check the hashes signature of your roms and not there names. So it is really more efficient and faster.
+
+What do you need : 
+- a computer
+- the binairies precompiled for your OS : https://github.com/sselph/scraper/releases
+
+This how-to was written with a PC under windows. But you can easily adapt it for mac or linux.
+
+**First step :**
+
+If you want to scrape your snes's roms, create a folder called `snes` in your computer and add it your roms (format .smc or zip). Add it the file `scraper.exe` downloaded previously.
+Now you are ready to scrape your snes's roms.
+
+**Second step :**
+
+Do shift+right click in your snes folder and choose “open a command window here” (I used a Windows in french, so the text is maybe not exactly the same).   
+Once in cmd.exe type :   
+
+`scraper.exe -image_path="~/.emulationstation/downloaded_images/SYSTEM_NAME" -no_thumb=true -max_width=375`   
+<br>
+(replaced “SYSTEM_NAME” by the system's name than you are scrapping, snes, nes, mastersystem, etc...)   
+Now press enter, and wait...
+<br>
+<br>
+<br>
+If you want to scrape arcade roms (**MAME** or **FBA**) use this command :
+
+`scraper.exe -mame -mame_img "m,t,s" -image_path="~/.emulationstation/downloaded_images/mame_or_fba" -no_thumb=true -max_width=375` 
+<br>  
+(as previously, replaced “mame_or_fba” by mame or fba)
+
+**Third step :**
+
+Well, now you have your roms set... you have the scrape files corresponding... So you have to copy them in your recalbox.
+So poweron your recalbox, and go in the folder `system` shared on your network create a folder called `backup_scrape` and paste the folders `downloaded_images` and `gamelists`
+Now you can follow instructions of this [mini-how-to - section "restore "](https://github.com/digitalLumberjack/recalbox-os/wiki/Backup-your-scrape-%28EN%29).
