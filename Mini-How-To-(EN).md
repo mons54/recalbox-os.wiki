@@ -23,6 +23,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Install recalbox without keyboard|Auto install recalbox without keyboard (EN)]]
 - [[Backup your scrape|Backup your scrape (EN)]]
 - [[Clone your SD card|Clone your SD card (EN)]]
+- [[Scrape your games with your PC|Scrape your games with your PC (EN)]]
 
 #### Network 
 - [[Mount a remote samba share on system directory|Mount-a-remote-samba-share-on-system-directory-(EN)]]
