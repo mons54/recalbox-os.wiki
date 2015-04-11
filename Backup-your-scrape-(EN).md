@@ -1,4 +1,4 @@
-**- To backup** your scrape you must have a [a root access](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).   
+**- To backup** your scrape you must get [a root access](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).   
 <br>
 Create the needed directory :
 
