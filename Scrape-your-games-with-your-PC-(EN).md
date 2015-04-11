@@ -1,5 +1,5 @@
 First, thanks to [NeB](http://blog.recalbox.com/forums/users/neb/) for this how-to!   
-You 'll found his french version on the [forum](http://blog.recalbox.com/forums/topic/tuto-scraper-ses-jeux-depuis-son-pc-plus-efficacement/).   
+You'll find his french version on the [forum](http://blog.recalbox.com/forums/topic/tuto-scraper-ses-jeux-depuis-son-pc-plus-efficacement/).   
 <br><br>
 You can scrape your games using your computer. This method check the hashes signature of your roms and not there names. So it is really more efficient and faster.
 
