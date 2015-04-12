@@ -39,12 +39,14 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - ieGeek® Mini USB Bluetooth CSR V4.0 Dongle Dual Mode :white_check_mark:
 - Trendnet TBW-107UB : :white_check_mark:
 - Lindy 52213 Dongle USB 3.0 WiFi Bluetooth :white_check_mark:
+- CLiPtec USB Bluetooth Dongle Ver. 4.0 + EDR RZB939 :white_check_mark:
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
 - EDUP EP-N8508 USB Nano WiFi 150Mbps : :white_check_mark:
 - Hercules HWNUm-300 :x:
 - Netgear WIFI USB N300 Nano WNA3100M :white_check_mark: 
+- TP-LINK TL-WN823N 300Mbps Wireless Mini USB Adapter :white_check_mark:
 - TP-Link TL-WN722N High Gain Wireless USB Adapter :x: 
 - TP-Link TL-WN725N Nano WiFi N 150 Mbps :x: 
 - Wi-key 150 :white_check_mark:
