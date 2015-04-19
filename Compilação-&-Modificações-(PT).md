@@ -15,7 +15,7 @@ Então voce terá que escolher :
 ### A - Compilação
 Para compilar o recalbox buildroot, instale as seguintes dependências :
 ```
-sudo apt-get install build-essential git libncurses5-dev
+sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev
 ```
 Então clone o repositório e selecione o braço do recalbox
 ```
