@@ -19,6 +19,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 #### Système de fichiers
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
 - [[Accès root via Terminal | accès root sur-Terminal- (FR)]]
+- [[Accès réseau via WinSCP | acces-via-WinSCP-(FR)]]
 - [[Montage automatique de l'USB à la place de partition de partage | Auto-montage-de-usb-en-place-du-part-partitionnement (FR)]]
 - [[Ajoutez votre propre script de démarrage | Ajouter-votre-propre-script-au-demarrage (FR)]]
 - [[Editer les thèmes emulationstation | Editer les thèmes emulationstation (FR)]]
@@ -27,6 +28,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 #### Réseau
 - [[Monter un partage Samba à distance sur le répertoire du système | Monter-a-distance-samba-partage-sur-système- (FR)]]
 - [[Montez le dossier de partage de recalbox à distance sur votre linux | Monter-a-distance recalbox-partage-répertoire-sur-votre-linux- (FR)]]
+- [[Connaitre l'IP sur son réseau | Know-IP-reseau (FR)]]
 - [[Paramètres IP Manuel | Manuel-IP-Paramètres (FR)]]
 
 #### Informations de dépannage
