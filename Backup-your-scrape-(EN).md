@@ -6,7 +6,7 @@ Create the needed directory :
 
 Then, use this command to backup your scrape directories on your share partition.
 
-`cp -r /root/.emulationstation/downloaded_images /recalbox/share/system/backup_scrape/ && cp -r /root/.emulationstation/gamelists /recalbox/share/system/backup_scrape/`
+`cp -r /root/.emulationstation/downloaded_images /recalbox/share/system/backup_scrape/downloaded_images && cp -r /root/.emulationstation/gamelists /recalbox/share/system/backup_scrape/`
 
 So now you have to go on your directory `system` shared on your network and backup the directory `backup_scrape` on  you PC.
 <br>
