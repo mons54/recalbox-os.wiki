@@ -5,6 +5,10 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
 
+#### Emulateurs
+
+- [[N64 Son mais pas de vidéo | SOUND but NO VIDEO (FR)]]
+
 #### Audio / Vidéo
 - [[Connectez votre recalbox au CRT avec un composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
 - [[Connectez votre recalbox à un écran DVI |Connectez-votre-recalbox-à un écran DVI-(FR)]]
