@@ -11,15 +11,6 @@
 - [[Peripheral Compatibility|Compatibility-(EN)]]
 - [[Credits|Credits-(EN)]]
 
-**Português**
-- [[Home|Home-(PT)]]
-- [[Instalação|Instalação-(PT)]]
-- [[Manual|Manual-(PT)]]
-- [[recalboxOS detalhado|recalboxOS-detalhado-(PT)]]
-- [[Compilação & Modificações|Compilação-&-Modificações-(PT)]]
-- [[Reportar bugs|Reportar-bugs-(PT)]]
-- [[Tradução|Tradução-(PT)]]
-
 **Français**
 - [[Home|Home-(FR)]]
 - [[Installation|Installation-(FR)]]
@@ -43,3 +34,12 @@
 - [[Mini COMO|Mini-COMO-(ES)]]
 - [[Periféricos compatibles|Periféricos-compatibles-(ES)]]
 - [[Créditos|Créditos-(ES)]]
+
+**Português**
+- [[Home|Home-(PT)]]
+- [[Instalação|Instalação-(PT)]]
+- [[Manual|Manual-(PT)]]
+- [[recalboxOS detalhado|recalboxOS-detalhado-(PT)]]
+- [[Compilação & Modificações|Compilação-&-Modificações-(PT)]]
+- [[Reportar bugs|Reportar-bugs-(PT)]]
+- [[Tradução|Tradução-(PT)]]
