@@ -7,7 +7,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 
 #### Emulateurs
 
-- [[N64 Son mais pas de vidéo | SOUND but NO VIDEO (FR)]]
+- [[N64 Son mais pas de vidéo | Son mais pas de vidéo (FR)]]
 
 #### Audio / Vidéo
 - [[Connectez votre recalbox au CRT avec un composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
