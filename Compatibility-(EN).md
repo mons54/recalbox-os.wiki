@@ -19,6 +19,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Xbox controller from original Xbox with USB modification : :white_check_mark:
 - Slickblue(TM) Wireless Bluetooth Game Pad Controller For Sony Playstation 3 :x:
 - Official Wii Classic Controller Pro w/ Mayflash USB Converter :white_check_mark: 
+- Akishop PS360+ : :white_check_mark:
 
 
 ### Bluetooth Dongle
