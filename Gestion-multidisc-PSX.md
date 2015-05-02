@@ -19,8 +19,11 @@ Uploader votre dossier vers votre recalbox dans le dossier /recalbox/share/roms/
 Pour changer de CD en cours de jeu il faut activer 2-3 options dans le menu retroarch.
 
 – ouvrir le menu retroarch ingame (par défaut Hotkey + B)
+
 – aller dans settings/general settings et passer l’option configuration save on exit sur on. Attention à partir de ce moment là toutes les modifications que vous effectuerez dans les options seront sauvegardées quand vous quitterez le menu retroarch.
+
 – aller dans settings/input settings et chercher les options portant le nom, disk eject toggle, disk next, disk previous. Il faut alors leur affecter des touches de votre manettes n’ayant pas encore de fonction spéciale attribuée.
+
 – Quitter retroarch et retourner in game.
 
 Quand vous serez à l’écran d’un jeu vous demandant de changer de CD, il vous suffira alors d’éjecter virtuellement le CD (en faisant hotkey + le raccourci attribué à l’option disk eject toggle), de changer de cd, et de refermer virtuellement le lecteur cd. Votre jeu bootera alors automatiquement sur le CD suivant.
