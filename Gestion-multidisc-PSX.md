@@ -20,7 +20,7 @@ Trouver sur le net, la version psx2psp v1.42, la télécharger et l'executer.
 Choisir le mode classic puis sur la partie de gauche charger un à un vos isos.
 Cliquer sur le bouton Convert, patienter.
 
-Uploader votre dossier vers votre recalbox dans le dossier /recalbox/share/roms/psx
+Uploader votre dossier ou renommer le fichier eboot créé vers votre recalbox dans le dossier /recalbox/share/roms/psx
 
 
 **Changement de CD**
