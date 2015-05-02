@@ -1,4 +1,7 @@
 **Avoir un seul fichier pour vos jeux multidisc est possible.** 
+
+/!\ Rappel que vous devez disposez de vos propres images de disques PSX.
+
 Il suffit de créer un fichier eboot contenant vos images iso,bin, img via le logiciel gratuit psx2psp.
 
 **Vérifier que le fichier es_system.cfg**
