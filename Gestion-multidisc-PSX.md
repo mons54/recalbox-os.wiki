@@ -8,7 +8,8 @@ Il suffit de créer un fichier eboot contenant vos images iso,bin, img via le lo
 
 Via le terminal rendez vous vers `/root/.emultationstation/es_system.cfg `
 
-Editez-le vérifier que les extensions .pbp .PBP sont présentes :
+Editez-le vérifier que les extensions .pbp .PBP sont présentes
+
 `<extension>.img .IMG .pbp .PBP .bin .BIN .cue .CUE .iso .ISO</extension>`
 
 
@@ -23,6 +24,7 @@ Uploader votre dossier vers votre recalbox dans le dossier /recalbox/share/roms/
 
 
 **Changement de CD**
+
 Pour changer de CD en cours de jeu il faut activer 2-3 options dans le menu retroarch.
 
 – ouvrir le menu retroarch ingame (par défaut Hotkey + B)
