@@ -6,7 +6,7 @@
 
 **recalboxOS** utilise plusieurs éléments existant, comme [EmulationStation2](https://github.com/Aloshi/EmulationStation) en tant qu'interface, [piFBA](https://github.com/digitalLumberjack/pifba) et [Retroarch](https://github.com/libretro/RetroArch) comme émulateurs, [RaspberryPI NOOBS](https://github.com/raspberrypi/noobs) comme système d'installation/recovery.
 
-**recalboxOS** peut être décrit avec un mot : Simple. Nous voulons fournir un système le plus conviviale et intuitif possible. Pas besoin de modifier des fichiers de configuration ou de se connecter via un terminal ssh. Il suffit d'installer le système et de jouer. Le revers de la médaille, est que nous avons du faire des choix à votre place. Par exemple, il n'y a qu'un seul émulateur par système, celui qui selon nous est plus performant pour chaque machine.
+**recalboxOS** peut être décrit avec un mot : Simple. Nous voulons fournir un système le plus convivial et intuitif possible. Pas besoin de modifier des fichiers de configuration ou de se connecter via un terminal ssh. Il suffit d'installer le système et de jouer. Le revers de la médaille, est que nous avons du faire des choix à votre place. Par exemple, il n'y a qu'un seul émulateur par système, celui qui selon nous est plus performant pour chaque machine.
 
 ### CARACTÉRISTIQUES ###
 
