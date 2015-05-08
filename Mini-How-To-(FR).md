@@ -5,7 +5,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
-- [[Les Codes dans les noms de roms | Codes Roms]]
+- [[Les Codes dans les noms de roms | Codes dans les noms de Roms]]
 
 #### Emulateurs
 
