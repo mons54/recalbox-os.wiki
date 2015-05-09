@@ -4,7 +4,7 @@ Pour commencer il vous faut le logiciel [winscp](https://github.com/digitalLumbe
 
 
 Télécharger le fichier scanline.glsl : https://app.box.com/s/10rjdgnc3a4uihxsnhal29rrekt5v17o
-Puis le transférer vers un dossier <strong>shaders</strong> , le créer si il n existe pas
+Puis le transférer vers un dossier **shaders** , le créer si il n existe pas
 
 exemple : /recalbox/share/system/shaders
 Attribuer les droits d'executions sur le dossier et le fichier
