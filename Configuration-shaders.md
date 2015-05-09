@@ -14,11 +14,11 @@ Editer le fichier `/recalbox/scripts/config/retroarch/retroarchcustom.cfg`
 
 Ajouter : 
 
-`video_shader = "/recalbox/share/system/shaders/scanline.glsl"
+`video_shader = "/recalbox/share/system/shaders/scanline.glsl"`
 
-video_shader_dir = "/recalbox/share/system/shaders/"
+`video_shader_dir = "/recalbox/share/system/shaders/"`
 
-video_shader_enable = "true"`
+`video_shader_enable = "true"`
 
 Redémarrer votre recalbox.
 
