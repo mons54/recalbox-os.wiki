@@ -27,7 +27,16 @@ Pour obtenir d autres **shaders** vous pouvez en télécharger sur cette page : 
 il suffit de cliquer sur le bouton en bas à droite **download zip**
 
 Voici des exemples 
+Avant - Sans scanline sans lissage : 
+![Sans Scanline sans lissage](http://rnc.free.fr/RaspberryPi/FinalFightScanline/5%20-%20pas%20de%20scanline%20+%20pas%20de%20lissage.jpg)
+
+
+Après
+Scanline Avec lissage
 ![Avec Scanline – Avec Lissage](http://rnc.free.fr/RaspberryPi/FinalFightScanline/1%20-%20scanline%20+%20lissage.jpg)
 ![Avec Scanline – Avec Lissage](http://rnc.free.fr/RaspberryPi/FinalFightScanline/2%20-%20scanline%20+%20lissage.jpg)
+
+Avec scanline sans lissage
 ![Avec Scanline – sans Lissage](http://rnc.free.fr/RaspberryPi/FinalFightScanline/3%20-%20scanline%20+%20pas%20de%20lissage.jpg)
 ![Avec Scanline – sans Lissage](http://rnc.free.fr/RaspberryPi/FinalFightScanline/4%20-%20scanline%20+%20pas%20de%20lissage.jpg)
+
