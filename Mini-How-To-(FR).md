@@ -6,6 +6,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
 - [[Les Codes dans les noms de roms | Codes dans les noms de Roms]]
+- [[Configuration shaders | Configuration shaders]]
 
 #### Emulateurs
 
