@@ -11,10 +11,13 @@ Attribuer les droits d'executions sur le dossier et le fichier
 via winscp : faire un clic droit >propriétés > 0775
 
 Editer le fichier `/recalbox/scripts/config/retroarch/retroarchcustom.cfg` 
+
 Ajouter : 
 
 `video_shader = "/recalbox/share/system/shaders/scanline.glsl"
+
 video_shader_dir = "/recalbox/share/system/shaders/"
+
 video_shader_enable = "true"`
 
 Redémarrer votre recalbox.
