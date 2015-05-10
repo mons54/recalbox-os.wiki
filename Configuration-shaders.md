@@ -24,6 +24,8 @@ Ajouter :
 
 `video_shader_enable = "true"`
 
+Enregistrer les modifications.
+
 Redémarrer votre recalbox.
 
 Pour obtenir d autres **shaders** vous pouvez en télécharger sur cette page : https://github.com/gizmo98/common-shaders
