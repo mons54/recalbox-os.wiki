@@ -177,6 +177,8 @@ Vous accédez ensuite aux dossiers partagés par la recalbox :
 
 
 #### A - Ajouter ses propres jeux
+A l'installation, seuls quelques émultateurs sont visible. Pour voir les autres émultateurs vous devez transférer vos roms vers les dossiers correspondants au système de la rom.
+
 Il vous suffit de copier vos nouveaux fichiers dans les dossiers correspondants au système de la rom. Il est préférable de décompresser les fichiers avant de les copier. Pour la Super Nintendo par exemple, les .zip contiennent des .sfc ou des .smc, ce sont ces fichiers qui sont à copier.
 
 
