@@ -15,7 +15,7 @@ Then you will have a choice :
 ### A - Compilation
 To compile recalbox buildroot, install following dependencies :
 ```
-sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev
+sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip
 ```
 Then clone the repository and select the recalbox branch (or recalbox-rpi2)
 ```
