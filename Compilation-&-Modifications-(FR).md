@@ -19,7 +19,7 @@ La première chose à faire est de compiler recalbox-buildroot project. Ensuite,
 
 Pour compiler recalbox buildroot, installez les dépendances suivantes:
 ```
-sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev
+sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip
 ```
 Puis clonez le repository et sélectionnez la branche de recalbox (ou recalbox-rpi2)
 ```
