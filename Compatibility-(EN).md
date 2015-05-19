@@ -8,6 +8,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - PlayStation 3 BigBen interactive BB4259 :white_check_mark:
 - PlayStation 3 HORI Real Arcade Pro. 3 :white_check_mark:
 - PlayStation 4 DualShock 4 (USB): :white_check_mark:
+- PlayStation 4 HORI Real Arcade Pro V :white_check_mark:
 - MadCatz wireless FightPad for PlayStation 3 (with 2.4GHz RF USB dongle) :white_check_mark:
 - Logitech Cordless Rumblepad 2 (with 2.4GHz RF USB dongle) : :white_check_mark: 
 - Logitech Gamepad F310 (USB) : :white_check_mark: 
