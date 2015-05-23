@@ -6,7 +6,8 @@ Si vous souhaitez changer le mapping des boutons pour FBA il faut éditer ce fic
 
 Modifier cette partie:  
 
-declare -A fbabtn
+
+
 
         fbabtn['a']='Y'
 
