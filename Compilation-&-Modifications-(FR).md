@@ -58,7 +58,7 @@ sudo apt-get install  openjdk-8-jdk
 ```
 Soit installer le paquet manuellement après avoir téléchargé sur le site d'Oracle la dernière verion de l'installeur jdk pour votre Os (par exemple: jdk-8u45-linux-x64.tar.gz):
 ```
-sudo apt-get install java-package
+ sudo apt-get install java-package
  sudo apt-get install libxtst6
  cd ~/Téléchargements
  make-jpkg jdk-8u45-linux-x64.tar.gz
