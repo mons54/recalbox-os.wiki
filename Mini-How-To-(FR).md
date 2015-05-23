@@ -6,11 +6,12 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
 - [[Les Codes dans les noms de roms | Codes dans les noms de Roms]]
-- [[Configuration shaders | Configuration shaders]]
+- [[Configuration shaders (texture graphique) | Configuration shaders]]
 
 #### Emulateurs
 
 - [[N64 Son mais pas de vidéo | Son mais pas de vidéo (FR)]]
+- [[Remapping controller FBA  | Remapping controller FBA]]
 
 #### Audio / Vidéo
 - [[Connectez votre recalbox au CRT avec un composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
