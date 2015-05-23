@@ -42,6 +42,19 @@ make
 - les fichiers output/images/rpi-firmware et output/images/zImage (le noyau) sont la partition boot de recalbox.
 - les fichiers dans output/target/recalbox/share seront votre partition SHARE, voir ci-dessous.
 
+Au cas où vous auriez le message d'erreur suivant:
+`You must install ‘java’ on your build machine
+make: *** [core-dependencies] Erreur 1`
+
+Vous pouvez soit tenter une installation du jdk java directement depuis les dépots:
+`sudo apt-get install  openjdk-8-jdk`
+Soit installer le paquet manuellement après avoir téléchargé sur le site d'Oracle la dernière verion de l'installeur jdk pour votre Os (par exemple: jdk-8u45-linux-x64.tar.gz):
+`sudo apt-get install java-package
+ sudo apt-get install libxtst6
+ cd ~/Téléchargements
+ make-jpkg jdk-8u45-linux-x64.tar.gz
+ sudo dpkg -i oracle-java8-jdk_8u45_amd64.deb`
+
 ### B – Modifications
 
 
