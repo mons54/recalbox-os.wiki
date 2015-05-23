@@ -40,4 +40,17 @@ Quelques astus :
 * Vous pouvez changer les permissions sur un fichier via un clic droit sur ce dernier puis `Propriétés`
 * Retrouvez les chemins vers les fichiers/dossiers utiles dans le [[FAQ|FAQ]]
 
+### Mettre winscp en français
+
+Une fois winscp installé
+Télécharge le fichier de langue français : http://winscp.net/translations/dll/572/fr.zip
+
+Décompresse-le et place le fichier dans C:\Program Files(x89)\winscp\
+
+Puis execute winscp,si l interface est toujours en anglais, nous allons modifier la langue en français.
+Clic sur le bouton tools en bas à gauche choisir préférences.
+
+A gauche en haut, environnements > languages > french - français doit apparaître
+sélectionne le puis clic sur ok.
+
 /play yeah
