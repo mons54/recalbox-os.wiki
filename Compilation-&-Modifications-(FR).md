@@ -42,9 +42,10 @@ make
 - les fichiers output/images/rpi-firmware et output/images/zImage (le noyau) sont la partition boot de recalbox.
 - les fichiers dans output/target/recalbox/share seront votre partition SHARE, voir ci-dessous.
 
-***
-Nota:
-***
+
+**Nota:**
+
+
 Au cas où vous auriez le message d'erreur suivant:
 ```
 You must install ‘java’ on your build machine
