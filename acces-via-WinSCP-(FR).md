@@ -29,7 +29,8 @@
 * Une autre pop-in peut s'ouvrir vous demandant de `Continuer la connexion au serveur inconnu et ajouter la clé d'hôte dans le cache ?` puis cliquez sur `oui`
 * Vous voilà connecté
 
-* Allez dans `Options` puis `Panneaux` et enfin, cochez la case `Afficher les fichiers cachés`. Cela vous sera utile pour accéder au dossier .emulationstation pour modifier le thème par exemple.
+* Allez dans `Préférences` (CTRL+ALT+P) puis `Panneaux` et enfin, cochez la case `Afficher les fichiers cachés`. Cela vous sera utile pour accéder au dossier .emulationstation pour modifier le thème par exemple.
+
 
 ### Utilisation
 
