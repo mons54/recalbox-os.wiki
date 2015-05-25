@@ -1,0 +1,11 @@
+Zhitom a partagé son expérience pour créer un dualboot avec raspbian et recalbox-OS à partir de Noobs
+
+
+1. Télécharger *Noobs* « Offline and network install » (contient la dernière version de *Raspbian*) à l’adresse suivante : https://www.raspberrypi.org/downloads/
+2. Décompresser l’archive zip et copier tous les fichiers à la racine de la carte SD préalablement formatée avec le logiciel *SDFormatter* : https://www.sdcard.org/downloads/formatter_4/eula_windows/SDFormatterv4.zip 
+3. Télécharger la dernière version de Recalbox à l’adresse suivante : https://github.com/digitalLumberjack/recalbox-os/releases/latest
+4. Décompresser l’archive et copier le dossier « recalboxOS-rpi2″ (ou « recalboxOS » en fonction de la version que vous avez) situé dans le dossier « os » pour le coller dans le dossier « os » à la racine de la carte SD.
+5. La carte SD est prête, il n’y a plus qu’à l’insérer dans la Framboise !
+6. Au premier démarrage après le splashscreen, vous avez une fenêtre qui apparait avec le choix des OS à installer. Cocher Raspbian et Recalbox puis cliquer sur « Install » (ou taper i). Il n’y a plus qu’à attendre une dizaine de minutes que l’installation se termine.
+7.Au redémarrage après le splashscreen, une nouvelle fenêtre apparait avec le choix de l’OS à démarrer. Choisir Raspbian ou Recalbox et le tour est joué !
+Par défaut, le timing  de la fenêtre pour la sélection de l’OS est de dix secondes et passé ce temps, le système lancera automatiquement le dernier os préalablement démarré.
