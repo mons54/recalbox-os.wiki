@@ -43,3 +43,6 @@
 - [[Compilação & Modificações|Compilação-&-Modificações-(PT)]]
 - [[Reportar bugs|Reportar-bugs-(PT)]]
 - [[Tradução|Tradução-(PT)]]
+
+**Italiano**
+- [[Home|Home-(IT)]]
