@@ -4,7 +4,7 @@ Traduction in progress...
 
 Traduction en progress...
 
-# Benvenuti nella wiki di recalbox-os!
+# Benvenuti nella wiki italiana di recalbox-os!
 
 ## Introduzione
 **recalboxOS** è un sistema operativo creato per il raspberryPI, un mini computer basato su architettura ARM.
