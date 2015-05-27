@@ -4,7 +4,7 @@ Builroot : http://buildroot.uclibc.org/
 
 EmulationStation : http://emulationstation.org/
 
-EmulationStation UI Design e ’simple’ tema originale stock : Nils Bonenberger - http://blog.nilsbyte.de/
+Design dell'interfaccia UI EmulationStation e tema originale ’simple’ : Nils Bonenberger - http://blog.nilsbyte.de/
 
 Emulatori:
 * retroarch cores : http://www.libretro.com/
