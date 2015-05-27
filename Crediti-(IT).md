@@ -15,4 +15,4 @@ Kodi Media Player : http://kodi.tv/
 
 Qtsixa : http://qtsixa.sourceforge.net/
 
-Traduzione italiana :  https://github.com/AldoFerrari
+Traduzione wiki italiana :  https://github.com/AldoFerrari
