@@ -6,4 +6,4 @@ Bem-vindo ao wiki do recalbox-os ! : [[Português Wiki|Home-(PT)]]
 
 ¡Bienvenido al wiki de recalbox-os! : [[Wiki español|Home-(ES)]]
 
-Benvenuti nella wiki di recalbox-os! : [[Wiki italiano|Home-(IT)]]
+Benvenuti nella wiki di recalbox-os! : [[Wiki italiana|Home-(IT)]]
