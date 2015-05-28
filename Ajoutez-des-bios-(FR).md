@@ -51,5 +51,5 @@ aa95aea2563cd5ec0a0919b44cc17d47  MSX.ROM
 
 
 - LYNX :
-fcd403db69f54290b51035d82f835e7b lynxboot.img
+fcd403db69f54290b51035d82f835e7b  lynxboot.img
 ``` 
