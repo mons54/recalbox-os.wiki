@@ -43,6 +43,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Lindy 52213 Dongle USB 3.0 WiFi Bluetooth :white_check_mark:
 - CLiPtec USB Bluetooth Dongle Ver. 4.0 + EDR RZB939 :white_check_mark:
 - Inateck (BTA-BC4B6) Bluetooth 4.0+EDR :white_check_mark:
+- Plugable Technologies USB-BT4LE :white_check_mark:
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
