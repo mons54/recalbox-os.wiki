@@ -4,7 +4,7 @@
 
 **recalboxOS** est un système d’exploitation créé pour le Raspberry Pi, un mini ordinateur basé sur une architecture ARM. **recalboxOS** est le système d'exploitation de la recalbox, une console d'émulation prête à l'emploi. Pour plus d'informations, référez-vous au site http://www.recalbox.fr
 
-**recalboxOS** utilise plusieurs éléments existants, comme [EmulationStation2](https://github.com/Aloshi/EmulationStation) en tant qu'interface, [piFBA](https://github.com/digitalLumberjack/pifba) et [Retroarch](https://github.com/libretro/RetroArch) comme émulateurs, [RaspberryPI NOOBS](https://github.com/raspberrypi/noobs) comme système d'installation/recovery.
+**recalboxOS** utilise plusieurs éléments existants, comme [EmulationStation2](https://github.com/Aloshi/EmulationStation) en tant qu'interface, [piFBA](https://github.com/digitalLumberjack/pifba) et [RetroArch](https://github.com/libretro/RetroArch) comme émulateurs, [Raspberry Pi NOOBS](https://github.com/raspberrypi/noobs) comme système d'installation/recovery.
 
 **recalboxOS** peut être décrit avec un mot : simple. Nous voulons fournir un système le plus convivial et intuitif possible. Pas besoin de modifier des fichiers de configuration ou de se connecter via un terminal SSH. Il suffit d'installer le système et de jouer. Le revers de la médaille est que nous avons dû faire des choix à votre place. Par exemple, il n'y a qu'un seul émulateur par système, celui qui selon nous est plus performant pour chaque machine.
 
@@ -19,7 +19,7 @@
 - Configuration de votre contrôleur de jeu directement depuis l'interface : une fois la configuration effectuée, elle sera compatible avec tous les émulateurs.
 - Musiques de fond sur l'interface.
 - Support intégré des manettes PS3 et des manettes Bluetooth Shanwan (associez une manette, et jouez !)
-- Support en Français, Anglais et Portugais et d'autres à venir si vous participez.
+- Support en [français](https://github.com/digitalLumberjack/recalbox-os/wiki/Home-%28FR%29), [anglais](https://github.com/digitalLumberjack/recalbox-os/wiki/Home-%28EN%29), [portugais](https://github.com/digitalLumberjack/recalbox-os/wiki/Home-%28PT%29), [espagnol](https://github.com/digitalLumberjack/recalbox-os/wiki/Home-%28ES%29), [italien](https://github.com/digitalLumberjack/recalbox-os/wiki/Home-%28IT%29), et d'autres à venir si vous participez.
 - Interface basée sur EmulationStation2 développé par Aloshi.
 - Version de FBA optimisée avec support de 4 joueurs
 - Utilisez les pins GPIO du Raspberry Pi comme contrôleurs de jeu.
