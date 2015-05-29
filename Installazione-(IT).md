@@ -1,12 +1,15 @@
-You can install the recalboxOS on a fat32 formatted sd card. Use a card formater software from https://www.sdcard.org/downloads/formatter_4/ on Windows and MacOSX, or gparted on linux.
+puoi installare recalboxOS su una SD card formattata fat32.
+Consigliamo di usare un programma per formattare come https://www.sdcard.org/downloads/formatter_4/ per Windows e MacOSX, oppure gparted su linux.
 
-Download recalboxOS.zip from the last recalboxOS release at https://github.com/digitalLumberjack/recalbox-os/releases
+1) Scarica il file recalboxOS.zip dall'ultima release dal repository github: https://github.com/digitalLumberjack/recalbox-os/releases
 
-Now unzip the recalboxOS.zip file, and copy all unzipped files to your sd.
+2) unzipppa il file recalboxOS.zip, e copia tutti i file unzippati sulla tua scheda SD che hai già formattato.
 
-Then boot your RPi and install the recalboxOS !
+3) Accendi e fai partire il tuo RaspberryPi e installa la recalboxOS !
 
-If you are on a RPi 1 model B or B+, you might want to overclock your RPi to have best performance possible. Go in the System Setting menu and change your overclock settings.
-I use the highest overclock, "EXTREM" setting on all my RPi1, which may void your warranty but is unbelievably smoother in games than any other configuration.
+FATTO in 3 step! Semplice!
 
-Next : read the Manual and the Mini How-To
+Se usi un RPi modello 1 oppure modello B o B+, dovresti overcloccare il tuo RPi per avere le migliori prestazioni possibili. Vai nel menu impostazioni di sistema e cambia le impostazioni di overclock.
+Noi usiamo solitamente l'impostazione, "EXTREME" su tutte le nostre RPi1, questo potrebbe annulalre la garanzia ma è incredibilmente performante al momento di giocare, comparato ad altre impostazioni non EXTREME.
+
+Seguente : leggi il Manuale e la mini guida How-To
