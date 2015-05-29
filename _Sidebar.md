@@ -48,4 +48,5 @@
 - [[Home|Home-(IT)]]
 - [[Installazione|Installazione-(IT)]]
 - [[Manuale|Manuale-(IT)]]
+- [[Mini-Guida How-To|Mini-Guida How-To-(IT)]]
 - [[Crediti|Crediti-(IT)]]
