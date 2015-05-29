@@ -49,4 +49,5 @@
 - [[Installazione|Installazione-(IT)]]
 - [[Manuale|Manuale-(IT)]]
 - [[Mini-Guida How-To|Mini-Guida How-To-(IT)]]
+- [[Traduzioni|Traduzioni-(IT)]]
 - [[Crediti|Crediti-(IT)]]
