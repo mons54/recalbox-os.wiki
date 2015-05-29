@@ -46,4 +46,5 @@
 
 **Italiano**
 - [[Home|Home-(IT)]]
+- [[Installazione|Installazione-(IT)]]
 - [[Crediti|Crediti-(IT)]]
