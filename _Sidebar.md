@@ -49,6 +49,7 @@
 - [[Installazione|Installazione-(IT)]]
 - [[Manuale|Manuale-(IT)]]
 - [[Mini-Guida How-To|Mini-Guida How-To-(IT)]]
+- [[Segnalare Errori|Segnalare Errori-(IT)]]
 - [[Traduzioni|Traduzioni-(IT)]]
 - [[Periferiche compatibili|Periferiche compatibili-(IT)]]  
 - [[Crediti|Crediti-(IT)]]
