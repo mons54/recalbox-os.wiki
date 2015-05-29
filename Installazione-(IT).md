@@ -12,4 +12,4 @@ FATTO in 3 step! Semplice!
 Se usi un RPi modello 1 oppure modello B o B+, dovresti overcloccare il tuo RPi per avere le migliori prestazioni possibili. Vai nel menu impostazioni di sistema e cambia le impostazioni di overclock.
 Noi usiamo solitamente l'impostazione, "EXTREME" su tutte le nostre RPi1, questo potrebbe annulalre la garanzia ma è incredibilmente performante al momento di giocare, comparato ad altre impostazioni non EXTREME.
 
-Seguente : leggi il [[Manual|Manual-(EN)]] e la mini guida How-To
+Seguente : leggi il [[Manuale|Manuale-(EN)]] e la [[Mini-Guida How-To|Mini-Guida How-To-(EN)]]
