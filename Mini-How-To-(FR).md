@@ -45,3 +45,4 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 
 #### Autres
 - [[Créer un dualboot raspbian/recalbox-OS | Créer un dualboot raspbian-recalbox]]
+- [[Vérifier le MD5 CKECKSUM - signature des bios | Check md5 checksum]]
