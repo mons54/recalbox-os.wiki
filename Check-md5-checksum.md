@@ -9,4 +9,4 @@ Comparer le résultat avec le checksum avec celui recommandé sur cette page
 
 <a title="Visionner l'image" href="http://www.zimagez.com/zimage/gba2.php" target="_blank"><img src="http://www.zimagez.com/miniature/gba2.png" alt="Visionner l'image" /></a>
 
-[https://github.com/digitalLumberjack/recalbox-os/wiki/Ajoutez-des-bios-%28FR%29](Voir ajouter des bios)
+< a href="https://github.com/digitalLumberjack/recalbox-os/wiki/Ajoutez-des-bios-%28FR%29">Voir ajouter des bios</a>
