@@ -2,7 +2,7 @@ Il y a deux façons de modifier le fichier config.txt:
 - **SSH**  
 [Se connecter avec ssh] (https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) et utiliser nano pour éditer le fichier /boot/config.txt
 
- `nano / boot / config.txt`
+ `nano /boot/config.txt`
 
 - **Noobs**  
 Branchez un clavier USB et appuyez sur SHIFT (Maj en français) pour accéder au menu de Recovery.
