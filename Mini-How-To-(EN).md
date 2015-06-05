@@ -5,6 +5,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Add arcade games on recalbox|Add-arcade-games-(EN)]]
 - [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
 - [[Add system bios|Add-system-bios-(EN)]]
+- [[Use Neogeo Unibios in PiFBA|Use-Neogeo-Unibios-in-PiFBA-(EN)]]
 
 
 #### Audio / Video
