@@ -8,7 +8,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Les Codes dans les noms de roms | Codes dans les noms de Roms]]
 - [[Configuration shaders (texture graphique) | Configuration shaders]]
 - [[Configuration shaders (texture graphique) | Configuration shaders]]
-- [[Utiliser Neogeo Unibios dans PiFBA (FR) | Utiliser Neogeo Unibios dans PiFBA]]
+- [[Utiliser Neogeo Unibios dans PiFBA | Utiliser Neogeo Unibios dans PiFBA (FR)]]
 
 #### Emulateurs
 
