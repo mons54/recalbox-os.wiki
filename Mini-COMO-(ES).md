@@ -6,7 +6,7 @@ Mientras los traducimos la lista enlaza a los artículos en inglés.
 #### Juegos
 - [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
 - [[Add system bios|Add-system-bios-(EN)]]
-- [Cómo jugar a juegos multidisco](https://github.com/digitalLumberjack/recalbox-os/wiki/Cómo-jugar-a-juegos-multidisco)
+- [Cómo jugar a juegos multidisco](https://github.com/digitalLumberjack/recalbox-os/wiki/Cómo-jugar-a-juegos-multidisco en PSX)
 
 
 #### Audio / Vídeo
