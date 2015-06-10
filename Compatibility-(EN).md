@@ -58,3 +58,4 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Wi-key 150 :white_check_mark:
 - Belkin N300 F7D2102 :white_check_mark:
 - Lindy 52213 Dongle USB 3.0 WiFi Bluetooth :white_check_mark:
+- Tenda W311Ma Wireless N150 Mini High Gain USB Adapter :white_check_mark:
