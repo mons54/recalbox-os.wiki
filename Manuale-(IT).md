@@ -74,7 +74,7 @@ Per associare il controller PS3 al sistema recalbox, devi collegare il controlle
 
 
 ##### 2 - XBox 360 controllers
-Se hai un controller XBox 360 con cavo or wireless, attiva il [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) per aver supporto.
+Se hai un controller XBox 360 con cavo or wireless, attiva il [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-(IT)) per aver supporto.
 
 Successivamente riavvia il sistema con il controller collegato e gioca.
 
@@ -104,13 +104,13 @@ Se non riesci a configurare i controller, puoi sempre collegare una tastiera usb
 Invio corrisponde START, Spazio è SELECT, Q è BACK, S è OK
 
 ##### 6 - GPIO controllers
-Puoi collegare il tuo arcade controller (joystick e pulsanti) direttamente al raspberry tramite GPIO. Attiva i controller via GPIO modificando il [[recalbox.conf|recalbox.conf-(EN)]] file.
+Puoi collegare il tuo arcade controller (joystick e pulsanti) direttamente al raspberry tramite GPIO. Attiva i controller via GPIO modificando il [[recalbox.conf|recalbox.conf-(IT)]] file.
 
 ![](https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi/raw/master/wiki/images/mk_joystick_arcade_GPIOsb+.png)
 
 Per maggiori informazioni: https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
 
-Marqs DB9 e gamecon drivers sono ugualmente supportati. Vedi [[recalbox.conf|recalbox.conf-(EN)]]
+Marqs DB9 e gamecon drivers sono ugualmente supportati. Vedi [[recalbox.conf|recalbox.conf-(IT)]]
 
 ##### 7 - Configurare Retroarch
 Puoi accedre all menu di configurazione di retroarch  con la combinazione di comandi *Hotkey* + *B*
@@ -131,7 +131,7 @@ Direttamente dal menu impostazioni di rete puoi attivare e configurare il colleg
 Indica il nome SSID della tua rete wireless e la relativa password.
 Non appena confermi questi dati, la tua wifi sarà attivata.
 E' noto un bug per il quale non puoi digitare alcuni caratteri come SSID o come password.
-In tal caso configura direttamente la tua wifi da [[recalbox.conf|recalbox.conf-(EN)]]
+In tal caso configura direttamente la tua wifi da [[recalbox.conf|recalbox.conf-(IT)]]
 
 ### <a name='emulationstation'></a>III - EmulationStation
 
@@ -279,4 +279,4 @@ Se lo schermo del tuo pc rimane nero (collegato via hdmi o dvi) edita il file co
 ### <a name='recalboxconf'></a>IX - recalbox.conf
 
 il file `recalbox.conf` è condivisso nella directory `system` è utilizzato per modificare altre impostazioni non direttamente accessibili via frontend.
-Vedi [[recalbox.conf|recalbox.conf-(EN)]]
+Vedi [[recalbox.conf|recalbox.conf-(IT)]]
