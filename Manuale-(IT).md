@@ -5,8 +5,8 @@
 
 http://www.recalbox.fr
 
-- I - [Prerequisiti](#first-use)
-- II - Configurazione
+- I - [Prerequisiti](#prerequisiti)
+- II - [Configurazione](#configurazione)
  - A - Controllers
    - 1 - PS3 controllers
     - 2 - XBox 360 controllers
@@ -18,23 +18,23 @@ http://www.recalbox.fr
  - B - System settings
  - C - Sound settings
  - D - Network settings
-- III - EmulationStation
-- IV - Impostazioni in-game
+- III - [EmulationStation](#emulationstation)
+- IV - [Impostazioni in-game](#impostazioniingame)
  - A - Save game
  - B - Comandi speciali
-- V - Updates
-- VI - Network features
+- V - [Updates](#updates)
+- VI - [Network features](#networkfeatures)
  - A - Aggiungere giochi
  - B - Scummvm Games
  - C - Screenshots
  - D - Salva i tuoi salvataggi
-- VII - Kodi Media Center
-- VIII - Troubleshooting
+- VII - [Kodi Media Center](#kodi)
+- VIII - [Troubleshooting](#troubleshooting)
  - A - Controllers
  - B - Altro
  - C - Hard reset
  - D - Root Access
-- IX - recalbox.conf
+- IX - [recalbox.conf](#recalboxconf)
 
 
 ### Introduczione
@@ -43,7 +43,7 @@ Recalbox è un sistema che consente di giocare facilmente con molti retro games.
 E' stato ideato per un mini computer noto come RaspberrPi, ed utilizza una serie di emulatori ottimizzati per questo device.
 
 
-### <a name='first-use'></a>I - Prerequisiti
+### <a name='prerequisiti'></a>I - Prerequisiti
 Ciò di cui hai bisogno :
 - Un raspberry PI 1 o 2
 - Un cavo HDMI 
@@ -60,7 +60,7 @@ Per spegnere il sistema: usa il pulsante start e selezione "ESCI" e "SPEGNI SIST
 Successivamente puoi scollegare il cavo di alimentazione.
 
 
-### II - Configurazione
+### <a name='configurazione'></a>II - Configurazione
 
 Recalbox supporta vari controller USB, sono compatibili anche i controller per Xbox 360 and PlayStation 3 DualShock.
 
@@ -133,7 +133,7 @@ Non appena confermi questi dati, la tua wifi sarà attivata.
 E' noto un bug per il quale non puoi digitare alcuni caratteri come SSID o come password.
 In tal caso configura direttamente la tua wifi da [[recalbox.conf|recalbox.conf-(EN)]]
 
-### III - EmulationStation
+### <a name='emulationstation'></a>III - EmulationStation
 
 Quando avvi recalbox, ti apparirà come frontend emulationstation.
 Puoi selezionare da qui il tuo emulatore e lanciarne i rispettivi giochi.
@@ -159,10 +159,9 @@ Select -> Options
 R -> Next Page   
 L -> Previous Page  
 
-
-### IV - Impostazioni in-game
-
-#### A - Save game 
+### <a name='impostazioniingame'></a>IV - Impostazioni in-game
+ 
+### A - Save game 
 Puoi salvare lo stato di gioco in cui ti trovi, consentendoti di ricaricare il gioco a quel punto.
 
 
@@ -187,13 +186,13 @@ Right -> Speedup game
 In FBA and Mame, premi Select per aggiungere crediti.
 In Mame, se la tua Hotkey is Select, potrai uscire con la combinazione di tasti R1 + Start (visto che il tasto Select è utilizzato per inserire crediti)``
 
-### V - Updates
+### <a name='updates'></a>V - Updates
 Gli aggiornamenti di recalbox possono essere fatti direttamente dal menu di frontend. Collega un cavo di rete, premi il pulsante Start e selezione “UPDATE” con il pulsante A.
 
 Dopo l'aggiornamento il sistema si riavvierà.
 
+### <a name='networkfeatures'></a>VI - Network features
 
-### VI - Network features
 Se colleghi un cavo di rete a recalbox, avrai modo di accedere alle condivisioni presenti. Dal tuo computer, esplora le risorse di rete e seleziona recalbox:
 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau-recalbox.jpg)
@@ -244,12 +243,12 @@ SCondividi i tuoi screenshoot qui http://blog.recalbox.fr/forums/
 #### D - Salva i tuoi salvataggi
 La cartella condivisa “sauvegardes” contiene tutti i salvataggi di gioco. Puoi copiarli altrove se desideri averne un backup.
 
-### VII - Kodi Media Center
+### <a name='kodi'></a>VII - Kodi Media Center
 Premento il tasto  X del controller, puoi lanciare Kodi Media Center, aka XBMC. Puoi anche accedevi mediante il pulsante start e la relativa voce di menu.
 
 Per uscire da XBMC, seleziona "QUIT" , ritornerai cosi a recalboxOS.
 
-### VIII - Troubleshooting
+### <a name='troubleshooting'></a>VIII - Troubleshooting
 
 #### A - Controllers :
 
@@ -277,6 +276,7 @@ Se lo schermo del tuo pc rimane nero (collegato via hdmi o dvi) edita il file co
 - Puoi collegarti tramite ssh a recalbox. 
 - Puoi uscire da Emulationstation ed accedere al terminale con i tasti F4 e premendo poi ALT+F2
 
-### IX - recalbox.conf
+### <a name='recalboxconf'></a>IX - recalbox.conf
+
 il file `recalbox.conf` è condivisso nella directory `system` è utilizzato per modificare altre impostazioni non direttamente accessibili via frontend.
 Vedi [[recalbox.conf|recalbox.conf-(EN)]]
