@@ -12,7 +12,7 @@ Once your joysticks are detected, a special event file should have been created 
 ls /dev/input/js*
 ```
 
-Now you can use the listed file as an argument to jstest, to test your buttons and axis.
+Now you can pass the special file path as an argument to jstest, to test your buttons and axis.
 For example, to test the first joystick on the system : 
 ```
 jstest /dev/input/js0
