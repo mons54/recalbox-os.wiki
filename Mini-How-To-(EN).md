@@ -14,6 +14,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 #### Controllers
 - [[Connect bluetooth controller with hcitool and hidd manually|Connect-bluetooth-controller-with-hcitool-and-hidd-manually-(EN)]]
+- [[Test your joysticks with jstest|Test-your-joystick-with-jstest-(EN))]]
 
 #### Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
