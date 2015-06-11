@@ -45,7 +45,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Inateck (BTA-BC4B6) Bluetooth 4.0+EDR :white_check_mark:
 - Plugable Technologies USB-BT4LE :white_check_mark:
 - IOGEAR Bluetooth 4.0 USB Micro Adapter (GBU521) :white_check_mark:
-
+- CSL - V4.0 USB nano Adaptateur Bluetooth avec DEL | Class 4.0  :white_check_mark:
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
