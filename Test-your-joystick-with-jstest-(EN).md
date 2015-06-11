@@ -1,5 +1,7 @@
 In order to test the buttons and axis of your joysticks, you can use the binary `jstest` that report all events concerning a joystick.
 
+First get a [root access on a terminal](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)
+
 To know if your joysticks are detected by the system, use :
 ```
 cat /proc/bus/input/devices
