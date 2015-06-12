@@ -65,6 +65,8 @@ Soit installer le paquet manuellement après avoir téléchargé sur le site d'O
  sudo dpkg -i oracle-java8-jdk_8u45_amd64.deb
 ```
 
+Si le make s'arrête à cause d'une erreur sur xbodrv, vérifiez de bien avoir le paquet libdbus-glib-1-dev 
+
 ### B – Modifications
 
 
