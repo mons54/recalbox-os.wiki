@@ -20,6 +20,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 
 #### Contrôleurs
 - [[Connectez contrôleur de bluetooth avec hcitool et hidd manuellement | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
+- [[Tester votre joystick avec jstest (FR)]]
 
 #### Système de fichiers
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
