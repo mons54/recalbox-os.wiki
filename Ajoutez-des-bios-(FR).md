@@ -57,6 +57,9 @@ fcd403db69f54290b51035d82f835e7b  lynxboot.img
 - Néo-Géo : 
 Si vous souhaitez lancer les jeux Néo-Géo, vous devez ajouter le bios dans le dossier rom de l'émulateur avec vos jeux neogeo.
 
+Vos noms de bios et crc doivent correspondre à cette liste : 
+
+```
 FBA et FBA Libretro
 798e5538be8b6557e7c4529f52d2938c neogeo.zip
 Mame (Pimame4all)
