@@ -2,6 +2,7 @@ Voici la liste de mini tutoriels.
 Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés par la plupart d'entre nous.
 
 #### Jeux
+- [[Ajoutez des jeux d'arcade | Ajoutez des jeux d'arcade (FR)]]
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
@@ -30,6 +31,11 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Ajoutez votre propre script de démarrage | Ajouter-votre-propre-script-au-demarrage (FR)]]
 - [[Editer les thèmes emulationstation | Editer les thèmes emulationstation (FR)]]
 - [[Passer l'écran de démarrage noobs | Passer l'écran de démarrage noobs (FR)]]
+- [[Installation auto de recalbox sans clavier | Installation auto de recalbox sans clavier (FR)]]
+- [[Sauvegardez vos données de scrape | Sauvegardez vos données de scrape (FR)]]
+- [[Clonez votre carte SD | Clonez votre carte SD (FR)]]
+- [[Scrapez vos jeux avec votre PC | Scrapez vos jeux avec votre PC (FR)]]
+
 
 #### Réseau
 - [[Monter un partage Samba à distance sur le répertoire du système | Monter-a-distance-samba-partage-sur-système- (FR)]]
