@@ -6,7 +6,13 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
 - [[Add system bios|Add-system-bios-(EN)]]
 - [[Use Neogeo Unibios in PiFBA|Use-Neogeo-Unibios-in-PiFBA-(EN)]]
+- [[How to switch multi-disc PS1 games|How to switch multi-disc PS1 games-(EN)]]
+- [[Tags used in roms's name|Tags used in roms's name-(EN)]]
 
+
+#### Emulators
+- [[N64 : sound ok but black screen|N64 : sound ok but black screen-(EN)]]
+- [[Change controler mapping in FBA|Change controler mapping in FBA-(EN)]]
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
@@ -27,11 +33,13 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Backup your scrape|Backup your scrape (EN)]]
 - [[Clone your SD card|Clone your SD card (EN)]]
 - [[Scrape your games with your PC|Scrape your games with your PC (EN)]]
+- [[Network acces with WinSCP|Network acces with WinSCP (EN)]]
 
 #### Network 
 - [[Mount a remote samba share on system directory|Mount-a-remote-samba-share-on-system-directory-(EN)]]
 - [[Mount the remote recalbox share directory on your linux|Mount-the-remote-recalbox-share-directory-on-your-linux-(EN)]]
 - [[Manual IP settings|Manual-IP-settings-(EN)]]
+- [[Identify your recalbox's IP on your network|Identify your recalbox's IP on your network (EN)]]
 
 #### Troubleshooting Information
 - [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
@@ -40,3 +48,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
   - [[recalbox.log|Troubleshooting-recalbox.log-(EN)]]
   - generateconfig.log
   - controllers.log
+
+#### Others
+- [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
+- [[Check MD5 checksum|Check MD5 checksum-(EN)]]
