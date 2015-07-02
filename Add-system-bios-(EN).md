@@ -1,6 +1,6 @@
 Some emulators need bios in order to emulate games properly. If you want to add bios in your system, open the bios samba shared folder or directly go to /recalbox/share/bios/
 
-Your bios name and crc must correspond to the following list: 
+Your bios name and MD5 crc must correspond to the following list: 
 
 ```
 - Sega 32X :
