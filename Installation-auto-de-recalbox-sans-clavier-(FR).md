@@ -11,4 +11,4 @@ Suivez ces différentes étapes :
 devient 
 `runinstaller quiet vt.cur_default=1 elevator=deadline silentinstall`
 
-Quand vous booterez votre Pi maintenant avec la carte SD contenant la version de recalbox modifié que vous venez de créer, il installera automatiquement recalboxOS au démarrage.
+Lorsque vous démarrez votre Pi en utilisant une carte SD contenant la version modifiée de recalbox que vous venez de créer, il va installer automatiquement recalboxOS puis le démarrer une fois l'installation est terminée. 
