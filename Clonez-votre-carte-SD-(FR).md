@@ -20,4 +20,4 @@ Une fois dans ton dossier de sauvegarde (backup), extrait et compresse ta carte 
 **Pour restaurer** ta sauvegarde, branche ta carte SD formatée en FAT32 dans votre PC et utilise cette commande  ::
 
 `gunzip ./recalbox-20150411-sdb.img.gz | sudo dd of=/dev/sdX`   
-(où /dev/sdX est votre carte SD)
+(où /dev/sdX est ta carte SD)
