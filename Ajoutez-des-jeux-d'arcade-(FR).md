@@ -5,7 +5,7 @@ Cela est tellement facile pour ajouter des jeux consoles qu'on perd toute motiva
 Maintenant que c'est dit, ce que vous devez savoir c'est que les émulateurs basés sur Mame sont compatibles avec un version particulière de la rom. La version 3.1 d'un émulateur Mame demandera la rom dans sa version 3.1
 
 Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le tutoriel correspondant.
-Il y a trois méthodes différentes pour émuler les jeux d'arcade sur la RecalBox:
+Il y a trois méthodes différentes pour émuler les jeux d'arcade sur la RecalBox
 
     piFBA
         piFBA est le plus puissant des émulateurs arcade sur la RecalBox
