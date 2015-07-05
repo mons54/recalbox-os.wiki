@@ -2,7 +2,7 @@ Vous pouvez vous demander pourquoi c'est si difficile d'ajouter des jeux arcades
 
 Cela est tellement facile pour ajouter des jeux consoles qu'on perd toute motivation pour faire marcher les jeux arcades.
 
-Maintenant que c'est dit, ce que vous devez savoir c'est que les émulateurs basés sur Mame sont compatibles avec un version particulière de la rom. La version 3.1 d'un émulateur Mame demandera la rom dans sa version 3.1
+Maintenant que c'est dit, ce que vous devez savoir c'est que les émulateurs basés sur Mame sont compatibles avec un version particulière de la rom. La version 3.1 d'un émulateur Mame demandera la rom dans sa version 3.1 (pour simplifier, en réalité c'est beaucoup plus compliqué que ca)
 
 Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tutoriel correspondant|Vérifier la version de vos roms avec clrmamepro (FR)]].
 
