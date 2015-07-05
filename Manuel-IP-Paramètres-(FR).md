@@ -19,6 +19,6 @@ iface eth0 inet static
      broadcast 192.168.1.255
      gateway 192.168.1.254
 ```
-(dans cet exemple votre réseau local derrière votre box est 192.168.1.x . L’adresse de votre box est 192.168.1.254. Le masque de votre réseau est donc 255.255.255.0. Et vous souhaitez que votre adresse soit 192.168.1.34)
+(dans cet exemple votre réseau local derrière votre box est 192.168.1.x . L’adresse de votre box est 192.168.1.254. Le masque de votre réseau est donc 255.255.255.0. Et vous souhaitez que votre adresse soit 192.168.1.10)
 
 - Rechargez les réglages avec : `ifdown eth0 && ifup eth0`
