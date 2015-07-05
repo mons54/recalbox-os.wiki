@@ -10,7 +10,7 @@ Login with "root" user and "recalboxroot" password
 
 Enter:`` cd ../recalbox/scripts``
 
-Enter:	nano emulatorlauncher.sh to edit the file
+Enter: ``nano emulatorlauncher.sh`` to edit the file
 
 Find those lines and replace "4" with "2"
 
