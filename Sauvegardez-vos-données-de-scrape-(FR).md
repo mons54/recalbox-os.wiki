@@ -8,13 +8,13 @@ Ensuite, utilise cette commande pour sauvegarde tes différentes dossiers de scr
 
 `cp -r /root/.emulationstation/downloaded_images /recalbox/share/system/backup_scrape/downloaded_images && cp -r /root/.emulationstation/gamelists /recalbox/share/system/backup_scrape/`
 
-Donc maintenant now you have to go on your directory `system` shared on your network and backup the directory `backup_scrape` on  you PC.
+Donc maintenant rends toi vers le dossier partagé `system` sur le réseau et sauvegarde le dossier `backup_scrape` sur ton PC.
 <br>
 <br>
 <br>
 <br>
-**- Pour restaurer** cette sauvegarde sur ta recalbox, ajoute add your backup in the directory `system` shared on your network and use this command.
+**- Pour restaurer** cette sauvegarde sur ta recalbox, ajoute ton dossier sauvegardé dans le dossier partagé `system` shared sur le réseau et utilise cette commande 
 
 `cp -r /recalbox/share/system/backup_scrape/downloaded_images /root/.emulationstation/ && cp -r /recalbox/share/system/backup_scrape/gamelists /root/.emulationstation/`
 
-Once the copy is done, reboot your recalbox and play.
+Une fois la copie faite, redémarre ta recalbox et joue.
