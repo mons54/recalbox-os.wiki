@@ -21,7 +21,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Slickblue(TM) Wireless Bluetooth Game Pad Controller For Sony Playstation 3 :x:
 - Official Wii Classic Controller Pro w/ Mayflash USB Converter :white_check_mark: 
 - Akishop PS360+ : :white_check_mark:
-
+- Thrustmaster T-Wireless : :white_check_mark: 
 
 ### Bluetooth Dongle
 - Logilink BT0007A : :white_check_mark:
