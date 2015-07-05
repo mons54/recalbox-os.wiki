@@ -21,7 +21,7 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
  * Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant /recalbox/share/roms/mame/clrmamepro/imame4all.dat
 
 * #### libretro FBA
- * libretro FBA est un module de libretro, il amène un compatibilité avec de nouveau jeux (CPS3 par exemple)
+ * libretro FBA est un module de libretro basé sur FBA, il amène un compatibilité avec de nouveau jeux (CPS3 par exemple)
  * Il utilise le set de rom v0.2.97.35 de FBA
  * Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant /recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt
  * Il n'y a pour le moment pas de fichier .dat, si vous l'avez n'hésitez pas à nous contacter.
