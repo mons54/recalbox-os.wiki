@@ -46,6 +46,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Plugable Technologies USB-BT4LE :white_check_mark:
 - IOGEAR Bluetooth 4.0 USB Micro Adapter (GBU521) :white_check_mark:
 - CSL - V4.0 USB nano Adaptateur Bluetooth avec DEL | Class 4.0  :white_check_mark:
+- Trendnet TBW-102UB : :white_check_mark:
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
