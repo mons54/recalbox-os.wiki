@@ -1,6 +1,6 @@
 Having a single file for yours multidisc games is possible.
 
-/!\ Remind you must have your own psx discs image  /!\
+/!\ Remind you must have your own psx discs images  /!\
 
 You only have to create an eboot file containing yours iso, bin, img with the free software psx2psp
 
