@@ -7,7 +7,7 @@ Ce que vous avons besoin :
 - un ordinateur
 - des binaires pré-compilés de votre système d'exploitation : https://github.com/sselph/scraper/releases
 
-Ce How-o a été rédigé pour les PC sous windows. Il peut être adapté assez facilement pour mac ou linux.
+Ce How-to a été rédigé pour les PC sous windows. Il peut être adapté assez facilement pour mac ou linux.
 
 
 **1ère étape :**
