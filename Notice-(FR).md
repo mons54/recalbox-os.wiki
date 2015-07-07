@@ -101,6 +101,28 @@ Activez les Manettes GPIO dans le menu de configuration des manettes et branchez
 
 Plus d'infos sur https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
 
+#### H - Manettes NES Original
+![](http://jumn.hd.free.fr/upload/upload/slid45.jpg)
+Vous pouvez connecter vos manettes de Nes d’origine directement sur les GPIO du Raspberry Pi.
+Activer les drivers gamecon_gpio_rpi dans le fichier de configuration recalbox.conf section « E – GPIO Controllers » comme suis, et branchez vos fiches d’origine de nes en suivant ce schéma :
+
+__SCHÉMA Port NES/ Raspberry REV B GPIO__
+![](http://jumn.hd.free.fr/upload/upload/plan%20nes.png)
+
+__recalbox.conf__
+
+…
+gamecon controllers
+enable gamecon controllers,
+enable_gamecon=1
+gamecon_args
+gamecon_args=map=0,0,2,2
+…
+
+Reboot & Enjoy
+
+(une configuration des manettes par l’utilitaire de la Recalbox peu être nécessaire)
+
 
 ### III - EmulationStation
 
@@ -108,7 +130,6 @@ Lorsque vous allumez la recalbox, vous accédez au front end EmulationStation qu
 
 Le premier écran est celui des Systèmes : 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
-
 
 
 Il liste les consoles et systèmes disponibles. 
