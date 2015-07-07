@@ -113,18 +113,16 @@ __SCHÉMA Port NES/ Raspberry REV B GPIO__
 
 __recalbox.conf__
 
-…
-gamecon controllers
-
-enable gamecon controllers,
-
+```
+##gamecon controllers
+##enable gamecon controllers,
 enable_gamecon=1
-
-gamecon_args
-
+##gamecon_args
 gamecon_args=map=0,0,2,2
+```
 
-…
+
+
 
 Reboot & Enjoy
 
