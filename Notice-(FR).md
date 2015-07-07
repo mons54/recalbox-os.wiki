@@ -15,7 +15,7 @@ Introduction
  - E - Mapping des boutons
  - F - La manette est déréglée !
  - G - Boutons sur GPIO
- - H - Manettes Nes d'origine
+ - H - Manettes Nes originale
 - III - EmulationStation
 - IV - Pendant le jeu
  - A - Sauvegarde
@@ -104,6 +104,7 @@ Plus d'infos sur https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
 
 #### H - Manettes NES Original
 ![](http://jumn.hd.free.fr/upload/upload/manette%20nes.jpg)
+
 Vous pouvez connecter vos manettes de Nes d’origine directement sur les GPIO du Raspberry Pi.
 Activer les drivers gamecon_gpio_rpi dans le fichier de configuration recalbox.conf section « E – GPIO Controllers » comme suis, et branchez vos fiches d’origine de nes en suivant ce schéma :
 
