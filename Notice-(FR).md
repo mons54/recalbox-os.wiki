@@ -15,6 +15,7 @@ Introduction
  - E - Mapping des boutons
  - F - La manette est déréglée !
  - G - Boutons sur GPIO
+ - H - Manettes Nes d'origine
 - III - EmulationStation
 - IV - Pendant le jeu
  - A - Sauvegarde
@@ -107,7 +108,7 @@ Vous pouvez connecter vos manettes de Nes d’origine directement sur les GPIO d
 Activer les drivers gamecon_gpio_rpi dans le fichier de configuration recalbox.conf section « E – GPIO Controllers » comme suis, et branchez vos fiches d’origine de nes en suivant ce schéma :
 
 __SCHÉMA Port NES/ Raspberry REV B GPIO__
-![](http://jumn.hd.free.fr/upload/upload/plan%20nes.png)
+![](http://jumn.hd.free.fr/upload/upload/gpio.jpg)
 
 __recalbox.conf__
 
