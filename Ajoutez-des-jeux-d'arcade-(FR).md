@@ -13,8 +13,8 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
 *    Il utilise le set de rom MAME version: **FBA 0.2.96.71** qui est basé sur le set MAME 0.114 (Avril 2007)
  * Poids : 3.62GB
  * Romsets émulées : 684 (Pas de clone dans ce set)
-*    Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant /recalbox/share/roms/fba/clrmamepro/piFBA_gamelist.txt
-*    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant /recalbox/share/roms/fba/clrmamepro/fba_029671_od_release_10_working_roms.dat
+*    Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant [/recalbox/share/roms/fba/clrmamepro/piFBA_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba/clrmamepro/piFBA_gamelist.txt)
+*    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/share/roms/fba/clrmamepro/fba_029671_od_release_10_working_roms.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba/clrmamepro/fba_029671_od_release_10_working_roms.dat)
 
 #### imame4all
 *    imame4all est recommandé pour les vieux jeux qui ne fonctionnent pas avec piFBA
@@ -26,8 +26,8 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
  * ·Clones 990/990
  * ·Others 690/690
  * ·BIOS 1/1
-*    Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant /recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt
-*    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant /recalbox/share/roms/mame/clrmamepro/imame4all.dat
+*    Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant [/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt)
+*    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/share/roms/mame/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all.dat)
 
 #### libretro FBA
 *    libretro FBA est un module de libretro basé sur FBA, il amène un compatibilité avec de nouveau jeux (CPS3 par exemple)
@@ -39,5 +39,5 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
  * ·Clones 2146/2146
  * ·Others 508/508
  * ·BIOS 5/5
-*    Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant /recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt
-*    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant /recalbox/share/roms/fba_libretro/clrmamepro/fbalibretro.dat
+*    Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant [/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt)
+*    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/share/roms/fba_libretro/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/clrmamepro/fbalibretro.dat)
