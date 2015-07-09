@@ -20,7 +20,7 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
 *    imame4all est recommandé pour les vieux jeux qui ne fonctionnent pas avec piFBA
 *    Il utilise le set de rom MAME version: **0.37b5** (Juillet 2000)
  * Poids : 1.86GB
- * Romsets émulées : 2 270 (inclu clones etc..)
+ * Romsets émulées : 2 270 (inclu clones etc...)
  * Active Sets 2241/2241
  * ·Parents 560/560
  * ·Clones 990/990
@@ -31,13 +31,13 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
 
 #### libretro FBA
 *    libretro FBA est un module de libretro basé sur FBA, il amène un compatibilité avec de nouveau jeux (CPS3 par exemple)
-*    Il utilise le set de rom MAME version: **FBA 0.2.97.30** qui est basé sur le set MAME 0.154 (Jullet 2014)
+*    Il utilise le set de rom MAME version: **FBA 0.2.97.30** qui est basé sur le set MAME 0.154 (Juillet 2014)
  * Poids : 9.15GB
- * Romsets émulées : 3 369 (inclu clones etc..)
+ * Romsets émulées : 3 369 (inclu clones etc...)
  * Active Sets 3369/3369
  * ·Parents 710/710
  * ·Clones 2146/2146
  * ·Others 508/508
  * ·BIOS 5/5
 *    Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant /recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt
-*    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant /recalbox/share/roms/fba libretro/clrmamepro/fbalibretro.dat
+*    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant /recalbox/share/roms/fba_libretro/clrmamepro/fbalibretro.dat
