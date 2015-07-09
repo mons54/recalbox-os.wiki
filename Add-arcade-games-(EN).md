@@ -26,6 +26,7 @@ In order to verify the roms your have, you can use clrmamepro, and use the [[clr
  * ·Clones 990/990
  * ·Others 690/690
  * ·BIOS 1/1
+ * _(If one game doesn't work on romset 0.37b5, you can try the romset mame 0.81 version)_
 *    You can find the list of compatible games in your recalbox at  [/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt)
 *    You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/mame/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all.dat)
 
