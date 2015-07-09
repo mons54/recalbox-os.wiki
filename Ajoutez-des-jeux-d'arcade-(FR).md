@@ -8,6 +8,7 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
 
 ### Il y a trois méthodes différentes pour émuler les jeux d'arcade sur la RecalBox:
 
+
 * #### piFBA
 *    piFBA est le plus puissant des émulateurs arcade sur la RecalBox
 *    Il utilise le set de rom MAME version: FBA 0.2.96.71 qui est basé sur le set MAME 0.114 (Avril 2007)
