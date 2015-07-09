@@ -7,7 +7,8 @@ Maintenant que c'est dit, ce que vous devez savoir c'est que les émulateurs bas
 Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tutoriel correspondant|Vérifier la version de vos roms avec clrmamepro (FR)]].
 
 ### Il y a trois méthodes différentes pour émuler les jeux d'arcade sur la RecalBox:
-* ####piFBA  
+
+#### piFBA
 *    piFBA est le plus puissant des émulateurs arcade sur la RecalBox
 *    Il utilise le set de rom MAME version: FBA 0.2.96.71 qui est basé sur le set MAME 0.114 (Avril 2007)
  * Poids : 3.62GB
@@ -15,7 +16,7 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
 *    Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant /recalbox/share/roms/fba/clrmamepro/piFBA_gamelist.txt
 *    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant /recalbox/share/roms/fba/clrmamepro/fba_029671_od_release_10_working_roms.dat
 
-* #### imame4all
+#### imame4all
 *    imame4all est recommandé pour les vieux jeux qui ne fonctionnent pas avec piFBA
 *    Il utilise le set de rom MAME version: 0.37b5 (July 2000)
  * Poids : 1.86GB
@@ -28,7 +29,7 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
 *    Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant /recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt
 *    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant /recalbox/share/roms/mame/clrmamepro/imame4all.dat
 
-* #### libretro FBA
+#### libretro FBA
 *    libretro FBA est un module de libretro basé sur FBA, il amène un compatibilité avec de nouveau jeux (CPS3 par exemple)
 *    Il utilise le set de rom MAME version: FBA 0.2.97.30 qui est basé sur le set MAME 0.154 (Jullet 2014)
  * Poids : 9.15GB
