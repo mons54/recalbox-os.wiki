@@ -8,13 +8,13 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
 
 ### Il y a trois méthodes différentes pour émuler les jeux d'arcade sur la RecalBox:
 
-* ####piFBA
- * piFBA est le plus puissant des émulateurs arcade sur la RecalBox
- * Il utilise le set de rom MAME version: FBA 0.2.96.71 qui est basé sur le set MAME 0.114 (Avril 2007)
-*    Poids : 3.62GB
-*    Romsets émulées : 684 (Pas de clone dans ce set)
- * Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant /recalbox/share/roms/fba/clrmamepro/piFBA_gamelist.txt
- * Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant /recalbox/share/roms/fba/clrmamepro/fba_029671_od_release_10_working_roms.dat
+* #### piFBA
+*    piFBA est le plus puissant des émulateurs arcade sur la RecalBox
+*    Il utilise le set de rom MAME version: FBA 0.2.96.71 qui est basé sur le set MAME 0.114 (Avril 2007)
+ * Poids : 3.62GB
+ * Romsets émulées : 684 (Pas de clone dans ce set)
+*    Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant /recalbox/share/roms/fba/clrmamepro/piFBA_gamelist.txt
+*    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant /recalbox/share/roms/fba/clrmamepro/fba_029671_od_release_10_working_roms.dat
 
 * #### imame4all
  * imame4all est recommandé pour les vieux jeux qui ne fonctionnent pas avec piFBA
