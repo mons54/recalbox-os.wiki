@@ -18,7 +18,7 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
 
 #### imame4all
 *    imame4all est recommandé pour les vieux jeux qui ne fonctionnent pas avec piFBA
-*    Il utilise le set de rom MAME version: **0.37b5** (July 2000)
+*    Il utilise le set de rom MAME version: **0.37b5** (Juillet 2000)
  * Poids : 1.86GB
  * Romsets émulées : 2 270 (inclu clones etc..)
  * Active Sets 2241/2241
