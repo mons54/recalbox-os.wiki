@@ -11,7 +11,7 @@
 * Launch the command `Run`
 * Type `cmd` and Enter
 * Once in the terminal, type `ping recalbox` then `Enter`
-* You may have the following message: 
+* You may get the following message: 
 
 > Pinging RECALBOX with 32 bytes of data
 
