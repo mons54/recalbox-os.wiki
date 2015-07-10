@@ -13,11 +13,15 @@
 * Once in the terminal, type `ping recalbox` then `Enter`
 * You may have the following message: 
 
->Pinging RECALBOX with 32 bytes of data
-Reply from 192.168.0.XX: Bytes=32 time=1ms TTL=128
-Reply from 192.168.0.XX: Bytes=32 time=1ms TTL=128
-Reply from 192.168.0.XX: Bytes=32 time=1ms TTL=128
-Ping statistics for [...]
+> Pinging RECALBOX with 32 bytes of data
+
+> Reply from 192.168.0.XX: Bytes=32 time=1ms TTL=128
+
+> Reply from 192.168.0.XX: Bytes=32 time=1ms TTL=128
+
+> Reply from 192.168.0.XX: Bytes=32 time=1ms TTL=128
+
+> Ping statistics for [...]
 
 * You have your IP adress
 
