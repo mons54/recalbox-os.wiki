@@ -23,15 +23,15 @@ sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-de
 ```
 Puis clonez le repository et sélectionnez la branche de recalbox (ou recalbox-rpi2)
 ```
-branch=recalbox
+branch=unified
 git clone https://github.com/digitalLumberjack/recalbox-buildroot.git
 cd recalbox-buildroot
 git checkout $branch
 ```
 
-Et lancez make pour compiler le système
+Et lancez make pour compiler le système (dans le cadre d'un RPI 1 `make recalbox_defconfig` et pour un RPI 2 `make recalbox-rpi2_defconfig`
 ```
-make ${branch}_defconfig
+make recalbox_defconfig
 make
 ```
 
