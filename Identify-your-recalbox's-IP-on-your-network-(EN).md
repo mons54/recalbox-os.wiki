@@ -2,7 +2,7 @@
 
 * Ensure that your recalbox is running and connected to the LAN through ethernet cable or wifi
 
-> You have a doubt and your network have an access to Internet? Simply go to the menu of your recalbox then on ‘UPDATE SYSTEM’. If a popup menu display the message 'an update is available’ or ‘no update available’ then your Recalbox have an access to the Internet and so to the LAN. If the message ‘Please plug a network cable’ is displayed either you have no access to the Internet or you may have a router settings problem, a faulty cable or a non running wifi dongle
+> You have a doubt and your network have an access to Internet? Simply go to the menu of your recalbox then on `UPDATE SYSTEM`. If a popup menu display the message `an update is available` or `no update available` then your Recalbox have an access to the Internet and so to the LAN. If the message `Please plug a network cable` is displayed either you have no access to the Internet or you may have a router settings problem, a faulty cable or a non running wifi dongle
 
 :warning: Be careful, the ip adress is not fixed and it may change every reboot sequence. You can define one yourself via the [[Manual IP settings (EN)]]
 
