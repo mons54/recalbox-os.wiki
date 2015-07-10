@@ -24,9 +24,9 @@ Ping statistics for [...]
 ### with Apple OSX
 * Launch the ‘Terminal'
 It is located in the folder ‘Utilities’ of the ‘Applications’ folder
-* Type there ‘arp -a'
+* Type there `arp -a`
 * The list of all devices connected to the network in IP list form is displayed
-* Raspberry IP is often ‘192.168.0.X’ form
+* Raspberry IP is often `192.168.0.X` form
 * You have your IP adress
 
 ### Others solutions
