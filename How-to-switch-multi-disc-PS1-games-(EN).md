@@ -6,7 +6,7 @@ You only have to create an eboot file containing yours iso, bin, img with the fr
 
 Check the es_system_cfg file
 
-Via the terminal, go to ``/root/.emulationstation/es_systems.cfg``
+Via the terminal, go to ``/root/.emultationstation/es_system.cfg``
 
 Edit it, check if .php .PBP are present.
 
