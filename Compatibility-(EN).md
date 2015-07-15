@@ -22,6 +22,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Official Wii Classic Controller Pro w/ Mayflash USB Converter :white_check_mark: 
 - Akishop PS360+ : :white_check_mark:
 - Thrustmaster T-Wireless : :white_check_mark: 
+- Bigben Pad Luxe PS3 : :white_check_mark:
 
 ### Bluetooth Dongle
 - Logilink BT0007A : :white_check_mark:
