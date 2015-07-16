@@ -66,7 +66,8 @@ PS3 dualshock and Xbox controllers are supported wireless.
 
 ##### 1 - PS3 controllers
 You must have a bluetooth dongle to use a PS3 wireless controller.
-You must charge controllers directly on the usb power. Plug the controller on the recalbox only to associate your controller with your recalbox.
+You must charge controllers directly on the usb power.  
+Plug the controller on the recalbox only to associate your controller with your recalbox.  
 In order to associate a PS3 controller, plug the controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
 
 
@@ -86,7 +87,7 @@ After you plug your usb controller, press START with an already configured contr
 
 Then follow instructions. **If you don't have a button you can use as the HotKey, map it to Select.**
 
-Buttons names are based on the Super Nintendo controller :
+Buttons names are based on the Super Nintendo controller :  
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
  
@@ -96,7 +97,7 @@ Back on the configuration screen, you can assign the controller to a player. You
 ##### 4 - Buttons mapping
 
 For 6 buttons controllers (snes, psx, arcade etc) the buttons are mapped to corresponding buttons on the original controller.   
-For 2 buttons controllers (nes, pcengine, gameboy etc) the usable buttons are B and A.
+For 2 buttons controllers (nes, pcengine, gameboy etc) the mapped buttons are B and A.
 
 ##### 5 - Keyboard mapping
 If you totally failed at the controller configuration, you can wire an usb keyboard to the recalbox.
@@ -117,18 +118,21 @@ If you want to configure retroarch and save the config, you can select the "Save
 
 #### B - System Settings
 By pressing start and selecting the first entry, you will be able to change some system settings.  
-You can set the overscan on and off, to avoid black borders or image loss on some tv.  
-You can set the smooth setting to on or off. All games are impacted.  
-You can change the overclock of your RPi1. The overclock speed order is NONE < HIGH < TURBO < EXTREM. Extrem may void your warranty but is the only one that will give you really good perf on all emulators.  
-You can select the ratio of games (16/9 or 4/3).
+You can set the **overscan** *on* and *off*, to avoid black borders or image loss on some tv.  
+You can set the **smooth** setting to *on* or *off*. All games are impacted.  
+
+You can change the overclock of your RPi1. The overclock speed order is *NONE* < *HIGH* < *TURBO* < *EXTREM*.  Extrem may void your warranty but is **the only one** that will give you really good perf on all emulators.  
+You can select the ratio of games (*16/9* or *4/3* or *auto*).
+
 
 #### C - Sound settings
-You can select the system volume and the output device in the sound settings. Select jack to force analog output.
+You can select the **System volume** and the **Output Device** (*auto*, *jack* or *hdmi*) in the sound settings. Select jack to force analog output.
+You can also disable background sounds in EmulationStation.
 
 #### D - Network settings
 You can active the wifi and set your network configuration in the network settings.  
 Type the SSID of your network and the network key with a keyboard.  
-When you validate, the wifi is activated.
+Onceyou validate, the wifi is activated.  
 A known bug is you cannot enter all the character you need for the SSID or the Key. 
 Configure dictly your wifi from [[recalbox.conf|recalbox.conf-(EN)]]
 
@@ -151,12 +155,14 @@ When the game is running, go to the section *During the game* to see how you can
 
 **Frontend commands :**
 
-A -> Select  
-B -> Back  
-Start -> Menu  
-Select -> Options  
-R -> Next Page   
-L -> Previous Page  
+A → Select  
+B → Back  
+Y → Switch Favorite
+X → Launch Kodi
+Start → Menu  
+Select → Options  
+R → Next Page   
+L → Previous Page  
 
 
 ### IV - During the game
