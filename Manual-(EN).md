@@ -45,11 +45,12 @@ It runs on a mini computer called the RaspberryPi, and uses a batch of optimized
 ### <a name='first-use'></a>I - First use
 The necessary package :
 - A raspberry PI 1 or 2
+- 8GB or more SD/microSD card
 - HDMI cable
-- micro USB power cable >1.5AMP
+- a micro USB power cable > 1.5AMP
 - USB or PS3 controller
 
-The first thing you have to do is to connect the recalbox to the TV with the HDMI cable.
+After the [[Installation|Installation-(EN)]], the first thing you have to do is to connect the recalbox to the TV with the HDMI cable.
 
 To power on the recalbox, just plug the micro USB power cable in.
 
@@ -60,36 +61,36 @@ You can then unplug the power cable.
 
 ### II - Configuration
 
-The recalbox comes with two wireless controllers. USB controllers, Xbox 360 and PlayStation 3 DualShock are compatible.
-
-
 #### A - Controllers
 PS3 dualshock and Xbox controllers are supported wireless.
+
 ##### 1 - PS3 controllers
 You must have a bluetooth dongle to use a PS3 wireless controller.
 You must charge controllers directly on the usb power. Plug the controller on the recalbox only to associate your controller with your recalbox.
-In order to associate a PS3 controller to the recalbox, plug a controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
+In order to associate a PS3 controller, plug the controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
 
 
 ##### 2 - XBox 360 controllers
-If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) to have the full support.
+If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) to have the best support possible.
 
 Then reboot with your controller plugged, and play.
+
+You must have a wireless adapter to play with XBOX 360 wireless controllers.
 
 ##### 3 - Add an usb controller
 You can add USB controllers on the recalbox.
 
 Most of models are compatible.
 
-After you plug your usb controller, press START with an already configured controller (or ENTER on the keyboard) and select “Configure Inputs”.
+After you plug your usb controller, press START with an already configured controller (or ENTER on the keyboard) and select "Configure Inputs".
 
-Then follow instructions. If you don't have a button you can use as the HotKey, map it to Select.
+Then follow instructions. **If you don't have a button you can use as the HotKey, map it to Select.**
 
 Buttons names are based on the Super Nintendo controller :
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
  
-Back on the configuration screen, assign the controller to a player. Your controller is now configured !
+Back on the configuration screen, you can assign the controller to a player. Your controller is now configured !
 
 
 ##### 4 - Buttons mapping
