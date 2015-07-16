@@ -126,13 +126,13 @@ You can select the ratio of games (*16/9* or *4/3* or *auto*).
 
 
 #### C - Sound settings
-You can select the **System volume** and the **Output Device** (*auto*, *jack* or *hdmi*) in the sound settings. Select jack to force analog output.
+You can select the **System volume** and the **Output Device** (*auto*, *jack* or *hdmi*) in the sound settings. Select jack to force analog output.  
 You can also disable background sounds in EmulationStation.
 
 #### D - Network settings
 You can active the wifi and set your network configuration in the network settings.  
 Type the SSID of your network and the network key with a keyboard.  
-Onceyou validate, the wifi is activated.  
+Once you validate, the wifi is activated.  
 A known bug is you cannot enter all the character you need for the SSID or the Key. 
 Configure dictly your wifi from [[recalbox.conf|recalbox.conf-(EN)]]
 
@@ -157,8 +157,8 @@ When the game is running, go to the section *During the game* to see how you can
 
 A → Select  
 B → Back  
-Y → Switch Favorite
-X → Launch Kodi
+Y → Switch Favorite  
+X → Launch Kodi  
 Start → Menu  
 Select → Options  
 R → Next Page   
@@ -178,29 +178,29 @@ You can save more than one state per game if you change the save slot.
 #### B - Special commands
 When you are in game, special commands are available.  
 
-Push hotkey on the controller and one of the following: 
+Press **Hotkey** on the controller and one of the following: 
 
-Y -> Save State  
-X -> Load State  
-Start -> Quit  
-B -> Menu  
-Up -> Save Slot -1  
-Down -> Save Slot +1  
-L1 -> Screenshot  
-Right -> Speedup game  
+Y → Save State  
+X → Load State  
+Start → Quit  
+B → Menu  
+Up → Save Slot -1  
+Down → Save Slot +1  
+L1 → Screenshot  
+Right → Speedup game  
 
 
 In FBA and Mame, press Select to add a credit.
-In Mame, if you Hotkey is Select, you will have to quit with R1 + Start (in order to have select as coin)``
+In Mame, if you Hotkey is Select, you will have to quit with R1 + Start (in order to have select as coin)
 
 ### V - Updates
-The recalbox update can be done in the frontend menu. Plug an ethernet cable on the recalbox, press Start and select “UPDATE” with A.
+The recalbox update can be done in the frontend menu. Configure the wifi or plug an ethernet cable on the recalbox, press Start and select "UPDATE" with A.
 
 After the update, the system will reboot.
 
 
 ### VI - Network features
-If you plug an ethernet cable on the recalbox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the recalbox :
+If you configured the wifi or plugged an ethernet cable on the recalbox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the recalbox :
 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau-recalbox.jpg)
 
@@ -213,25 +213,7 @@ You can access all recalbox shared folders :
 
 
 #### A - Add your games
-Just copy the files in the corresponding folder.  
-You must unzip your downloaded files before copying it.
-
-Here is the list of supported files :
-
-Nes : `.nes`  
-MasterSystem : `.sms`  
-Super Nes : `.smc` `.sfc`  
-Megadrive : `.md`
-PlayStation : `.img` `.iso` `.bin`  
-Game Boy Advance : `.gba`  
-Mame : `.zip`  
-FBA : `.zip`  
-Atari 2600 : `.a26` `.bin`  
-MSX : `.mx1` `.mx2` `.rom`  
-PcEngine : `.pce` `.iso`  
-GameBoy : `.gb` `.gbc`  
-Sega SG1000 : `.sg`
-Sega CD : `.cue`
+Just copy the files in the corresponding folder. You can use either *.zip* files or uncompressed roms.
 
 Don’t hesitate to share your favorite games in the recalbox forum !
 http://blog.recalbox.fr/forums/
@@ -246,16 +228,16 @@ For example, if you copied the folder "Broken Sword 1" in the scummvm directory.
 Your game will appear in the frontend, and you will be able to change it's metadata if you want to display a good name. 
 
 #### C - Screenshots
-Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in the “screenshots” directory, you can access on the network.  
-Share your best screenshots with us on http://blog.recalbox.fr/forums/
+Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in the "screenshots" directory, you can access on the network.  
+Share your best screenshots with us on http://blog.recalbox.com/forums/
 
 #### D - Save your saves
-The “sauvegardes” folder share contains all saves and saved states. You can copy all the files if you want to secure them.
+The *sauvegardes* folder share contains all saves and saved states. You can copy all the files if you want to secure them.
 
 ### VII - Kodi Media Center
-By pressing X button on your controller, you can launch Kodi Media Center, aka XBMC. You can also access XBMC by pressing start and launching it from the menu.
+By pressing X button on your controller, you can launch Kodi Media Center, aka XBMC. You can also access Kodi by pressing start and launching it from the menu.
 
-To quit XBMC, select "QUIT" in the program, and you will come back to recalboxOS.
+To quit Kodi, select "QUIT" in the program, and you will come back to recalboxOS.
 
 ### VIII - Troubleshooting
 
@@ -264,14 +246,14 @@ To quit XBMC, select "QUIT" in the program, and you will come back to recalboxOS
 - The PS3 controller is blinking but does not associate   
 Plug a controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
 
-- The controller seems dead  
+- The PS3 controller seems dead  
 You must reset the controller by pressing a little button behind the controller in a little hole, with a paperclip.
 
 #### B - Other
 
 - Black border, image too big  
-Try to activate the overscan in the recalbox menu "System Settings".
-Use your tv remote to find the image menu, and set the image size to “1:1 pixel” or “full”. If it doesn’t work, you must activate overscan in the config.txt of the system.
+Use your tv remote to find the image menu, and set the image size to *1:1 pixel* or *full*.  
+If it doesn't work, try to activate the overscan in the recalbox menu **System Settings**.
 
 - Black screen on PC monitor
 If you have a black screen on PC monitor (hdmi or dvi) edit the config.txt file (MAJ at start) and remove the line hdmi_drive=2
