@@ -17,24 +17,28 @@ To compile recalbox buildroot, install following dependencies :
 ```
 sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip
 ```
-Then clone the repository and select the recalbox branch (or recalbox-rpi2)
+Then clone the repository and select the unified branch. We will use the arch variable to specify the version of rpi we are on (rpi or rpi2)
+
 ```
-branch=recalbox
-git clone https://github.com/digitalLumberjack/recalbox-buildroot.git
-cd recalbox-buildroot
-git checkout $branch
+arch=rpi2
+git clone https://github.com/digitalLumberjack/recalbox-buildroot.git recalbox-buildroot-${arch}
+cd recalbox-buildroot-${arch}
 ```
 
-And launch make to compile the system 
+Create the arch configuration with a defconfig
 ```
-make ${branch}_defconfig
+make ${arch}_defconfig
+```
+
+And use make to compile the system 
+```
 make
 ```
 
 At the end of the compilation, you will have 3 things to remind :  
 - the file output/images/rootfs.tar.xs is your root filesystem.
 - the files output/images/rpi-firmware and output/images/zImage (the kernel) are your recalbox boot partition.
-- the files in output/target/recalbox/share will be your share partition.
+- the files in board/recalbox/share will be your share partition.
 See below.
 
 ### B - Modification
@@ -72,7 +76,7 @@ If you installed recalbox-buildroot dependencies, just clone and compile the rec
 ```
 git clone https://github.com/digitallumberjack/recalbox-rescue
 cd recalbox-rescue
-git checkout recalbox
+git checkout dual
 lupdate -no-obsolete recovery/recovery.pro
 ./BUILDME.sh
 ```
@@ -80,7 +84,7 @@ lupdate -no-obsolete recovery/recovery.pro
 At the end of the compilation, the recalbox-rescue system files that will be copied to the SD card are in `output/` directory.
 
 ## III - Creating the SD card
-Now we have both recalbox-buildroot and recalbox-rescue systems compiled we will have to create the SD card.
+Now we have both *recalbox-buildroot* and *recalbox-rescue* systems compiled we will have to create the SD card.
 Let's create a directory that will fake the sdcard root. You will just have to copy all files in this directory to a FAT 32 formatted SD card. Go back on the working directory and create this folder :
 ```
 cd ..
@@ -97,22 +101,24 @@ Recalbox rescue need 3 archives to install the recalboxOS 3 partitions:
 - the root.tar.xz will be extracted to the 2nd partition, type EXT4, named root, mounted on / on the system
 - the share.tar.xz will be extracted to the 3rd partition, type FAT32, named SHARE, mounted on /recalbox/share on the system
 
+Remember our *arch* variable we set to *rpi* or *rpi2* ? 
+
 Let's copy the root first : 
 ```
-cp "recalbox-buildroot/output/images/rootfs.tar.xz" "SDCONTENT/os/recalboxOS/root.tar.xz"
+cp "recalbox-buildroot-${arch}/output/images/rootfs.tar.xz" "SDCONTENT/os/recalboxOS-${arch}/root.tar.xz"
 ```
 
 Let's create and copy the boot : 
 
 ```
-tar -cvf "SDCONTENT/os/recalboxOS/boot.tar" -C "${branch}/output/images/rpi-firmware/" "../zImage" `ls ${branch}/output/images/rpi-firmware/`
-xz "SDCONTENT/os/recalboxOS/boot.tar"
+tar -cvf "SDCONTENT/os/recalboxOS-${arch}/boot.tar" -C "recalbox-buildroot-${arch}/output/images/rpi-firmware/" "../zImage" `ls recalbox-buildroot-${arch}/output/images/rpi-firmware/`
+xz "SDCONTENT/os/recalboxOS-${arch}/boot.tar"
 ```
 
 And finally let's create the share : 
 ```
-tar -cvf "SDCONTENT/os/recalboxOS/share.tar" -C "${branch}/board/recalbox/share/" `ls ${branch}/board/recalbox/share/`
-xz "SDCONTENT/os/recalboxOS/share.tar"
+tar -cvf "SDCONTENT/os/recalboxOS-${arch}/share.tar" -C "recalbox-buildroot-${arch}/board/recalbox/share/" `ls recalbox-buildroot-${arch}/board/recalbox/share/`
+xz "SDCONTENT/os/recalboxOS-${arch}/share.tar"
 ```
 
 Ok now you can copy all files in SDCONTENT to your SD card !
