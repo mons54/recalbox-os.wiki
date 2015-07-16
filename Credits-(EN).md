@@ -1,6 +1,6 @@
 ##Here is the list of software used in recalboxOS :
 
-Builroot : http://buildroot.uclibc.org/
+Buildroot : http://buildroot.uclibc.org/
 
 EmulationStation : http://emulationstation.org/
 
