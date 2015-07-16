@@ -9,7 +9,7 @@ It creates a minimal embedded linux system, corresponding exactly at what you wa
 This is why you have no package manager on recalboxOS, no compilator, no headers ect...
 
 ## Projects
-**recalboxOS** is the main project, that aggregate the 3 sub-projects composing the system :
+**recalboxOS** is the main project, that aggregate the sub-projects composing the system :
 
 - **recalbox-buildroot** :
 https://github.com/digitalLumberjack/recalbox-buildroot (branch unified)
