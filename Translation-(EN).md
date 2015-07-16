@@ -2,4 +2,5 @@ If you want to participate in the translation of the frontend, you can download 
 
 https://github.com/digitalLumberjack/recalbox-emulationstation/blob/recalbox-buildroot/locale/lang/fr/LC_MESSAGES/emulationstation2.po
 
-Then either you make a pull request with the source and compiled file (msgfmt command linux) or you send me the .po file by email. I'll take care of the integration.
+Then either you make a pull request with the modified `.po` file or you send me the `.po` file by email at retroboy at recalbox.com.  
+I'll take care of the integration.
