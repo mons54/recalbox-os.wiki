@@ -12,18 +12,22 @@ This is why you have no package manager on recalboxOS, no compilator, no headers
 **recalboxOS** is the main project, that aggregate the 3 sub-projects composing the system :
 
 - **recalbox-buildroot** :
-https://github.com/digitalLumberjack/recalbox-buildroot (branch recalbox)
+https://github.com/digitalLumberjack/recalbox-buildroot (branch unified)
 The recalbox-buildroot project is the buildroot system. It create the whole linux os that will run on the recalbox.
 You could compile this project, then copy output files to a manually formatted SD card to run the system on a raspberryPi. But there is a better way, called recalbox-rescue.
 
 - **recalbox-rescue** :
-https://github.com/digitalLumberjack/recalbox-rescue (branch recalbox)
+https://github.com/digitalLumberjack/recalbox-rescue (branch dual)
 Based on the awesome NOOBS from rpi team, the recalbox rescue allows you to easily install recalboxOS and have a rescue partition on your SD card. It's an other minimal OS, that will download recalboxOS, format your SD card, and install the system for you.
 It will check if a new version is available from the net, before installing SD card version. 
 
 - **recalbox-emulationstation** :
 https://github.com/digitalLumberjack/recalbox-emulationstation/tree/recalbox-buildroot
 Based on the Aloshi awesome emulationstation 2, the frontend has been a little modified to have ogg bg music, language selection, update support and controller configuration.
+
+- **recalbox-configgen** :
+https://github.com/digitalLumberjack/recalbox-configgen
+The automatic emulator configuration tool.
 
 If you want to go deeper, and learn how to compile and modify recalboxOS, jump to [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
 
@@ -53,4 +57,4 @@ Here is the list of recalboxOS emulators with theirs systems :
 - **Sega CD** : libretro-picodrive (https://github.com/libretro/picodrive)
 - **Sega 32x** : libretro-picodrive (https://github.com/libretro/picodrive)
 - **Famicom Disk System** : libretro-nestopia (https://github.com/libretro/nestopia)
-- **Virtual Boy** : 
+- **Virtual Boy** : TODO
