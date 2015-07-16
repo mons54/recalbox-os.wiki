@@ -13,7 +13,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 
 #### Emulateurs
 
-- [[N64 Son mais pas de vidéo | Son mais pas de vidéo (FR)]]
+- [[N64 - Son mais pas de vidéo |N64---Audio-mais-pas-de-vidéo-(FR)]]
 - [[Remapping controller FBA  | Remapping controller FBA]]
 
 #### Audio / Vidéo
