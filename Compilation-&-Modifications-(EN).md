@@ -29,7 +29,7 @@ cd recalbox-buildroot-${arch}
 
 Create the arch configuration with a defconfig
 ```
-make ${arch}_defconfig
+make recalbox-${arch}_defconfig
 ```
 
 And use make to compile the system 
