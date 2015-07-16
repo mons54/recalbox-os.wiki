@@ -1,3 +1,5 @@
+# Work in progress
+
 So here we are. You want to compile the recalboxOS. Maybe you even want to add you own components to the OS.
 Be sure you understand the different projects composing the recalboxOS : [[recalboxOS detailled|recalboxOS-detailled-(EN)]]
 
