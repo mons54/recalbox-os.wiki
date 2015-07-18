@@ -35,10 +35,12 @@ Consulter les options disponibles sur [cette page](http://www.linux-france.org/a
 est un petit éditeur de texte.
 Consulter les options disponibles sur [cette page](http://www.delafond.org/traducmanfr/man/man1/nano.1.html)
 
-**Commande chmod **
+**Commande chmod**
 
 permet de modifier les autorisations d'accès à une fichier
-syntaxe : chmod 0775 /chemin/fichier
+
+syntaxe :
+` chmod 0775 /chemin/fichier`
 Consulter les options disponibles sur [cette page](http://pwet.fr/man/linux/commandes/chmod)
 
 **Commande wget**
