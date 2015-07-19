@@ -38,9 +38,9 @@ make
 ```
 
 At the end of the compilation, you will have 3 things to remind :  
-- the file output/images/rootfs.tar.xs is your root filesystem.
-- the files output/images/rpi-firmware and output/images/zImage (the kernel) are your recalbox boot partition.
-- the files in board/recalbox/share will be your share partition.
+- the file output/images/recalbox/root.tar.xz is the archive of your root filesystem.
+- the file output/images/recalbox/boot.tar.xz is the archive of your boot partition.
+- the file output/images/recalbox/share.tar.xz is the archive of your share partition.
 See below.
 
 ### B - Modification
@@ -53,7 +53,7 @@ You can configure the system with
 ```
 make menuconfig
 ```
-This menu show system configuration, and package selection. 
+This menu show system configuration, and package selection. It saves the configuration to the `.config` file
 
 #### 2 - Adding a package
 If you want to add a package, you can base yourself on an existing package. Let's take `recalbox-emulationstation` as a study case :
@@ -105,22 +105,9 @@ Recalbox rescue need 3 archives to install the recalboxOS 3 partitions:
 
 Remember our *arch* variable we set to *rpi* or *rpi2* ? 
 
-Let's copy the root first : 
+Let's copy the 3 archives in one command :  
 ```
-cp "recalbox-buildroot-${arch}/output/images/rootfs.tar.xz" "SDCONTENT/os/recalboxOS-${arch}/root.tar.xz"
-```
-
-Let's create and copy the boot : 
-
-```
-tar -cvf "SDCONTENT/os/recalboxOS-${arch}/boot.tar" -C "recalbox-buildroot-${arch}/output/images/rpi-firmware/" "../zImage" `ls recalbox-buildroot-${arch}/output/images/rpi-firmware/`
-xz "SDCONTENT/os/recalboxOS-${arch}/boot.tar"
-```
-
-And finally let's create the share : 
-```
-tar -cvf "SDCONTENT/os/recalboxOS-${arch}/share.tar" -C "recalbox-buildroot-${arch}/board/recalbox/share/" `ls recalbox-buildroot-${arch}/board/recalbox/share/`
-xz "SDCONTENT/os/recalboxOS-${arch}/share.tar"
+cp "recalbox-buildroot-${arch}/output/images/recalbox/*.tar.xz" "SDCONTENT/os/recalboxOS-${arch}/"
 ```
 
 Ok now you can copy all files in SDCONTENT to your SD card !
