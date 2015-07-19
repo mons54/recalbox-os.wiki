@@ -81,7 +81,7 @@ cp "recalbox-buildroot-${arch}/output/images/recalbox/*.tar.xz" "SDCONTENT/os/re
 
 Ok now you can copy all files in SDCONTENT to your SD card !
 
-Boot on the RPi, and it's now a recalbox !
+**Boot on the RPi, and it's now a recalbox !**
 
 
 
