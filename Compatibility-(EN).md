@@ -64,4 +64,4 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Lindy 52213 Dongle USB 3.0 WiFi Bluetooth :white_check_mark:
 - Tenda W311Ma Wireless N150 Mini High Gain USB Adapter :white_check_mark:
 - Ralink RT5370 Wi-fi 802.11n with Antenna :white_check_mark:
-- CSL 300 Mbit/s WLAN Stick with Antenna :x: #http://www.amazon.de/CSL-Antennenbuchse-abnehmbarer-besonders-Reichweite/dp/B007K871ES/ref=cm_cd_ql_qh_dp_t
+- CSL 300 Mbit/s WLAN Stick with antenna (Realtek 8191SU chip) :x:
