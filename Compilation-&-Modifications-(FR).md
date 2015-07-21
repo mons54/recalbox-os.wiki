@@ -1,3 +1,5 @@
+# Work in progress
+
 Alors nous y voilà. Vous voulez compiler **recalboxOS**. Peut-être que vous voulez ajouter vos propres éléments au système d'exploitation. Avant d'aller plus loin, soyez alors certain de bien comprendre les différents projets composant **recalboxOS** : [[recalboxOS détaillé|recalboxOS-détaillé-(FR)]]
 
 Ce qui suit va vous montrer comment compiler les projets et créer une carte SD contenant **recalboxOS** manuellement. Si vous voulez seulement jouer, dirigez vous alors vers [[Installation.|Installation-(FR)]]
