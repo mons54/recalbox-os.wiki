@@ -76,7 +76,7 @@ Remember our *arch* variable we set to *rpi* or *rpi2* ?
 
 Let's copy the 3 archives in one command :  
 ```
-cp "recalbox-buildroot-${arch}/output/images/recalbox/*.tar.xz" "SDCONTENT/os/recalboxOS-${arch}/"
+cp recalbox-buildroot-${arch}/output/images/recalbox/*.tar.xz SDCONTENT/os/recalboxOS-${arch}/
 ```
 
 Ok now you can copy all files in SDCONTENT to your SD card !
