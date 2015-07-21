@@ -24,6 +24,7 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Thrustmaster T-Wireless : :white_check_mark: 
 - Bigben Pad Luxe PS3 : :white_check_mark:
 - Saitek P880: :white_check_mark: 
+- NGS Maverick PS3/PC: :white_check_mark:
 
 ### Bluetooth Dongle
 - Logilink BT0007A : :white_check_mark:
