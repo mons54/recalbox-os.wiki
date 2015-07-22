@@ -1,6 +1,6 @@
 Feel free to add or edit this page to create a compatibility database for recalboxOS !
 
-### Controllers
+### Pad Controller
 - PlayStation 3 Sixaxis (With bluetooth dongle) : :white_check_mark:
 - PlayStation 3 DualShock 3 (With bluetooth dongle) : :white_check_mark:
 - PlayStation 3 ShanwWan Clone : :white_check_mark:
