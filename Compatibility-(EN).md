@@ -1,4 +1,7 @@
-Feel free to add or edit this page to create a compatibility database for recalboxOS !
+
+This is a project led by several members of the community to share all the Peripherals that work "plug and play", and peripherals that do not work. **Feel free to add or edit this page to create a compatibility database for recalboxOS !**
+
+***
 
 ### Pad Controller
 - PlayStation 3 Sixaxis (With bluetooth dongle) : :white_check_mark:
