@@ -1,8 +1,8 @@
 Feel free to add or edit this page to create a compatibility database for recalboxOS !
 
 ### Controllers
-- PlayStation 3 Sixaxis : :white_check_mark:
-- PlayStation 3 DualShock 3 : :white_check_mark:
+- PlayStation 3 Sixaxis (With bluetooth dongle) : :white_check_mark:
+- PlayStation 3 DualShock 3 (With bluetooth dongle) : :white_check_mark:
 - PlayStation 3 ShanwWan Clone : :white_check_mark:
 - PlayStation 3 GASIA Clone : :x:
 - PlayStation 3 BigBen interactive BB4259 :white_check_mark:
@@ -24,7 +24,14 @@ Feel free to add or edit this page to create a compatibility database for recalb
 - Thrustmaster T-Wireless : :white_check_mark: 
 - Bigben Pad Luxe PS3 : :white_check_mark:
 - Saitek P880: :white_check_mark: 
-- NGS Maverick PS3/PC: :white_check_mark:
+- NGS Maverick PS3/PC : :white_check_mark:
+- 8BITDO pad collection (USB only) : :white_check_mark:
+
+### Arcade Stick
+- 8BITDO FC30 / NES30 Arcade Joystick (USB only) : :white_check_mark:
+- Mayflash PS2 PS3 PC USB Universal Arcade Fighting Stick : :white_check_mark:
+- MAYFLASH XBOX 360 / PS3 / PC Arcade Fighting Stick V2 : :white_check_mark:
+- Mortal Kombat - Edition Ultimate PS3  : :x:
 
 ### Bluetooth Dongle
 - Logilink BT0007A : :white_check_mark:
