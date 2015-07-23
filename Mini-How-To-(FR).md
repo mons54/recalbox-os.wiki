@@ -36,6 +36,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Sauvegardez vos données de scrape | Sauvegardez vos données de scrape (FR)]]
 - [[Clonez votre carte SD | Clonez votre carte SD (FR)]]
 - [[Scrapez vos jeux avec votre PC | Scrapez vos jeux avec votre PC (FR)]]
+- [[Accéder au contenu de votre SD formatée en EXT2 3 4 sous Windows (FR)]]
 
 
 #### Réseau
