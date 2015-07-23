@@ -1,4 +1,4 @@
-_(:warning: Attention, ce logiciel ne permet un accès à vos partitions qu'en lecture. Il vous sera impossible d'écrire sur votre carte SD avec ce logiciel. Il est donc à utilisé dans le cadre d'un backup de données.)_
+_(:warning: Attention, ce logiciel ne permet un accès à vos partitions qu'en lecture. Il vous sera impossible d'écrire sur votre carte SD avec ce logiciel. Il est donc à utilisé dans le cadre d'un backup de données.:warning: )_
 
 Avoir accès à sa SD formatée pour Linux, peut être bien pratique pour les personnes étant sous Windows.
 
