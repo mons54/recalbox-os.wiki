@@ -21,7 +21,7 @@
  - Save the changes
  - Fill the following informations : 
  - Save the session under : 'Recalbox' for example
- - Check the box "Save the password (not recommanded) then click 'OK'
+ - Check the box "Save the password (not recommended) then click 'OK'
 * Your software is now configured
 
 * Go to your favorites (left column)  and double click on recalbox
@@ -29,7 +29,7 @@
 * Another pop up can occur asking you to 'Continue connecting to an unknown server and add its host key to a cache?' then click on 'Yes'
 * You are connected
 
-*Go to "Preferences" (CTRL+ALT+P) then 'Panels' and check the box 'Show hidden files'. This will be usefull to access the folder .emulationstation, to modify the theme for example.
+*Go to "Preferences" (CTRL+ALT+P) then 'Panels' and check the box 'Show hidden files'. This will be usefull to access to the folder .emulationstation, to modify the theme for example.
 
 ### Usage
 
