@@ -21,3 +21,5 @@ Une fois dans ton dossier de sauvegarde (backup), extrait et compresse ta carte 
 
 `gunzip ./recalbox-20150411-sdb.img.gz | sudo dd of=/dev/sdX`   
 (où /dev/sdX est ta carte SD)
+
+_Pour suivre l'avancée du processus `dd`, ouvrez un nouveau terminal et tapez la commande suivante `watch -n 5 sudo pkill -USR1 -n -x dd`_
