@@ -5,7 +5,7 @@ Start the SDCard formatter and format the whole card in FAT32.
 
 Download recalboxOS.zip from the last recalboxOS release at https://github.com/digitalLumberjack/recalbox-os/releases
 
-Now unzip the recalboxOS.zip file directly at the root of your SD card filesystem.
+Now unzip the _**recalboxOS.zip**_ file directly at the root of your SD card.
 
 Plug an usb keyboard, and boot your RPi and install the **recalboxOS** !
 
