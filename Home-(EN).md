@@ -18,7 +18,7 @@ But we also provide an all in one configuration file, named recalbox.conf, that 
 - Network access to rom folder, screenshots, saves
 - Controller configuration in the frontend : configure once, play everywhere
 - Background frontend music
-- PS3 and Xbox360 Bluetooth built-in support (associate a controller and play)
+- PS3, Xbox360, 8BitDo and Bluetooth built-in support (associate a controller and play)
 - French, English, Spanish, German, Italian and Portugues, maybe other to come if you participate
 - Frontend based on the great EmulationStation2 by Aloshi
 - FBA optimized version with 4 player support
