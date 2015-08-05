@@ -15,7 +15,7 @@ J'ai choppé un enregistreur hdmi et un micro digne de ce nom, vous avez des id�
 
 ## DIY (Créer sa recalbox)
 Des améliorations a apporter a ce tuto ? La boutique amazon est-elle assez visible ?
-* Avoir peut être un meilleurs sommaire et inclure des tutos pour mettre le system sur usb voir DD externe
+*
 
 ## FAQ
 Les questions les plus fréquemment posé, vous avez des idées ?
