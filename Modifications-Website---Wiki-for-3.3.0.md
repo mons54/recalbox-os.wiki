@@ -10,7 +10,7 @@ Quels changements ?
 ## Media
 Qu'aimeriez vous ajouter comme media ?
 J'ai choppé un enregistreur hdmi et un micro digne de ce nom, vous avez des idées pour des tuto / videos ?
-* 
+* configurer sa manette via le menu ES en usb en bluetooth
 * 
 
 ## DIY (Créer sa recalbox)
@@ -24,7 +24,7 @@ Les questions les plus fréquemment posé, vous avez des idées ?
 
 ## Blog
 Des changements a apporter au blog ?
-* 
+* Ajouter un bouton wiki ou github
 * 
 
 ## Forum
