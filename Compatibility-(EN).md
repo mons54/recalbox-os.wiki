@@ -78,3 +78,4 @@ This is a project led by several members of the community to share all the Perip
 - Tenda W311Ma Wireless N150 Mini High Gain USB Adapter :white_check_mark:
 - Ralink RT5370 Wi-fi 802.11n with Antenna :white_check_mark:
 - CSL 300 Mbit/s WLAN Stick with antenna (Realtek 8191SU chipset) :x:
+- [Ourlink (RTl8192cu Chipset)](http://www.adafruit.com/product/1012) :white_check_mark:
