@@ -63,6 +63,7 @@ This is a project led by several members of the community to share all the Perip
 - Trendnet TBW-102UB : :white_check_mark:
 - EMTEC USB Bluetooth dongle 100m : :white_check_mark: 
 - Energy Sistem 1550T : :white_check_mark: 
+- Inateck USB Bluetooth 4.0 (B00N2E3ZHG) : :white_check_mark: 
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
