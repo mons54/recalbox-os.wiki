@@ -2,6 +2,7 @@ Si vous souhaitez connecter votre recalbox sur un CRT, vous aurez besoin d'un mi
 ![](https://cms-assets.tutsplus.com/uploads/users/31/posts/21821/image/4poleAV2.png)
 
 Attention, sur les câbles de camescopes, la sortie vidéo pourrait être sur la prise audio droite (rouge).
+De plus, le type de câble nécessaire n'étant  pas vraiment  répandu, il est préférable de tester au Multimétre que le câble utilisé correspond bien au schéma proposé ci-dessus ( Une inversion du Ground et de la vidéo sur le jack entraine une image noir & Blanc sautillante, signe d'un câble inadapté).
 
 Modifiez le fichier config.txt en **commentant toutes les lignes commençant par `hdmi_`**, et ajoutant le sdtv_mode supporté:
 ```
