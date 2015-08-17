@@ -19,6 +19,7 @@ This is a project led by several members of the community to share all the Perip
 - Logitech Wireless Gamepad F710 :  :white_check_mark: 
 - Buffalo Classic USB Gamepad : :white_check_mark:
 - RetroUSB SNES pad : :white_check_mark:
+- XBox One (USB only) : :white_check_mark:
 - XBox360 USB : :white_check_mark:
 - XBox360 Wireless : :white_check_mark:
 - Xbox controller from original Xbox with USB modification : :white_check_mark:
