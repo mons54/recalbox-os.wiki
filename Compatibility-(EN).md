@@ -36,6 +36,7 @@ This is a project led by several members of the community to share all the Perip
 - 8BITDO FC30 / NES30 Arcade Joystick (USB only) : :white_check_mark:
 - Mayflash PS2 PS3 PC USB Universal Arcade Fighting Stick : :white_check_mark:
 - MAYFLASH XBOX 360 / PS3 / PC Arcade Fighting Stick V2 : :white_check_mark:
+- Venom - Arcade Stick PS4, PS3 : :white_check_mark:
 - Mortal Kombat - Edition Ultimate PS3  : :x:
 
 ### Bluetooth Dongle
