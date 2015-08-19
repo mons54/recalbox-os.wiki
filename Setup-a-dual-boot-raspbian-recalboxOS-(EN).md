@@ -18,3 +18,5 @@ Zhitom has shared his experience creating a dualboot Raspbian and Recalbox-OS wi
 7. At the reboot, after the splashscreen, a new window will appear with the choice of the OS to start with. Choose Raspbian or Recalbox and you are done !
 
 By default, timing screen for the OS selection is 10 seconds, after, the system will start the previously os launched.
+
+/For information : When you do a dual boot raspbian/recalbox with a 16Go µsd card, the free space is allocated by defaut like this :  4,1go for raspbian and 3go for recalbox./
