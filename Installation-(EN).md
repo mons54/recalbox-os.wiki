@@ -7,11 +7,17 @@ Download recalboxOS.zip from the last recalboxOS release at https://github.com/d
 
 Now unzip the _**recalboxOS.zip**_ file directly at the root of your SD card.
 
-# NOT NEEDED IN 3.3.0
+
+***
+### NOT NEEDED IN 3.3.0 (remove that on the release)
 Plug an usb keyboard, and boot your RPi and install the **recalboxOS** !
 
 The system will show you the recalbox version corresponding to the rpi your are installing on. Select the system with _SPACE_ key, then press _I_ to start the installation, and enter to confirm that you want to loose all your data.
-#
+
+### END 
+***
+
+
 The installation starts, **you'll have a recalbox in 5 minutes** ! 
 
 At the end of the install, the Emulationstation screen will show up, and you will have the pleasure to listen to the awesome Zelda theme !
