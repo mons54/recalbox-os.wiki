@@ -18,7 +18,7 @@ J'ai choppé un enregistreur hdmi et un micro digne de ce nom, vous avez des id�
 
 ## DIY (Créer sa recalbox)
 Des améliorations a apporter a ce tuto ? La boutique amazon est-elle assez visible ?
-*
+* Tenir compte de la modif silentinstall
 
 ## FAQ
 Les questions les plus fréquemment posé, vous avez des idées ?
