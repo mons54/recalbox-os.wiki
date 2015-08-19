@@ -22,7 +22,9 @@ But we also provide an all in one configuration file, named recalbox.conf, that 
 - French, English, Spanish, German, Italian and Portugues, maybe other to come if you participate
 - Frontend based on the great EmulationStation2 by Aloshi
 - FBA optimized version with 4 player support
-- Packaged GPIO drivers, for arcade controls, or original Nes, Snes, Megadrive, PSX controllers
+- Packaged GPIO drivers, for arcade controls, or original Nes, Snes, Megadrive, PSX controllers, XinMo 2 players
+- Favorite feature
+- Miroof's Virtual Gamepad support (use your phone as a controller)
 
 
 Next : [[Installation|Installation-(EN)]]
