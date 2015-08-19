@@ -14,6 +14,7 @@ J'ai choppé un enregistreur hdmi et un micro digne de ce nom, vous avez des id�
 * First installation + Ajout de roms
 * Comment utiliser le fichier recalbox.conf
 * Comment utiliser les features comme shaders, cheats, rewind, etc ...
+* Demo des virtual gamepads
 
 
 ## DIY (Créer sa recalbox)
