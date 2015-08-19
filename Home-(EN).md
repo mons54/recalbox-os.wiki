@@ -24,7 +24,7 @@ But we also provide an all in one configuration file, named recalbox.conf, that 
 - FBA optimized version with 4 player support
 - Packaged GPIO drivers, for arcade controls, or original Nes, Snes, Megadrive, PSX controllers, XinMo 2 players
 - Favorite feature
-- Miroof's Virtual Gamepad support (use your phone as a controller)
+- [Miroof's Virtual Gamepad](https://github.com/miroof/node-virtual-gamepads) support (use your phone as a controller)
 
 
 Next : [[Installation|Installation-(EN)]]
