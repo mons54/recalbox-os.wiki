@@ -10,7 +10,7 @@ The **;** at line start means the line is disabled. Remove the **;** to enable t
 
 This file is not overwritten while updating recalbox. But the recalbox.conf.template is, so you will find new options in it after the update.
 
-## Available options
+## I - Available options
 
 - **A - Kodi**
  - hide kodi in emulationstation
@@ -38,8 +38,8 @@ This file is not overwritten while updating recalbox. But the recalbox.conf.temp
  - enable / disable update checking
 - **H - EMULATOR CONFIGURATION - detailled below**
 
-### Emulator configuration
-#### Global configuration
+### A - Emulator configuration
+#### 1 - Global configuration
 You can fine tune emulators in recalbox.conf. The global variable set the preferences for all emulators.
 
 **Available variables :**
@@ -66,7 +66,7 @@ If you want to disable smoothing for all emulators, set `global.smooth=1`.
 If you want to add a scanline shader for all all emulators, set `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`
 
 
-#### Specific emulator configuration
+#### 2 - Specific emulator configuration
 Each emulator can be configured here. Just use the name of the system and set variables.
 
 **Available systems :**
@@ -122,7 +122,7 @@ example : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 
-## The default recalbox.conf
+## II - The default recalbox.conf
 
 ```
 # EXEMPLE FILE
