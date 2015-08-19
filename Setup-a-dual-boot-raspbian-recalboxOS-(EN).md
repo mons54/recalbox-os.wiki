@@ -19,4 +19,4 @@ Zhitom has shared his experience creating a dualboot Raspbian and Recalbox-OS wi
 
 By default, timing screen for the OS selection is 10 seconds, after, the system will start the previously os launched.
 
-/For information : When you do a dual boot raspbian/recalbox with a 16Go µsd card, the free space is allocated by defaut like this :  4,1go for raspbian and 3go for recalbox./
+_For information : When you do a dual boot raspbian/recalbox with a 16Go µsd card, the free space is allocated by defaut like this :  4,1go for raspbian and 3go for recalbox._
