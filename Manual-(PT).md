@@ -32,9 +32,9 @@ http://www.recalbox.fr
 
 
 ### Introdução
-O recalbox é um sistema que permitirá que voce jogos retro facilmente.
+O recalbox é um sistema que permitirá que você jogue jogos retro facilmente.
 
-Ele é executado num mini computador chamado RaspberryPi, e utiliza um grupo de emuladores otimizados.
+Ele é executado em um mini computador chamado RaspberryPi, e utiliza um grupo de emuladores otimizados.
 
 ### I - Primeira utilização
 O pacote recalbox contém:
@@ -46,30 +46,30 @@ O pacote recalbox contém:
 - Dois controles sem fio
 - E um adaptador MicroSD -> SD
 
-A primeira coisa que voce deve fazer é conectar o recalbox na televisão com o cabo HDMI.
+A primeira coisa que você deve fazer é conectar o recalbox em uma televisão com o cabo HDMI.
 
 Para ligar o recalbox, conecte o cabo de força micro USB nele.
 
-Para desligar o sistema : aperte o botão Menu e escolha a opção “SAIR” e “DESLIGAR O SISTEMA”.  
-Voce pode então desconectar o cabo de força da placa.
+Para desligar o sistema: aperte o botão Menu e escolha a opção “SAIR” e “DESLIGAR O SISTEMA”.  
+Você pode então desconectar o cabo de força da placa.
 
 ### II - Controles
 O recalbox vem com dois controles sem fio. Controle USB e controles de Playsation 3 são compatíveis.
 
 #### A - Introdução
 Os controles do Recalbox são similares ao controle de Playstation 3, 10 botões.
-Voce deve carregá-los diretamente num cabo de força USB. Conecte o controle no recalbox apenas para associar seu controle com seu recalbox.
+Você deve carregá-los diretamente em um cabo de força USB. Conecte o controle no recalbox apenas para associar seu controle com seu recalbox.
 
 #### B - Carga
-Os controles carregam diretamente no cabo de força USB. Conecte um cabo usb num adaptador usb e o miniUSB no controle. Quando os quatro leds piscarem, o controle estará carregando.  
+Os controles carregam diretamente no cabo de força USB. Conecte um cabo usb em um adaptador usb e o miniUSB no controle. Quando os quatro leds piscarem, o controle estará carregando.  
 O controle estará carregado quando os leds estiverem apagados.
 
 #### C - Associação
-Como forma de associar um controle ao recalbox, conecte o controle no recalbox e espere 10 segundos. Voce pode desconectar o controle e apertar o botão Home.
+Como forma de associar um controle ao recalbox, conecte o controle no recalbox e espere 10 segundos. Você pode desconectar o controle e apertar o botão Home.
 
 
 #### D - Adicionando um controle usb
-Voce pode adicionar controles usb no recalbox.
+Você pode adicionar controles USB no recalbox.
 
 A maioria dos modelos são compatíveis.
 
@@ -77,7 +77,7 @@ Depois de plugar seu controle usb, aperte o START com o controle recalbox (ou EN
 
 Então siga as instruções.
 
-Os nomes dos botões são baseados no controle de Super Nintendo :
+Os nomes dos botões são baseados no controle de Super Nintendo:
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
  
@@ -91,11 +91,11 @@ Para controles de 6 botões (snes, psx, arcade etc) os botões são mapeados par
 Para controles de 2 botões (nes, pcengine, gameboy etc) os botões utilizáveis são B e A.
 
 #### F - Mapeando teclado
-Se voce falhou totalmente na configuração dos controles, voce pode conectar um teclado usb no recalbox.
-Enter é START, Barra de espaço é SELECT, Q é VOLTAR, S é OK
+Se você falhou totalmente na configuração dos controles, você pode conectar um teclado usb no recalbox.
+Enter é START, Barra de espaço é SELECT, Q é VOLTAR, S é OK.
 
 #### G - Controles GPIO
-Voce pode conectar seus controles e botões diretamente na GPIO do Raspberry Pi. Ative os controles GPIO na seção "Opções de controles" e conecte seus controles seguindo o esquema abaixo.
+Você pode conectar seus controles e botões diretamente na GPIO do Raspberry Pi. Ative os controles GPIO na seção "Opções de controles" e conecte seus controles seguindo o esquema abaixo.
 
 ![](https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi/raw/master/wiki/images/mk_joystick_arcade_GPIOsb+.png)
 
@@ -103,8 +103,8 @@ Mais informações em https://github.com/DigitalLumberjack/mk_arcade_joystick_rp
 
 ### III - EmulationStation
 
-Quando voce iniciar o sistema recalbox, a interface gráfica emulationstation aparecerá.
-Voce pode selecionar seus sistemas e carregar os jogos a partir dela.
+Quando você iniciar o sistema recalbox, a interface gráfica emulationstation aparecerá.
+Você pode selecionar seus sistemas e carregar os jogos a partir dela.
 
 A primeira tela é a tela de sistema : 
 
@@ -113,7 +113,7 @@ A primeira tela é a tela de sistema :
 
 Ela mostrará todos os sistemas disponíveis.
 
-Quando voce selecionar um sistema com o A, a tela mudará e mostrará todos os jogos disponíveis do sistema escolhido.
+Quando você selecionar um sistema com o A, a tela mudará e mostrará todos os jogos disponíveis do sistema escolhido.
 
 Quando o jogo está sendo executado, vá para a seção 'Durante o jogo' para ver como voltar para a interface gráfica.
 
@@ -131,15 +131,15 @@ L -> Página anterior
 ### IV - Durante o jogos
 
 #### A - Saves 
-Os emuladores de PSX, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx e pcengine permitem o uso de save state. Um save state é um salvamento rápido de um jogo e permite que voce recarregue o jogo daquele exato ponto.
+Os emuladores de PSX, nes, mastersystem, megadrive, supernes, gameboy, atari2600, msx e pcengine permitem o uso de save state. Um save state é um salvamento rápido de um jogo e permite que você recarregue o jogo daquele exato ponto.
 
-Com save states, voce nunca mais precisará procurar por savepoints novamente !
+Com save states, você nunca mais precisará procurar por savepoints novamente !
 
-Voce pode salvar mais de um save state por jogo se voce mudar o slot de salvamento.
+É possível salvar mais de um save state por jogo se você mudar o slot de salvamento.
 
 
 #### B - Comandos especiais
-Quando voce está num jogo, os comandos especiais disponíveis são : 
+Quando você está em um jogo, os comandos especiais disponíveis são : 
 A - SNES - MEGADRIVE - NES - MASTERSYSTEM - PSX - ATARI2600 - MSX - PCENGINE - GAMEBOY  
 
 Aperte o hotkey mais um dos botões listados abaixo para executar os seguintes comandos: 
@@ -163,13 +163,13 @@ Depois da atualização, o sistema será reiniciado.
 
 
 ### VI - Características de rede
-Se voce conectar um cabo de rede no recalbox, ele compartilhará arquivos com sua rede local. No seu computador, entre em Redes no Windows Explorer e selecione o recalbox :
+Se você conectar um cabo de rede no recalbox, ele compartilhará arquivos com sua rede local. No seu computador, entre em Redes no Windows Explorer e selecione o recalbox :
 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau-recalbox.jpg)
 
 
 
-Voce pode acessar todas as pastas compartilhadas do recalbox :
+Você pode acessar todas as pastas compartilhadas do recalbox :
 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau.jpg)
 
@@ -222,7 +222,7 @@ A pasta “sauvegardes” compartilhada com o recalbox contém todos os saves e 
 Conecte o controle no recalbox e espere 10 segundos. Voce pode agora desconectar o controle e apertar o botão Home.
 
 - O controle parece morto
-Voce deve reiniciar o controle perssionando um pequeno botão atrás do controle num pequeno buraco com um clips de papel.
+Voce deve reiniciar o controle perssionando um pequeno botão atrás do controle em um pequeno buraco com um clips de papel.
 
 ### B - Outros
 
