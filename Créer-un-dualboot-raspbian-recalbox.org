@@ -10,3 +10,5 @@ Zhitom a partagé son expérience pour créer un dualboot avec raspbian et recal
 7. Au redémarrage après le splashscreen, une nouvelle fenêtre apparait avec le choix de l’OS à démarrer. Choisir Raspbian ou Recalbox et le tour est joué !
 
 Par défaut, le timing  de la fenêtre pour la sélection de l’OS est de dix secondes et passé ce temps, le système lancera automatiquement le dernier os préalablement démarré.
+
+*Pour information : lors de l'installation d'un dual boot sur une carte µsd de 16go, la répartition de l'espace libre par défaut est la suivante 4,1go pour raspbian et 3go pour recalbox.*
