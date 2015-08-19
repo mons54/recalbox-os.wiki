@@ -11,7 +11,10 @@ Quels changements ?
 Qu'aimeriez vous ajouter comme media ?
 J'ai choppé un enregistreur hdmi et un micro digne de ce nom, vous avez des idées pour des tuto / videos ?
 * configurer sa manette via le menu ES en usb en bluetooth
-* 
+* First installation + Ajout de roms
+* Comment utiliser le fichier recalbox.conf
+* Comment utiliser les features comme shaders, cheats, rewind, etc ...
+
 
 ## DIY (Créer sa recalbox)
 Des améliorations a apporter a ce tuto ? La boutique amazon est-elle assez visible ?
@@ -19,8 +22,11 @@ Des améliorations a apporter a ce tuto ? La boutique amazon est-elle assez visi
 
 ## FAQ
 Les questions les plus fréquemment posé, vous avez des idées ?
-* 
-* 
+* La recalbox supporte une 30ene de consoles mais je n'en vois que quelques unes dans l'interface, que faire ?
+* Pourquoi mes jeux GBA me donnent-ils un écran noir puis un retour sous ES ?
+* La musique de Zelda me casse les couilles, comment la couper ?
+* Mes manettes PS3 ne sont pas reconnues en USB, est-ce normal ?
+* Où puis je voir l'avancée du développement de la recalbox ?
 
 ## Blog
 Des changements a apporter au blog ?
