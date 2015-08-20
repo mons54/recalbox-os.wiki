@@ -140,6 +140,8 @@ You can connect original controllers from PSOne, Nes, Snes, Megradrive and other
 With Miroof's [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) you can add up to 4 controllers with your phones ! 
 Just start your Internet Navigator on your phone, and type the recalbox IP you can get in the setting menu  [NETWORK SETTINGS](#user-content-6---network-settings)
 
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones-350px.png)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones.png)
+
 For more info see [[Virtual Gamepad|Virtual-Gamepad-(EN)]]
 
 ### <a name='system-settings'></a>B - System Settings
@@ -165,13 +167,13 @@ It shows all available systems.
 ### <a name='es-settings'></a>B - Settings
 
 By pressing start, you will be able to change some system settings. 
-![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
 #### <a name='es-settings-sys'></a>1 - SYSTEM SETTINGS
 You will access **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.  
 You can change the overclock of your RPi1. The overclock speed order is :  
 *NONE* < *HIGH* < *TURBO* < *EXTREM*  
-Extrem may void your warranty but is **the only one** that will give you really good performance on all emulators.  
+Extrem may void your warranty but is **the only one** that will give you really good performance for all emulators on RPi1.
 
 #### <a name='es-settings-games'></a>2 - GAME SETTINGS
 You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**
@@ -180,7 +182,7 @@ You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **r
 You can configure your controllers.
 
 #### <a name='es-settings-ui'></a>4 - UI SETTINGS
-You will have access to the frontend setting. You can set the overscan here if you have black border or a cropped image. See [[Overscan settings|Overscan-settings-(EN)]] for more informations.
+You will have access to the frontend setting. You can set the overscan here if you have black border or a cropped image. See [[Overscan settings|Overscan-settings-(EN)]] for more information.
 
 #### <a name='es-settings-sound'></a>5 - SOUND SETTINGS
 You can enable or disable **background sounds** in emulationstation, set **system volume** and choose **output device** (*auto*, *jack* or *hdmi*)  
@@ -265,14 +267,13 @@ After the update, the system will reboot.
 ## <a name='network'></a>VI - Network features
 If you configured the wifi or plugged an Ethernet cable on the recalbox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the recalbox :
 
-![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau-recalbox.jpg)
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1.jpg)
 
 
 
 You can access all recalbox shared folders :
 
-![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau.jpg)
-
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2.jpg)
 
 
 ### <a name='network-add'></a>A - Add your games
