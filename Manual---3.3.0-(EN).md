@@ -3,7 +3,7 @@
 
 ![](http://archive2.recalbox.com/recalbox-new-logo-v1.png)
 
-http://www.recalbox.fr
+http://www.recalbox.com
 
 - I - [First use](#first-use)
 - II - [Configuration](#configuration)
@@ -317,10 +317,13 @@ You must reset the controller by pressing a little button behind the controller 
 
 - Black border, image too big  
 Use your tv remote to find the image menu, and set the image size to *1:1 pixel* or *full*.  
-If it doesn't work, try to activate the overscan in the recalbox menu **System Settings**.
+If it doesn't work, try to activate the overscan in the recalbox menu **System Settings**.  
+See [[Overscan settings|Overscan-settings-(EN)]] for more information.
+
 
 - Black screen on PC monitor
-If you have a black screen on PC monitor (hdmi or dvi) edit the config.txt file (MAJ at start) and remove the line hdmi_drive=2
+If you have a black screen on PC monitor (hdmi or dvi) edit the config.txt file (MAJ at start) and remove the line hdmi_drive=2  
+More info in [[Mini HowTo - Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]  
 
 
 ### <a name='hard-reset'></a>C - Hard reset
@@ -329,7 +332,9 @@ If you have a black screen on PC monitor (hdmi or dvi) edit the config.txt file 
 ### <a name='root-access'></a>D - Root Access
 - Use the username `root` and the password `recalboxroot` 
 - You can connect through ssh to the recalbox. 
-- You can access a terminal by quitting emulationstation with F4 and then press ALT+F2.  
+- You can access a terminal by quitting emulationstation with F4 and then press ALT+F2.
+
+More info in [[Mini HowTo - Root access on terminal|Root-access-on-terminal-(EN)]]  
 
 ## <a name='recalbox.conf'></a>IX - recalbox.conf
 The file `recalbox.conf` shared in the samba `system` directory is used to modify other settings that will not appear in the frontend.
