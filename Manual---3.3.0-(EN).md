@@ -147,11 +147,12 @@ You can select your systems, launch your games, or acces configuration menu from
 
 The first screen is the system screen : 
 
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
 
 ### B - Settings
 
 By pressing start, you will be able to change some system settings. 
-![](h-350px/github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
 In **SYSTEM SETTINGS** you will access **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.  
 You can change the overclock of your RPi1. The overclock speed order is *NONE* < *HIGH* < *TURBO* < *EXTREM*.  Extrem may void your warranty but is **the only one** that will give you really good performance on all emulators.  
