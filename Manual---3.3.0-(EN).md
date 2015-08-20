@@ -16,9 +16,12 @@ http://www.recalbox.fr
     - 6 - Keyboard mapping
     - 7 - GPIO controllers
  - B - System settings
- - C - Sound settings
- - D - Network settings
 - III - EmulationStation
+ - A - Presentation
+ - B - Settings
+ - C - Controls
+ - D - Favorites
+ - E - Scraper
 - IV - During the game
  - A - Saves
  - B - Special commands
@@ -90,7 +93,8 @@ A list of detected controllers appears, just select yours and now the controller
 #### 4 - Configure a controller
 You can add USB controllers on the recalbox.
 
-Most of models are compatible.
+Most of models are compatible, see the [compatibility list](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
+
 
 After you plug your usb controller or paired your bluetooth controller, press START with an already configured controller (or ENTER on the keyboard) and select "Configure Inputs".
 
@@ -117,30 +121,47 @@ For 2 buttons controllers (nes, pcengine, gameboy etc) the mapped buttons are B 
 
 #### 6 - Keyboard mapping
 If you totally failed at the controller configuration, you can wire an usb keyboard to the recalbox.
-Enter is START, Space is SELECT, Q is BACK, S is OK
+Enter is **START**, Space is **SELECT**, Q is **BACK**, S is **OK**
 
 #### 7 - GPIO controllers
-You can connect your arcade joysticks and buttons directly on raspberry GPIOs. See [[GPIO controllers - EN]]
+You can connect your arcade joysticks and buttons directly on raspberry GPIOs. See [[GPIO controllers|GPIO-controllers - (EN)]]
 
-You can connect original controllers from PSOne, Nes, Snes, Megradrive and other. See [[DB9 and Gamecon controllers - EN]]
+You can connect original controllers from PSOne, Nes, Snes, Megradrive and other. See [[DB9 and Gamecon controllers|DB9-and-Gamecon-controllers-(EN)]]
 
 #### 8 - Configure Retroarch TODO MOVE THAT
 You can access retroarch configuration menu with *Hotkey* + *B*
 If you want to configure retroarch and save the config, you can select the "Save Settings on Exit" in the retroarch menu. After that, all configuration you make in rgui will be saved.
 
 ### B - System Settings
+You have two way of configuring your recalbox. The frontend Emulationstation offers many configurations features. See [[ANCHOR ES SEETINGS]]
+
+But if you want to fine tuning emulators one by one, you should have a look at [[recalbox.conf|recalbox.conf-(EN)]]
+
+
+## III - EmulationStation
+
+### A - Presentation
+
+When you start the recalbox system, the frontend emulationstation shows up.  
+You can select your systems, launch your games, or acces configuration menu from here.
+
+The first screen is the system screen : 
+
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
+
+### B - Settings
+
 By pressing start, you will be able to change some system settings. 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
 In **SYSTEM SETTINGS** you will access **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.  
-You can change the overclock of your RPi1. The overclock speed order is *NONE* < *HIGH* < *TURBO* < *EXTREM*.  Extrem may void your warranty but is **the only one** that will give you really good perf on all emulators.  
-
+You can change the overclock of your RPi1. The overclock speed order is *NONE* < *HIGH* < *TURBO* < *EXTREM*.  Extrem may void your warranty but is **the only one** that will give you really good performance on all emulators.  
 
 In **GAME SETTINGS** you can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**
 
 In **CONTROLLER SETTINGS** you can configure tour controllers.
 
-In **UI SETTINGS** you will have access to the frontend setting.
+In **UI SETTINGS** you will have access to the frontend setting. You can set the overscan here if you have black border or a cropped image. See [[Overscan settings - EN]] for more informations.
 
 In **SOUND SETTINGS** you can enable or disable **background sounds** in emulationstation, set **system volume** and choose **output device** (*auto*, *jack* or *hdmi*)  
 Select jack to force analog output.  
@@ -151,8 +172,9 @@ Once you validate, the wifi is activated.
 A known bug is you cannot enter all the character you need for the SSID or the Key. 
 You can configure directly your wifi from [[recalbox.conf|recalbox.conf-(EN)]]
 
-#CONTINUE HERE
-## III - EmulationStation
+### C - Controls
+### D - Favorites
+### E - Scraper
 
 When you start the recalbox system, the frontend emulationstation shows up.
 You can select your systems and launch your games from here.
