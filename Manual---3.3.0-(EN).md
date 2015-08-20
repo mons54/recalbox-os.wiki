@@ -15,10 +15,17 @@ http://www.recalbox.fr
     - 5 - Buttons mapping
     - 6 - Keyboard mapping
     - 7 - GPIO controllers
+    - 8 - Virtual Gamepads
  - B - System settings
 - III - EmulationStation
  - A - Presentation
  - B - Settings
+   - 1 - System settings 
+    - 2 - Game settings
+    - 3 - Controller settings
+    - 4 - UI settings
+    - 5 - Sound settings
+    - 6 - Network settings
  - C - Controls
  - D - Favorites
  - E - Scraper
@@ -81,7 +88,7 @@ If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf
 Then reboot with your controller or wireless receiver plugged.
 
 #### 3 - Add an bluetooth controller
-To add a bluetooth controller, set your controller in pairing mode. For 8bitdo, see [[8bitdo on recalbox - EN]]. 
+To add a bluetooth controller, set your controller in pairing mode. For 8bitdo, see [[8bitdo on recalbox|8bitdo-on-recalbox-(EN)]]. 
 The go to the menu with start button or a keyboard and select **Controller Settings**. 
 
 Select then **Pair a bluetooth Controller** 
@@ -128,9 +135,11 @@ You can connect your arcade joysticks and buttons directly on raspberry GPIOs. S
 
 You can connect original controllers from PSOne, Nes, Snes, Megradrive and other. See [[DB9 and Gamecon controllers|DB9-and-Gamecon-controllers-(EN)]]
 
-#### 8 - Configure Retroarch TODO MOVE THAT
-You can access retroarch configuration menu with *Hotkey* + *B*
-If you want to configure retroarch and save the config, you can select the "Save Settings on Exit" in the retroarch menu. After that, all configuration you make in rgui will be saved.
+
+#### 8 - Virtual Gamepads
+With Miroof's [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) you can add up to 4 controllers with your phones ! 
+Just start your Internet Navigator on your phone, and type the recalbox IP you can get in the setting menu
+
 
 ### B - System Settings
 You have two way of configuring your recalbox. The frontend Emulationstation offers many configurations features. See [[ANCHOR ES SEETINGS]]
@@ -147,49 +156,42 @@ You can select your systems, launch your games, or acces configuration menu from
 
 The first screen is the system screen : 
 
-![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
+
+It shows all available systems.
+
 
 ### B - Settings
 
 By pressing start, you will be able to change some system settings. 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
-In **SYSTEM SETTINGS** you will access **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.  
+#### 1 - SYSTEM SETTINGS
+You will access **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.  
 You can change the overclock of your RPi1. The overclock speed order is *NONE* < *HIGH* < *TURBO* < *EXTREM*.  Extrem may void your warranty but is **the only one** that will give you really good performance on all emulators.  
 
-In **GAME SETTINGS** you can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**
+#### 2 - GAME SETTINGS
+You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**
 
-In **CONTROLLER SETTINGS** you can configure tour controllers.
+#### 3 - CONTROLLER SETTINGS
+You can configure your controllers.
 
-In **UI SETTINGS** you will have access to the frontend setting. You can set the overscan here if you have black border or a cropped image. See [[Overscan settings - EN]] for more informations.
+#### 4 - UI SETTINGS
+You will have access to the frontend setting. You can set the overscan here if you have black border or a cropped image. See [[Overscan settings|Overscan-settings-(EN)]] for more informations.
 
-In **SOUND SETTINGS** you can enable or disable **background sounds** in emulationstation, set **system volume** and choose **output device** (*auto*, *jack* or *hdmi*)  
+#### 5 - SOUND SETTINGS
+You can enable or disable **background sounds** in emulationstation, set **system volume** and choose **output device** (*auto*, *jack* or *hdmi*)  
 Select jack to force analog output.  
 
-In **NETWORK SETTINGS** you can enable and configure the **wifi** and the **hostname**, get the recalbox **IP**
+#### 6 - NETWORK SETTINGS
+You can enable and configure the **wifi** and the **hostname**, get the recalbox **IP**
 Type the SSID of your network and the network key with a keyboard.  
 Once you validate, the wifi is activated.  
 A known bug is you cannot enter all the character you need for the SSID or the Key. 
 You can configure directly your wifi from [[recalbox.conf|recalbox.conf-(EN)]]
 
+
 ### C - Controls
-### D - Favorites
-### E - Scraper
-
-When you start the recalbox system, the frontend emulationstation shows up.
-You can select your systems and launch your games from here.
-
-The first screen is the system screen : 
-
-![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
-
-
-It shows all systems available.
-
-When you select a system with A, the screen change and show all available games.
-
-When the game is running, go to the section *During the game* to see how you can go back to the frontend.
-
 
 **Frontend commands :**
 
@@ -202,15 +204,31 @@ Select → Options
 R → Next Page   
 L → Previous Page  
 
+When you select a system with A, the screen change and show all available games.
+
+When the game is running, go to the section *During the game* to see how you can go back to the frontend.
+
+
+### D - Favorites
+
+You can set a game as favorite with pressing Y button. The game will be on top of the game list with a ☆ before its name. Toggle the favorite with Y.
+
+
+### E - Scraper
+For each game, you can get the cover and many information that will be displayed while browsing games in emulationstation. Press **START** and go to **SCRAPPER**. Then follow instructions. 
+
+
 
 ## IV - During the game
 
 ### A - Saves 
-Emulators allow save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
+Emulators breing a very useful feature : save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
 
 With save states, you will never have to seek for a savepoint again !
 
 You can save more than one state per game if you change the save slot.
+
+You can save a state with **Hotkey** + **Y**
 
 
 ### B - Special commands
@@ -231,6 +249,10 @@ Right → Speedup game
 In FBA and Mame, press Select to add a credit.
 In Mame, if you Hotkey is Select, you will have to quit with R1 + Start (in order to have select as coin)
 
+
+You can access retroarch configuration menu with *Hotkey* + *B*
+If you want to configure retroarch and save the config, you can select the "Save Settings on Exit" in the retroarch menu. After that, all configuration you make in rgui will be saved.
+
 ### V - Updates
 The recalbox update can be done in the frontend menu. Configure the wifi or plug an ethernet cable on the recalbox, press Start and select "UPDATE" with A.
 
@@ -238,7 +260,7 @@ After the update, the system will reboot.
 
 
 ## VI - Network features
-If you configured the wifi or plugged an ethernet cable on the recalbox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the recalbox :
+If you configured the wifi or plugged an Ethernet cable on the recalbox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the recalbox :
 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau-recalbox.jpg)
 
