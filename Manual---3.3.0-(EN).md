@@ -91,8 +91,8 @@ Then reboot with your controller or wireless receiver plugged.
 To add a bluetooth controller, set your controller in pairing mode. For 8bitdo, see [[8bitdo on recalbox|8bitdo-on-recalbox-(EN)]]. 
 The go to the menu with start button or a keyboard and select **Controller Settings**. 
 
-Select then **Pair a bluetooth Controller** 
-![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair.jpg)
+Select then **Pair a bluetooth Controller**  
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair.jpg)
 
 A list of detected controllers appears, just select yours and now the controller is paired ! Now you can configure it if it's not already a supported controller !
 
@@ -166,7 +166,7 @@ It shows all available systems.
 
 ### <a name='es-settings'></a>B - Settings
 
-By pressing start, you will be able to change some system settings. 
+By pressing start, you will be able to change some system settings.  
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
 #### <a name='es-settings-sys'></a>1 - SYSTEM SETTINGS
