@@ -1,5 +1,5 @@
 # recalbox 3.3.X
-## Manual v1.0
+## Manual v1.0.1
 
 ![](http://archive2.recalbox.com/recalbox-new-logo-v1.png)
 
@@ -60,6 +60,8 @@ The necessary package :
 - a micro USB power cable **> 1.5AMP**
 - an USB or a Bluetooth controller
 
+See **[recalbox.com/diy](http://www.recalbox.com/diy)** for more information on the first install.
+
 After the [[Installation|Installation-(EN)]], the first thing you have to do is to connect the recalbox to the TV with the HDMI cable.
 
 To power on the recalbox, just plug the micro USB power cable in.
@@ -103,7 +105,7 @@ You can add USB controllers on the recalbox.
 Most of models are compatible, see the [compatibility list](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
 
 
-After you plug your usb controller or paired your bluetooth controller, press START with an already configured controller (or ENTER on the keyboard) and select "Configure Inputs".
+After you plug your usb controller or paired your bluetooth controller, press START with an already configured controller (or ENTER on the keyboard) and select "CONFIGURE INPUTS".
 
 Then follow instructions. 
 
@@ -112,13 +114,13 @@ The last button, the **HOTKEY** is a button that will activate buttons combinati
 Buttons names are based on the Super Nintendo controller :  
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
-The L and R buttons are based on Playstation controllers.
+The L and R buttons (with L2 R2 L3 L3) are based on Playstation controllers.
 
 
 Pass any buttons you don't have by pressing a button for 2 seconds.
 
 
-Back on the configuration screen, you can assign the controller to a player. Your controller is now configured !
+Back on the configuration screen, you can assign the controller to a player. _Your controller is now configured !_
 
 
 #### <a name='btnmapping'></a>5 - Buttons mapping
@@ -127,7 +129,7 @@ For 6 buttons controllers (snes, psx, arcade etc) the buttons are mapped to corr
 For 2 buttons controllers (nes, pcengine, gameboy etc) the mapped buttons are B and A.
 
 #### <a name='keyboardmapping'></a>6 - Keyboard mapping
-If you totally failed at the controller configuration, you can wire an usb keyboard to the recalbox.
+If you totally failed at the controller configuration or just want to configure a controller, you can wire an usb keyboard to the recalbox.
 Enter is **START**, Space is **SELECT**, Q is **BACK**, S is **OK**
 
 #### <a name='gpiocontrollers'></a>7 - GPIO controllers
@@ -147,7 +149,7 @@ For more info see [[Virtual Gamepad|Virtual-Gamepad-(EN)]]
 ### <a name='system-settings'></a>B - System Settings
 You have two way of configuring your recalbox. The frontend Emulationstation offers many configurations features. See [[ANCHOR ES SEETINGS]]
 
-But if you want to fine tuning emulators one by one, you should have a look at [[recalbox.conf|recalbox.conf-(EN)]]
+But if you want to fine tuning emulators one by one, you should have a look at **[[recalbox.conf|recalbox.conf-(EN)]]**
 
 
 ## <a name='es'></a>III - EmulationStation
