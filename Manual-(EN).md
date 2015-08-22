@@ -147,7 +147,7 @@ Just start your Internet Navigator on your phone, and type the recalbox IP you c
 For more info see [[Virtual Gamepad|Virtual-Gamepad-(EN)]]
 
 ### <a name='system-settings'></a>B - System Settings
-You have two way of configuring your recalbox. The frontend Emulationstation offers many configurations features. See [[ANCHOR ES SEETINGS]]
+You have two way of configuring your recalbox. The frontend Emulationstation offers many configurations features. See [EmulationStation settings](#es-settings)
 
 But if you want to fine tuning emulators one by one, you should have a look at **[[recalbox.conf|recalbox.conf-(EN)]]**
 
