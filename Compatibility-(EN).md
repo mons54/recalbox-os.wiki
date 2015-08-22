@@ -30,7 +30,7 @@ This is a project led by several members of the community to share all the Perip
 - Bigben Pad Luxe PS3 : :white_check_mark:
 - Saitek P880: :white_check_mark: 
 - NGS Maverick PS3/PC : :white_check_mark:
-- 8BITDO pad collection (USB only) : :white_check_mark:
+- 8BITDO pad collection : [[8bitdo on recalbox (EN)]]
 
 ### Arcade Stick
 - 8BITDO FC30 / NES30 Arcade Joystick (USB only) : :white_check_mark:
