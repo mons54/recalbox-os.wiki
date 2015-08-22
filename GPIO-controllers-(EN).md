@@ -7,7 +7,7 @@ The driver can manage up to **2 controllers** composed of a **4 direction joysti
 If you are on a RPI1 B revision see directly the [mk_arcade_joystick pinout](https://github.com/digitalLumberjack/mk_arcade_joystick_rpi/blob/hotkeybtn/README.md#pinout)
 
 ### Pinout ###
-Let's consider a 6 buttons cab panel with this button order : 
+Let's consider a 7 buttons cab panel with this button order : 
 
      ↑   Ⓨ Ⓧ Ⓛ  
     ← →	 Ⓑ Ⓐ Ⓡ Ⓗ
