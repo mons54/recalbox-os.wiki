@@ -135,7 +135,7 @@ If you totally failed at the controller configuration or just want to configure 
 Enter is **START**, Space is **SELECT**, Q is **BACK**, S is **OK**
 
 #### <a name='gpiocontrollers'></a>7 - GPIO controllers
-You can connect your arcade joysticks and buttons directly on raspberry GPIOs. See [[GPIO controllers|GPIO-controllers - (EN)]]
+You can connect your arcade joysticks and buttons directly on raspberry GPIOs. See [[GPIO controllers|GPIO-controllers-(EN)]]
 
 You can connect original controllers from PSOne, Nes, Snes, Megradrive and other. See [[DB9 and Gamecon controllers|DB9-and-Gamecon-controllers-(EN)]]
 
