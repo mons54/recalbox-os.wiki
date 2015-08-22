@@ -14,6 +14,7 @@ But we also provide an all in one configuration file, named recalbox.conf, that 
 - Supports Atari 2600, Atari 7800, NES, Game Boy, Game Boy color, Game Boy Advance, Super Nintendo, Famicom Disk System, Master System, Megadrive (Genesis), Gamegear, Game and Watch, Lynx, NeoGeo, NeoGeo Pocket, FBA (subset), iMame4all (subset), PCEngine, Supergrafx, MSX1/2, PSX, Sega Cd, Sega 32X, Sega SG1000, Playstation, ScummVM, Vectrex, VirtualBoy, Wonderswan
 - Build with buildroot, so the root file system is only 150MB compressed.
 - Rescue system based on NOOBS : reinstall directly from your sd card or get the last version from the web
+- Wifi support
 - Online update
 - Network access to rom folder, screenshots, saves
 - Controller configuration in the frontend : configure once, play everywhere
