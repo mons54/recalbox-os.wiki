@@ -22,8 +22,8 @@ The tricks beside do not appear in the Manual because they are not to be used by
 #### Controllers
 - [[Connect bluetooth controller with hcitool and hidd manually|Connect-bluetooth-controller-with-hcitool-and-hidd-manually-(EN)]]
 - [[Test your joysticks with jstest|Test-your-joystick-with-jstest-(EN)]]
-- [[Play with your original console controller with gamecon or db9|Play with your original console controller with gamecon or db9-(EN)]]
-
+- [[GPIO Controllers|GPIO-controllers-(EN)]]
+- [[Play with your original controllers with DB9 and Gamecon|DB9-and-Gamecon-controllers-(EN)]]
 
 #### Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
