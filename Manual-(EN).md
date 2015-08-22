@@ -90,13 +90,15 @@ If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf
 Then reboot with your controller or wireless receiver plugged.
 
 #### <a name='btcontrollers'></a>3 - Add an bluetooth controller
-To add a bluetooth controller, set your controller in pairing mode. For 8bitdo, see [[8bitdo on recalbox|8bitdo-on-recalbox-(EN)]]. 
+To add a bluetooth controller, set your controller in pairing mode.  
 The go to the menu with start button or a keyboard and select **Controller Settings**. 
 
-Select then **Pair a bluetooth Controller**  
+Select **Pair a bluetooth Controller**:  
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair.jpg)
 
 A list of detected controllers appears, just select yours and now the controller is paired ! Now you can configure it if it's not already a supported controller !
+
+For **8bitdo** users, see [[8bitdo on recalbox|8bitdo-on-recalbox-(EN)]]. 
 
 
 #### <a name='configurecontrollers'></a>4 - Configure a controller
