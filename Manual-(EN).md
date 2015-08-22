@@ -66,7 +66,7 @@ After the [[Installation|Installation-(EN)]], the first thing you have to do is 
 
 To power on the recalbox, just plug the micro USB power cable in.
 
-Many controllers work out of the box, but if you want to configure directly an USB controller, plug in a USB keyboard and see [Add an usb controller](#d---add-an-usb-controller)
+Many controllers work out of the box, but if you want to configure directly an USB controller, plug in a USB keyboard and see [Add an usb controller](#configurecontrollers)
 
 To shut down the system : push on the start button and choose “QUIT” and “SHUTDOWN SYSTEM”.  
 You can then unplug the power cable.
