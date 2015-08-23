@@ -51,10 +51,10 @@ aa95aea2563cd5ec0a0919b44cc17d47  MSX.ROM
 
 
 - LYNX :
-fcd403db69f54290b51035d82f835e7b lynxboot.img
+fcd403db69f54290b51035d82f835e7b  lynxboot.img
 
 -ATARI 7800 :
-0763f1ffb006ddbe32e52d497ee848ae 7800 BIOS (U).rom
+0763f1ffb006ddbe32e52d497ee848ae  7800 BIOS (U).rom
 ``` 
 
 - Néo-Géo : 
@@ -64,8 +64,8 @@ Vos noms de bios et crc doivent correspondre à cette liste :
 
 ```
 FBA et FBA Libretro
-798e5538be8b6557e7c4529f52d2938c neogeo.zip
+798e5538be8b6557e7c4529f52d2938c  neogeo.zip
 Mame (Pimame4all)
-12f370a3fc42c3e413c4a0771d6d089f neogeo.zip
+12f370a3fc42c3e413c4a0771d6d089f  neogeo.zip
 
 ``` 
