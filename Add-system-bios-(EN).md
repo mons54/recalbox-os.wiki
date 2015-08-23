@@ -50,8 +50,21 @@ aa95aea2563cd5ec0a0919b44cc17d47  MSX.ROM
 279efd1eae0d358eecd4edc7d9adedf3  RS232.ROM
 
 - LYNX :
-fcd403db69f54290b51035d82f835e7b lynxboot.img
+fcd403db69f54290b51035d82f835e7b  lynxboot.img
 
 -ATARI 7800 :
-0763f1ffb006ddbe32e52d497ee848ae 7800 BIOS (U).rom
+0763f1ffb006ddbe32e52d497ee848ae  7800 BIOS (U).rom
+``` 
+
+- Néo-Géo : 
+If you want play to neogeo's games, you need to add bios inside the rom folder associated to the emulator used.
+
+Bios name and checksum must the same as below : 
+
+```
+FBA and FBA Libretro
+798e5538be8b6557e7c4529f52d2938c  neogeo.zip
+Mame (Pimame4all)
+12f370a3fc42c3e413c4a0771d6d089f  neogeo.zip
+
 ``` 
