@@ -35,5 +35,7 @@ If you want to scrape arcade roms (**MAME** or **FBA**) use this command :
 **Third step :**
 
 Well, now you have your roms set... you have the scrape files corresponding... So you have to copy them in your recalbox.
-So poweron your recalbox, and go in the folder `system` shared on your network create a folder called `backup_scrape` and paste the folders `downloaded_images` and `gamelists`
+But before starting to add files, you need to close emulationstation.
+So poweron your recalbox, and press alt + F4 if you have a keyboard connected to your recalbox. Or go in [root acces](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) and shutdown the emulationstation service, with the command ``` /etc/init.d/S31emulationstation stop ```
+Now,to copy your files, go in the folder `system` shared on your network create a folder called `backup_scrape` and paste the folders `downloaded_images` and `gamelists`
 Now you can follow instructions of this [mini-how-to - section "restore "](https://github.com/digitalLumberjack/recalbox-os/wiki/Backup-your-scrape-%28EN%29).
