@@ -27,7 +27,7 @@ http://www.recalbox.com
     - 5 - [Sound settings](#es-settings-sound)
     - 6 - [Network settings](#es-settings-network)
  - C - [Controls](#controls)
- - D - [Favorites](#favorite)
+ - D - [Favorites](#favorites)
  - E - [Scraper](#scrapper)
 - IV - [During the game](#duringgame)
  - A - [Saves](#duringgame-saves)
