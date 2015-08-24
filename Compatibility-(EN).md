@@ -31,7 +31,7 @@ This is a project led by several members of the community to share all the Perip
 - Saitek P880: :white_check_mark: 
 - NGS Maverick PS3/PC : :white_check_mark:
 - 8BITDO pad collection : [[8bitdo on recalbox (EN)]]
-- Xiaomi Controller : :white_check_mark:
+- Xiaomi Controller : :white_check_mark: (need to pair after every disconnect)
 
 ### Arcade Stick
 - 8BITDO FC30 / NES30 Arcade Joystick (USB only) : :white_check_mark:
