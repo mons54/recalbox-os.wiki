@@ -55,7 +55,7 @@ It runs on a mini computer called the RaspberryPi, and uses a batch of optimized
 ## <a name='first-use'></a>I - First use
 The necessary package :
 - A raspberry PI 1 or 2
-- 8GB or more SD/microSD card
+- 16GB or more SD/microSD card
 - HDMI cable
 - a micro USB power cable **> 1.5AMP**
 - an USB or a Bluetooth controller
