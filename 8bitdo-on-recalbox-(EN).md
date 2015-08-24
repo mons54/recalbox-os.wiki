@@ -3,7 +3,7 @@ List of supported ![8bitdo](http://www.8bitdo.com/images/logo.png) controllers :
 | Controller  | Minimum firmware  | USB | Bluetooth | Start Mode | 
 | :------------ | :--------------- | :-----: | :----: | :----: |
 | [NES30](http://www.nes30.com/)      | [2.62](http://www.nes30.com/firmware.html) | :white_check_mark: | :white_check_mark: | START + R
-| [FC30](http://www.fc30.com/)      | [2.62](http://www.fc30.com/support.html) | :white_check_mark: | :white_check_mark: | START + R 
+| [FC30](http://www.fc30.com/)      | [2.62](http://www.fc30.com/support.html) | :white_check_mark: | :question: | START + R 
 | [NES30 PRO](http://www.8bitdo.com/nes30pro/)      | [1.63](http://www.8bitdo.com/nes30pro/Firmware.html) | :white_check_mark: | :question: | POWER 
 | [FC30 PRO](http://www.8bitdo.com/fc30pro/)      | [1.63](http://www.8bitdo.com/fc30pro/Support.html) | :white_check_mark: | :white_check_mark: | POWER 
 | [NES Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.35](http://www.8bitdo.com/fc30joystick/support.html) | :white_check_mark: | :x: | HOME
