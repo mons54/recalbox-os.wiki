@@ -1,5 +1,5 @@
 # recalbox 3.3.X
-## Manual v1.0.1
+## Manual v1.0.2
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
@@ -180,7 +180,9 @@ You can change the overclock of your RPi1. The overclock speed order is :
 Extrem may void your warranty but is **the only one** that will give you really good performance for all emulators on RPi1.
 
 #### <a name='es-settings-games'></a>2 - GAME SETTINGS
-You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**
+You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
+The **rewind** option allow you to turn back time in games.  
+:warning: _It may slow down some emulators (snes, psx)_ if you enable it by default. You can enable it by emulator in [[recalbox.conf|recalbox.conf-(EN)]]
 
 #### <a name='es-settings-controllers'></a>3 - CONTROLLER SETTINGS
 You can configure your controllers.
