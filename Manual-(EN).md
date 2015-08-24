@@ -82,6 +82,7 @@ You cannot charge the sisaxis on the RPi, you must charge controllers directly o
 Plug the controller on the recalbox **only** to associate your controller with your recalbox.  
 In order to associate a _PS3 controller_, plug the controller on the recalbox and **wait 10 seconds**. You can now unplug the controller and press the Home button.
 
+For asian copy of the PS3 dualshock 3 (aka GASIA or SHANWAN) see [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
 
 #### <a name='xboxcontrollers'></a>2 - XBox 360 controllers
 XBox 360 Wireless controllers need a specific wireless receiver.  
