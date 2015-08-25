@@ -6,6 +6,8 @@ This is a project led by several members of the community to share all the Perip
 ### SD CARDS
 - Sandisk Ultra Serie class 10 :  :white_check_mark:  
 - Transcend Premium 300x class 10 :  :x:  
+- Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) :  :x: 
+- Transcend 8gb class 10 :white_check_mark:
 
 ### Pad Controller
 - PlayStation 3 Sixaxis (With bluetooth dongle) : :white_check_mark:
