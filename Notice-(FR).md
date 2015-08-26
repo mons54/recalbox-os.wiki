@@ -87,20 +87,20 @@ Concernant les copies asiatiques de manettes PS3 dualshock 3 (GASIA or SHANWAN) 
 
 #### <a name='xboxcontrollers'></a>2 – Les manettes XBox 360
 Les manettes sans fil Xbox 360 nécessitent un dongle spécifique pour fonctionner.
-Si vous possèdez une manette Xbox 360 filaire ou sans fil, il vous est conseillé d'activer le [le pilote xboxdrv via recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) pour profiter du meilleur support possible de votre manette.
+Si vous possèdez une manette Xbox 360 filaire ou sans fil, il vous est conseillé d'activer le [le pilote xboxdrv via recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28FR%29) pour profiter du meilleur support possible de votre manette.
 
 Puis redémarrez votre recalbox avec votre manette ou votre dongle branché.
 
 #### <a name='btcontrollers'></a>3 - Ajouter une manette bluetooth
 Pour ajouter une manette bluetooth, réglez votre manette sur le mode appairage.
-Puis allez dans le menu avec le bouton start de votre manette ou entrée de votre clavier et selectionnez ** Options manettes**.
+Puis allez dans le menu avec le bouton start de votre manette ou entrée de votre clavier et sélectionnez ** Options manettes**.
 
-Selectionnez **Associer une manette bluetooth**:
+Sélectionnez **Associer une manette bluetooth**:
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair.jpg)
 
 Une liste de manettes détectées apparaît, vous n'avez alors plus qu'à sélectionner votre manette et elle sera appairée ! Maintenant configurez votre manette si elle ne fait pas partie des manettes supportées !
 
-Pour les utilisateurs de **8bitdo**, regardez [[8bitdo on recalbox|8bitdo-on-recalbox-(FR)]]. 
+Pour les utilisateurs de **8bitdo**, regardez [[8bitdo et recalbox|8bitdo-on-recalbox-(FR)]]. 
 
 #### <a name='configurecontrollers'></a>4 - Configurer une manette
 Il est possible d’ajouter une manette ou un stick arcade en USB sur la recalbox.
@@ -111,7 +111,7 @@ Après avoir branché votre manette/stick USB ou votre manette bluetooth appair�
 
 Vous n'avez plus qu'à suivre les instructions.
 
-Le dernier bouton, le **HOTKEY** est un bouton qui va activer les combinaisons de touche, (regardez [Special commands]()). Il est recommandé d'utiliser **L3** (le click du joystick sur une dualshock) ou _**SELECT**_.
+Le dernier bouton, le **HOTKEY** est un bouton qui va activer les combinaisons de touche, (regardez [Les commandes spéciales]()). Il est recommandé d'utiliser **L3** (le click du joystick sur une dualshock) ou _**SELECT**_.
 
 Le nom des touches est basé sur les boutons de la Super Nintendo : 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
@@ -132,42 +132,29 @@ Pour les manettes à 2 boutons (nes, pcengine, gameboy etc) les boutons mappés 
 Si vous avez totalement raté la configuration de votre manette ou que vous voulez simplement configurer une manette, vous pouvez brancher un clavier USB sur la recalbox.
 Entrée est **START**, Espace est **SELECT**, Q est **RETOUR**, S est **OK**
 
-#### <a name='gpiocontrollers'></a>7 - GPIO controllers
-Vous pouvez connecter vos boutons et joysticks arcade directement sur les GPIO du Raspberry Pi.
-Activez les Manettes GPIO dans le menu de configuration des manettes et branchez vos boutons en suivant ce schéma : 
+#### <a name='gpiocontrollers'></a>7 - Les contrôleurs GPIO 
+Vous pouvez connecter vos boutons et joysticks arcade directement sur les GPIO du Raspberry Pi. Regardez [[Les contrôleurs GPIO |GPIO-controllers-(FR)]]
 
-![](https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi/raw/master/wiki/images/mk_joystick_arcade_GPIOsb+.png)
+Vous pouvez également connecter des manettes originales de PSOne, Nes, Snes, Megradrive , etc. Regardez [[Les contrôleurs DB9 et Gamecon|DB9-and-Gamecon-controllers-(FR)]]
 
-Plus d'infos sur https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi
+#### <a name='virtualgamepads'></a>8 - Virtual Gamepads
 
-#### H - Manettes NES Original
-![](http://jumn.hd.free.fr/upload/upload/manette%20nes.jpg)
+Avec le projet de Miroof [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) vous pouvez ajouter jusqu'à 4 manettes avec vos smartphones/tablettes !
+Démarrez le naviguateur web de votre smartphone, puis tapez l'adresse IP de votre recalbox suivie du port de communication (port=8081). Vous pouvez trouver l'adresse IP de votre recalbox dans le menu [Réglages réseau](#user-content-6---network-settings)
 
-Vous pouvez connecter vos manettes de Nes d’origine directement sur les GPIO du Raspberry Pi.
-Activer les drivers gamecon_gpio_rpi dans le fichier de configuration recalbox.conf section « E – GPIO Controllers » comme suis, et branchez vos fiches d’origine de nes en suivant ce schéma :
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones-350px.png)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones.png)
 
-__SCHÉMA Port NES/ Raspberry REV B GPIO__
-![](http://jumn.hd.free.fr/upload/upload/gpio.jpg)
+Pour plus d'informations, regardez [[Virtual Gamepad|Virtual-Gamepad-(FR)]]
 
-__recalbox.conf__
+### <a name='system-settings'></a>B - Réglages système
+Vous avez deux possibilitées de configurer votre recalbox. L'interface de Emulationstation propose de nombreuses options de configurations. Voir [Réglages de EmulationStation](#es-settings)
 
-```
-##gamecon controllers
-##enable gamecon controllers,
-enable_gamecon=1
-##gamecon_args
-gamecon_args=map=0,0,2,2
-```
+Mais si vous désirez un réglagler finement chaque émulateur un par un, vous devez regarder **[[recalbox.conf|recalbox.conf-(FR)]]**
 
 
+## <a name='es'></a>III - EmulationStation
 
-
-Reboot & Enjoy
-
-(une configuration des manettes par l’utilitaire de la Recalbox peu être nécessaire)
-
-
-### III - EmulationStation
+### <a name='es-pres'></a>A - Présentation
 
 Lorsque vous allumez la recalbox, vous accédez au front end EmulationStation qui vous permet de lancer vos jeux, de régler certaines options ou de mettre à jour la recalbox.
 
@@ -307,3 +294,31 @@ Ensuite, branchez un clavier USB et un câble réseau sur la recalbox, et mainte
 
 ### IX - recalbox.conf
 Le fichier `recalbox.conf`, partagé via Samba dans le répertoire `system`, est utilisé pour modifier d'autres paramètres qui n'apparaîtront pas dans l'interface. Voir [[recalbox.conf|recalbox.conf-(FR)]]
+
+
+
+#### H - Manettes NES Original
+![](http://jumn.hd.free.fr/upload/upload/manette%20nes.jpg)
+
+Vous pouvez connecter vos manettes de Nes d’origine directement sur les GPIO du Raspberry Pi.
+Activer les drivers gamecon_gpio_rpi dans le fichier de configuration recalbox.conf section « E – GPIO Controllers » comme suis, et branchez vos fiches d’origine de nes en suivant ce schéma :
+
+__SCHÉMA Port NES/ Raspberry REV B GPIO__
+![](http://jumn.hd.free.fr/upload/upload/gpio.jpg)
+
+__recalbox.conf__
+
+```
+##gamecon controllers
+##enable gamecon controllers,
+enable_gamecon=1
+##gamecon_args
+gamecon_args=map=0,0,2,2
+```
+
+
+
+
+Reboot & Enjoy
+
+(une configuration des manettes par l’utilitaire de la Recalbox peu être nécessaire)
