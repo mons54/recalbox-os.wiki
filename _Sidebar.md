@@ -5,6 +5,7 @@
 - [[Manual 3.2.x (old)|Manual-3.2.x-(EN)]]
 - [[recalbox.conf|recalbox.conf-(EN)]]
 - [[recalbox.conf 3.2.x (old)|recalbox.conf-3.2.x-(EN)]]
+- [[Emulators|Emulators-(EN)]]
 - [[recalboxOS detailled|recalboxOS-detailled-(EN)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
 - [[Bug report|Bug-report-(EN)]]
