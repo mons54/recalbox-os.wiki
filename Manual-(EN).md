@@ -143,7 +143,7 @@ You can connect original controllers from PSOne, Nes, Snes, Megradrive and other
 
 #### <a name='virtualgamepads'></a>8 - Virtual Gamepads
 With Miroof's [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) you can add up to 4 controllers with your phones ! 
-Just start your Internet Navigator on your phone, and type the recalbox IP you can get in the setting menu  [NETWORK SETTINGS](#user-content-6---network-settings)
+Just start your Internet Navigator on your phone, and type the recalbox IP followed by the communication port (port=8081). You can get the recalbox IP in the setting menu  [NETWORK SETTINGS](#user-content-6---network-settings)
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones-350px.png)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones.png)
 
