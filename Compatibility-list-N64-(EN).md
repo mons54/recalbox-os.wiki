@@ -1,6 +1,6 @@
 Compatibility list of N64 games on recalbox V3.3.0
 
-| Games  | Region | Driver - N64 | Driver - Rice |
+| Games  | Region | Plugin - N64 | Plugin - Rice |
 | :------------ | :--------------: | :--------------: | :--------------: |  
 | Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: 
 | Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: 
