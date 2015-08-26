@@ -13,7 +13,7 @@
 - [[Peripheral Compatibility|Compatibility-(EN)]]
 - [[Credits|Credits-(EN)]]
 
-**Français**
+**Français** (En traduction pour la 3.3.0)
 - [[Home|Home-(FR)]]
 - [[Installation|Installation-(FR)]]
 - [[Notice|Notice-(FR)]]
