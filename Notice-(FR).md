@@ -19,8 +19,8 @@ http://www.recalbox.com
  - B - [Réglages système](#system-settings)
 - III - [EmulationStation](#es)
  - A - [Présentation](#es-pres)
- - B - [Settings](#es-settings)
-   - 1 - [System settings](#es-settings-sys)
+ - B - [Les options](#es-settings)
+   - 1 - [Les options système](#es-settings-sys)
     - 2 - [Game settings](#es-settings-games)
     - 3 - [Controller settings](#es-settings-controllers)
     - 4 - [UI settings](#es-settings-ui)
@@ -156,14 +156,28 @@ Mais si vous désirez un réglagler finement chaque émulateur un par un, vous d
 
 ### <a name='es-pres'></a>A - Présentation
 
-Lorsque vous allumez la recalbox, vous accédez au front end EmulationStation qui vous permet de lancer vos jeux, de régler certaines options ou de mettre à jour la recalbox.
+Lorsque vous allumez la recalbox, vous accédez à l'interface Emulationstation. Celle-ci vous permet de lancer vos jeux, de régler certaines options ou de mettre à jour la recalbox.
 
 Le premier écran est celui des Systèmes : 
-![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
+
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
 
 
 Il liste les consoles et systèmes disponibles. 
 
+
+### <a name='es-settings'></a>B - Les options
+
+En pressant start, vous serez en mesure de modifier certains réglages système.
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
+
+#### <a name='es-settings-sys'></a>1 - Les options système
+Vous accèderez aux **informations système**, **la sélection de la langue**, **aux réglages de l'overclocking**; **ceux de mise à jour** et **ceux de Kodi**.
+Vous pouvez modifier l'overclock de votre RPi1. Le classement des presets d'overclock, par ordre croissant de vitesse, donne : 
+*NONE* < *HIGH* < *TURBO* < *EXTREM*
+Le réglage Extrem peut annuler la garanti de votre RPi, mais il s'agit **du seul** qui vous donnera de bonnes performance avec tous les émulateurs du RPi1.
+
+Il est également conseiller d'overclocker le RPi2 si vous voulez émuler la N64.
 
 Chaque système propose une liste de jeux ou d’outils que vous pouvez lancer en appuyant sur la touche A.
 
