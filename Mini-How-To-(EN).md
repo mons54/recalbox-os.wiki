@@ -14,7 +14,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 #### Emulators
 - [[N64 : sound ok but black screen|N64 : sound ok but black screen-(EN)]]
 - [[Change controler mapping in FBA|Change controler mapping in FBA-(EN)]]
-- [[Compatibility-list-N64|Compatibility-list-N64-(EN))]]
+- [[Compatibility list N64|Compatibility list N64-(EN))]]
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
