@@ -1,100 +1,139 @@
-#recalbox 3.2.0
-#Notice v1
+#recalbox 3.3.X
+#Notice v1.0.2
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
-http://www.recalbox.fr
+http://www.recalbox.com
 
-Introduction
-- I - Première utilisation
-- II - Les manettes
- - A - Présentation
- - B - Recharge
- - C - Synchronisation
- - D - Ajouter une manette USB
- - E - Mapping des boutons
- - F - La manette est déréglée !
- - G - Boutons sur GPIO
- - H - Manettes Nes originale
-- III - EmulationStation
-- IV - Pendant le jeu
- - A - Sauvegarde
- - B - Commandes spéciales
-- V - Mises à jour
-- VI - Fonctionnalités réseau
- - A - Ajouter ses propres jeux
- - B - Captures d’écran
- - C - Faire une copie de ses sauvegardes
-- VI - La triche !
-- VIII - Problèmes
- - A - Problèmes avec la manette :
- - B - Autres problèmes
- - C - Ma recalbox ne fonctionne plus
- - D - Accès ROOT
-- IX - recalbox.conf
+- I - [Première utilisation](#first-use)
+- II - [Configuration](#configuration)
+ - A - [Les manettes](#controllers)
+   - 1 - [Les manettes PS3](#ps3controllers)
+    - 2 - [Les manettes XBox 360](#xboxcontrollers)
+    - 3 - [Ajouter une manette bluetooth](#btcontrollers)
+    - 4 - [Configurer une manette](#configurecontrollers)
+    - 5 - [Le mapping des boutons](#btnmapping)
+    - 6 - [Le mapping du clavier](#keyboardmapping)
+    - 7 - [GPIO controllers](#gpiocontrollers)
+    - 8 - [Virtual Gamepads](#virtualgamepads)
+ - B - [System settings](#system-settings)
+- III - [EmulationStation](#es)
+ - A - [Presentation](#es-pres)
+ - B - [Settings](#es-settings)
+   - 1 - [System settings](#es-settings-sys)
+    - 2 - [Game settings](#es-settings-games)
+    - 3 - [Controller settings](#es-settings-controllers)
+    - 4 - [UI settings](#es-settings-ui)
+    - 5 - [Sound settings](#es-settings-sound)
+    - 6 - [Network settings](#es-settings-network)
+ - C - [Controls](#controls)
+ - D - [Favorites](#favorites)
+ - E - [Scraper](#scrapper)
+- IV - [During the game](#duringgame)
+ - A - [Saves](#duringgame-saves)
+ - B - [Special commands](#duringgame-special)
+- V - [Updates](#updates)
+- VI - [Network features](#network)
+ - A - [Add your games](#network-add)
+ - B - [Scummvm Games](#network-scummvm)
+ - C - [Screenshots](#network-screenshots)
+ - D - [Save your saves](#saves)
+- VII - [Kodi Media Center](#kodi)
+- VIII - [Troubleshooting](#trouble)
+ - A - [Controllers](#trouble-controllers)
+ - B - [Other](#trouble-other)
+ - C - [Hard reset](#hard-reset)
+ - D - [Root Access](#root-access)
+- IX - [recalbox.conf](#recalbox.conf)
+
 
 
 
-### Introduction
+## Introduction
 La recalbox est un système permettant de retrouver le plaisir de jouer aux jeux retro old school, de façon simple et conviviale.
 
 Elle tourne sur un mini-ordinateur appelé Raspberry Pi, et utilise un ensemble d’émulateurs optimisés pour ce dernier.
 
-### I - Première utilisation
+## <a name='first-use'></a>I - Première utilisation
 Le package de la recalbox contient les éléments suivant :
-- La recalbox
+- Un raspberry Pi 1 ou 2
+- Une carte µSD/SD de 16GB ou plus
 - Un câble HDMI
-- Un câble d’alimentation micro-USB
-- Un adaptateur secteur USB 2 ports
-- Un câble USB -> mini USB avec deux ports USB
-- Deux manettes sans fil
-- Un adaptateur microSD -> SD
+- Une alimentation micro USB **>1.5AMP**
+- Une manette USB ou Bluetooth
 
-Lorsque vous voulez connecter la recalbox sur un téléviseur, reliez tout d’abord la recalbox avec la télévision à l’aide du câble HDMI.
+Référez vous à **[recalbox.com/diy](http://www.recalbox.com/diy)** pour plus d'informations à propos de votre première installation.
 
-Pour allumer la recalbox, il vous reste à brancher son alimentation : prenez le câble micro-USB et branchez le port USB sur l'un des ports de l’adaptateur secteur, et le port micro-USB sur la recalbox.
-Pour l'éteindre, appuyez sur le bouton de la manette et choisissez “Quitter” et “Éteindre le système”
+Une fois l'[[Installation|Installation-(FR)]] réalisée, la première chose à faire et de relier la recalbox avec la télévision à l’aide du câble HDMI.
+
+Pour allumer la recalbox, il vous suffit de brancher l'alimentation micro USB sur votre recalbox.
+De nombreuses manettes fonctionnent "out the box", mais si vous voulez configurer une manette USB, alors branchez une clavier USB à votre recalbox et regardez [Add an usb controller](#configurecontrollers)
+
+Pour éteindre le système :  pressez le bouton start de la manette et choisissez “Quitter” et “Éteindre le système”
 Vous pouvez ensuite débrancher l’alimentation dès que l’écran est en veille.
 
-### II - Les manettes
-La recalbox est fournie avec deux manettes sans fil.
+## <a name='configuration'></a>II - Configuration
 
-#### A - Présentation
-Les manettes fournies sont des manettes 10 boutons type DualShock 3.
-Les manettes se rechargent directement sur le secteur. Ne les branchez sur la recalbox que pour les synchroniser. Ne les branchez pas sur votre PC, sur votre PS3 ou sur tout autre périphérique. Ceci entraînerait une désynchronisation de la manette.
+### <a name='controllers'></a>A - Les manettes
+Les contrôlers _PS3 Dualshock_ et _Xbox 360_ sont supportés en mode « sans fil ». De nombreux contrôleurs **USB** and **Bluetooth** sont également supportés. Pour plus d'informations, regardez la [liste des périphériques compatibles.](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
 
-#### B - Recharge
-Les manettes se rechargent directement sur le secteur. Branchez l'un des deux embouts USB du câble USB sur le chargeur secteur, et le mini USB sur la manette. Les 4 LEDs de la manette clignotent lentement lorsqu’elle se recharge, et sont fixes lorsque la manette est entièrement rechargée.
+#### <a name='ps3controllers'></a>1 – Les manettes PS3
+Vous devez posséder un dongle bluetooth pour utiliser une manette sans fil PS3.
+Il vous est impossible de recharger votre manette via le Rpi, vous devez donc les recharger en utilisant directement l'alimentation USB.
+Ne branchez votre manette sur votre recalbox **uniquement** pour l'associer à cette dernière.
+Afin d'associer une _manette PS3_, branchez la sur votre recalbox et **attendez 10 secondes**. Ce délai passé, vous pouvez alors la débrancher et appuyer sur le bouton Home.
 
-#### C - Synchronisation
-Pour resynchroniser une manette à la recalbox, branchez les deux embouts USB du câble USB sur deux ports USB de la recalbox, et branchez la manette sur l’autre extrémité du câble.
-Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton HOME.
+Concernant les copies asiatiques de manettes PS3 dualshock 3 (GASIA or SHANWAN) regardez [[Pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
+For asian copy of the PS3 dualshock 3 (aka GASIA or SHANWAN) see [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
 
-#### D - Ajouter une manette USB
+#### <a name='xboxcontrollers'></a>2 – Les manettes XBox 360
+Les manettes sans fil Xbox 360 nécessitent un dongle spécifique pour fonctionner.
+Si vous possèdez une manette Xbox 360 filaire ou sans fil, il vous est conseillé d'activer le [le pilote xboxdrv via recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) pour profiter du meilleur support possible de votre manette.
+
+Puis redémarrez votre recalbox avec votre manette ou votre dongle branché.
+
+#### <a name='btcontrollers'></a>3 - Ajouter une manette bluetooth
+Pour ajouter une manette bluetooth, réglez votre manette sur le mode appairage.
+Puis allez dans le menu avec le bouton start de votre manette ou entrée de votre clavier et selectionnez ** Options manettes**.
+
+Selectionnez **Associer une manette bluetooth**:
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair.jpg)
+
+Une liste de manettes détectées apparaît, vous n'avez alors plus qu'à sélectionner votre manette et elle sera appairée ! Maintenant configurez votre manette si elle ne fait pas partie des manettes supportées !
+
+Pour les utilisateurs de **8bitdo**, regardez [[8bitdo on recalbox|8bitdo-on-recalbox-(FR)]]. 
+
+#### <a name='configurecontrollers'></a>4 - Configurer une manette
 Il est possible d’ajouter une manette ou un stick arcade en USB sur la recalbox.
 
-La plupart des modèles sont compatibles. Pour cela, après avoir branché votre manette ou stick USB, utilisez une manette recalbox afin d'appuyer sur START, puis allez dans le menu “Configurer les manettes” et sélectionnez “Configurer une manette”.
+La plupart des modèles sont compatibles., regardez la [liste de compatibilitée](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
 
+Après avoir branché votre manette/stick USB ou votre manette bluetooth appairée, pressez START sur une manette déjà configurée (ou la touche Entrée de votre clavier), puis allez dans le menu “Configurer les manettes”.
 
-Comme indiqué, maintenez ensuite un bouton de la manette à configurer, et configurez les touches indiquées une à une.
+Vous n'avez plus qu'à suivre les instructions.
+
+Le dernier bouton, le **HOTKEY** est un bouton qui va activer les combinaisons de touche, (regardez [Special commands]()). Il est recommandé d'utiliser **L3** (le click du joystick sur une dualshock) ou _**SELECT**_.
 
 Le nom des touches est basé sur les boutons de la Super Nintendo : 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
- 
+Les boutons L et R (avec L2 R2 L3 L3) sont basés sur les manettes Playstation.
 
-De retour à l'écran de configuration des manettes, sélectionnez dans la liste une manette pour le joueur 1 et/ou le joueur 2, et c’est terminé, les émulateurs sont configurés !
+Pour passer les boutons que vous n'avez pas, pressez un bouton pendant 2 secondes. La configuration passera automatiquement au bouton suivant.
 
+De retour à l'écran de configuration des manettes, vous pouvez assigner une manette à un joueur. _Votre manette est maintenant configurée !_
 
-#### E - Mapping des boutons
-Nous avons essayé de faire correspondre au maximum les boutons de la manette recalbox avec ceux des manettes originales des consoles. Par exemple pour la Super Nintendo, qui possède 6 boutons plus START et SELECT, les quatre boutons frontaux de la manette correspondent parfaitement aux boutons de la manette originale, L et R sont utilisés pour les gâchettes.
+#### <a name='btnmapping'></a>5 - Le mapping des boutons
 
-Pour les manettes à deux boutons (nes, master system, pc engine, etc…), ce sont les boutons A et B qui sont utilisés. 
+Pour les manettes à 6 boutons (snes, psx, arcade etc), les boutons sont mappés pour correspondre à ceux de la manette originale.
+Pour les manettes à 2 boutons (nes, pcengine, gameboy etc) les boutons mappés sont B et A.
 
-#### F - La manette est déréglée !
-Si vous avez totalement déréglé la manette, vous pouvez brancher un clavier USB sur la recalbox et appuyer sur Entrée pour accéder au menu, puis sur S pour entrer dans un menu. Vous pouvez donc reconfigurer la manette de la sorte.
+#### <a name='keyboardmapping'></a>6 - Le mapping du clavier
 
-#### G - Boutons sur GPIO
+Si vous avez totalement raté la configuration de votre manette ou que vous voulez simplement configurer une manette, vous pouvez brancher un clavier USB sur la recalbox.
+Entrée est **START**, Espace est **SELECT**, Q est **RETOUR**, S est **OK**
+
+#### <a name='gpiocontrollers'></a>7 - GPIO controllers
 Vous pouvez connecter vos boutons et joysticks arcade directement sur les GPIO du Raspberry Pi.
 Activez les Manettes GPIO dans le menu de configuration des manettes et branchez vos boutons en suivant ce schéma : 
 
