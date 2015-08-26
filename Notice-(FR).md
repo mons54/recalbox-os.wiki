@@ -140,7 +140,7 @@ Vous pouvez également connecter des manettes originales de PSOne, Nes, Snes, Me
 #### <a name='virtualgamepads'></a>8 - Virtual Gamepads
 
 Avec le projet de Miroof [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) vous pouvez ajouter jusqu'à 4 manettes avec vos smartphones/tablettes !
-Démarrez le naviguateur web de votre smartphone, puis tapez l'adresse IP de votre recalbox suivie du port de communication (port=8081). Vous pouvez trouver l'adresse IP de votre recalbox dans le menu [Réglages réseau](#user-content-6---network-settings)
+Démarrez le naviguateur web de votre smartphone, puis tapez l'adresse IP de votre recalbox suivie du port de communication (port=8080). Vous pouvez trouver l'adresse IP de votre recalbox dans le menu [Réglages réseau](#user-content-6---network-settings)
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones-350px.png)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones.png)
 
