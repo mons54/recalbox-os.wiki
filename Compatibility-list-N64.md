@@ -3,7 +3,7 @@
 | :------------ | :------------------- | :------------------- | :------------------- |  
 | Super Mario 64      | PAL | :white_check_mark: | :white_check_mark: 
 | Mario Kart 64 | PAL | :white_check_mark: | :eight_pointed_black_star: 
-| Zelda Ocarina of Time   | PAL | :X: | :white_check_mark: |
+| Zelda Ocarina of Time   | PAL | :x:  | :white_check_mark: |
 
 
-:white_check_mark: OK - :eight_pointed_black_star: Average - :X: NOK
+:white_check_mark: OK - :eight_pointed_black_star: Average - :x: : NOK
