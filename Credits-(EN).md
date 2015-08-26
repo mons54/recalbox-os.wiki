@@ -7,7 +7,7 @@ EmulationStation : http://emulationstation.org/
 EmulationStation UI Design & original ’simple’ stock theme: Nils Bonenberger - http://blog.nilsbyte.de/
 
 Emulators :
-* retroarch cores : http://www.libretro.com/
+* retroarch and libretro cores : http://www.libretro.com/
 * piFBA : https://code.google.com/p/pifba/
 * mupen64 : https://github.com/mupen64plus/
 
