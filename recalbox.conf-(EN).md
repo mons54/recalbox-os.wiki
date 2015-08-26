@@ -1,8 +1,10 @@
 ## Introduction 
 
 The recalbox have an advanced configuration tool nammed `recalbox.conf` and allows you to modify some options not available in emulationstation.  
-The file is available on the network in a directory named `system` that contains `recalbox.conf`
-The file is located on the system at `/recalbox/share/system/recalbox.conf` 
+
+You can edit the file by either : 
+- Use the network shared folders of the recalbox. The file is available in a directory named **`system`** that contains **`recalbox.conf`**
+- You can [[connect as root|Root-access-on-terminal-(EN)]] and edit the file on the system at `/recalbox/share/system/recalbox.conf` 
 
 **For Windows users** : You must use a real text edition software, like **NotePad++**. The default windows text editor would insert bad chars in the file. 
 
