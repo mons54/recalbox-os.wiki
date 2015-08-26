@@ -4,10 +4,9 @@ The recalbox support the official controllers by default. But if you have a GASI
 `controllers.ps3.driver=official`
 
 | Model  | Driver  |
-| :------------ | :--------------- | 
-| Sixaxis       | `official`       |
-| Dualshock3    | `official`       |
-| US Sixaxis    | `shanwan`        |
-| Shanwan       | `shanwan`        |
-| Gasia         | `gasia`          |
-
+| :------------ | :------------------- | 
+| Sixaxis       | `official`           |
+| Dualshock3    | `official`           |
+| US Sixaxis    | `shanwan` :question: |
+| Shanwan       | `shanwan`            |
+| Gasia         | `gasia`              |
