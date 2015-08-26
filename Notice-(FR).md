@@ -84,7 +84,6 @@ Ne branchez votre manette sur votre recalbox **uniquement** pour l'associer à c
 Afin d'associer une _manette PS3_, branchez la sur votre recalbox et **attendez 10 secondes**. Ce délai passé, vous pouvez alors la débrancher et appuyer sur le bouton Home.
 
 Concernant les copies asiatiques de manettes PS3 dualshock 3 (GASIA or SHANWAN) regardez [[Pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
-For asian copy of the PS3 dualshock 3 (aka GASIA or SHANWAN) see [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
 
 #### <a name='xboxcontrollers'></a>2 – Les manettes XBox 360
 Les manettes sans fil Xbox 360 nécessitent un dongle spécifique pour fonctionner.
