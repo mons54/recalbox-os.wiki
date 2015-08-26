@@ -180,6 +180,8 @@ You can change the overclock of your RPi1. The overclock speed order is :
 *NONE* < *HIGH* < *TURBO* < *EXTREM*  
 Extrem may void your warranty but is **the only one** that will give you really good performance for all emulators on RPi1.
 
+It is also recommended to overclock your RPi2, if you want emulate the N64.
+
 #### <a name='es-settings-games'></a>2 - GAME SETTINGS
 You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
 The **rewind** option allow you to turn back time in games.  
