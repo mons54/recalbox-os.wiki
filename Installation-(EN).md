@@ -1,5 +1,5 @@
 You can install the recalboxOS on a fat32 formatted sd card.  
-**You must use at least a 16GB micro sd card, and we recommend the Sandisk Ultra series.**  
+**You must use at least a 8GB micro sd card, and we recommend the Sandisk Ultra series.**  
 
 Use a card formater software from https://www.sdcard.org/downloads/formatter_4/ on Windows and MacOSX, or gparted on linux.
 
