@@ -19,7 +19,7 @@ http://www.recalbox.com
  - B - [Réglages système](#system-settings)
 - III - [EmulationStation](#es)
  - A - [Présentation](#es-pres)
- - B - [Options](#es-settings)
+ - B - [Options dans Emulationstion](#es-settings)
    - 1 - [Options système](#es-settings-sys)
     - 2 - [Options des jeux](#es-settings-games)
     - 3 - [Options des manettes](#es-settings-controllers)
@@ -142,14 +142,14 @@ Vous pouvez également connecter des manettes originales de PSOne, Nes, Snes, Me
 #### <a name='virtualgamepads'></a>8 - Virtual Gamepads
 
 Avec le projet de Miroof [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) vous pouvez ajouter jusqu'à 4 manettes avec vos smartphones/tablettes !
-Démarrez le naviguateur web de votre smartphone, puis tapez l'adresse IP de votre recalbox suivie du port de communication (port=8080). Vous pouvez trouver l'adresse IP de votre recalbox dans le menu [Réglages réseau](#user-content-6---network-settings)
+Démarrez le naviguateur web de votre smartphone, puis tapez l'adresse IP de votre recalbox suivie du port de communication (port=8080). Vous pouvez trouver l'adresse IP de votre recalbox dans le menu [Options réseau](#es-settings-network)
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones-350px.png)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones.png)
 
 Pour plus d'informations, regardez [[Virtual Gamepad|Virtual-Gamepad-(FR)]]
 
 ### <a name='system-settings'></a>B - Réglages système
-Vous avez deux possibilitées de configurer votre recalbox. L'interface de Emulationstation propose de nombreuses options de configurations. Voir [Réglages de EmulationStation](#es-settings)
+Vous avez deux possibilitées de configurer votre recalbox. L'interface de Emulationstation propose de nombreuses options de configurations. Voir [Options dans Emulationstion](#es-settings)
 
 Mais si vous désirez un réglagler finement chaque émulateur un par un, vous devez regarder **[[recalbox.conf|recalbox.conf-(FR)]]**
 
@@ -168,7 +168,7 @@ Le premier écran est celui des Systèmes :
 Il liste les consoles et systèmes disponibles. 
 
 
-### <a name='es-settings'></a>B - OPTIONS
+### <a name='es-settings'></a>B - OPTIONS dans Emulationstion
 
 En pressant start, vous serez en mesure de modifier certains réglages système.
 
