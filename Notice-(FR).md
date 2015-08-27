@@ -64,7 +64,7 @@ Le package de la recalbox contient les éléments suivant :
 
 Référez vous à **[recalbox.com/diy](http://www.recalbox.com/diy)** pour plus d'informations à propos de votre première installation.
 
-Une fois l'[[Installation|Installation-(FR)]] réalisée, la première chose à faire et de relier la recalbox avec la télévision à l’aide du câble HDMI.
+Une fois [[l'installation|Installation-(FR)]] réalisée, la première chose à faire et de relier la recalbox avec la télévision à l’aide du câble HDMI.
 
 Pour allumer la recalbox, il vous suffit de brancher l'alimentation micro USB sur votre recalbox.
 De nombreuses manettes fonctionnent "out the box", mais si vous voulez configurer une manette USB, alors branchez une clavier USB à votre recalbox et regardez [Ajouter une manette USB](#configurecontrollers)
@@ -328,7 +328,7 @@ Il faut réinitialiser la manette. Utilisez un trombone pour appuyer sur le bout
 
 - Bordures noires, image trop grande   
 Utilisez la télécommande de la télévision pour accéder aux paramètres d’affichage. Il faut régler l’affichage sur  “1:1 pixel” ou “tout afficher“ pour que la TV ne perde pas une partie de l’image.
-Sinon, regardez[[Overscan settings|Overscan-settings-(EN)]] pour plus d'informations.
+Sinon, regardez [[Overscan settings|Overscan-settings-(FR)]] pour plus d'informations.
 
 - Ecran noir sur un écran de PC
 Si vous avez une écran noir lorsque que vous utilisez un écran de PC (hdmi ou dvi), éditez le fichier config.txt (touche majuscule du clavier au boot) et retirez la ligne hdmi_drive=2
