@@ -19,12 +19,14 @@ The tricks beside do not appear in the Manual because they are not to be used by
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
 - [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
+- [[Set image size with overscan|Overscan-settings-(EN)]]
 
 #### Controllers
 - [[Connect bluetooth controller with hcitool and hidd manually|Connect-bluetooth-controller-with-hcitool-and-hidd-manually-(EN)]]
 - [[Test your joysticks with jstest|Test-your-joystick-with-jstest-(EN)]]
 - [[GPIO Controllers|GPIO-controllers-(EN)]]
 - [[Play with your original controllers with DB9 and Gamecon|DB9-and-Gamecon-controllers-(EN)]]
+- [[Play with your smartphone with Virtual Gamepads|Virtual-Gamepad-(EN)]]
 
 #### Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
