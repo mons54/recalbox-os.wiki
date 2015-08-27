@@ -7,48 +7,48 @@ http://www.recalbox.com
 
 - I - [Première utilisation](#first-use)
 - II - [Configuration](#configuration)
- - A - [Les manettes](#controllers)
-   - 1 - [Les manettes PS3](#ps3controllers)
-    - 2 - [Les manettes XBox 360](#xboxcontrollers)
+ - A - [Manettes](#controllers)
+   - 1 - [Manettes PS3](#ps3controllers)
+    - 2 - [Manettes XBox 360](#xboxcontrollers)
     - 3 - [Ajouter une manette bluetooth](#btcontrollers)
     - 4 - [Configurer une manette](#configurecontrollers)
-    - 5 - [Le mapping des boutons](#btnmapping)
-    - 6 - [Le mapping du clavier](#keyboardmapping)
-    - 7 - [Les contrôleurs GPIO](#gpiocontrollers)
+    - 5 - [Mapping des boutons](#btnmapping)
+    - 6 - [Mapping du clavier](#keyboardmapping)
+    - 7 - [Contrôleurs GPIO](#gpiocontrollers)
     - 8 - [Virtual Gamepads](#virtualgamepads)
  - B - [Réglages système](#system-settings)
 - III - [EmulationStation](#es)
  - A - [Présentation](#es-pres)
- - B - [Les options](#es-settings)
-   - 1 - [Les options système](#es-settings-sys)
-    - 2 - [Game settings](#es-settings-games)
-    - 3 - [Controller settings](#es-settings-controllers)
-    - 4 - [UI settings](#es-settings-ui)
-    - 5 - [Sound settings](#es-settings-sound)
-    - 6 - [Network settings](#es-settings-network)
- - C - [Controls](#controls)
- - D - [Favorites](#favorites)
+ - B - [Options](#es-settings)
+   - 1 - [Options système](#es-settings-sys)
+    - 2 - [Options des jeux](#es-settings-games)
+    - 3 - [Options des manettes](#es-settings-controllers)
+    - 4 - [Options de l'interface](#es-settings-ui)
+    - 5 - [Options du son](#es-settings-sound)
+    - 6 - [Options réseau](#es-settings-network)
+ - C - [Contrôles](#controls)
+ - D - [Favoris](#favorites)
  - E - [Scraper](#scrapper)
-- IV - [During the game](#duringgame)
- - A - [Saves](#duringgame-saves)
- - B - [Special commands](#duringgame-special)
-- V - [Updates](#updates)
-- VI - [Network features](#network)
- - A - [Add your games](#network-add)
- - B - [Scummvm Games](#network-scummvm)
- - C - [Screenshots](#network-screenshots)
- - D - [Save your saves](#saves)
+- IV - [Pendant le jeu](#duringgame)
+ - A - [Sauvegardes](#duringgame-saves)
+ - B - [Commandes spéciales](#duringgame-special)
+- V - [Mises à jour](#updates)
+- VI - [Fonctionnalités réseau](#network)
+ - A - [Ajouter ses propres jeux](#network-add)
+ - B - [Jeux Scummvm](#network-scummvm)
+ - C - [Captures d’écran](#network-screenshots)
+ - D - [Faire une copie de ses sauvegardes](#saves)
 - VII - [Kodi Media Center](#kodi)
-- VIII - [Troubleshooting](#trouble)
- - A - [Controllers](#trouble-controllers)
- - B - [Other](#trouble-other)
- - C - [Hard reset](#hard-reset)
- - D - [Root Access](#root-access)
+- VIII - [Dépannage](#trouble)
+ - A - [Manettes](#trouble-controllers)
+ - B - [Autres problèmes](#trouble-other)
+ - C - [Restauration complète de la recalbox](#hard-reset)
+ - D - [Accès ROOT](#root-access)
 - IX - [recalbox.conf](#recalbox.conf)
 
 
 
-
+
 ## Introduction
 La recalbox est un système permettant de retrouver le plaisir de jouer aux jeux retro old school, de façon simple et conviviale.
 
@@ -74,10 +74,10 @@ Vous pouvez ensuite débrancher l’alimentation dès que l’écran est en veil
 
 ## <a name='configuration'></a>II - Configuration
 
-### <a name='controllers'></a>A - Les manettes
+### <a name='controllers'></a>A - Manettes
 Les contrôlers _PS3 Dualshock_ et _Xbox 360_ sont supportés en mode « sans fil ». De nombreux contrôleurs **USB** and **Bluetooth** sont également supportés. Pour plus d'informations, regardez la [liste des périphériques compatibles.](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
 
-#### <a name='ps3controllers'></a>1 – Les manettes PS3
+#### <a name='ps3controllers'></a>1 – Manettes PS3
 Vous devez posséder un dongle bluetooth pour utiliser une manette sans fil PS3.
 Il vous est impossible de recharger votre manette via le Rpi, vous devez donc les recharger en utilisant directement l'alimentation USB.
 Ne branchez votre manette sur votre recalbox **uniquement** pour l'associer à cette dernière.
@@ -85,7 +85,7 @@ Afin d'associer une _manette PS3_, branchez la sur votre recalbox et **attendez 
 
 Concernant les copies asiatiques de manettes PS3 dualshock 3 (GASIA or SHANWAN) regardez [[Pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
 
-#### <a name='xboxcontrollers'></a>2 – Les manettes XBox 360
+#### <a name='xboxcontrollers'></a>2 – Manettes XBox 360
 Les manettes sans fil Xbox 360 nécessitent un dongle spécifique pour fonctionner.
 Si vous possèdez une manette Xbox 360 filaire ou sans fil, il vous est conseillé d'activer le [le pilote xboxdrv via recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28FR%29) pour profiter du meilleur support possible de votre manette.
 
@@ -96,6 +96,7 @@ Pour ajouter une manette bluetooth, réglez votre manette sur le mode appairage.
 Puis allez dans le menu avec le bouton start de votre manette ou entrée de votre clavier et sélectionnez ** Options manettes**.
 
 Sélectionnez **Associer une manette bluetooth**:
+
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair.jpg)
 
 Une liste de manettes détectées apparaît, vous n'avez alors plus qu'à sélectionner votre manette et elle sera appairée ! Maintenant configurez votre manette si elle ne fait pas partie des manettes supportées !
@@ -114,6 +115,7 @@ Vous n'avez plus qu'à suivre les instructions.
 Le dernier bouton, le **HOTKEY** est un bouton qui va activer les combinaisons de touche, (regardez [Les commandes spéciales]()). Il est recommandé d'utiliser **L3** (le click du joystick sur une dualshock) ou _**SELECT**_.
 
 Le nom des touches est basé sur les boutons de la Super Nintendo : 
+
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
 Les boutons L et R (avec L2 R2 L3 L3) sont basés sur les manettes Playstation.
@@ -122,17 +124,17 @@ Pour passer les boutons que vous n'avez pas, pressez un bouton pendant 2 seconde
 
 De retour à l'écran de configuration des manettes, vous pouvez assigner une manette à un joueur. _Votre manette est maintenant configurée !_
 
-#### <a name='btnmapping'></a>5 - Le mapping des boutons
+#### <a name='btnmapping'></a>5 - Mapping des boutons
 
 Pour les manettes à 6 boutons (snes, psx, arcade etc), les boutons sont mappés pour correspondre à ceux de la manette originale.
 Pour les manettes à 2 boutons (nes, pcengine, gameboy etc) les boutons mappés sont B et A.
 
-#### <a name='keyboardmapping'></a>6 - Le mapping du clavier
+#### <a name='keyboardmapping'></a>6 - Mapping du clavier
 
 Si vous avez totalement raté la configuration de votre manette ou que vous voulez simplement configurer une manette, vous pouvez brancher un clavier USB sur la recalbox.
 Entrée est **START**, Espace est **SELECT**, Q est **RETOUR**, S est **OK**
 
-#### <a name='gpiocontrollers'></a>7 - Les contrôleurs GPIO 
+#### <a name='gpiocontrollers'></a>7 - Contrôleurs GPIO 
 Vous pouvez connecter vos boutons et joysticks arcade directement sur les GPIO du Raspberry Pi. Regardez [[Les contrôleurs GPIO |GPIO-controllers-(FR)]]
 
 Vous pouvez également connecter des manettes originales de PSOne, Nes, Snes, Megradrive , etc. Regardez [[Les contrôleurs DB9 et Gamecon|DB9-and-Gamecon-controllers-(FR)]]
@@ -166,9 +168,10 @@ Le premier écran est celui des Systèmes :
 Il liste les consoles et systèmes disponibles. 
 
 
-### <a name='es-settings'></a>B - Les options
+### <a name='es-settings'></a>B - OPTIONS
 
 En pressant start, vous serez en mesure de modifier certains réglages système.
+
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
 #### <a name='es-settings-sys'></a>1 - OPTIONS SYSTEME
@@ -182,6 +185,7 @@ Il est également conseiller d'overclocker le RPi2 si vous voulez émuler la N64
 #### <a name='es-settings-games'></a>2 - OPTIONS DES JEUX
 Ce menu propose comme réglages :  **format jeux** (16/9, 4/3), **lisser les jeux** et **rembobinage**
 L'option **rembobinage** vous authorise à effectuer des retours dans le temps lors de votre partie.
+
 :warning: _Cela peut ralentir certains émulateurs (snes, psx)_ si vous l'activez par défaut. Vous pouvez l'activer que pour certains émulateur via [[recalbox.conf|recalbox.conf-(FR)]].
 
 #### <a name='es-settings-controllers'></a>3 - OPTIONS MANETTES
@@ -202,7 +206,7 @@ Problème connu : Il est impossible de saisir certains caractères nécessaires 
 si vous rencontre ce soucis, configurez alors votre accès wifi directement dans le fichier  [[recalbox.conf|recalbox.conf-(FR)]].
 
 
-### <a name='controls'></a>C - Les contrôles
+### <a name='controls'></a>C - Contrôles
 
 **Les commandes dans l'interface :**
 
@@ -221,13 +225,13 @@ Lorsque vous sélectionnez un système avec la A, l'écran change et vous accéd
 Une fois le jeu lancé, reportez-vous à la section *Pendant le jeu* pour connaître les options disponibles.
 
 
-### <a name='favorites'></a>D - Les favoris
+### <a name='favorites'></a>D - Favoris
 
 vosu pouvez définir un jeux comme favoris en pressant la touche Y. Le jeu sera alors placé en début de liste avec une ☆ devant son nom.
 Le système doit être éteint proprement en utilisant le menu de emulationstation pour que que la liste de jeux en favoris soit sauvegardée et que vous la retrouviez au prochain démarrage.
 
 
-### <a name='scrapper'></a>E - Le scraper
+### <a name='scrapper'></a>E - Scraper
 
 Pour chaque jeu, vous pouvez obtenir des information (pochette, résumé, etc...) qui seront affichées dans le menu de sélection des jeux de emulationstation. Pressez **START** et aller dans **SCRAPER**. Suivez alors les instructions à l'écran.
 
