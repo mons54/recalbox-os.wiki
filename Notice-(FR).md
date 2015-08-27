@@ -344,7 +344,7 @@ Attention, cette procédure efface toutes les données.
 - Vous pouvez vous connecter via SSH à la recalbox. 
 - Vous pouvez accéder directement à un terminal en quittant emulationstation avec F4 et en appuyant sur ALT+F2
 
-Plus d'information dans [[Mini HowTo - Root access on terminal|accès-root-sur-Terminal--(FR)]]
+Plus d'information dans [[Mini HowTo - Accès ROOT avec un terminal|accès-root-sur-Terminal--(FR)]]
 
 ## <a name='recalbox.conf'></a>IX - recalbox.conf
 Le fichier `recalbox.conf`, partagé via Samba dans le répertoire `system`, est utilisé pour modifier d'autres paramètres qui n'apparaîtront pas dans l'interface. Voir [[recalbox.conf|recalbox.conf-(FR)]]
