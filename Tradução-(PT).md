@@ -1,4 +1,4 @@
-Se voce quer participar da tradução da interface gráfica, voce pode fazer o download do arquivo Francês de tradolão e modificar todas as entradas chamadas `msgstr` , baseando sua tradução no Inglês `msgid` correspondente.
+Se voce quer participar da tradução da interface gráfica, voce pode fazer o download do arquivo Francês de tradução e modificar todas as entradas chamadas `msgstr`, baseando sua tradução no Inglês `msgid` correspondente.
 
 https://github.com/digitalLumberjack/recalbox-emulationstation/blob/recalbox-buildroot/locale/lang/fr/LC_MESSAGES/emulationstation2.po
 
