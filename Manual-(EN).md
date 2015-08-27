@@ -279,7 +279,8 @@ If you configured the wifi or plugged an Ethernet cable on the recalbox, it shar
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1.jpg)
 
-
+If you don't see the recalbox in your network, try to type **\\\\RECALBOX** in the explorer address bar. If it doesn't work, go in the recalbox menu, __NETWORK SETTINGS__ and note the ip.
+Then type your ip in the explorer address bar, for example **\\\\192.168.1.30**
 
 You can access all recalbox shared folders :
 
