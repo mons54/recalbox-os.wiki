@@ -112,7 +112,7 @@ Après avoir branché votre manette/stick USB ou votre manette bluetooth appair�
 
 Vous n'avez plus qu'à suivre les instructions.
 
-Le dernier bouton, le **HOTKEY** est un bouton qui va activer les combinaisons de touche, (regardez [Les commandes spéciales]()). Il est recommandé d'utiliser **L3** (le click du joystick sur une dualshock) ou _**SELECT**_.
+Le dernier bouton, le **HOTKEY** est un bouton qui va activer les combinaisons de touche, (regardez [Les commandes spéciales](#duringgame-special)). Il est recommandé d'utiliser **L3** (le click du joystick sur une dualshock) ou _**SELECT**_.
 
 Le nom des touches est basé sur les boutons de la Super Nintendo : 
 
