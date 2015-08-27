@@ -1,3 +1,8 @@
+### Recalbox Network Settings
+
+**Since 3.3.0** :  
+Press *Start* and go to Network Settings. The current IP is displayed here.
+
 ### Prerequisites
 
 * Ensure that your recalbox is running and connected to the LAN with ethernet cable or wifi
