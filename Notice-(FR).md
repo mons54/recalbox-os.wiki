@@ -171,7 +171,7 @@ Il liste les consoles et systèmes disponibles.
 En pressant start, vous serez en mesure de modifier certains réglages système.
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
-#### <a name='es-settings-sys'></a>1 - Les options système
+#### <a name='es-settings-sys'></a>1 - OPTIONS SYSTEME
 Vous accèderez aux **informations système**, **la sélection de la langue**, **aux réglages de l'overclocking**; **ceux de mise à jour** et **ceux de Kodi**.
 Vous pouvez modifier l'overclock de votre RPi1. Le classement des presets d'overclock, par ordre croissant de vitesse, donne : 
 *NONE* < *HIGH* < *TURBO* < *EXTREM*
@@ -179,39 +179,76 @@ Le réglage Extrem peut annuler la garanti de votre RPi, mais il s'agit **du seu
 
 Il est également conseiller d'overclocker le RPi2 si vous voulez émuler la N64.
 
-Chaque système propose une liste de jeux ou d’outils que vous pouvez lancer en appuyant sur la touche A.
+#### <a name='es-settings-games'></a>2 - OPTIONS DES JEUX
+Ce menu propose comme réglages :  **format jeux** (16/9, 4/3), **lisser les jeux** et **rembobinage**
+L'option **rembobinage** vous authorise à effectuer des retours dans le temps lors de votre partie.
+:warning: _Cela peut ralentir certains émulateurs (snes, psx)_ si vous l'activez par défaut. Vous pouvez l'activer que pour certains émulateur via [[recalbox.conf|recalbox.conf-(FR)]].
+
+#### <a name='es-settings-controllers'></a>3 - OPTIONS MANETTES
+C'est ici que vous pouvez configurer vos manettes.
+
+#### <a name='es-settings-ui'></a>4 - OPTIONS DE L'INTERFACE
+Ce menu propose l'accès aux réglages de l'interface. Si l'image de votre recalbox a des bords noirs ou que l'image est recadrée, vous pouvez alors activer l'option overscan. Pour plus d'informations, regardez [[Overscan settings|Overscan-settings-(FR)]].
+
+#### <a name='es-settings-sound'></a>5 - OPTIONS DU SON
+Ce menu propose de désactiver ou activer les **musiques de fond** dans emulationstation, régler le **volume du système** et sélectionner  la **sortie audio** (*auto*, *jack* ou *hdmi*) .
+Afin de forcer la sortie analogique, sélectionnez **jack**.
+
+#### <a name='es-settings-network'></a>6 - OPTIONS RESEAU
+Ce menu propose d'activer et configurer le **wifi**, le **nom du le réseau** et d'obtenir **l'adresse IP** de votre recalbox.
+Saisissez  le SSID et la clé de votre réseau wifi avec un clavier. Une fois les informations validées, le wifi sera activé.
+
+Problème connu : Il est impossible de saisir certains caractères nécessaires à vos informations réseau.
+si vous rencontre ce soucis, configurez alors votre accès wifi directement dans le fichier  [[recalbox.conf|recalbox.conf-(FR)]].
 
 
+### <a name='controls'></a>C - Les contrôles
+
+**Les commandes dans l'interface :**
+
+A → Sélectionner
+B → Retour  
+Y → Favoris  
+X → Démarrer Kodi  
+Start → Menu  
+Select → Options  
+R → Page Suivante   
+L → Page Précédente 
+
+
+Lorsque vous sélectionnez un système avec la A, l'écran change et vous accédez à votre liste de jeux disponibles. 
 
 Une fois le jeu lancé, reportez-vous à la section *Pendant le jeu* pour connaître les options disponibles.
-Pour l'éteindre, appuyez sur le bouton de la manette et choisissez “Quitter” et “Éteindre le système”.
+
+
+### <a name='favorites'></a>D - Les favoris
+
+vosu pouvez définir un jeux comme favoris en pressant la touche Y. Le jeu sera alors placé en début de liste avec une ☆ devant son nom.
+Le système doit être éteint proprement en utilisant le menu de emulationstation pour que que la liste de jeux en favoris soit sauvegardée et que vous la retrouviez au prochain démarrage.
+
+
+### <a name='scrapper'></a>E - Le scraper
+
+Pour chaque jeu, vous pouvez obtenir des information (pochette, résumé, etc...) qui seront affichées dans le menu de sélection des jeux de emulationstation. Pressez **START** et aller dans **SCRAPER**. Suivez alors les instructions à l'écran.
 
 
 
+## <a name='duringgame'></a>IV - Pendant le jeu
 
-Les commandes du front end :
+### <a name='duringgame-saves'></a>A - Sauvegarde 
+Les émulateurs proposent une option très utile : la "save state". C’est une sauvegarde rapide du jeu qui vous permet de le recharger, plus tard, à cet endroit précis.
 
-A -> Sélectionner  
-B -> Retour  
-START -> Menu  
-SELECT -> Options  
-R -> Page suivante   
-L -> Page précédente 
-
-
-### IV - Pendant le jeu
-
-#### A - Sauvegarde 
-Les émulateurs permettent de faire une sauvegarde d’état. C’est une sauvegarde rapide qui enregistre l’état du jeu à l’instant où vous appuyez sur la combinaison de touches correspondante.
 Avec ce système, plus besoin d’aller chercher un point de sauvegarde ou de recommencer les jeux depuis le début !
 
-Vous pouvez utiliser ce que l’on appelle des Slots pour sauvegarder l’état du jeu. Un Slot est juste un emplacement de sauvegarde. 
-Vous pouvez par exemple sauvegarder votre progression sur le Slot 0, puis si vous entrez dans un niveau difficile, utiliser le Slot 1 lorsque vous sauvegardez. De cette façon, si vous voulez sortir du niveau, vous avez toujours la possibilité de charger le Slot 0.
+Vous pouvez utiliser ce que l’on appelle des "slots" pour sauvegarder plusieurs "save state" pour le même jeu.
 
-#### B - Commandes spéciales
+Pour effectuer une "save state", faites la combinaison **Hotkey** + **Y** en jeu.
+
+
+### <a name='duringgame-special'></a>B - Commandes spéciales
 Lorsque vous êtes dans le jeu, des commandes spéciales sont disponibles : 
 
-Appuyez en même temps sur le bouton Hotkey (par défaut HOME ou “P3” situé au milieu de la manette) et sur un des boutons suivant : 
+Appuyez en même temps sur le bouton Hotkey et sur un des boutons suivant : 
 
 Y -> Sauvegarder l'état  
 X -> Charger l'état  
@@ -223,116 +260,87 @@ L1 -> Screenshot
 RIGHT -> Accélérer le jeu  
 
 Dans FBA et Mame, utilisez la touche SELECT pour ajouter un crédit.
+Dans mamen if votre hotkey est définie sur Select, vous devrez quitter le jeu avec **R1 + Start** (afin de pouvoir ajouter des crédit avec Select).
 
-### V - Mises à jour
-La mise à jour de la recalbox se fait via le menu, accessible en appuyant sur START. Branchez un câble réseau sur la recalbox, sélectionnez “Mettre à jour la recalbox” et appuyez sur A.
+Pour accéder au menu de configuration de retroarch, pressez *Hotkey* + *B*
+Si vous désirez configurer retroarch et sauvegarder votre configuration, activez l'option "Save settings on Exit" dans le menu de retroarch. une fois cette option activée, toutes les modification effectuées dans le menu seront sauvegardées.
+
+### <a name='updates'></a>V - Mises à jour
+La mise à jour de la recalbox se fait via le menu, accessible en appuyant sur START. Configurez votre wifi ou branchez un câble réseau sur la recalbox, sélectionnez "OPTIONS SYSTEME" “Mettre à jour la recalbox” et "Démarrer la mise à jour".
 
 Le système redémarre après la mise à jour !
 
-
-### VI - Fonctionnalités réseau
-Lorsque vous branchez un câble réseau sur la recalbox, celle-ci partage automatiquement des dossiers sur le réseau. Sur votre ordinateur, allez dans l’onglet “Réseau” de l'explorateur Windows et sélectionnez la recalbox :
-![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau-recalbox.jpg)
 
+## <a name='network'></a>VI - Fonctionnalités réseau
+Lorsque vous configurez votre wifi ou branchez un câble réseau sur la recalbox, celle-ci partage automatiquement des dossiers sur le réseau local. Sur votre ordinateur, allez dans l’onglet “Réseau” de l'explorateur Windows et sélectionnez la recalbox :
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1.jpg)
 
+Si vous ne voyez pas votre recalbox sur le réseau, essayez de taper **\\\\RECALBOX** dans la barre d'adresse de explorer. Si cela ne fonctionne toujours pas, aller dans le menu de votre recalbox, __OPTIONS RESEAU__ puis notez votre ip.
+Tapez alors votre ip dans la barre d'adresse de explorer (exemple : **\\\\192.168.1.30**)
 
 Vous accédez ensuite aux dossiers partagés par la recalbox :
-![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/partagereseau.jpg)
+
+[![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2.jpg)
 
 
+### <a name='network-add'></a>A - Ajouter ses propres jeux
+Il vous suffit de copier vos fichiers dans le répertoire correspondant. Vous pouvez utiliser soit des **.zip** ou des roms décompressées.
 
-#### A - Ajouter ses propres jeux
-À l'installation, seuls quelques émulateurs sont visibles. Pour voir les autres émulateurs, il vous suffit de transférer ou copier vos roms vers les dossiers correspondants au système de la rom.
+N'hésitez pas à partager votre liste de jeux favoris sur le forum de recalbox !
+http://blog.recalbox.fr/forums/
 
-Il est préférable de décompresser les fichiers avant de les copier. Pour la Super Nintendo par exemple, les .zip contiennent des .sfc ou des .smc, ce sont ces fichiers qui sont à copier.
+### <a name='network-scummvm'></a>B - Jeux Scummvm
+Lorsque vous ajoutez un jeu Scummvm, ce dernier doit être un répertoire décompressé. Dans ce répertoire, vous devrez ajouter un fichier vide, nommé [gameshortname].scummvm
 
+Vous trouverez la liste des "shortnames" des jeux compatibles ici : http://scummvm.org/compatibility/
 
-Voici la liste des extensions supportées :
+Par exemple, si vous copiez le répertoire "Broken Sword 1" dans le dossier scummvm. Dans ce répertoire, créez un fichier qui portera le nom sword1.scummvm
 
-Nes : `.nes`  
-MasterSystem : `.sms`  
-Super Nes : `.smc` `.sfc`  
-Megadrive : `.md` 
-Playstation : `.img` `.iso` `.bin`  
-Game Boy Advance : `.gba`  
-Mame : `.zip`  
-FBA : `.zip`  
-Atari 2600 : `.a26` `.bin`  
-MSX : `.mx1` `.mx2` `.rom`  
-PcEngine : `.pce` `.iso`  
-GameBoy : `.gb` `.gbc`  
-Sega SG1000 : `.sg`
-Sega CD : `.cue`
+Votre jeu apparaîtra alors dans l'interface et vous pourrez alors modifier ses metadata si vous voulez afficher son vrai nom dans emulationstation.
 
-Si vous voulez partager vos jeux préférés, rendez-vous sur http://blog.recalbox.fr/forums/ dans le forum recalbox et participez avec nous aux mises à jour !
+### <a name='network-screenshots'></a>C - Captures d’écran
+En appuyant sur Hotkey + L1 dans les émulateurs, vous pourrez faire une capture d’écran. Le fichier png est alors placé dans le dossier “screenshots”, accessible depuis le réseau. 
+N’hésitez pas à venir partager sur nos forums vos meilleurs scores et vos meilleurs shots !
 
-#### B - Captures d’écran
-En appuyant sur Hotkey + L1 dans les émulateurs, vous pourrez faire une capture d’écran. La capture est ensuite placée dans le dossier “screenshots” accessible depuis le réseau. N’hésitez pas à venir partager sur nos forums vos meilleurs scores et vos meilleurs shots !
-
-#### C - Faire une copie de ses sauvegardes
+### <a name='saves'></a>D - Faire une copie de ses sauvegardes
 Sur le réseau, la recalbox partage un dossier “sauvegardes”. Ce dossier vous donne accès à toutes les sauvegardes des émulateurs. Vous pouvez donc transférer vos anciennes sauvegardes ou faire une copie de ce dossier afin d'avoir l'esprit tranquille...
 
+## <a name='kodi'></a>VII - Kodi Media Center
+En pressant le bouton X de votre manette, vous pouvez démarrer Kodi Media Center, aka XBMC. Vous pouvez également accéder à Kodi en pressant Start et en le démarrant depuis le menu.
 
-### VII - La triche !
-Dans le menu de RetroArch, accessible en appuyant sur Hotkey + B, allez dans Settings -> General Options et mettez Rewind sur ON. Essayez ensuite dans les jeux de faire la combinaison suivante, surtout quand vous êtes en mauvaise posture : 
+Pour quitter Kodi, sélectionnez "QUIT" dans le programme, et vous serez de retour sous emulationstation.
 
-Hotkey + GAUCHE.
+## <a name='trouble'></a>VIII - Dépannage
 
+### <a name='trouble-controllers'></a>A - Manettes :
 
+- La manette PS3 clignote mais ne se synchronise pas
+Branchez la manette et attendez 10 secondes. Débranchez alors la manette, et appuyez sur le bouton HOME.
 
-### VIII - Problèmes
-
-#### A - Problèmes avec la manette :
-
-- *La manette PS3 clignote mais ne se synchronise pas.*   
-Branchez le double câble USB sur deux ports USB de la recalbox, et branchez la manette sur l’autre extrémité du câble. Lorsque la manette clignote lentement, attendez 10 secondes, débranchez la manette, et appuyez sur le bouton HOME.
-
-- *La manette ne clignote plus ou ne se synchronise pas.*   
+- La manette PS3 semble morte
 Il faut réinitialiser la manette. Utilisez un trombone pour appuyer sur le bouton situé derrière la manette, à l'intérieur du petit trou, à droite de la visse du milieu. 
-Appuyez ensuite sur le bouton HOME.
 
-#### B - Autres problèmes
+### <a name='trouble-other'></a>B - Autres problèmes
 
-- *Il manque les coins de l’image sur la TV.*   
+- Bordures noires, image trop grande   
 Utilisez la télécommande de la télévision pour accéder aux paramètres d’affichage. Il faut régler l’affichage sur  “1:1 pixel” ou “tout afficher“ pour que la TV ne perde pas une partie de l’image.
-Sinon, allez dans le menu de la recalbox, dans les Options Système, et activez l'overscan.
+Sinon, regardez[[Overscan settings|Overscan-settings-(EN)]] pour plus d'informations.
 
-#### C - Ma recalbox ne fonctionne plus
-- En cas de vraie galère, placer la carte SD de la recalbox dans votre ordinateur pour sauvegarder vos roms, sauvegardes et screenshots.
-Ensuite, branchez un clavier USB et un câble réseau sur la recalbox, et maintenez la touche MAJ en allumant la console. Un menu apparaît. Il vous suffit de sélectionner recalboxOS avec la touche ESPACE et de lancer l’installation avec la touche "i". Attention, cette procédure réinitialise la recalbox à ses valeurs d’usine. Toutes les données seront effacées.
+- Ecran noir sur un écran de PC
+Si vous avez une écran noir lorsque que vous utilisez un écran de PC (hdmi ou dvi), éditez le fichier config.txt (touche majuscule du clavier au boot) et retirez la ligne hdmi_drive=2
+Plus d'informations dans [[Mini HowTo - Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(FR)]] 
 
-#### D - Accès ROOT
+
+### <a name='hard-reset'></a>C -  Restauration complète de la recalbox
+Si vous voulez restaurer complétement votre recalbox, branchez un clavier USB et maintenez la touche MAJ en allumant la console. Vous pourrez alors réinstaller recalboxOS à partir de ce menu. 
+Attention, cette procédure efface toutes les données.
+
+### <a name='root-access'></a>D - Accès ROOT
 - Utilisez le nom d'utilisateur `root` et le mot de passe `recalboxroot` 
 - Vous pouvez vous connecter via SSH à la recalbox. 
-- Vous pouvez accéder directement à un terminal en quittant EmulationStation avec F4 et en appuyant sur ALT+F2
+- Vous pouvez accéder directement à un terminal en quittant emulationstation avec F4 et en appuyant sur ALT+F2
 
-### IX - recalbox.conf
+Plus d'information dans [[Mini HowTo - Root access on terminal|accès-root-sur-Terminal--(FR)]]
+
+## <a name='recalbox.conf'></a>IX - recalbox.conf
 Le fichier `recalbox.conf`, partagé via Samba dans le répertoire `system`, est utilisé pour modifier d'autres paramètres qui n'apparaîtront pas dans l'interface. Voir [[recalbox.conf|recalbox.conf-(FR)]]
-
-
-
-#### H - Manettes NES Original
-![](http://jumn.hd.free.fr/upload/upload/manette%20nes.jpg)
-
-Vous pouvez connecter vos manettes de Nes d’origine directement sur les GPIO du Raspberry Pi.
-Activer les drivers gamecon_gpio_rpi dans le fichier de configuration recalbox.conf section « E – GPIO Controllers » comme suis, et branchez vos fiches d’origine de nes en suivant ce schéma :
-
-__SCHÉMA Port NES/ Raspberry REV B GPIO__
-![](http://jumn.hd.free.fr/upload/upload/gpio.jpg)
-
-__recalbox.conf__
-
-```
-##gamecon controllers
-##enable gamecon controllers,
-enable_gamecon=1
-##gamecon_args
-gamecon_args=map=0,0,2,2
-```
-
-
-
-
-Reboot & Enjoy
-
-(une configuration des manettes par l’utilitaire de la Recalbox peu être nécessaire)
