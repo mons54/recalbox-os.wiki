@@ -1,16 +1,17 @@
 You can install the recalboxOS on a fat32 formatted sd card.  
-**Use at least a 16GB micro sd card, recommended Sandisk Ultra series.**  
+**You must use at least a 16GB micro sd card, and we recommend the Sandisk Ultra series.**  
 
 Use a card formater software from https://www.sdcard.org/downloads/formatter_4/ on Windows and MacOSX, or gparted on linux.
 
-Start the SDCard formatter and format the whole card in FAT32.
+* Start the **SDCard formatter** program and format the whole card in _**FAT32**_.
 
-Download recalboxOS.zip from the last recalboxOS release at https://github.com/digitalLumberjack/recalbox-os/releases
+* Download recalboxOS.zip from the last recalboxOS release at https://github.com/digitalLumberjack/recalbox-os/releases
 
-Now unzip the _**recalboxOS.zip**_ file directly at the root of your SD card.
+* Now unzip the _**recalboxOS.zip**_ file directly at the root of your SD card.
 
+* Put the card in your Raspberry Pi, plug the hdmi and the power supply.
 
-The installation starts, **you'll have a recalbox in 5 minutes** ! 
+* The installation starts, **you'll have a recalbox in 5 minutes** ! 
 
 At the end of the install, the Emulationstation screen will show up, and you will have the pleasure to listen to the awesome Zelda theme !
 
