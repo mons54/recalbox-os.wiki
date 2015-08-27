@@ -332,7 +332,7 @@ Sinon, regardez [[Overscan settings|Overscan-settings-(FR)]] pour plus d'informa
 
 - Ecran noir sur un écran de PC
 Si vous avez une écran noir lorsque que vous utilisez un écran de PC (hdmi ou dvi), éditez le fichier config.txt (touche majuscule du clavier au boot) et retirez la ligne hdmi_drive=2
-Plus d'informations dans [[Mini HowTo - Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(FR)]] 
+Plus d'informations dans [[Mini HowTo - Connectez votre recalbox à un écran DVI|Connectez-votre-recalbox-à-un-écran-DVI-(FR)]] 
 
 
 ### <a name='hard-reset'></a>C -  Restauration complète de la recalbox
