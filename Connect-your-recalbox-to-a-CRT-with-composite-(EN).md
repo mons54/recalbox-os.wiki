@@ -3,7 +3,7 @@ If you want to connect your recalbox on a CRT, you will need a mini-jack to RCA 
 
 Be aware that on camcorders cables Video output might be on Right Audio plug (red).
 
-The edit the config.txt file and **comment all lines begining with `hdmi_`**, and add one of the sdtv_mode supported : 
+Then edit the [[config.txt|Edit-the-config.txt-file-(EN)]] file and **comment all lines begining with `hdmi_`**, and add one of the sdtv_mode supported : 
 ```
 sdtv_mode=0    Normal NTSC   
 sdtv_mode=1    Japanese version of NTSC – no pedestal  
@@ -14,8 +14,13 @@ sdtv_mode=3    Brazilian version of PAL – 525/60 rather than 625/50, different
 and finally add ``` hdmi_ignore_hotplug=1``` to force composite
 
 
-Your config.txt should looks like : 
+Your [[config.txt|Edit-the-config.txt-file-(EN)]] should looks like : 
 ```
 sdtv_mode=2
 hdmi_ignore_hotplug=1
+```
+
+Then edit [[recalbox.conf|recalbox.conf-(EN)]] and set the _global.videomode_ to default :  
+```
+global.videomode=default
 ```
