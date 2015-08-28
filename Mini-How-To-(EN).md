@@ -2,6 +2,7 @@ Here is the list of mini how-tos.
 The tricks beside do not appear in the Manual because they are not to be used by the most of us.
 
 #### Games
+- [[Shaders configuration|Shaders-configuration-(EN)]]
 - [[Add arcade games on recalbox|Add-arcade-games-(EN)]]
 - [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
 - [[Add system bios|Add-system-bios-(EN)]]
