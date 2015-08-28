@@ -45,16 +45,18 @@ This file is not overwritten while updating recalbox. But the recalbox.conf.temp
 You can fine tune emulators in recalbox.conf. The global variable set the preferences for all emulators.
 
 **Available variables :**
-* **videomode** : set videomode (use tvservice to get compatible values).  
+* **videomode** : set videomode (use tvservice to get compatible values). Use _default_ to disable videomode switch (for crt)   
 example : `global.videomode=CEA 4 HDMI`
 * **shaders** : set the absolute path to the shaderor shader preset (glsl or glslp)  
 example : `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`
-* **ratio** : set the ratio for games (_16/9_, _4/3_, _auto_or _custom_)  
+* **ratio** : set the ratio for games (_16/9_, _4/3_, _16/10_, _auto_or _custom_)  
 example : `global.ratio=16/9`
 * **smooth** : smooth games  
 example : `global.smooth=0`
 * **rewind** : enable rewind in games (can slow down emulators)  
 example : `global.rewind=0`
+* **inputdriver** : force input drivers for retroarch (auto, sdl2, udev)  
+example : `global.inputdriver=auto`
 
 The default configuration : 
 ```
@@ -63,6 +65,7 @@ global.shaders=
 global.ratio=auto
 global.smooth=1
 global.rewind=0
+global.inputdriver=auto
 ```
 If you want to disable smoothing for all emulators, set `global.smooth=1`.  
 If you want to add a scanline shader for all all emulators, set `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`
@@ -127,9 +130,6 @@ example : `snes.configfile=/path/to/my/configfile.cfg`
 ## II - The default recalbox.conf
 
 ```
-# EXEMPLE FILE
-# YOU WILL HAVE IN THIS FILE ALL AVAILABLE OPTIONS
-
 # System Variable
 # You can configure your recalbox from here
 # To set a variable, remove the first ; on the line
@@ -232,13 +232,14 @@ updates.enabled=1
 ## select your mode from the command : tvservice -m [MODE]
 ## CEA 5 HDMI : 1920x1080 @ 60Hz 16:9, clock:74MHz interlaced 
 ## CEA 4 HDMI : 1280x720 @ 60Hz 16:9, clock:74MHz progressive
+## use 'default' for using the default resolution
 ## (string)
 global.videomode=CEA 4 HDMI
 
 ## Set gpslp shader for all emulators. Absolute path (string)
 global.shaders=
 
-## Set ratio for all emulators (auto,4/3,16/9,custom)
+## Set ratio for all emulators (auto,4/3,16/9,16/10,custom)
 global.ratio=auto
 
 ## Set smooth for all emulators (0,1)
@@ -246,6 +247,10 @@ global.smooth=1
 
 ## Set rewind for all emulators (0,1)
 global.rewind=0
+
+## Set retroarch input driver (auto, udev, sdl2)
+## If you don't have issues with your controllers, let auto
+global.inputdriver=auto
 
 ## If you do not want recalboxOS to generate the configuration for all emulators (string)
 ;global.configfile=/path/to/my/configfile.cfg
@@ -255,7 +260,7 @@ global.rewind=0
 ## Here is the snes example
 ;snes.videomode=CEA 4 HDMI
 ;snes.core=snes9x_next
-;snes.shaders=/recalbox/share/shaders/mysnesshader.gplsp
+;snes.shaders=/recalbox/share/shaders/shaders_glsl/mysnesshader.gplsp
 ;snes.ratio=16/9
 ;snes.smooth=0
 ;snes.rewind=1
@@ -276,5 +281,6 @@ n64.videomode=CEA 4 HDMI
 ## If you use rice core, set mode 480p as below
 ;n64.core=rice
 ;n64.videomode=CEA 3 HDMI
+
 
 ```
