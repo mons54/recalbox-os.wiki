@@ -1,3 +1,7 @@
+The config.txt file is read by the raspberry on boot and contains your rpi specific configuration, like, the overscan settings, overclocking, default video mode etc...
+
+It's located on the filesystem at `/boot/config.txt`
+
 There are two ways to edit the config.txt file : 
 - **SSH**  
 [Connect with ssh](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) and use nano to edit the file located at /boot/config.txt  
