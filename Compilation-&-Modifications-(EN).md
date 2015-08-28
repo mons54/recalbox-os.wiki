@@ -3,7 +3,6 @@ Be sure you understand the different projects composing the recalboxOS : [[recal
 
 The following will show you how to compile the projects, and create the recalboxOS sd card manually. If you just want to play, jump to [[Installation|Installation-(EN)]].
 
-Don't forget that the `createRecalboxOS.sh` script, available in each [release](https://github.com/digitalLumberjack/recalbox-os/releases) of recalboxOS, can do the work for you too :)
 
 ## I - Compilation process
 The first thing to do is to compile recalbox-buildroot project.
