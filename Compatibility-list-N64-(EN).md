@@ -13,5 +13,5 @@ Compatibility list of N64 games on recalbox V3.3.0
 <br>
 <br>
 
-| :white_check_mark: OK | :eight_pointed_black_star: Average |:x: : NOK |
+| :white_check_mark: : OK | :eight_pointed_black_star: : Average |:x: : NOK |
 | :--------------: | :--------------: | :--------------: | 
