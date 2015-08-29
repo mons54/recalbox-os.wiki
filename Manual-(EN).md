@@ -259,6 +259,7 @@ Up → Save Slot -1
 Down → Save Slot +1  
 L1 → Screenshot  
 Right → Speedup game  
+Left → Rewind (if activated in options)  
 
 
 In FBA and Mame, press Select to add a credit.
