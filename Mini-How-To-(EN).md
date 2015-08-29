@@ -23,6 +23,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Set image size with overscan|Overscan-settings-(EN)]]
 
 #### Controllers
+- [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 - [[Connect bluetooth controller with hcitool and hidd manually|Connect-bluetooth-controller-with-hcitool-and-hidd-manually-(EN)]]
 - [[Test your joysticks with jstest|Test-your-joystick-with-jstest-(EN)]]
 - [[GPIO Controllers|GPIO-controllers-(EN)]]
