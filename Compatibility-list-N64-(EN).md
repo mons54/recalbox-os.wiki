@@ -12,6 +12,9 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Zelda Ocarina of Time   |   PAL | :x:  |   :white_check_mark: |
 | Banjo Kazooie   |   PAL | :x:  |   :white_check_mark: |
 | F-ZERO X   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
+| Zelda Majora's Mask   |   PAL | :x:  |   :white_check_mark: |
+| Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
+| Didi Kong Racing   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
 
 <br>
 <br>
