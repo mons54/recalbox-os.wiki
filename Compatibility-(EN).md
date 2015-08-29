@@ -35,7 +35,7 @@ This is a project led by several members of the community to share all the Perip
 - Bigben Pad Luxe PS3 : :white_check_mark:
 - Saitek P880: :white_check_mark: 
 - NGS Maverick PS3/PC : :white_check_mark:
-- 8BITDO pad collection : [[8bitdo on recalbox (EN)]]
+- 8BITDO pad collection : :white_check_mark: see [[8bitdo on recalbox|8bitdo on recalbox (EN)]]
 - Xiaomi Controller : :white_check_mark: (need to pair after every disconnect)
 - Freebox controller : :white_check_mark: (analogique mode)
 
