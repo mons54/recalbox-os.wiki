@@ -1,5 +1,9 @@
 Compatibility list of N64 games on recalbox V3.3.0
-:warning: It is recommanded to overclock your RPi2 to play N64 games.
+<br>
+<br>
+:warning: _It is recommanded to overclock your RPi2 to play N64 games._
+<br>
+<br>
 
 | Games  | Region | Plugin - N64 | Plugin - Rice |
 | :------------ | :--------------: | :--------------: | :--------------: |  
