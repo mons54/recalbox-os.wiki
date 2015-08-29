@@ -17,8 +17,8 @@
 **Français** (En traduction pour la 3.3.0)
 - [[Home|Home-(FR)]]
 - [[Installation|Installation-(FR)]]
-- [[Notice 3.2.x (old) (FR)|Notice-3.2.x-(old)-(FR)]]
 - [[Notice|Notice-(FR)]]
+- [[Notice 3.2.x (old) (FR)|Notice-3.2.x-(old)-(FR)]]
 - [[recalbox.conf|recalbox.conf-(FR)]]
 - [[recalboxOS détaillé|recalboxOS détaillé-(FR)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(FR)]]
