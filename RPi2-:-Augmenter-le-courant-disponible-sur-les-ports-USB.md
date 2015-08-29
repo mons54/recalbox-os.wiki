@@ -28,8 +28,8 @@ Par exemple : Un disque dur 2.5 pouces USB autoalimenté.
 
 ###Comment faire :
 * [Editer le fichier config.txt](https://github.com/digitalLumberjack/recalbox-os/wiki/Editer-le-fichier-config.txt-%28FR%29)
-* Rechercher la présence de la ligne "`max_usb_current=0`" ou "`max_usb_current=1`"
-* Si cette ligne n'est pas présente, ajouter la ligne suivante "`max_usb_current=1`"
+* Rechercher la présence éventuelle de la ligne "`max_usb_current=...`"
+* Ajouter la ligne suivante "`max_usb_current=1`" ou modifier sa valeur à 1 si elle existe déjà.
 * Enregistrer le fichier config.txt
 * Redémarrer le Raspberry Pi 2
 
