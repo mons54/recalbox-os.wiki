@@ -87,7 +87,7 @@ Concernant les copies asiatiques de manettes PS3 dualshock 3 (GASIA or SHANWAN) 
 
 #### <a name='xboxcontrollers'></a>2 – Manettes XBox 360
 Les manettes sans fil Xbox 360 nécessitent un dongle spécifique pour fonctionner.
-Si vous possèdez une manette Xbox 360 filaire ou sans fil, il vous est conseillé d'activer le [le pilote xboxdrv via recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28FR%29) pour profiter du meilleur support possible de votre manette.
+Si vous possèdez une manette Xbox 360 filaire ou sans fil, il vous est conseillé d'activer [le pilote xboxdrv via recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28FR%29) pour profiter du meilleur support possible de votre manette.
 
 Puis redémarrez votre recalbox avec votre manette ou votre dongle branché.
 
@@ -106,7 +106,7 @@ Pour les utilisateurs de **8bitdo**, regardez [[8bitdo et recalbox|8bitdo-on-rec
 #### <a name='configurecontrollers'></a>4 - Configurer une manette
 Il est possible d’ajouter une manette ou un stick arcade en USB sur la recalbox.
 
-La plupart des modèles sont compatibles., regardez la [liste de compatibilitée](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
+La plupart des modèles sont compatibles., regardez la [liste de compatibilité](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
 
 Après avoir branché votre manette/stick USB ou votre manette bluetooth appairée, pressez START sur une manette déjà configurée (ou la touche Entrée de votre clavier), puis allez dans le menu “Configurer les manettes”.
 
@@ -254,12 +254,12 @@ Lorsque vous êtes dans le jeu, des commandes spéciales sont disponibles :
 
 Appuyez en même temps sur le bouton Hotkey et sur un des boutons suivant : 
 
-Y -> Sauvegarder l'état  
-X -> Charger l'état  
+Y -> Sauvegarder l'état dans le slot sélectionné 
+X -> Charger l'état dans le slot sélectionné
 START -> Quitter  
 B -> Menu  
-UP -> Sauvegarder dans le Slot -1  
-DOWN -> Sauvegarder dans le Slot +1  
+UP -> Sélectionner le Slot -1  
+DOWN -> Sélectionner le Slot +1  
 L1 -> Screenshot  
 RIGHT -> Accélérer le jeu  
 
