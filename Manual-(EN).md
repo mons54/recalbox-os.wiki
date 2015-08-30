@@ -255,15 +255,15 @@ Y → Save State
 X → Load State  
 Start → Quit  
 B → Menu  
-Up → Save Slot -1  
-Down → Save Slot +1  
+Up → Select Save Slot -1  
+Down → Select Save Slot +1  
 L1 → Screenshot  
 Right → Speedup game  
 Left → Rewind (if activated in options)  
 
 
 In FBA and Mame, press Select to add a credit.
-In Mame, if you Hotkey is Select, you will have to quit with R1 + Start (in order to have select as coin)
+In Mame, if your Hotkey is Select, you will have to quit with R1 + Start (in order to have select as coin)
 
 
 You can access retroarch configuration menu with *Hotkey* + *B*
