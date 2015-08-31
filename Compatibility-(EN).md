@@ -28,6 +28,7 @@ This is a project led by several members of the community to share all the Perip
 - XBox360 USB : :white_check_mark:
 - XBox360 Wireless : :white_check_mark:
 - Xbox controller from original Xbox with USB modification : :white_check_mark:
+- Wii U Pro Controller (With bluetooth dongle) : :white_check_mark:
 - Slickblue(TM) Wireless Bluetooth Game Pad Controller For Sony Playstation 3 :x:
 - Official Wii Classic Controller Pro w/ Mayflash USB Converter :white_check_mark: 
 - Akishop PS360+ : :white_check_mark:
