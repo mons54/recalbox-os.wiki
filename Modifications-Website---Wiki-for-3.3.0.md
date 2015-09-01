@@ -35,6 +35,16 @@ Des changements a apporter au blog ?
 * 
 
 ## Forum
+* Spliter les différentes parties du forum pour une meilleurs visibilité/recherche
+  * Dépannage : 
+    * Réseau
+    * Manettes
+    * Emulateur
+    * Roms
+    * Etc
+* Gestion des topic en RESOLU (indiquer aux users de le faire)
+* Section boite à idées ou plusieurs sections de ce genre permettant à la communauté de faire partager leurs idées.
 
 # Wiki
 La il va falloir réécrire une bonne partie du wiki, avec plein de choses a ajouter dans la notice...
+* Suggestion : je sais le culte que vous vouez à github, cependant il serait pas intéressant de créer un "vrai" wiki : wiki.recalbox.com ?
