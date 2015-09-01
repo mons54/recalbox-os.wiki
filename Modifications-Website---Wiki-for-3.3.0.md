@@ -44,6 +44,7 @@ Des changements a apporter au blog ?
     * Etc
 * Gestion des topic en RESOLU (indiquer aux users de le faire)
 * Section boite à idées ou plusieurs sections de ce genre permettant à la communauté de faire partager leurs idées.
+=> Progression 60%
 
 # Wiki
 La il va falloir réécrire une bonne partie du wiki, avec plein de choses a ajouter dans la notice...
