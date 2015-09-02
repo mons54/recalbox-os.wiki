@@ -1,6 +1,6 @@
 Cave story is a freeware platform-adventure video game released in 2004 for the PC,see [http://www.cavestory.org/](http://www.cavestory.org/) for more informations.  
   
-Firstly : 
+Firstly :  
 you have to edit emulatorlauncher.sh :  
 ```
 nano /recalbox/scripts/emulatorlauncher.sh  
