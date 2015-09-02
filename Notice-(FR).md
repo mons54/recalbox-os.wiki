@@ -254,8 +254,8 @@ Lorsque vous êtes dans le jeu, des commandes spéciales sont disponibles :
 
 Appuyez en même temps sur le bouton Hotkey et sur un des boutons suivant : 
 
-Y -> Sauvegarder l'état dans le slot sélectionné 
-X -> Charger l'état dans le slot sélectionné
+Y -> Sauvegarder l'état dans le slot sélectionné  
+X -> Charger l'état dans le slot sélectionné  
 START -> Quitter  
 B -> Menu  
 UP -> Sélectionner le Slot -1  
