@@ -12,6 +12,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Actived 6 buttons On retroarch emulator megadrive|6 buttons for megadrive-(EN)]]
 - [[Cave Story|Cave-Story-(EN)]]
 - [[PRBOOM|PRBOOM-(EN)]]
+- [[Add cheats database|Add-cheats-database-(EN)]]
 
 
 #### Emulators
