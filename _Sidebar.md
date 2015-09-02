@@ -23,6 +23,7 @@
 - [[recalboxOS détaillé|recalboxOS détaillé-(FR)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(FR)]]
 - [[Signalement de bugs|Signalement de bugs-(FR)]]
+- [[Traduction|Traduction-(FR)]]
 - [[Mini How-To|Mini-How-To-(FR)]]
 - [[FAQ|FAQ]]
 
