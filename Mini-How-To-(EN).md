@@ -10,8 +10,8 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[How to switch multi-disc PS1 games|How to switch multi-disc PS1 games-(EN)]]
 - [[Tags used in roms's name|Tags used in roms's name-(EN)]]
 - [[Actived 6 buttons On retroarch emulator megadrive|6 buttons for megadrive-(EN)]]
-- [[Cave Story|Cave-Story-(EN)]]
-- [[PRBOOM|PRBOOM-(EN)]]
+- [[Install Cave Story|Cave-Story-(EN)]]
+- [[Play Doom with PRBOOM|PRBOOM-(EN)]]
 
 
 #### Emulators
@@ -31,8 +31,8 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[GPIO Controllers|GPIO-controllers-(EN)]]
 - [[Play with your original controllers with DB9|DB9-controllers-(EN)]]
 - [[Play with your original controllers with Gamecon|Gamecon-controllers-(EN)]]
-- [[Xin-mo|Xin-mo-(EN)]]
 - [[Play with your smartphone with Virtual Gamepads|Virtual-Gamepad-(EN)]]
+- [[Xin-mo configuration|Xin-mo-(EN)]]
 
 #### Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
