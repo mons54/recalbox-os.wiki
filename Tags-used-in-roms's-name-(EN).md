@@ -18,7 +18,7 @@ Some explanaition about the tag used in the naming rom convention.
 
 (-) Unknown Year : Unknown year 
 
-[o] Overdump : Rom extracted with a error of size
+[o] Overdump : Rom extracted with a size error
 
 [!] Verified Good Dump : tested and approuved rom, the one to use
 
@@ -26,6 +26,7 @@ Some explanaition about the tag used in the naming rom convention.
 
 (Unl) Unlicensed : Non-official rom, a not licensed one
 
-Source : [http://blog.recalbox.com/forums/topic/clavier-azertyquelques-eclairsissement/#post-6290](http://blog.recalbox.com/forums/topic/clavier-azertyquelques-eclairsissement/#post-6290)
-
+Sources :  
+[http://blog.recalbox.com/forums/topic/clavier-azertyquelques-eclairsissement/#post-6290](http://blog.recalbox.com/forums/topic/clavier-azertyquelques-eclairsissement/#post-6290)  
+[http://www.dkc-atlas.com/forum/viewtopic.php?f=29&t=196](http://www.dkc-atlas.com/forum/viewtopic.php?f=29&t=196)
 
