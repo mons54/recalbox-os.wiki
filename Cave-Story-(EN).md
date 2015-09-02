@@ -16,7 +16,7 @@ you have to edit es_system.cfg
 ```  
 nano /root/.emulationstation/es_systems.cfg  
 ```  
-and add just before the   
+and add just before the   ```</systemList>```
 ```
 <system>  
         <name>Ports</name>  
