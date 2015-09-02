@@ -210,7 +210,7 @@ si vous rencontre ce soucis, configurez alors votre accès wifi directement dans
 
 **Les commandes dans l'interface :**
 
-A → Sélectionner
+A → Sélectionner  
 B → Retour  
 Y → Favoris  
 X → Démarrer Kodi  
