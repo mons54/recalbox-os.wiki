@@ -18,7 +18,7 @@ Quelques explications sur les codes que l’on trouve dans les noms des fichiers
 
 **(-) Unknown Year** : Année inconnue
 
-**[o] Overdump** : Nouvelle extraction de rom déjà extraite
+**[o] Overdump** : Rom dont la taille n'est pas correcte (ex une rom de 8Mbits extraite dans une version 16Mbits)
 
 **[!] Verified Good Dump** : Rom testée et approuvée, c’est la plus utilisée
 
