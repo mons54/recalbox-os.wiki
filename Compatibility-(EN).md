@@ -6,6 +6,8 @@ This is a project led by several members of the community to share all the Perip
 ### SD CARDS
 - Sandisk Ultra Serie class 10 :  :white_check_mark:  
 - Transcend Premium 300x class 10 :  :x:  
+- Samsung Evo MB-MP16D (UHS-I Grade 1 Class 10) :  :white_check_mark: 
+- Samsung Evo MB-MP32D (UHS-I Grade 1 Class 10) :  :white_check_mark:  
 - Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) :  :x: 
 - Transcend 8gb class 10 :white_check_mark:
 
@@ -15,9 +17,7 @@ This is a project led by several members of the community to share all the Perip
 - PlayStation 3 ShanwWan Clone : :white_check_mark: see [[PS3 controllers|PS3-controllers-drivers-(EN)]] 
 - PlayStation 3 GASIA Clone : :white_check_mark: see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 - PlayStation 3 BigBen interactive BB4259 :white_check_mark:
-- PlayStation 3 HORI Real Arcade Pro. 3 :white_check_mark:
 - PlayStation 4 DualShock 4 (USB): :white_check_mark:
-- PlayStation 4 HORI Real Arcade Pro. V :white_check_mark:
 - MadCatz wireless FightPad for PlayStation 3 (with 2.4GHz RF USB dongle) :white_check_mark:
 - Logitech Cordless Rumblepad 2 (with 2.4GHz RF USB dongle) : :white_check_mark: 
 - Logitech Gamepad F310 (USB) : :white_check_mark: 
@@ -42,6 +42,8 @@ This is a project led by several members of the community to share all the Perip
 
 ### Arcade Stick
 - 8BITDO FC30 / NES30 Arcade Joystick (USB only) : :white_check_mark:
+- PlayStation 3 HORI Real Arcade Pro. 3 :white_check_mark:
+- PlayStation 4 HORI Real Arcade Pro. V :white_check_mark:
 - Mayflash PS2 PS3 PC USB Universal Arcade Fighting Stick : :white_check_mark:
 - MAYFLASH XBOX 360 / PS3 / PC Arcade Fighting Stick V2 : :white_check_mark:
 - Venom - Arcade Stick PS4, PS3 : :white_check_mark:
