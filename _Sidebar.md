@@ -45,6 +45,7 @@
 - [[Installation|Installation-(DE)]]
 - [[Emulatoren|Emulatoren-(DE)]]
 - [[Fehler melden|Fehler melden-(DE)]]
+- [[Peripherie Kompatibilität|Kompatibilität-(DE)]]
 - [[Credits|Credits-(DE)]]
 
 **Português**
