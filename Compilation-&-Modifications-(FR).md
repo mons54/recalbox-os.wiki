@@ -1,12 +1,7 @@
-# Work in progress
-
 Alors nous y voilà. Vous voulez compiler **recalboxOS**. Peut-être que vous voulez ajouter vos propres éléments au système d'exploitation. Avant d'aller plus loin, soyez alors certain de bien comprendre les différents projets composant **recalboxOS** : [[recalboxOS détaillé|recalboxOS-détaillé-(FR)]]
 
 Ce qui suit va vous montrer comment compiler les projets et créer une carte SD contenant **recalboxOS** manuellement. A titre indicatif 30 Go d'espace disque sont nécessaire et 4 à 5h de compilation suivant votre processeur.
 Si vous voulez seulement jouer, dirigez vous alors vers [[Installation.|Installation-(FR)]]
-
-N'oubliez pas que le script `createRecalboxOS.sh` disponible dans chaque [version](https://github.com/digitalLumberjack/recalbox-os/releases) de **recalboxOS**, peut faire le boulot pour vous aussi :)
-
 
 
 ## I - Processus de Compilation
