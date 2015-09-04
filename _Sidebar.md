@@ -43,7 +43,7 @@
 **Deutsch**
 - [[Home|Home-(DE)]]
 - [[Installation|Installation-(DE)]]
-- [[Credits|Credits-(EN)]]
+- [[Credits|Credits-(DE)]]
 
 **Português**
 - [[Home|Home-(PT)]]
