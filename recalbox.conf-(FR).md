@@ -1,120 +1,285 @@
-La recalbox partage sur le réseau un répertoire nommé `system`.
-Ce dernier contient un fichier portant le nom de `recalbox.conf`.
+## Introduction 
 
-Ce fichier est localisé ici : `/recalbox/share/system/recalbox.conf`
+Recalbox possède un outil de configuration avancée nommé `recalbox.conf`qui vous permet de modifier des options qui ne sont pas disponibles dans emulationstation.
 
-Il vous permet de modifier quelques options non disponibles dans emulationstation.
+Pour l'éditer vous pouvez utiliser soit : 
+- Les dossiers de recalbox partagés sur le réseau local. Le fichier **`recalbox.conf`** est disponible dans le répertoire nommé **`system`**.
+- Un [[accès root|accès-root-sur-Terminal--(FR)]] et éditer le fichier présent dans le système à l'emplacement `/recalbox/share/system/recalbox.conf`.
 
-Ce qui est disponible :
-- cacher kodi dans emulationstation
-- lancer kodi au démarrage du système
-- activer les pilotes de joysticks GPIO comme mk_arcade, marqs DB9 et gamecon
-- saisir la clé et SSID du wifi
-- définir la sortie audio
-- définir la langue (écrase les réglages emulationstation)
-- définir l'agencement du clavier (fr, us, de, etc.)
-- Définir le fuseau horaire
-- Activer le driver xboxdrv à la place du driver générique du noyau
-- Désactiver la vérification automatique de mises à jour disponibles
-- Changer la résolution en jeu
+**Pour les utilisateurs de Windows** : Vous devez utiliser un vrai éditeur de texte, comme **NotePad++**. L'éditeur de texte présent par défaut dans Windows insert de mauvais caractères dans le fichier, le rendant illisible par le système.
 
-Il suffit de retirer le ; devant les options que vous souhaitez activer, et modifier la valeur correspondant à ce que vous avez besoin.
+Le **;** au début d'une ligne, signifie que celle-ci est désactivée. Retirez le **;** pour activer l'option associée à la ligne.
 
-Voici le fichier par défaut :
+Ce fichier n'est pas écrasé lors des mises à jour de recalbox, mais le fichier `recalbox.conf.template`, lui l'est. Vous trouverez donc, après une mise à jour, les nouvelles options dans ce fichier.
 
+## I - Options disponibles
+
+- **A - Kodi**
+ - cacher kodi dans emulationstation
+ - lancer kodi au démarrage du système
+ - attribuer le bouton X au démarrage de kodi
+- **B - Réseau**
+ - définir le "hostname"
+ - saisir la clé et SSID du wifi
+- **C - Audio**
+ - définir la sortie audio
+ - définir le volume audio
+ - activer / désactiver les musiques en arrière plan de es
+- **D - Manettes**
+ - sélectionner le pilote PS3 
+ - activer / désactiver xboxdrv
+ - définir le nombre de manettes utilisant xboxdrv
+ - activer / désactiver les contrôleurs sur gpio
+ - activer / désactiver les contrôleurs via le pilote DB9 de marqs
+ - activer / désactiver les contrôleurs via le pilote gamecon de marqs
+- **F - Langue et clavier**
+ - définir la langue
+ - définir l'agencement du clavier
+ - définir le fuseau horaire
+- **G - Mises à jour**
+ - activer / désactiver de contrôle de présence des mises à jour
+- **H - Configuration des émulateurs - détaillée ci-dessous**
+
+### A - Configuration des émulateurs
+#### 1 - Configuration globale
+
+**Variables disponibles :**
+* **videomode** : défini le mode vidéo (utilisez tvservice pour obtenir les valeurs compatibles). Utilisez _default_ pour désactiver le switch videomode (pour les écrans crt)   
+exemple : `global.videomode=CEA 4 HDMI`
+* **shaders** : défini le chemin vers le "shader" ou le "shader preset" (glsl ou glslp)  
+exemple : `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`
+* **ratio** : défini le ratio utilisé pour les jeux (_16/9_, _4/3_, _16/10_, _auto_ ou _custom_)  
+exemple : `global.ratio=16/9`
+* **smooth** : lissage des jeux  
+exemple : `global.smooth=0`
+* **rewind** : active / désactive le rembobinage en jeu (peut ralentir l'émulation)  
+exemple : `global.rewind=0`
+* **inputdriver** : force le pilote "input" utilisé dans retroarch (auto, sdl2, udev)  
+exemple : `global.inputdriver=auto`
+
+La configuration par défaut : 
+```
+global.videomode=CEA 4 HDMI
+global.shaders=
+global.ratio=auto
+global.smooth=1
+global.rewind=0
+global.inputdriver=auto
+```
+Si vous souhaitez activer le lissage des jeux pour tous les émulateurs, définissez `global.smooth=1`.  
+Si vous souhaitez ajouter des scanlines pour tous les émulateurs, définissez `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`.
+
+
+#### 2 - Configuration spécifique pour chaque émulateur
+Chaque émulateur peut être configuré de manière indépendante. Utilisez le nom du système et définissez les variables.
+
+**Systèmes disponibles :**
+
+_snes_
+_, nes_
+_, n64_
+_, gba_
+_, gb_
+_, gbc_
+_, fds_
+_, virtualboy_
+_, sg1000_
+_, mastersystem_
+_, megadrive_
+_, gamegear_
+_, sega32x_
+_, segacd_
+_, neogeo_
+_, mame_
+_, fba_
+_, fbalibretro_
+_, ngp_
+_, gw_
+_, vectrex_
+_, lynx_
+_, lutro_
+_, wswan_
+_, pcengine_
+_, atari2600_
+_, atari7800_
+_, msx_
+_, prboom_
+_, psx_
+
+**Variables disponibles :**
+* **videomode** : défini le mode vidéo (utilisez tvservice pour obtenir les valeurs compatibles).  
+exemple : `snes.videomode=CEA 4 HDMI`
+* **shaders** : défini le chemin vers le "shader" ou le "shader preset" (glsl ou glslp)  
+exemple : `snes.shaders=/recalbox/share/shaders/shaders_glsl/snes.glsl`
+* **ratio** : défini le ratio utilisé pour les jeux (_16/9_, _4/3_, _16/10_, _auto_ ou _custom_)  
+exemple : `snes.ratio=4/3`
+* **smooth** : lissage des jeux  
+exemple : `snes.smooth=0`
+* **rewind** : active / désactive le rembobinage en jeu (peut ralentir l'émulation)  
+exemple : `snes.rewind=1`
+* **core** : défini le core utilisé pour l'émulation (les cores libretro sont localisés dans /usr/lib/libretro)  
+exemple : `snes.core=snes9x_next`
+* **emulator** : défini l'émulateur utilisé pour l'émulation (les émulateurs sont : retorarch, fba2x, mupen64)  
+exemple : `neogeo.emulator=fba2x`
+* **configfile** : force le chargement de votre propre fichier de configuration. Recalbox n'automatisera pas la configuration de l'émulateur.  
+exemple : `snes.configfile=/path/to/my/configfile.cfg`
+
+
+
+## II - Le fichier recalbox.conf par défaut
 
 ```
-# WARNING - THOSES VARIABLE OVERRIDE EMULATIONSTATION SETTINGS. 
-
 # System Variable
 # You can configure your recalbox from here
 # To set a variable, remove the first ; on the line
 
 
 # ------------ A - Kodi ----------- #
-## Show or hide kodi in emulationstation
-;enable_kodi=1
-## Start kodi at launch
-;kodi_at_start=0
-## set x button shortcut (enabled by default)
-;kodi_by_xbutton=1
+## Show or hide kodi in emulationstation (0,1)
+kodi.enabled=1
+## Start kodi at launch (0,1)
+kodi.atstartup=0
+## set x button shortcut (0,1)
+kodi.xbutton=1
 
 
 
-# ------------ B - Wifi ------------ #
-## Set direclty your wifi key and ssid here
-;wifi_ssid=new ssid
-;wifi_key=new key
+# ------------ B - Network ------------ #
+## Set system hostname
+system.hostname=RECALBOX
+## Activate wifi (0,1)
+wifi.enabled=0
+## Wifi SSID (string)
+;wifi.ssid=new ssid
+## Wifi KEY (string)
+;wifi.key=new key
 
 
 
 # ------------ C - Audio ------------ #
-## Set the audio output 
-## select between auto, hdmi, jack
-;audio_output=jack
+## Set the audio device (auto, hdmi, jack)
+audio.device=auto
+## Set system volume (0..100)
+audio.volume=90
+## Enable or disable system sounds in ES (0,1)
+audio.bgmusic=1
 
 
 
-# ------------ D - XBOX Controllers ------------ #
+# -------------- D - Controllers ----------------- #
+## Please enable only one of these
+
+# -------------- D1 - PS3 Controllers ------------ #
+##Enable PS3 controllers support
+controllers.ps3.enabled=1
+## Choose an driver beetween official, shanwan and gasia if you have dualshock clones (official,shanwan,gasia)
+controllers.ps3.driver=official
+
+
+# ------------ D2 - XBOX Controllers ------------ #
 ## Xbox controllers are already supported, but xboxdrv can solve some compatibility issues 
-## Disable this if you use ps3 controllers
-;enable_xbox_drv=0
-## set the amount of controllers to use with xboxdrv
-;xboxdrv_nb_controls=2
+## Enable xboxdrv driver, disable this if you enabled ps3 controllers (0,1)
+controllers.xboxdrv.enabled=0
+## Set the amount of controllers to use with xboxdrv (0..4)
+controllers.xboxdrv.nbcontrols=2
 
 
-
-# ------------ E - GPIO Controllers ------------ #
-## If one of the enable_[controller] is set to 1, set the other to 0
-
+# ------------ D3 - GPIO Controllers ------------ #
 ## GPIO Controllers
-## enable controllers on GPIO (mk_arcard_joystick_rpi)
-;enable_mk_gpio=0
-## mk_gpio arguments (map=1 for only one gpio controller)
-;mk_gpio_args=map=1,2
+## enable controllers on GPIO with mk_arcarde_joystick_rpi (0,1)
+controllers.gpio.enabled=0
+## mk_gpio arguments, map=1 for one controller, map=1,2 for 2 (map=1,map=1,2)
+controllers.gpio.args=map=1,2
 
 
 ## DB9 Controllers
-## enable db9 drivers
-;enable_db9=0
+## Enable DB9 drivers for atari, megadrive, amiga controllers (0,1)
+controllers.db9.enabled=0
 ## db9 arguments
-;db9_args=map=1
+controllers.db9.args=map=1
 
-## gamecon controllers
-## enable gamecon controllers, 
-;enable_gamecon=0
+## Gamecon controllers
+## Enable gamecon controllers, for nes, snes psx (0,1) 
+controllers.gamecon.enabled=0
 ## gamecon_args
-;gamecon_args=map=1
+controllers.gamecon.args=map=1
 
 
 
 # ------------ F - Language and keyboard ------------ #
-## Set the language of the system : fr_FR, en_US, en_GB, de_DE, pt_BR, es_ES
-;language=en_US
-## set the keyboard layout : fr, en, de, us, es
-;kb_layout=us
+## Set the language of the system (fr_FR,en_US,en_GB,de_DE,pt_BR,es_ES)
+system.language=en_US
+## set the keyboard layout (fr,en,de,us,es)
+;system.kblayout=us
 ## Set you local time
-## select your timezone from : ls /usr/share/zoneinfo/
-;time_zone=Europe/Paris
+## Select your timezone from : ls /usr/share/zoneinfo/ (string)
+;system.timezone=Europe/Paris
 
 
 
 # ------------ G - UPDATES ------------ #
-## automatically check for updates at start
-;enable_updates_check=1
+## Automatically check for updates at start (0,1)
+updates.enabled=1
 
 
 
-# ------------ H - GAMES RESOLUTION ------------ #
-## set game resolution for emulators
-## select your mode from the command : tvservice -m CEA
-## mode 5: 1920x1080 @ 60Hz 16:9, clock:74MHz interlaced 
-## mode 4: 1280x720 @ 60Hz 16:9, clock:74MHz progressive
-;game_hdmi_mode=5
+# ------------ H - HERE IT IS - GLOBAL EMULATOR CONFIGURATION ------------ #
+## The global value will be used for all emulators, exept if the value
+## is redifined in the emulator
 
+## Set game resolution for emulators
+## select your mode from the command : tvservice -m [MODE]
+## CEA 5 HDMI : 1920x1080 @ 60Hz 16:9, clock:74MHz interlaced 
+## CEA 4 HDMI : 1280x720 @ 60Hz 16:9, clock:74MHz progressive
+## use 'default' for using the default resolution
+## (string)
+global.videomode=CEA 4 HDMI
 
+## Set gpslp shader for all emulators. Absolute path (string)
+global.shaders=
+
+## Set ratio for all emulators (auto,4/3,16/9,16/10,custom)
+global.ratio=auto
+
+## Set smooth for all emulators (0,1)
+global.smooth=1
+
+## Set rewind for all emulators (0,1)
+global.rewind=0
+
+## Set retroarch input driver (auto, udev, sdl2)
+## If you don't have issues with your controllers, let auto
+global.inputdriver=auto
+
+## If you do not want recalboxOS to generate the configuration for all emulators (string)
+;global.configfile=/path/to/my/configfile.cfg
 
 # ------------ I - EMULATORS CHOICES ----------- #
-## If two emulators are available for a platform you can switch here
-## SNES : use pocketsnes (recommended for rpi1), catsfc or snes9x
-;snes_emulator=pocketsnes
+## You can override the global configuration here
+## Here is the snes example
+;snes.videomode=CEA 4 HDMI
+;snes.core=snes9x_next
+;snes.shaders=/recalbox/share/shaders/shaders_glsl/mysnesshader.gplsp
+;snes.ratio=16/9
+;snes.smooth=0
+;snes.rewind=1
+;snes.emulator=libretro
+## If you do not want recalboxOS to generate the configuration for the emulator : 
+;snes.configfile=/path/to/my/configfile.cfg
+
+
+## use pifba (recommended for rpi1), fbalibretro or imame
+neogeo.emulator=fba2x
+fba.emulator=fba2x
+
+## N64 core (n64,rice)
+## The recommanded plugin is n64, but if your game don't start, try rice (example Zelda Ocarina of Time, Banjo Kazooie, ...)
+n64.core=n64
+n64.videomode=CEA 4 HDMI
+
+## If you use rice core, set mode 480p as below
+;n64.core=rice
+;n64.videomode=CEA 3 HDMI
+
+
+```
