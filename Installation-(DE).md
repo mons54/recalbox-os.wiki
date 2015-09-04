@@ -3,7 +3,7 @@ Du kannst recalboxOS auf einer formatierten Fat32 SD-Karte installieren.
 
 Benutze eine spezielle SD-Karten Software zum Formatieren: [SD Formatter](https://www.sdcard.org/downloads/formatter_4) für Windows und MacOSX oder [GParted](http://gparted.org/) für Linux.
 
-* Starte **SDFormatter** und formatiere die komplette Karte in _**FAT32**_.
+* Starte **SD Formatter** und formatiere die komplette Karte in _**FAT32**_.
 
 * Lade die aktuelle recalboxOS.zip Version von https://github.com/digitalLumberjack/recalbox-os/releases herunter.
 
