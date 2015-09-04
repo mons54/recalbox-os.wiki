@@ -43,7 +43,7 @@
 **Deutsch**
 - [[Home|Home-(DE)]]
 - [[Installation|Installation-(DE)]]
-- [[Emulatoren|Emulators-(DE)]]
+- [[Emulatoren|Emulatoren-(DE)]]
 - [[Fehler melden|Fehler melden-(DE)]]
 - [[Credits|Credits-(DE)]]
 
