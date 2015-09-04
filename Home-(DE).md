@@ -28,4 +28,4 @@ Aber wir stellen auch eine All-In-One Konfigurations-Datei bereit, namens recalb
 - [Miroof's Virtual Gamepad](https://github.com/miroof/node-virtual-gamepads) Unterstützung (Benutze Dein Smartphone als Controller)
 
 
-Next : [[Installation|Installation-(DE)]]
+Nächste : [[Installation|Installation-(DE)]]
