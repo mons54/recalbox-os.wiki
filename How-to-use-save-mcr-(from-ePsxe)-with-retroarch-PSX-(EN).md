@@ -1,4 +1,4 @@
-There is a way to use the ePsxe save :  
+There is a way to use the ePsxe save file in recalbox :  
 
 1. Get  your save file of Epsxe ( Epsxe\memcards\your_save.mcr )
 
