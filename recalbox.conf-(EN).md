@@ -1,6 +1,6 @@
 ## Introduction 
 
-The recalbox have an advanced configuration tool nammed `recalbox.conf` and allows you to modify some options not available in emulationstation.  
+The recalbox have an advanced configuration tool named `recalbox.conf` and allows you to modify some options not available in emulationstation.  
 
 You can edit the file by either : 
 - Use the network shared folders of the recalbox. The file is available in a directory named **`system`** that contains **`recalbox.conf`**
@@ -24,10 +24,10 @@ This file is not overwritten while updating recalbox. But the recalbox.conf.temp
 - **C - Audio**
  - set output device
  - set audio volume
- - enable/disable background music in es
+ - enable / disable background music in es
 - **D - Controllers**
  - select ps3 driver
- - enable/disable xboxdrv
+ - enable / disable xboxdrv
  - set xboxdrv controllers
  - enable / disable controllers on gpio
  - enable / disable controllers on marqs DB9
@@ -38,7 +38,7 @@ This file is not overwritten while updating recalbox. But the recalbox.conf.temp
  - set time zone
 - **G - UPDATES**
  - enable / disable update checking
-- **H - EMULATOR CONFIGURATION - detailled below**
+- **H - EMULATOR CONFIGURATION - detailed below**
 
 ### A - Emulator configuration
 #### 1 - Global configuration
@@ -47,9 +47,9 @@ You can fine tune emulators in recalbox.conf. The global variable set the prefer
 **Available variables :**
 * **videomode** : set videomode (use tvservice to get compatible values). Use _default_ to disable videomode switch (for crt)   
 example : `global.videomode=CEA 4 HDMI`
-* **shaders** : set the absolute path to the shaderor shader preset (glsl or glslp)  
+* **shaders** : set the absolute path to the shader or shader preset (glsl or glslp)  
 example : `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`
-* **ratio** : set the ratio for games (_16/9_, _4/3_, _16/10_, _auto_or _custom_)  
+* **ratio** : set the ratio for games (_16/9_, _4/3_, _16/10_, _auto_ or _custom_)  
 example : `global.ratio=16/9`
 * **smooth** : smooth games  
 example : `global.smooth=0`
@@ -67,8 +67,8 @@ global.smooth=1
 global.rewind=0
 global.inputdriver=auto
 ```
-If you want to disable smoothing for all emulators, set `global.smooth=1`.  
-If you want to add a scanline shader for all all emulators, set `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`
+If you want to enable smoothing for all emulators, set `global.smooth=1`.  
+If you want to add a scanline shader for all all emulators, set `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`.
 
 
 #### 2 - Specific emulator configuration
@@ -122,7 +122,7 @@ example : `snes.rewind=1`
 example : `snes.core=snes9x_next`
 * **emulator** : select the emulator for the emulation (emulators are retorarch, fba2x, mupen64)
 example : `neogeo.emulator=fba2x`
-* **configfile** : force your own coinfiguration file to be loaded. The recalbox will not automatize emulator configuration
+* **configfile** : force your own configuration file to be loaded. The recalbox will not automatize emulator configuration
 example : `snes.configfile=/path/to/my/configfile.cfg`
 
 
