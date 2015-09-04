@@ -44,7 +44,7 @@
 - [[Home|Home-(DE)]]
 - [[Installation|Installation-(DE)]]
 - [[Emulatoren|Emulators-(DE)]]
-- [[Fehler melden|Fehler meldeb-(DE)]]
+- [[Fehler melden|Fehler melden-(DE)]]
 - [[Credits|Credits-(DE)]]
 
 **Português**
