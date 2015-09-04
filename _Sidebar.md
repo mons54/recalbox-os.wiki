@@ -40,7 +40,7 @@
 - [[Periféricos compatibles|Periféricos-compatibles-(ES)]]
 - [[Créditos|Créditos-(ES)]]
 
-**Deutsch**
+**Deutsch - WIKI**
 - [[Home|Home-(DE)]]
 - [[Installation|Installation-(DE)]]
 - [[Emulatoren|Emulatoren-(DE)]]
