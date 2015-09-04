@@ -10,7 +10,7 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 - Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Klasse 10) :  :x: 
 - Transcend 8GB Klasse 10 :white_check_mark:
 
-### Spiel-Controller
+### Spiele-Controller
 - PlayStation 3 Sixaxis (mit Bluetooth Dongle) : :white_check_mark:
 - PlayStation 3 DualShock 3 (mith Bluetooth Dongle) : :white_check_mark:
 - PlayStation 3 ShanwWan Clone : :white_check_mark: siehe [[PS3 Controller|PS3-controllers-drivers-(DE)]] 
