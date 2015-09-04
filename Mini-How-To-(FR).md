@@ -2,61 +2,65 @@ Voici la liste de mini tutoriels.
 Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés par la plupart d'entre nous.
 
 #### Jeux
+- [[Configuration des shaders | Shaders-configuration-(FR)]]
 - [[Ajoutez des jeux d'arcade | Ajoutez des jeux d'arcade (FR)]]
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
-- [[Les Codes dans les noms de roms | Codes dans les noms de Roms]]
-- [[Configuration shaders (texture graphique) | Configuration shaders]]
+- [[Les codes/tags dans les noms de roms | Codes dans les noms de Roms]]
 - [[Utiliser Neogeo Unibios dans PiFBA | Utiliser Neogeo Unibios dans PiFBA (FR)]]
-- [[Utiliser vos sauvegarde mcr (ePsxe) dans retroarch PSX (srm) (FR)]]
+- [[Utiliser vos sauvegarde .mcr (ePsxe) dans retroarch PSX | Utiliser-vos-sauvegarde-mcr-(ePsxe)-dans-retroarch-PSX-(srm)-(FR)]]
+- [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
+- [[Configuration des shaders (old 3.2.11) | Configuration shaders]]
 
 #### Emulateurs
 
-- [[N64 - Audio mais pas de vidéo |N64---Audio-mais-pas-de-vidéo-(FR)]]
-- [[Remapping controller FBA  | Remapping controller FBA]]
+- [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
+- [[Liste de compatibilité N64 |Compatibility list N64-(EN)]]
+- [[N64 - Audio mais pas de vidéo (old 3.2.11)|N64---Audio-mais-pas-de-vidéo-(FR)]]
 
 #### Audio / Vidéo
-- [[Connectez votre recalbox au CRT avec un composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
+- [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
 - [[Connectez votre recalbox à un écran DVI |Connectez-votre-recalbox-à un écran DVI-(FR)]]
+- [[Réglage de la taille de l'image en utilisant l'overscan|Overscan-settings-(FR)]]
 
 #### Contrôleurs
-- [[Connectez contrôleur de bluetooth avec hcitool et hidd manuellement | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
-- [[Tester votre joystick avec jstest (FR)]]
 - [[Les pilotes des manettes PS3 | PS3-controllers-drivers-(FR)]]
-- [[Les manettes 8bitdo | 8bitdo-on-recalbox-(FR)]]
+- [[Connectez manuellement votre contrôleur de bluetooth avec hcitool et hidd | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
+- [[Testez votre joystick avec jstest | Testez-votre-joystick-avec-jstest-(FR)]]
 - [[Les contrôleurs GPIO | GPIO-controllers-(FR)]]
-- [[Les contrôleurs DB9 et Gamecon | DB9-and-Gamecon-controllers-(FR)]]
-- [[Virtual Gamepad | Virtual-Gamepad-(FR)]]
+- [[Jouez avec votre manette originale en utilisant DB9 | DB9-controllers-(FR)]]
+- [[Jouez avec votre manette originale en utilisant Gamecon | Gamecon-controllers-(FR)]]
+- [[Jouez avec votre smartphone en utilisant Virtual Gamepad | Virtual-Gamepad-(FR)]]
+- [[Configuration des contrôleurs Xin-mo | Xin-mo-(FR)]]
 
 #### Système
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
 - [[Accès root via Terminal | accès root sur-Terminal- (FR)]]
 - [[Accès réseau via WinSCP | acces-via-WinSCP-(FR)]]
-- [[Montage automatique de l'USB à la place de partition de partage | Auto-montage-de-usb-en-place-du-part-partitionnement (FR)]]
+- [[Montage automatique de l'USB à la place de la partition share | Auto-montage-de-usb-en-place-du-part-partitionnement (FR)]]
 - [[Ajoutez votre propre script de démarrage | Ajouter-votre-propre-script-au-demarrage (FR)]]
 - [[Editer les thèmes emulationstation | Editer les thèmes emulationstation (FR)]]
 - [[Passer l'écran de démarrage noobs | Passer l'écran de démarrage noobs (FR)]]
-- [[Installation auto de recalbox sans clavier | Installation auto de recalbox sans clavier (FR)]]
 - [[Sauvegardez vos données de scrape | Sauvegardez vos données de scrape (FR)]]
 - [[Clonez votre carte SD | Clonez votre carte SD (FR)]]
 - [[Scrapez vos jeux avec votre PC | Scrapez vos jeux avec votre PC (FR)]]
 - [[Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows| Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows (FR)]]
-- [[Réglage de l'overscan| Overscan-settings-(FR))]]
+- [[Installation auto de recalbox sans clavier (old 3.2.11)| Installation auto de recalbox sans clavier (FR)]]
 
 #### Réseau
-- [[Monter un partage Samba à distance sur le répertoire du système | Monter-a-distance-samba-partage-sur-système- (FR)]]
-- [[Montez le dossier de partage de recalbox à distance sur votre linux | Monter-a-distance recalbox-partage-répertoire-sur-votre-linux- (FR)]]
-- [[Connaitre l'IP sur son réseau | Know-IP-reseau (FR)]]
+- [[Montez un partage Samba à distance sur le répertoire du système | Monter-a-distance-samba-partage-sur-système- (FR)]]
+- [[Montez le dossier share de recalbox à distance sur votre linux | Monter-a-distance recalbox-partage-répertoire-sur-votre-linux- (FR)]]
 - [[Paramètres IP Manuel | Manuel-IP-Paramètres (FR)]]
+- [[Connaitre l'IP sur son réseau | Know-IP-reseau (FR)]]
 
 #### Informations de dépannage
 - [[Dmesg | Dépannage-dmesg-output- (FR)]]
 - [[Lister les modules chargés |Lister-les-modules-chargés-(FR)]]
 - Logfiles
-  - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
-  - Generateconfig.log
-  - Controllers.log
+  - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
+  - Generateconfig.log
+  - Controllers.log
 
 #### Autres
 - [[Créer un dualboot raspbian/recalbox-OS | Créer un dualboot raspbian-recalbox]]
