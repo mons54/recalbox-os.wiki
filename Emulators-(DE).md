@@ -3,7 +3,7 @@ Wir danken jeden Einzelnen in der Open Source Community, all diese Spiele nochma
 
 ## Emulatoren 
 Hier ist eine Übersicht der verfügbaren Emulatoren für recalboxOS: 
-- **retroarch** entwickelt von twinaphex und  (https://github.com/libretro/RetroArch)
+- **RetoAarch** entwickelt von twinaphex und  (https://github.com/libretro/RetroArch)
  - **Atari 2600** : libretro-stella (https://github.com/libretro/stella-libretro)
  - **NES** :  libretro-fceu-next (https://github.com/libretro/fceu-next)
  - **Game Boy/Game Boy Color** : libretro-gambatte (https://github.com/libretro/gambatte-libretro)
