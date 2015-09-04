@@ -23,8 +23,13 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 #### Contrôleurs
 - [[Connectez contrôleur de bluetooth avec hcitool et hidd manuellement | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
 - [[Tester votre joystick avec jstest (FR)]]
+- [[Les pilotes des manettes PS3 | PS3-controllers-drivers-(FR)]]
+- [[Les manettes 8bitdo | 8bitdo-on-recalbox-(FR)]]
+- [[Les contrôleurs GPIO | GPIO-controllers-(FR)]]
+- [[Les contrôleurs DB9 et Gamecon | DB9-and-Gamecon-controllers-(FR)]]
+- [[Virtual Gamepad | Virtual-Gamepad-(FR)]]
 
-#### Système de fichiers
+#### Système
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
 - [[Accès root via Terminal | accès root sur-Terminal- (FR)]]
 - [[Accès réseau via WinSCP | acces-via-WinSCP-(FR)]]
@@ -37,7 +42,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Clonez votre carte SD | Clonez votre carte SD (FR)]]
 - [[Scrapez vos jeux avec votre PC | Scrapez vos jeux avec votre PC (FR)]]
 - [[Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows| Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows (FR)]]
-
+- [[Réglage de l'overscan| Overscan-settings-(FR))]]
 
 #### Réseau
 - [[Monter un partage Samba à distance sur le répertoire du système | Monter-a-distance-samba-partage-sur-système- (FR)]]
