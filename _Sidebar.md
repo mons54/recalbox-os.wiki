@@ -40,6 +40,11 @@
 - [[Periféricos compatibles|Periféricos-compatibles-(ES)]]
 - [[Créditos|Créditos-(ES)]]
 
+**Deutsch**
+- [[Home|Home-(DE)]]
+- [[Installation|Installation-(DE)]]
+- [[Credits|Credits-(EN)]]
+
 **Português**
 - [[Home|Home-(PT)]]
 - [[Instalação|Instalação-(PT)]]
