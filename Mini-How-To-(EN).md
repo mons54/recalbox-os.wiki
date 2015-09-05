@@ -19,6 +19,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Change controler mapping in FBA|Change controler mapping in FBA-(EN)]]
 - [[Compatibility list N64  (3.3.x)|Compatibility list N64-(EN)]]
 - [[N64 : sound ok but black screen (old 3.2.11)|N64 : sound ok but black screen-(EN)]]
+- [[Create custom config for emulators|How-to-use-custom-config-for-emulators-(EN)]]
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
@@ -34,7 +35,6 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Play with your original controllers with Gamecon|Gamecon-controllers-(EN)]]
 - [[Play with your smartphone with Virtual Gamepads|Virtual-Gamepad-(EN)]]
 - [[Xin-mo configuration|Xin-mo-(EN)]]
-- [[How to set & play with a custom controller mapping (recalbox v3.3.x)|How-to-set-play-with-custom-controller-mapping-(EN)]]
 
 #### Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
