@@ -28,4 +28,6 @@ et changer les valeurs de
 `input_state_slot_increase_btn`  
 `input_state_slot_decrease_btn`  
 `input_screenshot_btn`  
+`input_menu_toggle_btn`  
+  
 en concordance avec ce que vous voulez obtenir comme comportement
