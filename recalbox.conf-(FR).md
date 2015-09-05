@@ -106,6 +106,31 @@ _, msx_
 _, prboom_
 _, psx_
 
+**Liste des cores libretro de chaque système :**  
+
+* **snes :** pocketsnes - snes9x_next - catsfc  
+* **nes / fds :** fceumm - fceunext - nestopia  
+* **n64 :** mupen64plus  
+* **gb/gbc :** gambatte - tgbdual  
+* **virtualboy :** vb  
+* **megadrive / mastersystem / gamegear / sega32x / segacd / sg1000 :** genesisplusgx - picodrive  
+* **neogeo :** imame4all - fba  
+* **mame :** imame4all  
+* **fbalibretro :** fba  
+* **ngp :** mednafen_ngp  
+* **gw :** gw  
+* **vectrex :** vecx  
+* **lynx :** mednafen_lynx  
+* **lutro :** lutro  
+* **wswan :** mednafen_wswan  
+* **pcengine :** mednafen_supergrafx - pce  
+* **atari2600 :** stella  
+* **atari7800 :** prosystem  
+* **msx :** fmsx - bluemsx  
+* **prboom :** prboom  
+* **psx :** pcsx_rearmed  
+* **cavestory :** nxengine  
+
 **Variables disponibles :**
 * **videomode** : défini le mode vidéo (utilisez tvservice pour obtenir les valeurs compatibles).  
 exemple : `snes.videomode=CEA 4 HDMI`
