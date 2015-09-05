@@ -101,7 +101,7 @@ Sélectionnez **Associer une manette bluetooth**:
 
 Une liste de manettes détectées apparaît, vous n'avez alors plus qu'à sélectionner votre manette et elle sera appairée ! Maintenant configurez votre manette si elle ne fait pas partie des manettes supportées !
 
-Pour les utilisateurs de **8bitdo**, regardez [[8bitdo et recalbox|8bitdo-on-recalbox-(FR)]]. 
+Pour les utilisateurs de **8bitdo**, regardez [[8bitdo et recalbox|8bitdo-on-recalbox-(EN)]]. 
 
 #### <a name='configurecontrollers'></a>4 - Configurer une manette
 Il est possible d’ajouter une manette ou un stick arcade en USB sur la recalbox.
@@ -137,7 +137,7 @@ Entrée est **START**, Espace est **SELECT**, Q est **RETOUR**, S est **OK**
 #### <a name='gpiocontrollers'></a>7 - Contrôleurs GPIO 
 Vous pouvez connecter vos boutons et joysticks arcade directement sur les GPIO du Raspberry Pi. Regardez [[Les contrôleurs GPIO |GPIO-controllers-(FR)]]
 
-Vous pouvez également connecter des manettes originales de PSOne, Nes, Snes, Megradrive , etc. Regardez [[Les contrôleurs DB9 et Gamecon|DB9-and-Gamecon-controllers-(FR)]]
+Vous pouvez également connecter des manettes originales de PSOne, Nes, Snes, Megradrive , etc. Regardez [[les contrôleurs DB9|DB9-controllers-(FR)]] et [[les contrôleurs Gamecom|Gamecon-controllers-(FR)]
 
 #### <a name='virtualgamepads'></a>8 - Virtual Gamepads
 
