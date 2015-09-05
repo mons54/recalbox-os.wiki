@@ -4,7 +4,8 @@ For those who want to change the mapping of the buttons in the retroarch core :
 
 **2)** in retroarch menu (hotkey + b) go to « Settings », then « Input user 1 binds »
 
-**3)** modify the mapping according what you want, you'll may be need to plug a keyboard to finish the configuration
+**3)** modify the mapping according what you want, you'll may be need to plug a keyboard to finish the configuration  
+
 **4)** go back to the first retroarch menu, then do « Save new config » (the name of the configuration will be something like fba_libretro.cfg)
 
 **5)** connect to the recalbox with ssh :
