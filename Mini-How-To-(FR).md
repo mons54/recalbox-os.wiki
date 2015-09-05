@@ -33,6 +33,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Jouez avec votre manette originale en utilisant Gamecon | Gamecon-controllers-(FR)]]
 - [[Jouez avec votre smartphone en utilisant Virtual Gamepad | Virtual-Gamepad-(FR)]]
 - [[Configuration des contrôleurs Xin-mo | Xin-mo-(FR)]]
+- [[Comment personnaliser son mapping manette (recalbox 3.3.x) | Comment-personnaliser-mapping-manette-(FR)]]
 
 #### Système
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
