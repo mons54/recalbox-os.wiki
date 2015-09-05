@@ -25,7 +25,7 @@
 - [[Signalement de bugs|Signalement de bugs-(FR)]]
 - [[Traduction|Traduction-(FR)]]
 - [[Mini How-To|Mini-How-To-(FR)]]
-- [[Liste de compatibilité des périphériques|Compatibility-(EN)]]
+- [[Périphériques compatibles|Compatibility-(EN)]]
 - [[FAQ|FAQ]]
 
 **Español**
