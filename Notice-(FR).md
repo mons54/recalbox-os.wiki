@@ -137,7 +137,7 @@ Entrée est **START**, Espace est **SELECT**, Q est **RETOUR**, S est **OK**
 #### <a name='gpiocontrollers'></a>7 - Contrôleurs GPIO 
 Vous pouvez connecter vos boutons et joysticks arcade directement sur les GPIO du Raspberry Pi. Regardez [[Les contrôleurs GPIO |GPIO-controllers-(FR)]]
 
-Vous pouvez également connecter des manettes originales de PSOne, Nes, Snes, Megradrive , etc. Regardez [[les contrôleurs DB9|DB9-controllers-(FR)]] et [[les contrôleurs Gamecom|Gamecon-controllers-(FR)]
+Vous pouvez également connecter des manettes originales de PSOne, Nes, Snes, Megradrive , etc. Regardez [[les contrôleurs DB9|DB9-controllers-(FR)]] et [[les contrôleurs Gamecom|Gamecon-controllers-(FR)]]
 
 #### <a name='virtualgamepads'></a>8 - Virtual Gamepads
 
