@@ -1,17 +1,18 @@
-Afin de  tester les boutons et axes de vos manettes, vous pouvez utiliser l'exécutable `jstest`. Ce soft vous rapportera tous les événements concernant votre manette.
-Dans un premier temps, [connectez vous en root](https://github.com/digitalLumberjack/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29)
-
+Afin de  tester les boutons et axes de vos manettes, vous pouvez utiliser l'exécutable `jstest`. Ce soft vous rapportera tous les événements concernant votre manette.   
+Dans un premier temps, [connectez vous en root](https://github.com/digitalLumberjack/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29)   
+  
 Pour savoir si vos manettes sont détectées par le système, utilisez la commande suivante :
 ```
 cat /proc/bus/input/devices
 ```
 
-Une fois que vos manettes sont bien détectées, un fichier spécial devrait avoir été créé pour chaque manette. Vous pouvez voir ces fichiers en listant les fichiers présents dans /dev/input :
+Une fois que vos manettes sont bien détectées, un fichier spécial devrait avoir été créé pour chaque manette.   
+Vous pouvez voir ces fichiers en listant les fichiers présents dans /dev/input :
 ```
 ls /dev/input/js*
 ```
 
-Maintenant, pour tester vos boutons et axes, collez le chemin du fichier spécial correspondant à votre manette comme argument à jstest :
+Maintenant, pour tester vos boutons et axes, collez le chemin du fichier spécial correspondant à votre manette comme argument à jstest.  
 Par exemple, pour tester la première manette du système, faites :
 ```
 jstest /dev/input/js0
