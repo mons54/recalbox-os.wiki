@@ -20,7 +20,7 @@ modify the name of the config file for something more easier to recall
 `mv /recalbox/configs/retroarch/fba_libretro.cfg /recalbox/configs/retroarch/inputs/neogeo_custom.cfg`  
 
 **6)** add the next line to [[recalbox.conf|recalbox.conf-(EN)]] :  
-neogeo.configfile=/recalbox/configs/retroarch/inputs/neogeo_custom.cfg`  
+`neogeo.configfile=/recalbox/configs/retroarch/inputs/neogeo_custom.cfg`  
 
 
 ##### Inputs
