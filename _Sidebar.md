@@ -47,6 +47,7 @@
 - [[Anleitung|Anleitung-(DE)]]
 - [[recalbox.conf|recalbox.conf-(DE)]]
 - [[Emulatoren|Emulatoren-(DE)]]
+- [[recalboxOS detailliert|recalboxOS-detailled-(DE)]]
 - [[Fehler melden|Fehler melden-(DE)]]
 - [[Peripherie - Kompatibilität|Peripherie - Kompatibilität-(DE)]]
 - [[Credits|Credits-(DE)]]
