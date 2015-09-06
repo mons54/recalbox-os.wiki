@@ -73,39 +73,39 @@ Danach kannst Du das Stromkabel abstecken.
 
 ## <a name='configuration'></a>II - Konfiguration ! ! - ÜBERSETZUNG IN ARBEIT - ! !
 
-### <a name='controllers'></a>A - Controllers
-_PS3 Dualshock_ and _Xbox 360_ controllers are supported wireless. Many **USB** and **Bluetooth** controllers are supported too. For more information see the [peripheral compatibility list](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
+### <a name='controllers'></a>A - Controller
+_PS3 DualShock_ und _Xbox 360_ Controller werden kabellos unterstützt. Viele **USB-** und **Bluetooth-** Controller werden ebenso unterstützt. Für mehr Informationen siehe in der [Peripherie Kompatibiliätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie Kompatibilität-%28DE%29)
 
-#### <a name='ps3controllers'></a>1 - PS3 controllers
-You must have a bluetooth dongle to use a PS3 wireless controller.
-You cannot charge the sisaxis on the RPi, you must charge controllers directly on the usb power.  
-Plug the controller on the recalbox **only** to associate your controller with your recalbox.  
-In order to associate a _PS3 controller_, plug the controller on the recalbox and **wait 10 seconds**. You can now unplug the controller and press the Home button.
+#### <a name='ps3controllers'></a>1 - PS3 Controller
+Um einen kabellosen PS3 Controller benutzen zu können, benötigst Du einen Bluetooth Dongle.
+Du kannst den Sixaxis nicht am RPi laden, sondern musst die Controller direkt am USB Strom laden.  
+Steck den Controller an die recalbox **nur** um den Controller mit Deiner recalbox zu verbinden.  
+Um einen PS3 Controller zu verbinden, steck ihn an die recalbox und **warte 10 Sekunden**. Jetzt kannst Du den Controller abstecken und den "Home" Button drücken.
 
-For asian copy of the PS3 dualshock 3 (aka GASIA or SHANWAN) see [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
+Für asiatische Versionen des PS3 DualShock 3 Controllers (wie GASIA oder SHANWAN) siehe [[PS3 Controller Treiber|PS3-controllers-drivers-(DE)]]
 
-#### <a name='xboxcontrollers'></a>2 - XBox 360 controllers
-XBox 360 Wireless controllers need a specific wireless receiver.  
-If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) to have the best support possible.
+#### <a name='xboxcontrollers'></a>2 - XBox 360 Controller
+XBox 360 Wireless Controller benötigen einen speziellen Wireless Empfänger.  
+Falls Du einen kabelgebundenen oder kabellosen Xbox 360 Controller hast, aktiviere [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28DE%29) um die bestmögliche Unterstützung zu erhalten.
 
-Then reboot with your controller or wireless receiver plugged.
+Anschliessend bei angestecktem Controller oder Wireless Empfänger einen Neustart durchführen.
 
-#### <a name='btcontrollers'></a>3 - Add an bluetooth controller
-To add a bluetooth controller, set your controller in pairing mode.  
-The go to the menu with start button or a keyboard and select **Controller Settings**. 
+#### <a name='btcontrollers'></a>3 - Bluetooth Controller hinzufügen
+Um einen Bluetooth Controller hinzuzufügen, versetze Deinen Controller in den "Pairing" Modus.  
+Dann gehst Du mit dem Start Button oder der Tastatur in das Menü und wählst **Controller-Einstellungen** aus. 
 
-Select **Pair a bluetooth Controller**:  
+Wähle **Einen Bluetooth Controller verbinden**:  
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair.jpg)
 
-A list of detected controllers appears, just select yours and now the controller is paired ! Now you can configure it if it's not already a supported controller !
+Es erscheint eine Liste mit erkannten Controllern, einfach Deinen auswählen und schon ist er verbunden ! Jetzt kannst Du ihn konfigurieren, wenn es nicht eh schon ein untertützter Controller ist !
 
-For **8bitdo** users, see [[8bitdo on recalbox|8bitdo-on-recalbox-(EN)]]. 
+Für **8bitdo** Benutzer, siehe [[8bitdo auf der recalbox|8bitdo-on-recalbox-(DE)]]. 
 
 
-#### <a name='configurecontrollers'></a>4 - Configure a controller
-You can add USB controllers on the recalbox.
+#### <a name='configurecontrollers'></a>4 - Controller konfigurieren
+Du kannst USB Controller zu recalbox hinzufügen.
 
-Most of models are compatible, see the [compatibility list](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
+Die meisten Modelle sind kompatibel, siehe [Peripherie Kompatibilitätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie Kompatibilität-%28DE%29)
 
 
 After you plug your usb controller or paired your bluetooth controller, press START with an already configured controller (or ENTER on the keyboard) and select "CONFIGURE INPUTS".
