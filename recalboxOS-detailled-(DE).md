@@ -32,6 +32,6 @@ Wenn Du näher darauf eingehen willst und lernen möchtest wie recalboxOS kompil
 
 ## Partitionen
 Das recalboxOS ist so konfiguriert, um auf 3 Partitionen zu laufen :
-- Die 1. Partition vom Typ FAT32, heißt BOOT, mounted als /boot im System, beinhaltet alle Boot-Dateien 
-- Die 2. Partition vom Typ EXT4, heißt root, mounted als /system, beinhaltet alle System-Dateien
-- Die 3. Partition vom Typ FAT32, heißt SHARE, mounted als /recalbox/share im System, beinhaltet alle Roms, BIOS, Saves, Screenshots etc..
+- Die 1. Partition vom Typ FAT32, heißt BOOT, mounted in /boot im System, beinhaltet alle Boot-Dateien 
+- Die 2. Partition vom Typ EXT4, heißt root, mounted in /System, beinhaltet alle System-Dateien
+- Die 3. Partition vom Typ FAT32, heißt SHARE, mounted in /recalbox/share im System, beinhaltet alle Roms, BIOS, Saves, Screenshots etc..
