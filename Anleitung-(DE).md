@@ -74,7 +74,7 @@ Danach kannst Du das Stromkabel abstecken.
 ## <a name='configuration'></a>II - Konfiguration ! ! - ÜBERSETZUNG IN ARBEIT - ! !
 
 ### <a name='controllers'></a>A - Controller
-_PS3 DualShock_ und _Xbox 360_ Controller werden kabellos unterstützt. Viele **USB-** und **Bluetooth-** Controller werden ebenso unterstützt. Für mehr Informationen siehe in der [Peripherie Kompatibiliätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie Kompatibilität-%28DE%29)
+_PS3 DualShock_ und _Xbox 360_ Controller werden kabellos unterstützt. Viele **USB-** und **Bluetooth-** Controller werden ebenso unterstützt. Für mehr Informationen siehe in der [Peripherie Kompatibiliätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie - Kompatibilität-%28DE%29)
 
 #### <a name='ps3controllers'></a>1 - PS3 Controller
 Um einen kabellosen PS3 Controller benutzen zu können, benötigst Du einen Bluetooth Dongle.
@@ -105,7 +105,7 @@ Für **8bitdo** Benutzer, siehe [[8bitdo auf der recalbox|8bitdo-on-recalbox-(DE
 #### <a name='configurecontrollers'></a>4 - Controller konfigurieren
 Du kannst USB Controller zu recalbox hinzufügen.
 
-Die meisten Modelle sind kompatibel, siehe [Peripherie Kompatibilitätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie Kompatibilität-%28DE%29)
+Die meisten Modelle sind kompatibel, siehe [Peripherie Kompatibilitätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie - Kompatibilität-%28DE%29)
 
 
 After you plug your usb controller or paired your bluetooth controller, press START with an already configured controller (or ENTER on the keyboard) and select "CONFIGURE INPUTS".
