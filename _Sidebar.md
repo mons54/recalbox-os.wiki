@@ -44,7 +44,7 @@
 **Deutsch - WIKI**
 - [[Home|Home-(DE)]]
 - [[Installation|Installation-(DE)]]
-- [[Manual|Anleitung-(DE)]]
+- [[Anleitung|Anleitung-(DE)]]
 - [[Emulatoren|Emulatoren-(DE)]]
 - [[Fehler melden|Fehler melden-(DE)]]
 - [[Peripherie - Kompatibilität|Peripherie - Kompatibilität-(DE)]]
