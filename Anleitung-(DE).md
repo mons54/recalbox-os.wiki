@@ -71,7 +71,7 @@ Viele Controller sind gleich einsatzbereit, aber wenn Du direkt einen USB Contro
 Um das System herunterzufahren : drücke den Start Knopf und wähle "BEENDEN" und "SYSTEM HERUNTERFAHREN" aus.  
 Danach kannst Du das Stromkabel abstecken.
 
-## <a name='configuration'></a>II - Konfiguration ! ! ! --- ÜBBERSETZUNG IN ARBEIT --- ! ! !
+## <a name='configuration'></a>II - Konfiguration ! ! - ÜBERSETZUNG IN ARBEIT - ! !
 
 ### <a name='controllers'></a>A - Controllers
 _PS3 Dualshock_ and _Xbox 360_ controllers are supported wireless. Many **USB** and **Bluetooth** controllers are supported too. For more information see the [peripheral compatibility list](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
