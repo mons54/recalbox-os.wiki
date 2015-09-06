@@ -5,7 +5,7 @@
 
 http://www.recalbox.com
 
-- I - [Erstbenutzung](#first-use)
+- I - [Erstmalige Benutzung](#first-use)
 - II - [Konfiguration](#configuration)
  - A - [Controller](#controllers)
    - 1 - [PS3 Controller](#ps3controllers)
@@ -52,7 +52,7 @@ recalbox ist ein System, dass Dir auf einfache Weise ermöglicht Retro-Spiele zu
 
 Es läuft auf einem Einplatinencomputer namens Raspberry Pi und benutzt eine Reihe optimierter Emulatoren.
 
-## <a name='first-use'></a>I - Erstbenutzung
+## <a name='first-use'></a>I - Erstmalige Benutzung
 Benötigte Komponenten :
 - Ein Raspberry Pi 1 oder 2
 - Eine SD/microSD-Karte mit 16GB oder mehr
