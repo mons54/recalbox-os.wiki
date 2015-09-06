@@ -55,10 +55,10 @@ Es läuft auf einem Einplatinencomputer namens Raspberry Pi und benutzt eine Rei
 ## <a name='first-use'></a>I - Erstbenutzung
 Benötigte Komponenten :
 - Ein Raspberry Pi 1 oder 2
-- 16GB oder mehr SD/microSD-Karte
+- Eine SD/microSD-Karte mit 16GB oder mehr
 - HDMI-Kabel
 - Ein micro USB Stromkabel **> 1.5A**
-- Einen USB oder einen Bluetooth Controller
+- Einen USB- oder einen Bluetooth-Controller
 
 Siehe **[recalbox.com/diy](http://www.recalbox.com/diy)** für mehr Information über die Installation.
 
@@ -71,7 +71,7 @@ Viele Controller sind gleich einsatzbereit, aber wenn Du direkt einen USB Contro
 Um das System herunterzufahren : drücke den Start Knopf und wähle "BEENDEN" und "SYSTEM HERUNTERFAHREN" aus.  
 Danach kannst Du das Stromkabel abstecken.
 
-## <a name='configuration'></a>II - Konfiguration
+## <a name='configuration'></a>II - Konfiguration ! ! ! --- ÜBBERSETZUNG IN ARBEIT --- ! ! !
 
 ### <a name='controllers'></a>A - Controllers
 _PS3 Dualshock_ and _Xbox 360_ controllers are supported wireless. Many **USB** and **Bluetooth** controllers are supported too. For more information see the [peripheral compatibility list](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
