@@ -35,5 +35,5 @@ add the cave story data directory in the ports directory by scp ou winscp to do 
 3) extract the zip file to a directory named something like cave_story or so  
 4) rename the doconf.exe to doconf.exe.old or so  
 5) upload the entire directory to your recalbox in /recalbox/share/roms/ports/ (maybe you have to create the ports directory first)  
-6) voilà!
+6) reboot your recalbox and voilà!
 
