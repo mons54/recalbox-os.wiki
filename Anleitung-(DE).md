@@ -108,16 +108,16 @@ Du kannst USB Controller zu recalbox hinzufügen.
 Die meisten Modelle sind kompatibel, siehe [Peripherie Kompatibilitätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie - Kompatibilität-%28DE%29)
 
 
-After you plug your usb controller or paired your bluetooth controller, press START with an already configured controller (or ENTER on the keyboard) and select "CONFIGURE INPUTS".
+Nachdem Du Deinen USB Controller eingesteckt hast oder Deinen Bluetooth Controller verbunden hast, drück START mit einem bereits konfiguriertem Controller (oder ENTER auf der Tastatur) und wähle "EINGABEN KONFIGUERIEN" aus.
 
-Then follow instructions. 
+Dann den Anweisungen folgen. 
 
-The last button, the **HOTKEY** is a button that will activate buttons combination (see [Special commands]()). It is recommended to use **L3** (the joystick click on dualshock) or _**SELECT**_  
+Der letzte Button, der **HOTKEY** ist ein Button, der verschiedene Button-Kombinationen aktiviert (siehe [Spezial Eingaben]()). Für Diesen wird empfohlen **L3** (der Analog Stick Klick auf dem DualShock) oder _**SELECT**_ zu benutzen.  
 
-Buttons names are based on the Super Nintendo controller :  
+Button Namen basieren auf dem Super Nintendo Controller :  
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
-The L and R buttons (with L2 R2 L3 L3) are based on Playstation controllers.
+Die L und R Buttons (mit L2 R2 L3 R3) basieren auf den Playstation Controllern.
 
 
 Pass any buttons you don't have by pressing a button for 2 seconds.
