@@ -31,7 +31,7 @@ and add just before the   ```</systemList>```
 ####Thirdly:  
 add the cave story data directory in the ports directory by scp ou winscp to do so :  
 1) go to [http://www.cavestory.org/](http://www.cavestory.org/)  
-2) download the windows version and the langage you want if it's a zip file (more complicated with an executable)  
+2) download the windows version english zip only (french version: not working)  
 3) extract the zip file to a directory named something like cave_story or so  
 4) rename the doconf.exe to doconf.exe.old or so  
 5) upload the entire directory to your recalbox in /recalbox/share/roms/ports/ (maybe you have to create the ports directory first)  
