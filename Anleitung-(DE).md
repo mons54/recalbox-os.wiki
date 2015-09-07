@@ -108,7 +108,7 @@ Du kannst USB Controller zu recalbox hinzufügen.
 Die meisten Modelle sind kompatibel, siehe [Peripherie Kompatibilitätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie - Kompatibilität-%28DE%29)
 
 
-Nachdem Du Deinen USB Controller eingesteckt hast oder Deinen Bluetooth Controller verbunden hast, drück START mit einem bereits konfiguriertem Controller (oder ENTER auf der Tastatur) und wähle "EINGABEN KONFIGUERIEN" aus.
+Nachdem Du Deinen USB Controller eingesteckt hast oder Deinen Bluetooth Controller verbunden hast, drück START mit einem bereits konfiguriertem Controller (oder ENTER auf der Tastatur) und wähle "EINGABEN KONFIGURIEREN" aus.
 
 Dann den Anweisungen folgen. 
 
