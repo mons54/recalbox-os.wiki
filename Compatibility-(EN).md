@@ -47,6 +47,8 @@ This is a project led by several members of the community to share all the Perip
 - Mayflash PS2 PS3 PC USB Universal Arcade Fighting Stick : :white_check_mark:
 - MAYFLASH XBOX 360 / PS3 / PC Arcade Fighting Stick V2 : :white_check_mark:
 - XBOX 360 / PS3 / PC Arcade Stick Tournament Edition (round1&2) :white_check_mark:
+- Xbox 360 / PC Street Fighter IV FightStick :white_check_mark:
+- XBOX 360/ PS3 /PC Arcade QanBa Q4 RAF :white_check_mark:
 - Venom - Arcade Stick PS4, PS3 : :white_check_mark:
 - Mortal Kombat - Edition Ultimate PS3  : :x:
 
