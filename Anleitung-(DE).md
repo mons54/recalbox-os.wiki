@@ -120,18 +120,18 @@ Button Namen basieren auf dem Super Nintendo Controller :
 Die L und R Buttons (mit L2 R2 L3 R3) basieren auf den Playstation Controllern.
 
 
-Pass any buttons you don't have by pressing a button for 2 seconds.
+Buttons die Du nicht hast kannst Du umgehen, indem Du einen Button 2 Sekunden lang gedrückt hälst.
 
 
-Back on the configuration screen, you can assign the controller to a player. _Your controller is now configured !_
+Zurück im Konfigurations-Bildschirm, kannst Du den Controller einem Spieler zuweisen. _Dein Controller ist nun konfiguriert !_
 
 
-#### <a name='btnmapping'></a>5 - Buttons mapping
+#### <a name='btnmapping'></a>5 - Button-Belegung
 
-For 6 buttons controllers (snes, psx, arcade etc) the buttons are mapped to corresponding buttons on the original controller.   
-For 2 buttons controllers (nes, pcengine, gameboy etc) the mapped buttons are B and A.
+Bei Controllern mit 6 Buttons (SNES, PSX, Arcade, etc.) sind die Buttons schon so belegt, das sie mit dem Original Controller übereinstimmen.   
+Bei Controllern mit 2 Buttons (NES, PCengine, GameBoy, etc.) sind die belegten Buttons B und A.
 
-#### <a name='keyboardmapping'></a>6 - Keyboard mapping
+#### <a name='keyboardmapping'></a>6 - Tastatur-Belegung
 If you totally failed at the controller configuration or just want to configure a controller, you can wire an usb keyboard to the recalbox.
 Enter is **START**, Space is **SELECT**, Q is **BACK**, S is **OK**
 
