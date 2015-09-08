@@ -15,29 +15,29 @@ Diese Datei wird bei einer racalbox Aktualisierung nicht überschrieben. Aber re
 ## I - Verfügbare Einstellungen
 
 - **A - Kodi**
- - hide kodi in emulationstation (Kodi verstecken)
- - start kodi on system startup (starte Kodi beim Systemstart
- - avoid x button to start kodi (vermeide den X Button um Kodi zu starten
+ - hide kodi in emulationstation (Kodi in EmulationStation verstecken)
+ - start kodi on system startup (Kodi beim Systemstart starten)
+ - avoid x button to start kodi (vermeide den X Button um Kodi zu starten)
 - **B - Network**
  - set hostname (Netzwerknamen festlegen)
- - set wifi ssid and key (
+ - set wifi ssid and key (Wifi (SSID) und Passwort (Schlüssel) festlegen)
 - **C - Audio**
- - set output device
- - set audio volume
- - enable / disable background music in es
+ - set output device (Ausgangsgerät festlegen)
+ - set audio volume (Audio Lautstärke einstellen)
+ - enable / disable background music in es (Hintergrundmusik in EmulationStation einschalten / ausschalten)
 - **D - Controllers**
- - select ps3 driver
- - enable / disable xboxdrv
- - set xboxdrv controllers
- - enable / disable controllers on gpio
- - enable / disable controllers on marqs DB9
- - enable / disable controllers on marqs gamecon
+ - select ps3 driver (PS3 Treiber auswählen)
+ - enable / disable xboxdrv (xboxdrv einschalten / ausschalten)
+ - set xboxdrv controllers (xboxdrv Controller einstellen)
+ - enable / disable controllers on gpio (Controller an GPIO einschalten / ausschalten)
+ - enable / disable controllers on marqs DB9 (Controller an Marqs DB9 einschalten / ausschalten)
+ - enable / disable controllers on marqs gamecon (Controller an Marqs gamecon einschalten / ausschalten)
 - **F - Language and keyboard**
- - set language
- - set keyboard layout
- - set time zone
+ - set language (Sprache festlegen)
+ - set keyboard layout (Tastatur Layout festlegen)
+ - set time zone (Zeitzone einstellen)
 - **G - UPDATES**
- - enable / disable update checking
+ - enable / disable update checking (Prüfung auf Aktualisierungen einschalten / ausschalten)
 - **H - EMULATOR CONFIGURATION - detailed below**
 
 ### A - Emulator configuration
