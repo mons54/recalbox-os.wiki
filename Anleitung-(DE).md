@@ -71,7 +71,7 @@ Viele Controller sind gleich einsatzbereit, aber wenn Du direkt einen USB Contro
 Um das System herunterzufahren : drücke den Start Knopf und wähle "BEENDEN" und "SYSTEM HERUNTERFAHREN" aus.  
 Danach kannst Du das Stromkabel abstecken.
 
-## <a name='configuration'></a>II - Konfiguration ! ! - ÜBERSETZUNG IN ARBEIT - ! !
+## <a name='configuration'></a>II - Konfiguration
 
 ### <a name='controllers'></a>A - Controller
 _PS3 DualShock_ und _Xbox 360_ Controller werden kabellos unterstützt. Viele **USB-** und **Bluetooth-** Controller werden ebenso unterstützt. Für mehr Informationen siehe in der [Peripherie Kompatibiliätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie - Kompatibilität-%28DE%29)
@@ -132,27 +132,27 @@ Bei Controllern mit 6 Buttons (SNES, PSX, Arcade, etc.) sind die Buttons schon s
 Bei Controllern mit 2 Buttons (NES, PCengine, GameBoy, etc.) sind die belegten Buttons B und A.
 
 #### <a name='keyboardmapping'></a>6 - Tastatur-Belegung
-If you totally failed at the controller configuration or just want to configure a controller, you can wire an usb keyboard to the recalbox.
-Enter is **START**, Space is **SELECT**, Q is **BACK**, S is **OK**
+Solltest Du mit der Controller-Konfiguration nicht zurechtkommen oder Du willst einfach keinen Controller einrichten, kannst Du eine USB Tastatur an die recalbox einstecken.
+Entertaste ist **START**, Leerstaste (Space) ist **AUSWÄHLEN**, Q ist **ZURÜCK**, S ist **OK**
 
-#### <a name='gpiocontrollers'></a>7 - GPIO controllers
-You can connect your arcade joysticks and buttons directly on raspberry GPIOs. See [[GPIO controllers|GPIO-controllers-(EN)]]
+#### <a name='gpiocontrollers'></a>7 - GPIO Controller
+Du kannst Deine Arcade Joysticks und Buttons direkt mit Raspberry GPIOs verbinden. Siehe [[GPIO Controller|GPIO-Controller-(DE)]]
 
-You can connect original controllers from PSOne, Nes, Snes, Megradrive and other. See [[DB9 and Gamecon controllers|DB9-and-Gamecon-controllers-(EN)]]
+Du kannst Original Controller von PSOne, NES, SNES, Megadrive und Andere verbinden. Siehe [[DB9 und Gamecon Controller|DB9-und-Gamecon-Controller-(DE)]]
 
 
 #### <a name='virtualgamepads'></a>8 - Virtual Gamepads
-With Miroof's [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) you can add up to 4 controllers with your phones ! 
-Just start your Internet Navigator on your phone, and type the recalbox IP followed by the communication port (port=8080). You can get the recalbox IP in the setting menu  [NETWORK SETTINGS](#user-content-6---network-settings)
+Mit Miroof's [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) kannst Du bis zu 4 Controller mit Deinem Smartphone hinzufügen ! 
+Du brauchst einfach nur den Internet Browser auf Deinem Smartphone starten und die recalbox IP mit Portweiterleitung (Port=8080) eingeben. Die recalbox IP findest Du im Menü Einstellungen [NETZWERK-EINSTELLUNGEN](#user-content-6---network-settings)
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones-350px.png)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones.png)
 
-For more info see [[Virtual Gamepad|Virtual-Gamepad-(EN)]]
+Für weitere Informationen siehe [[Virtual Gamepad|Virtual-Gamepad-(DE)]]
 
-### <a name='system-settings'></a>B - System Settings
-You have two way of configuring your recalbox. The frontend Emulationstation offers many configurations features. See [EmulationStation settings](#es-settings)
+### <a name='system-settings'></a>B - Systemeinstellungen
+Es gibt zwei Wege Deine recalbox zu konfigurieren. Das Front-End von EmulationStation bietet viele Möglichkeiten zur Konfiguration. Siehe [EmulationStation Einstellungen](#es-settings)
 
-But if you want to fine tuning emulators one by one, you should have a look at **[[recalbox.conf|recalbox.conf-(EN)]]**
+Aber wenn Du jeden einzelnen Emulator konfigurieren willst, solltest Du einen Blick hierauf werfen **[[recalbox.conf|recalbox.conf-(DE)]]**
 
 
 ## <a name='es'></a>III - EmulationStation
