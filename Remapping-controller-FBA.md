@@ -1,3 +1,5 @@
+Only for 3.2.11 and previous revision.
+
 4 boutons on X Y B et A 
 
 Si vous souhaitez changer le mapping des boutons pour FBA il faut éditer ce fichier 
