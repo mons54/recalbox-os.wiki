@@ -26,6 +26,8 @@ gameboy.shaders=
 snes.shaders=/recalbox/share/shaders/custom/snes.glslp
 ```
 
+You can also switch shaders in-game using your controller. Use the [Special commands](https://github.com/digitalLumberjack/recalbox-os/wiki/Manual-%28EN%29#duringgame-special) **Hotkey + R3** or **Hotkey + L3** to see the next or previous shader.
+
 ### III - Screenshots
 No shaders :  
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/shaders/nes-no-filter.png)
