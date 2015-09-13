@@ -1,5 +1,5 @@
 # recalbox 3.3.X
-## Manual v1.0.2
+## Manual v1.0.3
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
@@ -186,6 +186,9 @@ It is also recommended to overclock your RPi2, if you want emulate the N64.
 You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
 The **rewind** option allow you to turn back time in games.  
 :warning: _It may slow down some emulators (snes, psx)_ if you enable it by default. You can enable it by emulator in [[recalbox.conf|recalbox.conf-(EN)]]
+
+You can also easily configure *shaders* for your systems. The **shader set** configuration contains the shaders sets available for recalbox. The **scalines** shaders enable scanlines on all systems that runned on CRT. The **retro** shaders is a set of the best shaders, choosen by the community, that will offer you the closest to original gaming experience !  
+More info on [[Shaders configuration|Shaders-configuration-(EN)]] page.
 
 #### <a name='es-settings-controllers'></a>3 - CONTROLLER SETTINGS
 You can configure your controllers.
