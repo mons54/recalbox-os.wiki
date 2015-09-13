@@ -25,3 +25,10 @@ gameboy.shaders=
 # And i want to apply my own shader preset on snes
 snes.shaders=/recalbox/share/shaders/custom/snes.glslp
 ```
+
+### III - Screenshots
+No shaders :  
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/shaders/nes-no-filter.png)
+
+With retro shader set :  
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/shaders/nes-caligari-115.png)
