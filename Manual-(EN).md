@@ -112,7 +112,7 @@ After you plug your usb controller or paired your bluetooth controller, press ST
 
 Then follow instructions. 
 
-The last button, the **HOTKEY** is a button that will activate buttons combination (see [Special commands]()). It is recommended to use **L3** (the joystick click on dualshock) or _**SELECT**_  
+The last button, the **HOTKEY** is a button that will activate buttons combination (see [Special commands](#duringgame-special)). It is recommended to use **L3** (the joystick click on dualshock) or _**SELECT**_  
 
 Buttons names are based on the Super Nintendo controller :  
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
@@ -188,9 +188,9 @@ The **rewind** option allow you to turn back time in games.
 :warning: _It may slow down some emulators (snes, psx)_ if you enable it by default. You can enable it by emulator in [[recalbox.conf|recalbox.conf-(EN)]]
 
 You can also easily configure *shaders* for your systems. The **shader set** configuration contains the shaders sets available for recalbox. The **scanlines** shaders enable scanlines on all systems that runned on CRT. The **retro** shaders is a set of the best shaders, choosen by the community, that will offer you the closest to original gaming experience !  
-More info on [[Shaders configuration|Shaders-configuration-(EN)]] page.
+More info on [[Shaders configuration|Shaders-configuration-(EN)]] page.  
 
-You can also switch *shaders* in-game using your controller. Use the [Special commands]() Hotkey + R3 or Hotkey + L3 to see the next or previous shader.
+You can also switch *shaders* in-game using your controller. Use the [Special commands](#duringgame-special) Hotkey + R3 or Hotkey + L3 to see the next or previous shader.
 
 
 #### <a name='es-settings-controllers'></a>3 - CONTROLLER SETTINGS
