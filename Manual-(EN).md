@@ -187,8 +187,11 @@ You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **r
 The **rewind** option allow you to turn back time in games.  
 :warning: _It may slow down some emulators (snes, psx)_ if you enable it by default. You can enable it by emulator in [[recalbox.conf|recalbox.conf-(EN)]]
 
-You can also easily configure *shaders* for your systems. The **shader set** configuration contains the shaders sets available for recalbox. The **scalines** shaders enable scanlines on all systems that runned on CRT. The **retro** shaders is a set of the best shaders, choosen by the community, that will offer you the closest to original gaming experience !  
+You can also easily configure *shaders* for your systems. The **shader set** configuration contains the shaders sets available for recalbox. The **scanlines** shaders enable scanlines on all systems that runned on CRT. The **retro** shaders is a set of the best shaders, choosen by the community, that will offer you the closest to original gaming experience !  
 More info on [[Shaders configuration|Shaders-configuration-(EN)]] page.
+
+You can also switch *shaders* in-game using your controller. Use the [Special commands]() Hotkey + R3 or Hotkey + L3 to see the next or previous shader.
+
 
 #### <a name='es-settings-controllers'></a>3 - CONTROLLER SETTINGS
 You can configure your controllers.
@@ -263,6 +266,8 @@ Down → Select Save Slot +1
 L1 → Screenshot  
 Right → Speedup game  
 Left → Rewind (if activated in options)  
+R2 → Next shader preset  
+L2 → Previous shader preset  
 
 
 In FBA and Mame, press Select to add a credit.
