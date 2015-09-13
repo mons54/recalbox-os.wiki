@@ -47,6 +47,8 @@ You can fine tune emulators in recalbox.conf. The global variable set the prefer
 **Available variables :**
 * **videomode** : set videomode (use tvservice to get compatible values). Use _default_ to disable videomode switch (for crt)   
 example : `global.videomode=CEA 4 HDMI`
+* **shaderset** : set the shader set for all emulators (none, retro, scanlines) see [[shaders configuration|Shaders-configuration-(EN)]]  
+example : `global.shaderset=retro`
 * **shaders** : set the absolute path to the shader or shader preset (glsl or glslp)  
 example : `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`
 * **ratio** : set the ratio for games (_16/9_, _4/3_, _16/10_, _auto_ or _custom_)  
