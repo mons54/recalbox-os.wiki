@@ -92,7 +92,7 @@ Then reboot with your controller or wireless receiver plugged.
 
 #### <a name='btcontrollers'></a>3 - Add an bluetooth controller
 To add a bluetooth controller, set your controller in pairing mode.  
-The go to the menu with start button or a keyboard and select **Controller Settings**. 
+Then go to the menu with start button or a keyboard and select **Controller Settings**. 
 
 Select **Pair a bluetooth Controller**:  
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair.jpg)
