@@ -1,5 +1,6 @@
 Cave story is a freeware platform-adventure video game released in 2004 for the PC,see [http://www.cavestory.org/](http://www.cavestory.org/) for more informations.  
-  
+
+##For the 3.2.11  
 ####Firstly :  
 you have to edit emulatorlauncher.sh :  
 ```
@@ -35,5 +36,13 @@ add the cave story data directory in the ports directory by scp ou winscp to do 
 3) extract the zip file to a directory named something like cave_story or so  
 4) rename the doconf.exe to doconf.exe.old or so  
 5) upload the entire directory to your recalbox in /recalbox/share/roms/ports/ (maybe you have to create the ports directory first)  
-6) reboot your recalbox and voilà!
+6) reboot your recalbox and voilà!  
 
+##For the 3.3.0
+Add the cave story data directory in the ports directory by scp ou winscp to do so :  
+1) go to [http://www.cavestory.org/](http://www.cavestory.org/)  
+2) download the windows version english (pre-patched) zip only (french version: not working)  
+3) extract the zip file to a directory named something like cave_story or so  
+4) rename the doconf.exe to doconf.exe.old or so  
+5) upload the entire directory to your recalbox in /recalbox/share/roms/cavestory/  
+6) reboot your recalbox and voilà!  
