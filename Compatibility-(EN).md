@@ -57,6 +57,7 @@ This is a project led by several members of the community to share all the Perip
 - BCM2046B1 : :white_check_mark:
 - Sitecom CN-512 v1 001: :white_check_mark:
 - Billionton USBBT02-B-DX: :x:
+- Dongle Bluegiga Technologies BLED112-V1 4.0 0dBm :x:
 - CSR Ltd Bluetooth Dongle (HCI mode): :x:
 - D-Link DBT-122 Dongle Bluetooth 1.2 :white_check_mark:
 - Essentiel B Micro dongle bluetooth 2.0 :x:
