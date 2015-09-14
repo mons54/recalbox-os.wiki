@@ -21,7 +21,7 @@ For example, if I want the best shaders on all emulators, but no shaders for my 
 # Set the retro shader set for all emulators, now i know that i have the best selection
 global.shaderset=retro
 # But my gameboy seem better for me with no shaders
-gameboy.shaders=
+gb.shaders=
 # And i want to apply my own shader preset on snes
 snes.shaders=/recalbox/share/shaders/custom/snes.glslp
 ```
