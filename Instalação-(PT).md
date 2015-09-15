@@ -14,4 +14,6 @@ Após o término da instalação, o sistema será reiniciado e então a tela do 
 
 Se voce está utilizando o RPi 1 modelo B ou B+, voce realmente precisa fazer overclock de seu RPi para conseguir a melhor performance possível. Vá no menu **Opções de Sistema** e mude as opções de overclock.
 
-Recomendamos fortemente que voce ajuste o maior overclock possível, na opção "EXTREM", isso pode invalidar sua garantia de compra mas garantirá uma performance incrivelmente maior do que em outras configurações 
+Recomendamos fortemente que voce ajuste o maior overclock possível, na opção "EXTREM", isso pode invalidar sua garantia de compra mas garantirá uma performance incrivelmente maior do que em outras configurações.
+
+Próximo : [[Manual|Manual-(PT)]] e [[Mini How-To|Mini-How-To-(EN)]] (Ainda em Inglês)
