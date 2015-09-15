@@ -14,7 +14,8 @@ This file is not overwritten while updating recalbox. But the recalbox.conf.temp
 
 ## I - Available options
 
-- **A - Kodi**
+- **A - ES Options**
+ - set menu style for emulationstation
  - hide kodi in emulationstation
  - start kodi on system startup
  - avoid x button to start kodi
@@ -162,7 +163,13 @@ example : `snes.configfile=/path/to/my/configfile.cfg`
 # To set a variable, remove the first ; on the line
 
 
-# ------------ A - Kodi ----------- #
+# ------------ A - ES Options ----------- #
+## EmulationStation menu style
+## default -> default all options menu
+## none -> no menu except the game search menu
+## bartop -> less menu, only needed for bartops
+system.es.menu=default
+
 ## Show or hide kodi in emulationstation (0,1)
 kodi.enabled=1
 ## Start kodi at launch (0,1)
