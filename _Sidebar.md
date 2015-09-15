@@ -60,6 +60,7 @@
 - [[Compilação & Modificações|Compilação-&-Modificações-(PT)]]
 - [[Reportar bugs|Reportar-bugs-(PT)]]
 - [[Tradução|Tradução-(PT)]]
+- [[Periféricos Compatíveis|Periféricos-Compatíveis-(PT)]]
 
 **Italiano**
 - [[Home|Home-(IT)]]
