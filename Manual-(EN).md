@@ -50,7 +50,7 @@ http://www.recalbox.com
 ## Introduction
 The recalbox is a system that will allow you to play retro games easily.
 
-It runs on a mini computer called the RaspberryPi, and uses a batch of optimized emulators.
+It runs on a micro computer called the Raspberry Pi, and uses a batch of optimized emulators.
 
 ## <a name='first-use'></a>I - First use
 The necessary package :
@@ -58,7 +58,7 @@ The necessary package :
 - 16GB or more SD/microSD card
 - HDMI cable
 - a micro USB power cable **> 1.5AMP**
-- an USB or a Bluetooth controller
+- a USB or a Bluetooth controller
 
 See **[recalbox.com/diy](http://www.recalbox.com/diy)** for more information on the first install.
 
@@ -82,7 +82,7 @@ You cannot charge the sisaxis on the RPi, you must charge controllers directly o
 Plug the controller on the recalbox **only** to associate your controller with your recalbox.  
 In order to associate a _PS3 controller_, plug the controller on the recalbox and **wait 10 seconds**. You can now unplug the controller and press the Home button.
 
-For asian copy of the PS3 dualshock 3 (aka GASIA or SHANWAN) see [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
+For asian copies of the PS3 dualshock 3 (aka GASIA or SHANWAN) see [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
 
 #### <a name='xboxcontrollers'></a>2 - XBox 360 controllers
 XBox 360 Wireless controllers need a specific wireless receiver.  
@@ -97,7 +97,7 @@ Then go to the menu with start button or a keyboard and select **Controller Sett
 Select **Pair a bluetooth Controller**:  
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair.jpg)
 
-A list of detected controllers appears, just select yours and now the controller is paired ! Now you can configure it if it's not already a supported controller !
+A list of detected controllers appears, just select yours and now the controller is paired! Now you can configure it if it's not already a supported controller!
 
 For **8bitdo** users, see [[8bitdo on recalbox|8bitdo-on-recalbox-(EN)]]. 
 
@@ -160,7 +160,7 @@ But if you want to fine tuning emulators one by one, you should have a look at *
 ### <a name='es-pres'></a>A - Presentation
 
 When you start the recalbox system, the frontend emulationstation shows up.  
-You can select your systems, launch your games, or acces configuration menu from here.
+You can select your systems, launch your games, or access configuration menu from here.
 
 The first screen is the system screen : 
 
@@ -178,7 +178,7 @@ By pressing start, you will be able to change some system settings.
 You will access **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.  
 You can change the overclock of your RPi1. The overclock speed order is :  
 *NONE* < *HIGH* < *TURBO* < *EXTREM*  
-Extrem may void your warranty but is **the only one** that will give you really good performance for all emulators on RPi1.
+Extreme may void your warranty but is **the only one** that will give you really good performance for all emulators on RPi1.
 
 It is also recommended to overclock your RPi2, if you want emulate the N64.
 
@@ -187,7 +187,7 @@ You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **r
 The **rewind** option allow you to turn back time in games.  
 :warning: _It may slow down some emulators (snes, psx)_ if you enable it by default. You can enable it by emulator in [[recalbox.conf|recalbox.conf-(EN)]]
 
-You can also easily configure *shaders* for your systems. The **shader set** configuration contains the shaders sets available for recalbox. The **scanlines** shaders enable scanlines on all systems that runned on CRT. The **retro** shaders is a set of the best shaders, choosen by the community, that will offer you the closest to original gaming experience !  
+You can also easily configure *shaders* for your systems. The **shader set** configuration contains the shader sets available for recalbox. The **scanlines** shaders enable scanlines on all systems to look like a CRT television. The **retro** shaders is a set of the best shaders, chosen by the community, that will offer you the closest to original gaming experience !  
 More info on [[Shaders configuration|Shaders-configuration-(EN)]] page.  
 
 You can also switch *shaders* in-game using your controller. Use the [Special commands](#duringgame-special) Hotkey + R3 or Hotkey + L3 to see the next or previous shader.
