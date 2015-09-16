@@ -1,9 +1,7 @@
-Lá vamos nós. Se voce quer compilar o recalboxOS. Talvez queira acrescentar seus próprios componentes para o sistema operacional.
-Tenha certeza que voce entender os diferentes projetos que compõe o recalboxOS : [[recalboxOS detalhado|recalboxOS-detalhado-(PT)]]
+Lá vamos nós. Voce quer compilar o recalboxOS. Talvez queira acrescentar seus próprios componentes para o sistema operacional.
+Tenha certeza que voce entendeu os diferentes projetos que compõe o recalboxOS : [[recalboxOS detalhado|recalboxOS-detalhado-(PT)]]
 
-O que será mostrado a seguir é como voce pode compilas os projetos e criar o recalboxOS no cartão SD manualmente. Se voce deseja apenas jogar, vá para [[Instalação|Instalação-(PT)]].
-
-Não esqueça que o script `createRecalboxOS.sh`, disponível em cada versão [release](https://github.com/digitalLumberjack/recalbox-os/releases) do recalboxOS, pode fazer o trabalho por voce também :)
+O que será mostrado a seguir é como voce pode compila os projetos e criar o recalboxOS no cartão SD manualmente. Se voce deseja apenas jogar, vá para [[Instalação|Instalação-(PT)]].
 
 ## I - Processo de compilação
 A primeira coisa a ser feita é compilar o projeto recalbox-buildroot.
@@ -11,17 +9,23 @@ Então voce terá que escolher :
 - Compilar o sistema recalbox-rescue e utilizá-lo para instalar o recalbox-os.
 - Criar as partições manualmente no seu cartão SD e instalar o recalboxOS diretamente (não explicado nesse tutorial)
 
-## II - recalbox-buildroot
-### A - Compilação
+### A - recalbox-buildroot
+
 Para compilar o recalbox buildroot, instale as seguintes dependências :
 ```
-sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev
+sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip
 ```
-Então clone o repositório e selecione o braço do recalbox
+
+Então clone o repositório e selecione o braço do recalbox. Será utilizado a variável arch para determinar qual versão do RPi será utilizada (rpi ou rpi2)
 ```
-git clone https://github.com/digitalLumberjack/recalbox-buildroot.git
-cd recalbox-buildroot
-git checkout recalbox
+arch=rpi2
+git clone https://github.com/digitalLumberjack/recalbox-buildroot.git recalbox-buildroot-${arch}
+cd recalbox-buildroot-${arch}
+```
+
+Crie a configuração da arquitetura com um defconfig
+```
+make recalbox-${arch}_defconfig
 ```
 
 E execute o make para compilar o sistema
@@ -30,14 +34,56 @@ make
 ```
 
 No fim da compilação voce terá que lembrar de 3 coisas :  
-- O arquivo output/images/rootfs.tar.xs é seu arquivo de sistema root.
-- Os arquivos nas pastas output/images/rpi-firmware e output/images/zImage (o kernel) são a partição boot do recalbox.
-- Os arquivos na pasta output/target/recalbox/share serão sua partição share
-Veja abaixo.
+- O arquivo output/images/rootfs.tar.xz é seu arquivo de sistema root.
+- O arquivo output/images/recalbox/boot.tar.xz é a a partição boot do recalbox.
+- O arquivo output/images/recalbox/share.tar.xz é sua partição share
 
-### B - Modificações
+### B - recalbox-rescue
+
+Se voce instalou as dependências do recalbox-buildroot, apenas clone e compile o projeto recalbox-rescue:
+
+```
+git clone https://github.com/digitallumberjack/recalbox-rescue
+cd recalbox-rescue
+git checkout dual
+lupdate -no-obsolete recovery/recovery.pro
+./BUILDME.sh
+```
+
+No fim da compilação, os arquivos de sistema do recalbox-rescue que voce copiará para o cartão SD estarão no diretório `output/`
+
+### C - Criando um cartão SD
+
+Agora que o recalbox-buildroot e o recalbox-rescue foram compilados, será necessário criar o cartão SD. Criaremos um diretório que representará a raiz do seu cartão SD. Só será preciso copiar todos esses arquivos para esse diretório num cartão SD formatado em FAT32. Para fazer isso voltaremos ao diretório de trabalho e então:
+
+```
+cd ..
+mkdir SDCONTENT
+```
+
+Agora podemos copiar o recalbox-rescue para essa pasta
+
+`cp -r recalbox-rescue/output/* SDCONTENT`
+
+O recalbox-rescue precisa de 3 arquivos para fazer a instalação do Recalbox em 3 partições:
+
+- O arquivo boot.tar.xz será extraído para a primeira partição, tipo FAT32, chamada BOOT, montada em  /boot no sistema
+- O arquivo root.tar.xz será extraído para a segunda partição, tipo EXT4, chamada root, montada em / no sistema
+- O arquivo share.tar.xz será extraído na terceira partição, tipo FAT32, chamada SHARE, montada em /recalbox/share no sistema
+
+Lembre-se de selecionar qual RPi voce utilizará através da variável arch!
+
+Para copiar os 3 arquivos utilizaremos um único comando:
+
+`cp recalbox-buildroot-${arch}/output/images/recalbox/*.tar.xz SDCONTENT/os/recalboxOS-${arch}/`
+
+Ok agora voce pode copiar todos os arquivos da pasta SDCONTENT para seu cartão SD!
+
+Inicie seu RPi e agora voce terá um Recalbox!
+
+## II - Modificações
 Há dois importantes diretórios na fonte do recalbox-buildroot :
-- `board/recalbox/fsoverlay/` é o diretório que contém os arquivos que serão substituídos os adicionados na partição root. Por exemplo `board/recalbox/fsoverlay/etc/fstab` substitui o arquivo fstab do buildroot original para montar as partições do recalbox nos pontos de montagem customizados. Então se voce tem arquivos de configuração, assets, etc, voce terá que adicioná-los aqui.
+- `board/recalbox/fsoverlay/` é o diretório que contém os arquivos que serão substituídos ou adicionados na partição root. Por exemplo `board/recalbox/fsoverlay/etc/fstab` substitui o arquivo fstab do buildroot original para montar as partições do recalbox nos pontos de montagem customizados. Então se voce tem arquivos de configuração, assets, etc, voce terá que adicioná-los aqui.
 - `package` é o diretório que contém todos os descritores de pacotes. Muitos software estão disponíveis mas se voce quiser adicionar seu próprio software, deverá ser feito aqui.
 
 #### 1 - Configuração
@@ -45,7 +91,7 @@ Voce pode configurar o sistema com
 ```
 make menuconfig
 ```
-Esse menu mostrará a configuração do sistema e a seleção de pacotes
+Esse menu mostrará a configuração do sistema e a seleção de pacotes. Ele salvara a configuração para o arquivo `.config`
 
 #### 2 - Adicionando pacotes
 Se voce quiser adicionar um pacote, voce pode se basear num pacote existente. Vamos usar o pacote `recalbox-emulationstation` como estudo de caso :
@@ -60,56 +106,6 @@ Todo arquivo .patch será executado antes da compilação.
 
 O arquivo mk contém os comandos para configuração, construção e instalação do software.
 
+Uma vez que voce copiou e modificou seu pacote, modifique o arquivo `package/Config.in`. Ele listará todos os pacotes disponíveis para o menuconfig. Adicione seu novo pacote nesse arquivo e então rode o comando `make menuconfig` a partir da raiz do projeto. Voce verá seu novo pacote na lista alvo de pacotes!
+
 Tenha certeza de checar duplamente os nomes das variáveis nos arquivos. Para o restante, a documentação do buildroot é muito clara : http://buildroot.uclibc.org/downloads/manual/manual.html
-
-## II - recalbox-rescue
-### A - Compilação
-Se voce instalou as dependencias do recalbox-buildroot, clone e compile o projeto recalbox-rescue:
-```
-git clone https://github.com/digitallumberjack/recalbox-rescue
-cd recalbox-rescue
-git checkout recalbox
-./BUILDME.sh
-```
-
-No fim da compilação, os arquivos de sistema do recalbox-rescue serão copiados para o cartão SD na pasta `output/`.
-
-## III - Criando o cartão SD
-Agora temos os sistemas recalbox-buildroot e recalbox-rescue systems compilados, teremos que criar o cartão SD.
-Camos criar o diretório que fingirá ser o root do cartão SD. Será necessário copiar todos os arquivos nessa pasta para um cartão SD formatado em FAT 32. Volte para o diretório de trabalho e crie essa pasta :
-```
-cd ..
-mkdir SDCONTENT
-```
-
-Agora copie o sistema recalbox-rescue :
-```
-cp -r recalbox-rescue/output/* SDCONTENT
-```
-
-Recalbox rescue precisa de 3 arquivos para instalar as 3 partições do recalboxOS :
-- O arquivo boot.tar.xz será extraído para a primeira partição, tipo FAT32, chamada BOOT, montada em  /boot no sistema
-- O arquivo root.tar.xz será extraído para a segunda partição, tipo EXT4, chamada root, montada em / no sistema
-- O arquivo share.tar.xz será extraído na terceira partição, tipo FAT32, chamada SHARE, montada em /recalbox/share no sistema
-
-Vamos copiar o root primeiro : 
-```
-cp "recalbox-buildroot/output/images/rootfs.tar.xz" "SDCONTENT/os/recalboxOS/root.tar.xz"
-```
-
-Vamos criar e copiar o boot : 
-
-```
-tar -cvf "SDCONTENT/os/recalboxOS/boot.tar" -C "recalbox-buildroot/output/images/rpi-firmware/" "../zImage" `ls recalbox-buildroot/output/images/rpi-firmware/`
-xz "SDCONTENT/os/recalboxOS/boot.tar"
-```
-
-E finalmente vamos criar o share : 
-```
-tar -cvf "SDCONTENT/os/recalboxOS/share.tar" -C "recalbox-buildroot/output/target/recalbox/share/" `ls recalbox-buildroot/output/target/recalbox/share/`
-xz "SDCONTENT/os/recalboxOS/share.tar"
-```
-
-Ok! Agora voce pode copiar todos os arquivo na pasta SDCONTENT para o seu cartão SD !
-
-Boot seu RPi e agora é um recalbox !
