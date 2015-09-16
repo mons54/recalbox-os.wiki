@@ -63,6 +63,7 @@
 - [[Reportar bugs|Reportar-bugs-(PT)]]
 - [[Tradução|Tradução-(PT)]]
 - [[Periféricos Compatíveis|Periféricos-Compatíveis-(PT)]]
+- [[Créditos|Créditos-(PT)]]
 
 **Italiano**
 - [[Home|Home-(IT)]]
