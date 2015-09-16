@@ -57,6 +57,7 @@
 - [[Instalação|Instalação-(PT)]]
 - [[Manual|Manual-(PT)]]
 - [[recalbox.conf|recalbox.conf-(PT)]]
+- [[Emuladores|Emuladores-(PT)]]
 - [[recalboxOS detalhado|recalboxOS-detalhado-(PT)]]
 - [[Compilação & Modificações|Compilação-&-Modificações-(PT)]]
 - [[Reportar bugs|Reportar-bugs-(PT)]]
