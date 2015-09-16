@@ -56,6 +56,7 @@
 - [[Home|Home-(PT)]]
 - [[Instalação|Instalação-(PT)]]
 - [[Manual|Manual-(PT)]]
+- [[recalbox.conf|recalbox.conf-(PT)]]
 - [[recalboxOS detalhado|recalboxOS-detalhado-(PT)]]
 - [[Compilação & Modificações|Compilação-&-Modificações-(PT)]]
 - [[Reportar bugs|Reportar-bugs-(PT)]]
