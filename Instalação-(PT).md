@@ -1,6 +1,6 @@
 Voce pode instalar o recalboxOS num cartão SD formatado em fat32. 
 
-**Voce deve utilizar um cartão SD de 8GB no mínimo, recomendamos a linha Ultra da Sandisk ** 
+**Voce deve utilizar um cartão SD de 8GB no mínimo, recomendamos a linha Ultra da Sandisk** 
 
 Utilize um software para formatar mídia (https://www.sdcard.org/downloads/formatter_4/) para Windows e MacOSX, ou gparted no linux.
 
