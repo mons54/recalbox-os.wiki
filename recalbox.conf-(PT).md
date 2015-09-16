@@ -60,7 +60,7 @@ Esse arquivo não é sobrescrito durante a atualização do Recalbox. Porém o a
 
 Voce pode realizar ajustes detalhados nos emuladores através do recalbox.conf. A variável global ajusta as preferências para todos os emuladores.
 
-** Variáveis disponíveis:**
+**Variáveis disponíveis:**
 
 - **videomode** : Seleciona a resolução de vídeo (utilize tvservice para conseguir os valores compatíveis). Utilize _default_ para desativar a mudança de resolução (indicado para monitores CRT)
 
