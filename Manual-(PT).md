@@ -62,7 +62,7 @@ O pacote necessário:
 
 Acesse recalbox.com/diy para mais informações no caso de primeira instalação.
 
-Após a [[Instalação|Instalação]], o primeiro passo que deve ser feito é conectar o Recalbox na TV através do cabo HDMI.
+Após a [[Instalação|Instalação-(PT)]], o primeiro passo que deve ser feito é conectar o Recalbox na TV através do cabo HDMI.
 
 Para ligar o Recalbox, apenas conecte seu RPi na tomada.
 
