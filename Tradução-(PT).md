@@ -1,5 +1,11 @@
-Se voce quer participar da tradução da interface gráfica, voce pode fazer o download do arquivo Francês de tradução e modificar todas as entradas chamadas `msgstr`, baseando sua tradução no Inglês `msgid` correspondente.
+Se voce quer participar da tradução da interface gráfica, voce pode:
+
+- Iniciar uma tradução do zero:
+Baixe o arquivo de tradução em Francês e modifique toda entrada `msgstr`, baseando-se na tradução em Inglês correspondente `msgsid`
 
 https://github.com/digitalLumberjack/recalbox-emulationstation/blob/recalbox-buildroot/locale/lang/fr/LC_MESSAGES/emulationstation2.po
 
-Então voce pode fazer um pedido com o arquivo fonte e compilar o arquivo (comando linux msgfmt) ou enviar para mim o arquivo .po por email. Eu tomarei conta da integração do arquivo ao sistema.
+- Atualizar uma tradução existente:
+Os arquivos atualizados de tradução estão disponíveis em: https://github.com/digitalLumberjack/recalbox-emulationstation/blob/recalbox-buildroot/locale/lang/
+
+Quando voce quiser entregar suas mudanças, crie um novo pedido com arquivo `.po` modificado ou envie um email com o arquivo `.po` no endereço retroboy at recalbox.com e cuidaremos pessoalmente da integração do novo arquivo.
