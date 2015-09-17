@@ -39,7 +39,7 @@ add the cave story data directory in the ports directory by scp ou winscp to do 
 6) reboot your recalbox and voilà!  
 
 ##For the 3.3.0
-Add the cave story data directory in the ports directory by scp ou winscp to do so :  
+Add the cave story data directory in the share partition by scp ou winscp to do so :  
 1) go to [http://www.cavestory.org/](http://www.cavestory.org/)  
 2) download the windows version english (pre-patched) zip only (french version: not working)  
 3) extract the zip file to a directory named something like cave_story or so  
