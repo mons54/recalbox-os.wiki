@@ -65,6 +65,6 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 
 #### Autres
 - [[Créer un dualboot raspbian/recalbox-OS | Créer un dualboot raspbian-recalbox]]
-- [[Creer un dualboot archlinux recalbox 3.3 avec noobs lite | Creer un dualboot archlinux recalbox 3.3 avec noobs lite]]
+- [[Créer un dualboot archlinux/recalbox-OS 3.3 avec noobs lite | Creer un dualboot archlinux recalbox 3.3 avec noobs lite]]
 - [[Vérifier le MD5 CKECKSUM - signature des bios | Check md5 checksum]]
 - [[Commandes linux à connaître | Commandes linux (FR)]]
