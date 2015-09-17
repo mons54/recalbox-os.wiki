@@ -66,5 +66,6 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 #### Others
 - [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
+- [[Setup a dual boot archlinux/recalboxOS with noobs lite|Setup a dual boot archlinux/recalboxOS-(EN)]]
 - [[Check MD5 checksum|Check MD5 checksum-(EN)]]
 - [[Useful linux commands | Useful-linux-commands-(EN)]]
