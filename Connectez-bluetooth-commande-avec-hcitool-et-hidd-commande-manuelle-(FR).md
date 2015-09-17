@@ -16,4 +16,4 @@ Ensuite, créez la connexion au contrôleur:
 
 Et redémarrer emulationstation:
 
-`/etc/init.d/S31emulationstation start`
+`/etc/init.d/S31emulationstation restart`
