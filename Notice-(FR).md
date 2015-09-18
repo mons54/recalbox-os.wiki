@@ -75,7 +75,7 @@ Vous pouvez ensuite débrancher l’alimentation dès que l’écran est en veil
 ## <a name='configuration'></a>II - Configuration
 
 ### <a name='controllers'></a>A - Manettes
-Les contrôlers _PS3 Dualshock_ et _Xbox 360_ sont supportés en mode « sans fil ». De nombreux contrôleurs **USB** and **Bluetooth** sont également supportés. Pour plus d'informations, regardez la [liste des périphériques compatibles.](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
+Les contrôlers _PS3 Dualshock_ et _Xbox 360_ sont supportés en mode « sans fil ». De nombreux contrôleurs **USB** et **Bluetooth** sont également supportés. Pour plus d'informations, regardez la [liste des périphériques compatibles.](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
 
 #### <a name='ps3controllers'></a>1 – Manettes PS3
 Vous devez posséder un dongle bluetooth pour utiliser une manette sans fil PS3.
