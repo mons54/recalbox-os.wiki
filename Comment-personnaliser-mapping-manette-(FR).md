@@ -13,7 +13,7 @@ Pour ceux qui veulent changer le mapping des boutons suivant les émulateurs du 
 **6)** se connecter en ssh a la recalbox, et faire :
 
 modifier le nom du fichier de configuration pour quelques chose de plus parlant : ici émulateur neogeo  
-`mv /recalbox/configs/retroarch/fba_libretro.cfg /recalbox/configs/retroarch/inputs/neogeo.cfg`  
+`mv /recalbox/configs/retroarch/fba_libretro.cfg /recalbox/configs/retroarch/inputs/neogeocustom.cfg`  
 
 **7)** modifier le fichier recalbox.conf en ajoutant la ligne suivante :  
-`neogeo.configfile=/recalbox/configs/retroarch/inputs/neogeo.cfg`  
+`neogeo.configfile=/recalbox/configs/retroarch/inputs/neogeocustom.cfg`  
