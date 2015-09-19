@@ -1,5 +1,5 @@
 # recalbox 3.3.X
-## Manual v1.0.3
+## Manual v1.0.4
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
@@ -176,11 +176,11 @@ By pressing start, you will be able to change some system settings.
 
 #### <a name='es-settings-sys'></a>1 - SYSTEM SETTINGS
 You will access **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.  
-You can change the overclock of your RPi1. The overclock speed order is :  
+You can change the overclock of your RPI. The overclock speed order for RPI1 is :  
 *NONE* < *HIGH* < *TURBO* < *EXTREM*  
 Extreme may void your warranty but is **the only one** that will give you really good performance for all emulators on RPi1.
 
-It is also recommended to overclock your RPi2, if you want emulate the N64.
+It is also recommended to overclock your RPi2, if you want emulate the N64 and have the best gaming experience.
 
 #### <a name='es-settings-games'></a>2 - GAME SETTINGS
 You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
