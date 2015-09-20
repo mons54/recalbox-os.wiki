@@ -1,5 +1,5 @@
 # recalbox 3.3.X
-## Manual v1.0.4
+## Manual v1.0.5
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
@@ -89,6 +89,15 @@ XBox 360 Wireless controllers need a specific wireless receiver.
 If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) to have the best support possible.
 
 Then reboot with your controller or wireless receiver plugged.
+
+Remember that the configuration of the controllers in recalbox is based on the SNES buttons names : 
+
+| xbox pad | snes pad |
+| :--------------: | :--------------: |
+| A | B |
+| B | A |
+| X | Y |
+| Y | X |
 
 #### <a name='btcontrollers'></a>3 - Add an bluetooth controller
 To add a bluetooth controller, set your controller in pairing mode.  
