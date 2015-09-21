@@ -33,3 +33,47 @@ For fba libretro
 * Start up any neogeo game, you will see the new UNIVERSE BIOS splash screen.  
 * During this startup screen, press and hold CBA for region/mode setup - Press C to exit 
 * To access the in-game menu, press and hold CBA+START at the same time.  
+
+### BIOS
+ Neo Geo requires a neogeo.zip BIOS file. It will be placed with your ROMs in 
+/recalbox/share/roms/neogeo
+or
+/recalbox/share/roms/fba_libreto
+or
+/recalbox/share/roms/fba
+
+These are the contents of a verified working neogeo.zip BIOS file
+
+`
+000-lo.lo
+asia-s3.rom
+filelist.txt
+japan-j3.bin
+neo-geo.rom
+ng-lo.rom
+ng-sfix.rom
+ng-sm1.rom
+sfix.sfix
+sm1.sm1
+sp-1v1_3db8c.bin
+sp-45.sp1
+sp-e.sp1
+sp-j2.sp1
+sp-s.sp1
+sp-s2.sp1
+sp-u2.sp1
+sp1.jipan.1024
+uni-bios_1_0.rom
+uni-bios_1_1.rom
+uni-bios_1_2.rom
+uni-bios_1_2o.rom
+uni-bios_1_3.rom
+uni-bios_2_0.rom
+uni-bios_2_1.rom
+uni-bios_2_2.rom
+uni-bios_2_3.rom
+uni-bios_2_3o.rom
+uni-bios_3_0.rom
+uni-bios_3_1.rom
+vs-bios.rom
+`
