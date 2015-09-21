@@ -8,7 +8,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Add system bios|Add-system-bios-(EN)]]
 - [[Management multi-disc in PS1 games|How to switch multi-disc PS1 games-(EN)]]
 - [[Tags used in roms's name|Tags used in roms's name-(EN)]]
-- [[Use Neogeo Unibios in PiFBA|Use-Neogeo-Unibios-in-PiFBA-(EN)]]
+- [[Use Neogeo Unibios|Use-Neogeo-Unibios(EN)]]
 - [[How to use save .mcr (from ePsxe) with retroarch PSX | How-to-use-save-mcr-(from-ePsxe)-with-retroarch-PSX-(EN)]]
 - [[Install Cave Story|Cave-Story-(EN)]]
 - [[Play Doom with PRBOOM|PRBOOM-(EN)]]
