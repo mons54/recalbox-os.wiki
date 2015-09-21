@@ -23,7 +23,7 @@ This is a project led by several members of the community to share all the Perip
 - Logitech Cordless Rumblepad 2 (with 2.4GHz RF USB dongle) : :white_check_mark: 
 - Logitech Gamepad F310 (USB) : :white_check_mark: 
 - Logitech Wireless Gamepad F710 :  :white_check_mark: 
-- Buffalo Classic USB Gamepad : :white_check_mark:
+- iBuffalo SNES Classic USB Gamepad : :white_check_mark:
 - RetroUSB SNES pad : :white_check_mark:
 - XBox One (USB only) : :white_check_mark:
 - XBox360 USB : :white_check_mark:
