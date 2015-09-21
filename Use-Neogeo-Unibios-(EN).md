@@ -44,7 +44,7 @@ or
 
 These are the contents of a verified working neogeo.zip BIOS file
 
-`
+```shell
 000-lo.lo
 asia-s3.rom
 filelist.txt
@@ -76,4 +76,4 @@ uni-bios_2_3o.rom
 uni-bios_3_0.rom
 uni-bios_3_1.rom
 vs-bios.rom
-`
+```
