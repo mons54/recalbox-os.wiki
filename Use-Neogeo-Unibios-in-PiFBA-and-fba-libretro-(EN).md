@@ -23,6 +23,13 @@ and set :
 > Neo geo Unibios > enabled 
   
 ###Usage:  
+
+For Pifba
 * Start up any neogeo game, you will see the new UNIVERSE BIOS v3.1 splash screen.  
 * During this startup screen, press and hold BXY for region/mode setup, or hold ABX for dip switch menu.  
 * To access the in-game menu, press and hold BXY+START at the same time.  
+
+For fba libretro
+* Start up any neogeo game, you will see the new UNIVERSE BIOS splash screen.  
+* During this startup screen, press and hold CBA for region/mode setup - Press C to exit 
+* To access the in-game menu, press and hold CBA+START at the same time.  
