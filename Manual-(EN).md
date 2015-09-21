@@ -314,7 +314,7 @@ http://blog.recalbox.fr/forums/
 
 ### <a name='network-arcade'></a>C - Arcade games
 If you want to add arcade games on your recalbox, you should read the mini how to [[Add Arcade Games|Add-arcade-games-(EN)]] and learn how to [[check your roms version|Check-your-roms-version-with-clrmamepro-(EN)]].   
-Then you can also enable the [[unibios|Use-Neogeo-Unibios-in-PiFBA-and-fba-libretro-(EN)]] to have more options in your games.
+Then you can also enable the [[Neogeo Unibios|Use-Neogeo-Unibios-(EN)]] to have more options in your games.
 
 ### <a name='network-scummvm'></a>C - Scummvm games
 When you add a Scummvm game, it must be an uncompressed folder. In this folder, you will have to add a single file, named [gameshortname].scummvm
