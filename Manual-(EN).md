@@ -1,5 +1,5 @@
 # recalbox 3.3.X
-## Manual v1.0.5
+## Manual v1.0.6
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
@@ -35,9 +35,10 @@ http://www.recalbox.com
 - V - [Updates](#updates)
 - VI - [Network features](#network)
  - A - [Add your games](#network-add)
- - B - [Scummvm Games](#network-scummvm)
- - C - [Screenshots](#network-screenshots)
- - D - [Save your saves](#saves)
+ - B - [Arcade Games](#network-arcade)
+ - C - [Scummvm Games](#network-scummvm)
+ - D - [Screenshots](#network-screenshots)
+ - E - [Save your saves](#saves)
 - VII - [Kodi Media Center](#kodi)
 - VIII - [Troubleshooting](#trouble)
  - A - [Controllers](#trouble-controllers)
@@ -311,7 +312,11 @@ Just copy the files in the corresponding folder. You can use either *.zip* files
 Don’t hesitate to talk about your favorite games in the recalbox forum !
 http://blog.recalbox.fr/forums/
 
-### <a name='network-scummvm'></a>B - Scummvm games
+### <a name='network-arcade'></a>C - Arcade games
+If you want to add arcade games on your recalbox, you should read the mini how to [[Add Arcade Games|Add-arcade-games-(EN)]] and learn how to [[check your roms version|Check-your-roms-version-with-clrmamepro-(EN)]].   
+Then you can also enable the [[unibios|Use-Neogeo-Unibios-in-PiFBA-and-fba-libretro-(EN)]] to have more options in your games.
+
+### <a name='network-scummvm'></a>C - Scummvm games
 When you add a Scummvm game, it must be an uncompressed folder. In this folder, you will have to add a single file, named [gameshortname].scummvm
 
 You can find shortnames for all supported games at http://scummvm.org/compatibility/
@@ -320,12 +325,12 @@ For example, if you copied the folder "Broken Sword 1" in the scummvm directory.
 
 Your game will appear in the frontend, and you will be able to change it's metadata if you want to display a good name. 
 
-### <a name='network-screenshots'></a>C - Screenshots
+### <a name='network-screenshots'></a>D - Screenshots
 Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in the "screenshots" directory, you can access on the network.  
 Share your best screenshots with us on http://blog.recalbox.com/forums/
 
-### <a name='saves'></a>D - Save your saves
-The *sauvegardes* folder share contains all saves and saved states. You can copy all the files if you want to secure them.
+### <a name='saves'></a>E - Save your saves
+The *saves* folder share contains all saves and saved states. You can copy all the files if you want to secure them.
 
 ## <a name='kodi'></a>VII - Kodi Media Center
 By pressing X button on your controller, you can launch Kodi Media Center, aka XBMC. You can also access Kodi by pressing start and launching it from the menu.
