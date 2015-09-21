@@ -36,18 +36,19 @@ For fba libretro
 
 ### BIOS
  Neo Geo requires a neogeo.zip BIOS file. It will be placed with your ROMs in 
+```shell
 /recalbox/share/roms/neogeo
 or
 /recalbox/share/roms/fba_libreto
 or
 /recalbox/share/roms/fba
+```
 
 These are the contents of a verified working neogeo.zip BIOS file
 
 ```shell
 000-lo.lo
 asia-s3.rom
-filelist.txt
 japan-j3.bin
 neo-geo.rom
 ng-lo.rom
