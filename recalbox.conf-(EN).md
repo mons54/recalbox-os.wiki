@@ -27,6 +27,7 @@ This file is not overwritten while updating recalbox. But the recalbox.conf.temp
  - set audio volume
  - enable / disable background music in es
 - **D - Controllers**
+ - enable bluetooth controllers
  - select ps3 driver
  - enable / disable xboxdrv
  - set xboxdrv controllers
@@ -202,8 +203,11 @@ audio.bgmusic=1
 
 
 # -------------- D - Controllers ----------------- #
-## Please enable only one of these
+# Enable support for standard bluetooth controllers
+controllers.bluetooth.enabled=1
 
+
+## Please enable only one of these
 # -------------- D1 - PS3 Controllers ------------ #
 ##Enable PS3 controllers support
 controllers.ps3.enabled=1
