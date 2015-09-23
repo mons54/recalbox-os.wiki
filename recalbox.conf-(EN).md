@@ -4,13 +4,13 @@ The recalbox have an advanced configuration tool named `recalbox.conf` and allow
 
 You can edit the file by either : 
 - Use the network shared folders of the recalbox. The file is available in a directory named **`system`** that contains **`recalbox.conf`**
-- You can [[connect as root|Root-access-on-terminal-(EN)]] and edit the file on the system at `/recalbox/share/system/recalbox.conf` 
+- You can [[connect as root|Root-access-on-terminal-(EN)]] and edit the file on the system at `/recalbox/share/system/recalbox.conf`  
 
 **For Windows users** : You must use a real text edition software, like **NotePad++**. The default windows text editor would insert bad chars in the file. 
 
 The **;** at line start means the line is disabled. Remove the **;** to enable the line.
 
-This file is not overwritten while updating recalbox. But the recalbox.conf.template is, so you will find new options in it after the update.
+This file is not overwritten while updating recalbox. But the `/recalbox/share/system/recalbox.conf.template` is, so you will find all new options in it after the update. Be sure to update your `recalbox.conf` after an update.
 
 ## I - Available options
 
