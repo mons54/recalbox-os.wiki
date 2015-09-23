@@ -15,6 +15,8 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Zelda Majora's Mask   |   PAL | :x:  |   :white_check_mark: |
 | Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
 | Didi Kong Racing   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
+| Bomberman 64 - The second attack!(usa)  |   PAL | ? |  :white_check_mark:  |
+| Bomberman 64 - Hero (europe)  |   PAL | ? |  :white_check_mark:  |
 
 <br>
 <br>
