@@ -200,7 +200,7 @@ The **rewind** option allow you to turn back time in games.
 You can also easily configure *shaders* for your systems. The **shader set** configuration contains the shader sets available for recalbox. The **scanlines** shaders enable scanlines on all systems to look like a CRT television. The **retro** shaders is a set of the best shaders, chosen by the community, that will offer you the closest to original gaming experience !  
 More info on [[Shaders configuration|Shaders-configuration-(EN)]] page.  
 
-You can also switch *shaders* in-game using your controller. Use the [Special commands](#duringgame-special) Hotkey + R3 or Hotkey + L3 to see the next or previous shader.
+You can also switch *shaders* in-game using your controller. Use the [Special commands](#duringgame-special) Hotkey + R2 or Hotkey + L2 to see the next or previous shader.
 
 
 #### <a name='es-settings-controllers'></a>3 - CONTROLLER SETTINGS
