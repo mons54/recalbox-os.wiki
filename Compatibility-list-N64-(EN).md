@@ -17,6 +17,8 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Cruis'n USA (usa) (V1.2)  |   NTSC | :eight_pointed_black_star: |  ?  |
 | Didi Kong Racing   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
 | F-ZERO X   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
+| Flying Dragon (usa)   |  NTSC | :x:  |  ?  |
+| Jet Force Gemini (usa)   |  NTSC | :x:  |  ?  |
 | Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: 
 | Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: 
 | Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
