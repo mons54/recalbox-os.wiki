@@ -9,8 +9,12 @@ Compatibility list of N64 games on recalbox V3.3.0
 | :------------ | :--------------: | :--------------: | :--------------: |  
 | 1080 Snowboarding (japan-usa)  |   NTSC | :x: |  ?  |
 | Banjo Kazooie   |   PAL | :x:  |   :white_check_mark: |
-| Bomberman 64 - The second attack!(usa)  |   NTSC | ? |  :white_check_mark:  |
-| Bomberman 64 - Hero (europe)  |   PAL | ? |  :white_check_mark:  |
+| Beast Wars Transmetal (usa)  |   NTSC | :eight_pointed_black_star: |  ?  |
+| Bomberman 64 - The second attack!(usa)  |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |
+| Bomberman 64 - Hero (europe)  |   PAL | :x: |  :white_check_mark:  |
+| Castlevania (usa)  |   NTSC | :white_check_mark: |  ?  |
+| Castlevania - Legacy of Darkness(usa)  |   NTSC | :white_check_mark: |  ?  |
+| Cruis'n USA (usa) (V1.2)  |   NTSC | :eight_pointed_black_star: |  ?  |
 | Didi Kong Racing   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
 | F-ZERO X   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
 | Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: 
