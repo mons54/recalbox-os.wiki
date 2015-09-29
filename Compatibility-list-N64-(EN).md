@@ -19,6 +19,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Bomberman 64 - Hero (europe)  |   PAL | ? |  :white_check_mark:  |
 | Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  ?  |
 | Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |
+| 1080 Snowboarding (japan-usa)  |   NTSC | :x: |  ?  |
 <br>
 <br>
 <br>
