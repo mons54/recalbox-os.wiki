@@ -19,8 +19,10 @@ Compatibility list of N64 games on recalbox V3.3.0
 | F-ZERO X   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
 | Flying Dragon (usa)   |  NTSC | :x:  |  ?  |
 | Jet Force Gemini (usa)   |  NTSC | :x:  |  ?  |
-| Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: 
-| Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: 
+| Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: |
+| Mortal Kombat 4 (usa) |  NTSC | :x:  |  ?  |
+| Ready 2 Rumble Boxing Round 2 (usa) |  NTSC | :eight_pointed_black_star:  |  ?  |
+| Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: |
 | Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
 | Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  ?  |
 | Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |
