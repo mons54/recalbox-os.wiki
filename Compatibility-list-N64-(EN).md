@@ -17,8 +17,8 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Didi Kong Racing   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
 | Bomberman 64 - The second attack!(usa)  |   NTSC | ? |  :white_check_mark:  |
 | Bomberman 64 - Hero (europe)  |   PAL | ? |  :white_check_mark:  |
-| Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  :white_check_mark:  |
-| Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  :white_check_mark:  |
+| Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  ?  |
+| Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |
 <br>
 <br>
 <br>
