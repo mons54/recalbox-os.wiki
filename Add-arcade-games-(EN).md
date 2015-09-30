@@ -30,8 +30,14 @@ In order to verify the roms your have, you can use clrmamepro, and use the [[clr
 *    You can find the list of compatible games in your recalbox at  [/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt)
 *    You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/mame/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all.dat)
 
-####libretro FBA
-*    libretro FBA is a libretro version of FBA. It brings new games compatibility and is only available on RPI2.
+####libretro FBA  
+*    libretro FBA is a libretro version of FBA. It brings new games compatibility and is only available on RPI2.  
+*    You can find the list of compatible games in your recalbox at  [/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt)
+*    You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/fba_libretro/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/clrmamepro/fbalibretro.dat)  
+
+
+##### for 3.2.11  
+
 *    It uses the FBA romset version : *FBA 0.2.97.30** which is based on MAME 0.154 (Jul 2014)
  * Size : 9.15GB
  * Romsets emulated : 3 369 (includes clones etc...)
@@ -39,6 +45,9 @@ In order to verify the roms your have, you can use clrmamepro, and use the [[clr
  * ·Parents 710/710
  * ·Clones 2146/2146
  * ·Others 508/508
- * ·BIOS 5/5
-*    You can find the list of compatible games in your recalbox at  [/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt)
-*    You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/fba_libretro/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/clrmamepro/fbalibretro.dat)
+ * ·BIOS 5/5  
+
+##### for 3.3.0    
+
+*    It uses the FBA romset version : *FBA 0.2.97.36*
+
