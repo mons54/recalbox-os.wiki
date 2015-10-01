@@ -40,6 +40,7 @@ This is a project led by several members of the community to share all the Perip
 - 8BITDO pad collection : :white_check_mark: see [[8bitdo on recalbox|8bitdo on recalbox (EN)]]
 - Xiaomi Controller : :white_check_mark: (need to pair after every disconnect)
 - Freebox controller : :white_check_mark: (analogique mode)
+- Subsonic Bluetooth Controller PS3 :white_check_mark: (gasia driver) see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 
 ### Arcade Stick
 - 8BITDO FC30 / NES30 Arcade Joystick (USB only) : :white_check_mark:
