@@ -7,15 +7,17 @@ Ce que vous avons besoin :
 - un ordinateur
 - des binaires pré-compilés de votre système d'exploitation : https://github.com/sselph/scraper/releases
 
-Ce How-to a été rédigé pour les PC sous windows. Il peut être adapté assez facilement pour mac ou linux.
+Ce How-to a été rédigé pour les PC et MAC. Il peut être adapté assez facilement pour linux.
 
 
-**1ère étape :**
+**1ère étape (identique pour PC et MAC):**
 
-Si vous voulez scraper vos roms snes , créer un dossier nommé snes sur ton pc et ajoutez vos romes (format .smc ou zip). Ajoutez lui le fichier `scraper.exe` précédemment téléchargé. 
+Si vous voulez scraper vos roms snes , créer un dossier nommé snes sur ton pc ou ton mac et ajoutez vos romes (format .smc ou zip). Ajoutez lui le fichier `scraper.exe` (pour les PC) ou `scraper` (pour les mac) précédemment téléchargé. 
 Maintenant vous êtes prêt à scrapper vos roms snes.
 
 **2nde étape :**
+
+Pour les PC:
 
 Faire  shift+right click sur votre dossier snes et choisir  “ouvrir une invite de commande  ici” 
 Une fois dans la fenêtre cmd.exe saisir  :   
@@ -31,7 +33,29 @@ Si vous voulez scraper vos roms arcade (**MAME** or **FBA**) usez cette commande
 
 `scraper.exe -mame -mame_img "m,t,s" -image_path="~/.emulationstation/downloaded_images/mame_or_fba" -no_thumb=true -max_width=375` 
 <br>  
-(comme précédemment, remplacé  “mame_or_fba” pour mame ou fba)
+(comme précédemment, remplacé  “mame_or_fba” pour mame ou fia)
+
+Pour les MAC 2 solutions:
+
+- Ouvrir une fenêtre du terminal (Applications/Utilitaires) et glisser/déposer dans le terminal, le dossier snes que vous avez créé précédemment.
+
+ou
+
+Activer l'option « nouveau terminal au dossier ». Vous trouvez cette option dans les préférences du clavier dans l’onglet « Raccourcis clavier «  et dans la colonne de gauche, placez vous sur « Services », naviguez dans la liste pour trouver la ligne « Nouveau terminal au dossier ». Cochez la case qui précède cette ligne. Maintenant, right click sur le dossier snes et choisir « Nouveau terminal au dossier ».
+Une fois dans la fenêtre cmd.exe saisir  :
+
+`scraper -image_path="~/.emulationstation/downloaded_images/SYSTEM_NAME" -no_thumb=true -max_width=375`   
+<br>
+(replacé “SYSTEM_NAME” par le nom de la console que vous voulez scraper snes, nes, mastersystem, etc...)   
+Valider par l touche enter, et patientez ...
+<br>
+<br>
+<br>
+Si vous voulez scraper vos roms arcade (**MAME** or **FBA**) usez cette commande :
+
+`scraper -mame -mame_img "m,t,s" -image_path="~/.emulationstation/downloaded_images/mame_or_fba" -no_thumb=true -max_width=375` 
+<br>  
+(comme précédemment, remplacé  “mame_or_fba” pour mame ou fia)
 
 **3ème étape :**
 
