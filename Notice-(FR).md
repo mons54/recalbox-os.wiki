@@ -1,5 +1,5 @@
 #recalbox 3.3.X
-#Notice v1.0.2
+#Notice v1.0.6
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
@@ -35,9 +35,10 @@ http://www.recalbox.com
 - V - [Mises à jour](#updates)
 - VI - [Fonctionnalités réseau](#network)
  - A - [Ajouter ses propres jeux](#network-add)
- - B - [Jeux Scummvm](#network-scummvm)
- - C - [Captures d’écran](#network-screenshots)
- - D - [Faire une copie de ses sauvegardes](#saves)
+ - B - [Jeux Arcade](#network-arcade)
+ - C - [Jeux Scummvm](#network-scummvm)
+ - D - [Captures d’écran](#network-screenshots)
+ - E - [Faire une copie de ses sauvegardes](#saves)
 - VII - [Kodi Media Center](#kodi)
 - VIII - [Dépannage](#trouble)
  - A - [Manettes](#trouble-controllers)
@@ -52,7 +53,7 @@ http://www.recalbox.com
 ## Introduction
 La recalbox est un système permettant de retrouver le plaisir de jouer aux jeux retro old school, de façon simple et conviviale.
 
-Elle tourne sur un mini-ordinateur appelé Raspberry Pi, et utilise un ensemble d’émulateurs optimisés pour ce dernier.
+Elle tourne sur un micro-ordinateur appelé Raspberry Pi, et utilise un ensemble d’émulateurs optimisés pour ce dernier.
 
 ## <a name='first-use'></a>I - Première utilisation
 Le package de la recalbox contient les éléments suivant :
@@ -90,6 +91,15 @@ Les manettes sans fil Xbox 360 nécessitent un dongle spécifique pour fonctionn
 Si vous possèdez une manette Xbox 360 filaire ou sans fil, il vous est conseillé d'activer [le pilote xboxdrv via recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28FR%29) pour profiter du meilleur support possible de votre manette.
 
 Puis redémarrez votre recalbox avec votre manette ou votre dongle branché.
+
+Rappelez vous que la configuration des manettes dans recalbox est basée sur une manette SNES concernant la disposition des boutons :   
+
+| xbox pad | snes pad |
+| :--------------: | :--------------: |
+| A | B |
+| B | A |
+| X | Y |
+| Y | X |
 
 #### <a name='btcontrollers'></a>3 - Ajouter une manette bluetooth
 Pour ajouter une manette bluetooth, réglez votre manette sur le mode appairage.
@@ -176,17 +186,23 @@ En pressant start, vous serez en mesure de modifier certains réglages système.
 
 #### <a name='es-settings-sys'></a>1 - OPTIONS SYSTEME
 Vous accèderez aux **informations système**, **la sélection de la langue**, **aux réglages de l'overclocking**; **ceux de mise à jour** et **ceux de Kodi**.
-Vous pouvez modifier l'overclock de votre RPi1. Le classement des presets d'overclock, par ordre croissant de vitesse, donne : 
+Vous pouvez modifier l'overclock de votre RPi. Le classement des presets d'overclock pour le RPi1, par ordre croissant de vitesse, donne : 
 *NONE* < *HIGH* < *TURBO* < *EXTREM*
 Le réglage Extrem peut annuler la garanti de votre RPi, mais il s'agit **du seul** qui vous donnera de bonnes performance avec tous les émulateurs du RPi1.
 
-Il est également conseiller d'overclocker le RPi2 si vous voulez émuler la N64.
+Il est également conseiller d'overclocker le RPi2 si vous voulez émuler la N64 and  obtenir la meilleur expérience de jeu.
 
 #### <a name='es-settings-games'></a>2 - OPTIONS DES JEUX
 Ce menu propose comme réglages :  **format jeux** (16/9, 4/3), **lisser les jeux** et **rembobinage**
 L'option **rembobinage** vous authorise à effectuer des retours dans le temps lors de votre partie.
 
-:warning: _Cela peut ralentir certains émulateurs (snes, psx)_ si vous l'activez par défaut. Vous pouvez l'activer que pour certains émulateur via [[recalbox.conf|recalbox.conf-(FR)]].
+:warning: _Cela peut ralentir certains émulateurs (snes, psx)_ si vous l'activez par défaut. Vous pouvez l'activer que pour certains émulateur via [[recalbox.conf|recalbox.conf-(FR)]].   
+
+Vous pouvez également configurer facilement les *shaders* pour les différents systèmes. L'option **shader set** permet de sélectionner les différents pack de shaders disponibles avec recalbox. Les shaders **scanlines** activent les scanlines sur tous les systèmes afin d'obtenir un rendu proche d'un écran CRT. Les shaders **retro** sont un pack de shaders, correspondant au meilleur shader à appliquer à chaque système. Les shaders composant ce pack, sont choisis par la communautée et vous apporteront l'expérience de jeux la plus proche de l'expérience originale pour chaque système !   
+Pour plus d'informations, regardez [[Configuration des shaders|Shaders-configuration-(FR)]].   
+
+Vous pouvez aussi changer de *shader* en plein jeu, en utilisant votre manette. Utilisez les [Commandes spéciales](#duringgame-special) Hotkey + R2 ou Hotkey + L2 pour voir s'afficher le shader suivant ou précédent.   
+
 
 #### <a name='es-settings-controllers'></a>3 - OPTIONS MANETTES
 C'est ici que vous pouvez configurer vos manettes.
@@ -258,10 +274,14 @@ Y -> Sauvegarder l'état dans le slot sélectionné
 X -> Charger l'état dans le slot sélectionné  
 START -> Quitter  
 B -> Menu  
-UP -> Sélectionner le Slot -1  
-DOWN -> Sélectionner le Slot +1  
+UP -> Sélectionner le Slot de sauvegarde -1  
+DOWN -> Sélectionner le Slot de sauvegarde +1  
 L1 -> Screenshot  
-RIGHT -> Accélérer le jeu  
+RIGHT -> Accélérer le jeu     
+LEFT -> Rembobinage (si l'option est activée)   
+R2 -> Shader suivant   
+L2 -> Shader précédent   
+
 
 Dans FBA et Mame, utilisez la touche SELECT pour ajouter un crédit.
 Dans Mame si votre hotkey est définie sur Select, vous devrez quitter le jeu avec **R1 + Start** (afin de pouvoir ajouter des crédit avec Select).
@@ -290,10 +310,14 @@ Vous accédez ensuite aux dossiers partagés par la recalbox :
 ### <a name='network-add'></a>A - Ajouter ses propres jeux
 Il vous suffit de copier vos fichiers dans le répertoire correspondant. Vous pouvez utiliser soit des **.zip** ou des roms décompressées.
 
-N'hésitez pas à partager votre liste de jeux favoris sur le forum de recalbox !
+N'hésitez pas à venir parler de votre liste de jeux favoris sur le forum de recalbox !
 http://blog.recalbox.fr/forums/
 
-### <a name='network-scummvm'></a>B - Jeux Scummvm
+### <a name='network-arcade'></a>B - Arcade games
+Si vous souhaitez ajouter des jeux d'arcade à votre recalbox, vous devez lire le *mini how to* [[Vérifier la version de vos roms|Vérifier-la-version-de-vos-roms-avec-clrmamepro-(FR)]].    
+Il est également possible d'activer [[l'Unibios NeoGeo|Use-Neogeo-Unibios-(EN)]] pour obtenir plus d'options dans vos jeux.   
+
+### <a name='network-scummvm'></a>C - Jeux Scummvm
 Lorsque vous ajoutez un jeu Scummvm, ce dernier doit être un répertoire décompressé. Dans ce répertoire, vous devrez ajouter un fichier vide, nommé [gameshortname].scummvm
 
 Vous trouverez la liste des "shortnames" des jeux compatibles ici : http://scummvm.org/compatibility/
@@ -302,11 +326,11 @@ Par exemple, si vous copiez le répertoire "Broken Sword 1" dans le dossier scum
 
 Votre jeu apparaîtra alors dans l'interface et vous pourrez alors modifier ses metadata si vous voulez afficher son vrai nom dans emulationstation.
 
-### <a name='network-screenshots'></a>C - Captures d’écran
+### <a name='network-screenshots'></a>D - Captures d’écran
 En appuyant sur Hotkey + L1 dans les émulateurs, vous pourrez faire une capture d’écran. Le fichier png est alors placé dans le dossier “screenshots”, accessible depuis le réseau. 
 N’hésitez pas à venir partager sur nos forums vos meilleurs scores et vos meilleurs shots !
 
-### <a name='saves'></a>D - Faire une copie de ses sauvegardes
+### <a name='saves'></a>E - Faire une copie de ses sauvegardes
 Sur le réseau, la recalbox partage un dossier “sauvegardes”. Ce dossier vous donne accès à toutes les sauvegardes des émulateurs. Vous pouvez donc transférer vos anciennes sauvegardes ou faire une copie de ce dossier afin d'avoir l'esprit tranquille...
 
 ## <a name='kodi'></a>VII - Kodi Media Center
