@@ -7,14 +7,16 @@ What do you need :
 - a computer
 - the binairies precompiled for your OS : https://github.com/sselph/scraper/releases
 
-This how-to was written with a PC under windows. But you can easily adapt it for mac or linux.
+This how-to was written for PC and MAC. But you can easily adapt it for linux.
 
-**First step :**
+**First step (the same step for PC an MAC):**
 
-If you want to scrape your snes's roms, create a folder called `snes` in your computer and add it your roms (format .smc or zip). Add it the file `scraper.exe` downloaded previously.
+If you want to scrape your snes's roms, create a folder called `snes` in your computer and add it your roms (format .smc or zip). Add it the file `scraper.exe`for PC or `scraper`for MAC (UNIX) downloaded previously.
 Now you are ready to scrape your snes's roms.
 
 **Second step :**
+
+For PC:
 
 Do shift+right click in your snes folder and choose “open a command window here” (I used a Windows in french, so the text is maybe not exactly the same).   
 Once in cmd.exe type :   
@@ -30,9 +32,30 @@ If you want to scrape arcade roms (**MAME** or **FBA**) use this command :
 
 `scraper.exe -mame -mame_img "m,t,s" -image_path="~/.emulationstation/downloaded_images/mame_or_fba" -no_thumb=true -max_width=375` 
 <br>  
+(as previously, replaced “mame_or_fba” by mame or fab)
+
+For MAC 2 solutions:
+- Open a terminal window (Applications/Utilities) and drag/drop the folder snes you created previously in the terminal.
+
+or
+
+- Enable the option « new terminal to the folder » (I used a Macintosh in french, so the text is maybe not exactly the same). You find this option in the Keyboard preferences in " Keyboard shortcuts " and in the left column, stand on "Services" , scroll down to find the line " new terminal to the folder. » Check the box above this line. Now, right click in your snes folder and choose « new terminal to the folder ».
+
+Once in the terminal window type : 
+`scraper -image_path="~/.emulationstation/downloaded_images/SYSTEM_NAME" -no_thumb=true -max_width=375` 
+<br>
+(replaced “SYSTEM_NAME” by the system's name than you are scrapping, snes, nes, mastersystem, etc...)   
+Now press enter, and wait...
+<br>
+<br>
+<br>
+If you want to scrape arcade roms (**MAME** or **FBA**) use this command :
+
+`scraper -mame -mame_img "m,t,s" -image_path="~/.emulationstation/downloaded_images/mame_or_fba" -no_thumb=true -max_width=375` 
+<br>  
 (as previously, replaced “mame_or_fba” by mame or fba)
 
-**Third step :**
+**Third step (the same step for PC an MAC):**
 
 Well, now you have your roms set... you have the scrape files corresponding... So you have to copy them in your recalbox.
 But before starting to add files, you need to close emulationstation.
