@@ -19,7 +19,7 @@ You will need a jack to RCA with video cable. You must change the video mode to 
 
 
 ### C - Audio configuration
-You can select the output audio peripheral in [[recalbox.conf|recalbox.conf-(EN)]] Use `audio.device=jack` if you want to force the jack audio output or `audio.device=hdmi` to force hdmi audio.
+You can select the output audio peripheral in [[recalbox.conf|recalbox.conf-(EN)]]. Use `audio.device=jack` if you want to force the jack audio output or `audio.device=hdmi` to force hdmi audio.
 
 ### D - Menu Configuration
 You might want to disable kodi in [[recalbox.conf|recalbox.conf-(EN)]] (`kodi.enabled=0`) in order to remove the kody shortcut on X button. That will also remove the Kodi entry in the menu.  
