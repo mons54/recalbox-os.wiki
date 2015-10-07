@@ -9,6 +9,7 @@ This is a project led by several members of the community to share all the Perip
 - Samsung Evo MB-MP16D (UHS-I Grade 1 Class 10) :  :white_check_mark: 
 - Samsung Evo MB-MP32D (UHS-I Grade 1 Class 10) :  :white_check_mark:  
 - Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) :  :x: 
+- Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) :  :x: 
 - Transcend 8gb class 10 :white_check_mark:
 - Verbatim Micro SDHC Card 32GB Class 10 :  :x:
 
