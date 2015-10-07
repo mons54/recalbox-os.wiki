@@ -15,8 +15,8 @@ vous avez besoin de :
 
 aller dans le //recalbox/roms/moonlight ou via ssh dans /recalbox/share/roms/moonlight
 dans le répertoire vous devriez avoir : 
-Moonlight.sh.hide
-Moonlight.conf 
+- Moonlight.sh.hide
+- Moonlight.conf 
 
 **_2-/ Si vous partez d'une beta plus ancienne que la Beta7:_**
 
