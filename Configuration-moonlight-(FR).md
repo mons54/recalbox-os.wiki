@@ -58,7 +58,7 @@ rebootez la recalbox et profité de moonlight.
 
 #**3 - ANNEXE** 
 
-vous avez aussi la possibilité de parrametré l'affichage de votre moonlight
+vous avez aussi la possibilité de paramétré l'affichage de votre moonlight
 
 720p en 30fps    
 1080p en 30fps    
