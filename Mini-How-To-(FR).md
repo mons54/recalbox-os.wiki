@@ -12,6 +12,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Utiliser vos sauvegarde .mcr (ePsxe) dans retroarch PSX | Utiliser-vos-sauvegarde-mcr-(ePsxe)-dans-retroarch-PSX-(srm)-(FR)]]
 - [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
 - [[Configuration des shaders (old 3.2.11) | Configuration shaders]]
+- [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
 
 #### Emulateurs
 
