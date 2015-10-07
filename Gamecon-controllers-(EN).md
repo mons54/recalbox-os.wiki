@@ -110,7 +110,7 @@ Use "tail /var/log/kern.log" to verify that module loading was successful
 
 
 ## 3.2 Testing the pads
-See [[Test your joystick with jstest Mini How-to|Test-your-joystick-with-jstest-(EN)]]
+See [[Test your joystick with jstest mini how-to|Test-your-joystick-with-jstest-(EN)]]
 	
 
 ## 3.3 Calibrating the axis of N64 analog pad
@@ -126,6 +126,6 @@ The access delay for PSX pads is set to 10us, which minimizes the performance pe
 
 
 ## 5  More information
--http://www.raspberrypi.org/phpBB3/viewtopic.php?f=78&t=15787
+http://www.raspberrypi.org/phpBB3/viewtopic.php?f=78&t=15787
 
 Credits to marqs. Thank you for the drivers and for letting us use your README for the wiki.
