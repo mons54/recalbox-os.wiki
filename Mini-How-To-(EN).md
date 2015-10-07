@@ -13,6 +13,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Install Cave Story|Cave-Story-(EN)]]
 - [[Play Doom with PRBOOM|PRBOOM-(EN)]]
 - [[Actived 6 buttons On retroarch emulator megadrive (old 3.2.11)|6 buttons for megadrive-(EN)]]
+- [[Setup Moonlight (3.3.x)|Setup-moonlight-(EN)]]
 
 #### Emulators
 
