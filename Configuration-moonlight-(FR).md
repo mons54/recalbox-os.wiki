@@ -2,8 +2,8 @@
 
 ce tutoriel a pour But de paramétré Moonlight sur la recalbox
 
-vous aves besoin de : 
-- la manette que vous utilisé 
+vous avez besoin de : 
+- la manette que vous utiliser 
 - le fichier Moonligth.sh.hide 
 - un compte Steam 
 - une carte Nvidia Compatible Gamestream 
@@ -32,10 +32,10 @@ remplacez aussi **moonlight_ip=YOUR_IP_HERE** par **moonlight_ip=192.168.x.x** <
 
 maintenant sauvegardez votre fichier
 
-supprimez **Moonlight.conf** il risque ce posez problème 
+supprimez **Moonlight.conf** il risque ce poser problème 
 
 
-en SSH dans le répertoire /recalbox/share/roms/moonlight lancer les commande suivante : 
+en SSH dans /recalbox/share/roms/moonlight lancer la commande suivante : 
 - ./Moonlight.sh pair
 
 si tout ce passe bien vous aurez le message suivant :
@@ -46,7 +46,7 @@ si tout ce passe bien vous aurez le message suivant :
    Please enter the following PIN on the target PC: 9958    
    Succesfully paired**
 
-vous aurez alors une fenetre popup Nvidia ou vous devrez rentrer vortre pin    
+vous aurez alors une fenêtre popup Nvidia ou vous devrez rentrer votre pin    
 
 maintenant la configuration de la manette avec la commande suivante:    
 - ./Moonlight.sh map    
