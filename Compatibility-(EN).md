@@ -36,6 +36,8 @@ This is a project led by several members of the community to share all the Perip
 - Akishop PS360+ : :white_check_mark:
 - Thrustmaster T-Wireless : :white_check_mark: 
 - Bigben Pad Luxe PS3 : :white_check_mark:
+- Saitek P380: :white_check_mark: 
+- Saitek P480: :white_check_mark: 
 - Saitek P880: :white_check_mark: 
 - NGS Maverick PS3/PC : :white_check_mark:
 - 8BITDO pad collection : :white_check_mark: see [[8bitdo on recalbox|8bitdo on recalbox (EN)]]
