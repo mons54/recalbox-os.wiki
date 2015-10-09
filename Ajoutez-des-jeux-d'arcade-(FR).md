@@ -1,12 +1,10 @@
-Vous pouvez vous demander pourquoi c'est si difficile d'ajouter des jeux arcades en comparaison avec les jeux consoles.
+Intro : Il est si facile d'ajouter des jeux consoles sur recalbox que chacun perd sa motivation des qu'il faut creuser un peu plus pour faire tourner les jeux arcade.
 
-Cela est tellement facile pour ajouter des jeux consoles qu'on perd toute motivation pour faire marcher les jeux arcades.
-
-Maintenant que c'est dit, ce que vous devez savoir c'est que les émulateurs basés sur Mame sont compatibles avec un version particulière de la rom. La version 3.1 d'un émulateur Mame demandera la rom dans sa version 3.1 (pour simplifier, en réalité c'est beaucoup plus compliqué que ca)
+Maintenant que c'est dit, ce que vous devez savoir c'est que les émulateurs basés sur Mame sont compatibles avec un version particulière de la rom. La version 3.1 d'un émulateur Mame demandera la rom dans sa version 3.1 (pour simplifier, en réalité c'est beaucoup plus compliqué que ça)
 
 Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tutoriel correspondant|Vérifier la version de vos roms avec clrmamepro (FR)]].
 
-### Il y a trois méthodes différentes pour émuler les jeux d'arcade sur la RecalBox:
+### Il y a trois systèmes différents pour émuler les jeux d'arcade sur la RecalBox:
 
 #### piFBA
 *    piFBA est le plus puissant des émulateurs arcade sur la RecalBox
@@ -31,7 +29,7 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
 *    Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/share/roms/mame/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all.dat)
 
 #### libretro FBA
-*    libretro FBA est un module de libretro basé sur FBA, il amène un compatibilité avec de nouveau jeux (CPS3 par exemple)
+*    libretro FBA est un core de libretro basé sur FBA, il est le seul a faire tourner certains systèmes (CPS3 par exemple) mais est moins rapide que piFBA 
 *    Il utilise le set de rom MAME version: **FBA 0.2.97.30** qui est basé sur le set MAME 0.154 (Juillet 2014)
  * Poids : 9.15GB
  * Romsets émulées : 3 369 (inclu clones etc...)
