@@ -15,6 +15,7 @@ This file is not overwritten while updating recalbox. But the `/recalbox/share/s
 ## I - Available options
 
 - **A - ES Options**
+ - set pre-boot splash screen (for long boot when /share on nas)
  - set menu style for emulationstation
  - hide kodi in emulationstation
  - start kodi on system startup
@@ -165,7 +166,7 @@ example : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 # ------------ A - ES Options ----------- #
-## Boot logo ##
+## Pre-boot splash
 system.splash.enable=0
 
 ## EmulationStation menu style
