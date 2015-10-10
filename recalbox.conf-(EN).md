@@ -165,6 +165,9 @@ example : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 # ------------ A - ES Options ----------- #
+## Boot logo ##
+system.splash.enable=0
+
 ## EmulationStation menu style
 ## default -> default all options menu
 ## none -> no menu except the game search menu
