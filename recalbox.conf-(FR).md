@@ -10,11 +10,12 @@ Pour l'éditer vous pouvez utiliser soit :
 
 Le **;** au début d'une ligne, signifie que celle-ci est désactivée. Retirez le **;** pour activer l'option associée à la ligne.
 
-Ce fichier n'est pas écrasé lors des mises à jour de recalbox, mais le fichier `recalbox.conf.template`, lui l'est. Vous trouverez donc, après une mise à jour, les nouvelles options dans ce fichier.
+Ce fichier n'est pas écrasé lors des mises à jour de recalbox, mais le fichier `/recalbox/share/system/recalbox.conf.template`, lui l'est. Vous trouverez, après une mise à jour, les nouvelles options dans ce fichier. Pensez donc à mettre à jour votre `recalbox.conf` après une mise à jour du système.
 
 ## I - Options disponibles
 
-- **A - Kodi**
+**A - ES Options**
+ - défini le style de menu pour emulationstation
  - cacher kodi dans emulationstation
  - lancer kodi au démarrage du système
  - attribuer le bouton X au démarrage de kodi
@@ -26,6 +27,7 @@ Ce fichier n'est pas écrasé lors des mises à jour de recalbox, mais le fichie
  - définir le volume audio
  - activer / désactiver les musiques en arrière plan de es
 - **D - Manettes**
+ - activer / désactiver les contrôleurs bluetooth
  - sélectionner le pilote PS3 
  - activer / désactiver xboxdrv
  - définir le nombre de manettes utilisant xboxdrv
@@ -159,7 +161,14 @@ exemple : `snes.configfile=/path/to/my/configfile.cfg`
 # To set a variable, remove the first ; on the line
 
 
-# ------------ A - Kodi ----------- #
+
+# ------------ A - ES Options ----------- #
+## EmulationStation menu style 
+## default -> default all options menu
+## none -> no menu except the game search menu
+## bartop -> less menu, only needed for bartops
+system.es.menu=default
+
 ## Show or hide kodi in emulationstation (0,1)
 kodi.enabled=1
 ## Start kodi at launch (0,1)
@@ -192,8 +201,11 @@ audio.bgmusic=1
 
 
 # -------------- D - Controllers ----------------- #
-## Please enable only one of these
+# Enable support for standard bluetooth controllers
+controllers.bluetooth.enabled=1
 
+
+## Please enable only one of these
 # -------------- D1 - PS3 Controllers ------------ #
 ##Enable PS3 controllers support
 controllers.ps3.enabled=1
@@ -296,6 +308,14 @@ global.inputdriver=auto
 ;snes.emulator=libretro
 ## If you do not want recalboxOS to generate the configuration for the emulator : 
 ;snes.configfile=/path/to/my/configfile.cfg
+
+## The rewind option is deactivated by default on these unsupported cores (don't edit please)
+virtualboy.rewind=0
+sega32x.rewind=0
+segacd.rewind=0
+psx.rewind=0
+fbalibretro.rewind=0
+vectrex.rewind=0
 
 ## NeoGeo emulator 
 ## You can use pifba or a libretro core (fba2x,libretro)
