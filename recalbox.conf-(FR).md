@@ -15,6 +15,7 @@ Ce fichier n'est pas écrasé lors des mises à jour de recalbox, mais le fichie
 ## I - Options disponibles
 
 - **A - ES Options**
+ - activer / désactiver un pré-écran de chargement (à utiliser dans le cadre d'un montage de /share sur un NAS)
  - défini le style de menu pour emulationstation
  - cacher kodi dans emulationstation
  - lancer kodi au démarrage du système
