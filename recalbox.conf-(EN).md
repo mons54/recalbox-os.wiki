@@ -165,11 +165,12 @@ example : `snes.configfile=/path/to/my/configfile.cfg`
 # To set a variable, remove the first ; on the line
 
 
+
 # ------------ A - ES Options ----------- #
 ## Pre-boot splash
 system.splash.enable=0
 
-## EmulationStation menu style
+## EmulationStation menu style 
 ## default -> default all options menu
 ## none -> no menu except the game search menu
 ## bartop -> less menu, only needed for bartops
@@ -315,6 +316,14 @@ global.inputdriver=auto
 ## If you do not want recalboxOS to generate the configuration for the emulator : 
 ;snes.configfile=/path/to/my/configfile.cfg
 
+## The rewind option is deactivated by default on these unsupported cores (don't edit please)
+virtualboy.rewind=0
+sega32x.rewind=0
+segacd.rewind=0
+psx.rewind=0
+fbalibretro.rewind=0
+vectrex.rewind=0
+
 ## NeoGeo emulator 
 ## You can use pifba or a libretro core (fba2x,libretro)
 neogeo.emulator=fba2x
@@ -322,13 +331,8 @@ neogeo.emulator=fba2x
 ;neogeo.core=fba
 
 ## N64 core (n64,rice)
-## The recommanded plugin is n64, but if your game don't start, try rice (example Zelda Ocarina of Time, Banjo Kazooie, ...)
+## The recommanded plugin is n64, but if your game is not compatible, try rice plugin (example Zelda Ocarina of Time, Banjo Kazooie, ...)
 n64.core=n64
-n64.videomode=CEA 4 HDMI
-
-## If you use rice core, set mode 480p as below
-;n64.core=rice
-;n64.videomode=CEA 3 HDMI
 
 
 ```
