@@ -163,6 +163,9 @@ exemple : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 # ------------ A - ES Options ----------- #
+## Pre-boot splash
+system.splash.enable=0
+
 ## EmulationStation menu style 
 ## default -> default all options menu
 ## none -> no menu except the game search menu
@@ -324,12 +327,8 @@ neogeo.emulator=fba2x
 ;neogeo.core=fba
 
 ## N64 core (n64,rice)
-## The recommanded plugin is n64, but if your game don't start, try rice (example Zelda Ocarina of Time, Banjo Kazooie, ...)
+## The recommanded plugin is n64, but if your game is not compatible, try rice plugin (example Zelda Ocarina of Time, Banjo Kazooie, ...)
 n64.core=n64
-n64.videomode=CEA 4 HDMI
 
-## If you use rice core, set mode 480p as below
-;n64.core=rice
-;n64.videomode=CEA 3 HDMI
 
 ```
