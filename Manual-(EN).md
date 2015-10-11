@@ -1,5 +1,5 @@
 # recalbox 3.3.X
-## Manual v1.0.6
+## Manual v1.0.7
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
@@ -336,6 +336,9 @@ The *saves* folder share contains all saves and saved states. You can copy all t
 By pressing X button on your controller, you can launch Kodi Media Center, aka XBMC. You can also access Kodi by pressing start and launching it from the menu.
 
 To quit Kodi, select "QUIT" in the program, and you will come back to recalboxOS.
+
+The controllers are not supported yet in kodi, but you can use HDMI CEC or a smartphone remote application. More info on the mini how to [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
+
 
 ## <a name='trouble'></a>VIII - Troubleshooting
 
