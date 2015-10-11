@@ -27,6 +27,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
 - [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
 - [[Set image size with overscan|Overscan-settings-(EN)]]
+- [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
 
 #### Controllers
 - [[PS3 controllers|PS3-controllers-drivers-(EN)]]
