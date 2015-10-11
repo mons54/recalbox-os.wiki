@@ -115,6 +115,7 @@ _, psx_
 * **nes / fds :** fceumm - fceunext - nestopia  
 * **n64 :** mupen64plus  
 * **gb/gbc :** gambatte - tgbdual  
+* **gb/gbc :** gpsp - mgba - meteor   
 * **virtualboy :** vb  
 * **megadrive / mastersystem / gamegear / sega32x / segacd / sg1000 :** genesisplusgx - picodrive  
 * **neogeo :** imame4all - fba  
