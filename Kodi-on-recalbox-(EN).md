@@ -4,7 +4,7 @@ You can either start it by pressing the **X** button, or pressing START + Select
 
 The [[recalbox.conf|recalbox.conf-(EN)]] contains some Kodi options. You can enable or disable kodi, enable the X button shortcut or auto start kodi on boot.  
 
-Controllers are not supported in kodi. You can either use **HDMI CEC** feature of your TV, to control kodi from your tv remote, or **Yatse**, the kodi official remote for smartphone.
+Controllers are not supported in kodi. You can either use **HDMI CEC** feature of your TV, to control kodi from your tv remote, or **Yatse**, a kodi remote for smartphone.
 
 # Yatse configuration : 
 **First you'll have to start kodi on your recalbox.**
