@@ -85,6 +85,15 @@ In order to associate a _PS3 controller_, plug the controller on the recalbox an
 
 For asian copies of the PS3 dualshock 3 (aka GASIA or SHANWAN) see [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
 
+Remember that the configuration of the controllers in recalbox is based on the SNES buttons names : 
+
+| ps3 pad | snes pad |
+| :--------------: | :--------------: |
+| x | B |
+| ◯ | A |
+| ⬜ | Y |
+| △ | X |
+
 #### <a name='xboxcontrollers'></a>2 - XBox 360 controllers
 XBox 360 Wireless controllers need a specific wireless receiver.  
 If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) to have the best support possible.
