@@ -262,7 +262,7 @@ For each game, you can get the cover and many information that will be displayed
 ## <a name='duringgame'></a>IV - During the game
 
 ### <a name='duringgame-saves'></a>A - Saves 
-Emulators breing a very useful feature : save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
+Emulators bring a very useful feature : save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
 
 With save states, you will never have to seek for a savepoint again !
 
