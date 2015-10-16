@@ -49,5 +49,5 @@ In order to verify the roms your have, you can use clrmamepro, and use the [[clr
 
 ##### for 3.3.0    
 
-*    It uses the FBA romset version : *FBA 0.2.97.36*
+*    It uses the FBA romset version : *FBA 0.2.97.36* which is based on MAME 0.161
 
