@@ -85,7 +85,7 @@ In order to associate a _PS3 controller_, plug the controller on the recalbox an
 
 For asian copies of the PS3 dualshock 3 (aka GASIA or SHANWAN) see [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
 
-Remember that the configuration of the controllers in recalbox is based on the SNES buttons names : 
+Remember that the configuration of the controllers in recalbox is based on the SNES buttons assignment : 
 
 | ps3 pad | snes pad |
 | :--------------: | :--------------: |
@@ -100,7 +100,7 @@ If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf
 
 Then reboot with your controller or wireless receiver plugged.
 
-Remember that the configuration of the controllers in recalbox is based on the SNES buttons names : 
+Remember that the configuration of the controllers in recalbox is based on the SNES buttons assignment : 
 
 | xbox pad | snes pad |
 | :--------------: | :--------------: |
@@ -133,7 +133,7 @@ Then follow instructions.
 
 The last button, the **HOTKEY** is a button that will activate buttons combination (see [Special commands](#duringgame-special)). It is recommended to use **L3** (the joystick click on dualshock) or _**SELECT**_  
 
-Buttons names are based on the Super Nintendo controller :  
+Buttons assignment is based on the Super Nintendo controller :  
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
 The L and R buttons (with L2 R2 L3 L3) are based on Playstation controllers.
