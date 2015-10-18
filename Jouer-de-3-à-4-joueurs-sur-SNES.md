@@ -19,8 +19,8 @@ input_libretro_device_p2 = « 257 »
 Arrivé à ce stade, vous pouvez enregistrer et fermer tous les fichiers ouverts, puis redémarrer proprement votre Recalbox.
 
 Lancez un jeux SNES -si ça ne fonctionne pas, vous avez raté une étape ou eu un problème avec l'édition du fichier recalbox.conf , vous allez devoir apprendre à utiliser PuTTy- comme Micro Machines par exemple. Ouvrez Retroarch avec le bouton Hotkey et le bouton B.
-Setting > General Setting > Configuration Save On Exit : ON - vous pourrez le remettre à off après avoir redémarré le jeu si vous avez peur de faire une bêtise plus tard-
-Setting > Input Setting > User 2 Device Type > Multitap
-Quick machin > redémarer le jeu #ces adresses ne sont pas les bonnes, éditer la méthode après avoir allumé la TV pour mettre les bons trucs
+Setting / Configuration / Save Configuration On Exit : ON - vous pourrez le remettre à off après avoir redémarré le jeu si vous avez peur de faire une bêtise plus tard-
+Setting / Input / User 2 Device Type / Multitap
+Quick menu / Restart Content
 
 Et voila. Le jeu fonctionne, et vous êtes le roi de la soirée ! #trouver un wiki avec la liste des jeux 4/5 joueurs SNES
