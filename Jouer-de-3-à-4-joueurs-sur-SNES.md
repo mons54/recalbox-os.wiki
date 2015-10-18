@@ -19,6 +19,7 @@ snes.core=snes9x_next
 
 Editez le fichier retroarch.cfg. Si vous êtes sous windows, vous utiliserez winSCP. Sous "nom d'hote" vous indiquerez l'IP de votre Recalbox, disponible dans le menu pause/réseau. Nom d'utilisateur root et mot de passe recalboxroot. Le fichier retroarch.cfg se trouve dans le sous dossier etc.
 > Digit : tu peux plutôt filer le lien de la page https://github.com/digitalLumberjack/recalbox-os/wiki/acces-via-WinSCP-%28FR%29
+
 Trouvez la ligne
 ```
 #input_libretro_device_p2 
