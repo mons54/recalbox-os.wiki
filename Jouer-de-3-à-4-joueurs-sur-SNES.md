@@ -26,7 +26,7 @@ Trouvez la ligne
 ```
 et remplacez la par:
 ```
-input_libretro_device_p2 = « 257 » 
+input_libretro_device_p2 = "257"
 ```
 
 Arrivé à ce stade, vous pouvez enregistrer et fermer tous les fichiers ouverts, puis redémarrer proprement votre Recalbox.
