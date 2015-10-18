@@ -1,7 +1,7 @@
 ### Prérequis
 * Assurez-vous que votre recalbox est bien lancée et connectée au réseau via un cable ethernet ou un dongle wifi.
 
-> Vous avez un doute et votre réseau à un accès Internet ? Rien de plus simple, rendez-vous dans le menu de recalbox puis sur `METTRE A JOUR LE SYSTEME`. Si une pop-in s'affiche avec le message `Une mise à jour est disponible` ou `Aucune mise à jour de disponible`, alors votre recalbox a bien un accès à Internet et donc, au réseau. Si le message `Veuillez brancher un cable réseau` s'affiche, soit vous n'avez pas Internet sur le réseau ce qui n'est pas problématique, soit vous avez un soucis de configuration sur votre routeur, un cable défectueux ou un dongle wifi qui ne fonctionne pas.
+> Vous avez un doute et votre réseau à un accès Internet ? Rien de plus simple, rendez-vous dans le menu de recalbox puis sur 'OPTIONS RESEAU`. Vous aurez accès à votre IP et a l’état du réseau.
 
 * Téléchargez et installer le logiciel WinSCP
  - Pour [Windows](http://winscp.net/)
