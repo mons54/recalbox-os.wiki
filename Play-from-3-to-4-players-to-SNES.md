@@ -8,16 +8,14 @@ Edit the recalbox.conf file to replace the SNES emulator by `snes9x_next`
 snes.core=snes9x_next
 ```
 
-Save, then reset your Recabox.
+Save, then restart your Recabox.
 
-Launch a SNES game like Micro Machines for instance. Open the Retroarch menu with the Hotkey button and the B button. Cahnge the following parameters:
+Launch a SNES game, like Micro Machines for instance. Open the Retroarch menu with the Hotkey button and the B button. Cahnge the following parameters:
 ```
 Setting / Configuration / Save Configuration On Exit : ON
 Setting / Input / User 2 Device Type / Multitap
 Quick menu / Restart Content
 ```
-Then turn off the game.
-
 You can set back Save Configuration On Exit to OFF when you relaunch the game.
 
 And voila. The game is working, and you're the king of the party !
