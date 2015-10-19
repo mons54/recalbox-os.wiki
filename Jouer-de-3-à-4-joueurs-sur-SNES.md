@@ -16,8 +16,6 @@ Setting / Configuration / Save Configuration On Exit : ON
 Setting / Input / User 2 Device Type / Multitap
 Quick menu / Restart Content
 ```
-Ensuite sortez du jeu.
-
 Vous pouvez remettre Save Configuration On Exit sur OFF après avoir redémarré le jeu.
 
 Et voilà. Le jeu fonctionne, et vous êtes le roi de la soirée ! 
