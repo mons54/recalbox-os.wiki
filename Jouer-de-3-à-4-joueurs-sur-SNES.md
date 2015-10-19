@@ -10,7 +10,7 @@ snes.core=snes9x_next
 
 Enregistrez puis redémarrez proprement votre Recalbox.
 
-Lancez un jeu SNES comme Micro Machines par exemple. Ouvrez le menu Retroarch avec le bouton Hotkey et le bouton B. Changez les paramètres suivants:
+Lancez un jeu SNES, comme Micro Machines par exemple. Ouvrez le menu Retroarch avec le bouton Hotkey et le bouton B. Changez les paramètres suivants:
 ```
 Setting / Configuration / Save Configuration On Exit : ON
 Setting / Input / User 2 Device Type / Multitap
