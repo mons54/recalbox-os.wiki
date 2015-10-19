@@ -1,7 +1,7 @@
 It is possible to play SNES up to 4 players with Recalbox.  
 If you want to, you'll need one controler per player, configurated.
 
-Edit the recalbox.conf file to replace the SNES emulator by `snes9x_next`
+Edit the [[recalbox.conf|recalbox.conf-(EN)]] file to replace the SNES emulator by `snes9x_next`
 ```
 # ------------ I - EMULATORS CHOICES ----------- #
 ## You can override the global configuration here
