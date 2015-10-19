@@ -25,5 +25,5 @@ Quick menu / Restart Content
 Vous pouvez remettre Save Configuration On Exit sur OFF après avoir redémarré le jeu.
 
 Pensez que si votre TV n'est pas réglée en 16/9 - si le menu de Recalbox n'occupe pas l'intégralité de l'écran- alors le ratio ne sera pas bon.
-Notez aussi que vue que les jeux mono-joueurs vont aussi êtres doublés. Deux GB côte à côte, bien pour un duel de speed run, inutile sinon.
+Notez aussi que les jeux mono-joueurs vont aussi êtres doublés. Deux GB côte à côte, bien pour un duel de speed run, inutile sinon.
 Pour éviter trop de manipulations, vous pouvez n'appliquer tous ces paramètres que sur GB ou que sur GBC.
