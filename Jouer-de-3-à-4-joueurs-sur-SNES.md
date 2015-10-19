@@ -8,7 +8,7 @@ Editez le fichier recalbox.conf pour remplacer l'émulateur SNES par `snes9x_nex
 ```
 # ------------ I - EMULATORS CHOICES ----------- #
 ## You can override the global configuration here
-**snes.core=snes9x_next**
+snes.core=snes9x_next
 ```
 
 Enregistrez puis redémarrer proprement votre Recalbox.
