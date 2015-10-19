@@ -1,4 +1,4 @@
-Il est possible de jouer jusqu’à 4 sur l'émulateur SNES sur recalbox.  
+Il est possible de jouer jusqu’à 4 sur l'émulateur SNES sur Recalbox.  
 Si vous souhaitez pouvoir profiter du multijoueur sur SNES, vous aurez besoin d'une manette par joueur, correctement configurées. 
 
 Editez le fichier recalbox.conf pour remplacer l'émulateur SNES par `snes9x_next`
