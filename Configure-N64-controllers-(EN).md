@@ -1,4 +1,6 @@
-Mupen64plus is not auto-configured by recalbox as the other emulators. So you need to do it manually.
+Mupen64plus is not auto-configured by recalbox as the other emulators. So you need to do it manually.  
+ 
+_For information : Your **Hotkey** button will be automatically assigned to the emulator exit function._
 
 To configure your controler, you'll need information about it.
 Go in [[root acces|Root-access-on-terminal-(EN)]], and use the [[jstest command|Test-your-joystick-with-jstest-(EN)]] :
