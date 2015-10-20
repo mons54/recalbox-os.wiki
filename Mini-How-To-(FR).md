@@ -34,8 +34,9 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Jouez avec votre manette originale en utilisant DB9 | DB9-controllers-(FR)]]
 - [[Jouez avec votre manette originale en utilisant Gamecon | Gamecon-controllers-(FR)]]
 - [[Jouez avec votre smartphone en utilisant Virtual Gamepad | Virtual-Gamepad-(FR)]]
-- [[Configuration des contrôleurs Xin-mo | Xin-mo-(FR)]]
+- [[Configurez des contrôleurs Xin-mo | Xin-mo-(FR)]]
 - [[Comment personnaliser son mapping manette (recalbox 3.3.x) | Comment-personnaliser-mapping-manette-(FR)]]
+- [[Configurez des contrôleurs sous N64 | Configuration-controleurs-n64-(FR)]]
 
 #### Système
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
