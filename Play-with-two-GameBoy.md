@@ -16,9 +16,9 @@ Launch a GameBoy game, like Ballon Kid for instance. Open the Retroarch menu wit
 Setting / Configuration / Save Configuration On Exit : ON
 Quick menu / Core Options / GB Link Enable (restart) : enabled
 Quick menu / Core Options / Screen placement (restart) : horizontal
-Quick menu / Core Options / Switch player screens : normal ; joueur 1 à gauche et joueur 2 à droite
+Quick menu / Core Options / Switch player screens : normal ; player 1 to the left player two to the right
 Quick menu / Core Options / Show player screens : both players
-Settings / Video / Aspect Ratio Index : 20:9 (1:1 PAR) ; 100% conforme ratio GB
+Settings / Video / Aspect Ratio Index : 20:9 (1:1 PAR) ; 100% conforme GB ratio 
 Quick menu / Restart Content
 ```
 You can set back Save Configuration On Exit to OFF when you relaunch the game.
