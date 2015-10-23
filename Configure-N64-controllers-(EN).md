@@ -22,6 +22,7 @@ Use this command :
 `nano  /usr/share/mupen64plus/InputAutoCfg.ini`
 
 Now, to the end of the file, add the configuration's informations, like this :   
+
 _This template is an example, with informations about my controller (controller's name, button number etc...). You need to adapt it with your own controller's informations._   
 
 ```
@@ -52,7 +53,14 @@ Y Axis = axis(1-,1+)
 ```
 
 Once your configuration ok, do `Ctrl+x` to exit nano, accept to overwrite the file with `y` and press `Enter` to exit.   
-You can now start a N64 game, and test your configuration.
+You can now start a N64 game, and test your configuration.   
+
+Your configuration is ok, you love it ?? Great ^^   
+But, there is a "problem". When you update your recalbox, all these configuration files are updated too.   
+So, they will be reset.   
+If don't want to do that after each update, do a backup of your `InputAutoCfg.ini` file.   
+You can also add your configuration to recalbox. You need to go to [this issue](https://github.com/digitalLumberjack/recalbox-os/issues/437), and post your own configuration as comment.   
+Then we'll add it to the system in a next recalbox's update.
 
 ### B - Add special commands   
 Mupen64plus doesn't support buttons combinations, as retroarch emulators, to start a special commands.   
@@ -63,7 +71,7 @@ So, as seen before, go in [[root acces|Root-access-on-terminal-(EN)]] and use [[
 
 Now, ever in root acces, edit your `mupen64plus.cfg` file with this command :   
 
-`nano /recalbox/fsoverlay/recalbox/configs/mupen64/mupen64plus.cfg`   
+`nano /recalbox/configs/mupen64/mupen64plus.cfg`   
 
 Then go in the section called `[CoreEvents]`. The useful part, is this one :   
 ```
