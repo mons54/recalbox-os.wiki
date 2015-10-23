@@ -13,6 +13,8 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
 - [[Configuration des shaders (old 3.2.11) | Configuration shaders]]
 - [[Configuration de Moonlight (3.3.X) | Configuration-moonlight-(FR)]]
+- [[Jouer à 2 joueurs sur GameBoy | Jouer-avec-deux-GameBoy-(FR)]]
+- [[Jouer en multi-joueurs sur SNES | Jouer-de-3-à-4-joueurs-sur-SNES-(FR)]]
 
 #### Emulateurs
 
