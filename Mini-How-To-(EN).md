@@ -14,6 +14,8 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Play Doom with PRBOOM|PRBOOM-(EN)]]
 - [[Actived 6 buttons On retroarch emulator megadrive (old 3.2.11)|6 buttons for megadrive-(EN)]]
 - [[Setup Moonlight (3.3.x)|Setup-moonlight-(EN)]]
+- [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
+- [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
 
 #### Emulators
 
