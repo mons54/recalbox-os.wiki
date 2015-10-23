@@ -2,6 +2,7 @@ Mupen64plus is not auto-configured by recalbox as the other emulators. So you ne
  
 _For information : Your **Hotkey** button will be automatically assigned to the emulator exit function._
 
+### A - Add your controller's configuration to the system :   
 To configure your controler, you'll need information about it.
 Go in [[root acces|Root-access-on-terminal-(EN)]], and use the [[jstest command|Test-your-joystick-with-jstest-(EN)]] :
 
@@ -20,7 +21,8 @@ Use this command :
 
 `nano  /usr/share/mupen64plus/InputAutoCfg.ini`
 
-Now, to the end of the file, add the configuration's informations, like this :
+Now, to the end of the file, add the configuration's informations, like this :   
+_This template is an example, with informations about my controller (controller's name, button number etc...). You need to adapt it with your own controller's informations._   
 
 ```
 [Broadcom Bluetooth Wireless  Joystick                        ]
@@ -51,3 +53,50 @@ Y Axis = axis(1-,1+)
 
 Once your configuration ok, do `Ctrl+x` to exit nano, accept to overwrite the file with `y` and press `Enter` to exit.   
 You can now start a N64 game, and test your configuration.
+
+### B - Add special commands   
+Mupen64plus doesn't support buttons combinations, as retroarch emulators, to start a special commands.   
+But you can affect unused buttons to a specific command, as _save/load a savestate, switch savestate slots,_ etc...   
+
+To do that, in a first time, you need to identify all unused buttons in your configuration.   
+So, as seen before, go in [[root acces|Root-access-on-terminal-(EN)]] and use [[jstest command|Test-your-joystick-with-jstest-(EN)]], then note the code number of your unused buttons.   
+
+Now, ever in root acces, edit your `mupen64plus.cfg` file with this command :   
+
+`nano /recalbox/fsoverlay/recalbox/configs/mupen64/mupen64plus.cfg`   
+
+Then go in the section called `[CoreEvents]`. The useful part, is this one :   
+```
+# Joystick event string for stopping the emulator
+Joy Mapping Stop = ""
+# Joystick event string for switching between fullscreen/windowed modes
+Joy Mapping Fullscreen = ""
+# Joystick event string for saving the emulator state
+Joy Mapping Save State = ""
+# Joystick event string for loading the emulator state
+Joy Mapping Load State = ""
+# Joystick event string for advancing the save state slot
+Joy Mapping Increment Slot = ""
+# Joystick event string for taking a screenshot
+Joy Mapping Screenshot = ""
+# Joystick event string for pausing the emulator
+Joy Mapping Pause = ""
+# Joystick event string for muting/unmuting the sound
+Joy Mapping Mute = ""
+# Joystick event string for increasing the volume
+Joy Mapping Increase Volume = ""
+# Joystick event string for decreasing the volume
+Joy Mapping Decrease Volume = ""
+# Joystick event string for fast-forward
+Joy Mapping Fast Forward = ""
+# Joystick event string for pressing the game shark button
+Joy Mapping Gameshark = ""
+```
+Something to keep in mind, is than Mupen64plus, identify `player 1` as `J0`, `player 2` as `J1` etc...   
+So, for example, if you want to add button number 10, of the player 1, to _"save savestates"_ command, you need to edit your file like this :   
+`Joy Mapping Save State = "J0B10"`  
+ 
+And if you want to add button 5, of the player 2, to  _"load savestates"_ command, you'll edit your file like this :   
+`Joy Mapping Load State = "J1B5"`   
+
+Once your configuration ok, do `Ctrl+x` to exit nano, accept to overwrite the file with `y` and press `Enter` to exit.  
