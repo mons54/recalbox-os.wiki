@@ -119,7 +119,7 @@ _, psx_
 * **virtualboy :** vb  
 * **megadrive / mastersystem / gamegear / sega32x / segacd / sg1000 :** genesisplusgx - picodrive  
 * **neogeo :** imame4all - fba  
-* **mame :** imame4all  
+* **mame :** imame4all - mame2003
 * **fbalibretro :** fba  
 * **ngp :** mednafen_ngp  
 * **gw :** gw  
