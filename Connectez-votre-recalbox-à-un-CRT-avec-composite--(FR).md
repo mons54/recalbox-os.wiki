@@ -27,6 +27,6 @@ global.videomode=default
 ```
 
 
-Pour finir, déscativez le lissage des jeux et tous les shaders dans le menu ES (START -> OPTIONS DES JEUX) ce qui vous permettra d'avoir le rendu original sur tous les systèmes !
+Pour finir, désactivez le lissage des jeux et tous les shaders dans le menu ES (START -> OPTIONS DES JEUX) ce qui vous permettra d'avoir le rendu original sur tous les systèmes !
 
 Enjoy !
