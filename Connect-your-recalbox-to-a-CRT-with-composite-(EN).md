@@ -24,3 +24,7 @@ Then edit [[recalbox.conf|recalbox.conf-(EN)]] and set the _global.videomode_ to
 ```
 global.videomode=default
 ```
+
+The last but not the least, disable the smooth filter and all shaders on games from the ES menu (START -> GAME MENU) to get the original image from all systems ! 
+
+Enjoy !
