@@ -41,6 +41,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Play with your smartphone with Virtual Gamepads|Virtual-Gamepad-(EN)]]
 - [[Xin-mo configuration|Xin-mo-(EN)]]
 - [[Configure N64 controllers|Configure-N64-controllers-(EN)]]
+- [[Custom controller mapping for specific system|Custom-controller-mapping-for-specific-system-(EN)]]
 
 #### Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
