@@ -4,9 +4,11 @@ Edit the [[recalbox.conf|recalbox.conf-(EN)]] file to replace the GameBoy emulat
 ```
 # ------------ I - EMULATORS CHOICES ----------- #
 ## You can override the global configuration here
-gb.core = tgbdual ;GameBoy
+## For GameBoy
+gb.core=tgbdual
 gb.ratio=custom
-gbc.core = tgbdual ;GameBoyColor
+## For GameBoyColor
+gbc.core=tgbdual
 gbc.ratio=custom
 ```
 Save, then restart your Recabox.
