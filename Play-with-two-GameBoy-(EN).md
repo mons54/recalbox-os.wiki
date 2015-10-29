@@ -1,4 +1,4 @@
-It is possible to be two players and play with twox GameBoy with Recalbox.  
+It is possible to play two players games on GameBoy by emulating two GameBoy with Recalbox.  
 
 Edit the [[recalbox.conf|recalbox.conf-(EN)]] file to replace the GameBoy emulator by `tgbdual`
 ```
