@@ -239,7 +239,7 @@ B → Back
 Y → Switch Favorite  
 X → Launch Kodi  
 Start → Menu  
-Select → Options  
+Select → Options (reboot menu on systems screen)  
 R → Next Page   
 L → Previous Page  
 
