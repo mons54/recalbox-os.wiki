@@ -56,6 +56,7 @@ This is a project led by several members of the community to share all the Perip
 - XBOX 360/ PS3 /PC Arcade QanBa Q4 RAF :white_check_mark:
 - Venom - Arcade Stick PS4, PS3 : :white_check_mark:
 - Mortal Kombat - Edition Ultimate PS3  : :x:
+- DATEL ARCADE PRO JOYSTICK inc RAPID FIRE for PS3 Xbox360 PC :white_check_mark:
 
 ### Bluetooth Dongle
 - Logilink BT0007A : :white_check_mark:
