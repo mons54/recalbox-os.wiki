@@ -31,7 +31,8 @@
 **Español**
 - [[Home|Home-(ES)]]
 - [[Instalación|Instalación-(ES)]]
-- [[Manual 3.2.X (old)|Manual-(ES)]]
+- [[Manual |Manual-(ES)]]
+- [[Manual 3.2.x (old)|Manual-3.2.x-(ES)]]
 - [[recalbox.conf|recalbox.conf-(ES)]]
 - [[recalboxOS al detalle|recalboxOS-al-detalle-(ES)]]
 - [[Compilación y modificaciones|Compilación-y-modificaciones-(ES)]]
