@@ -1,13 +1,23 @@
 Puedes instalar recalboxOS en una tarjeta SD formateada como FAT32.
-Puedes usar el programa de formateado de https://www.sdcard.org/downloads/formatter_4/ en Windows y MacOSX, o gparted en Linux.
+**La tarjeta debe tener, al menos, 8GB libres. Recomendamos las Sandisk Ultra.**
 
-Descarga el archivo recalboxOS.zip de la última versión de recalboxOS desde https://github.com/digitalLumberjack/recalbox-os/releases
+Para el formateado puedes usar el programa https://www.sdcard.org/downloads/formatter_4/ en Windows y MacOSX, o gparted en Linux.
 
-Descomprime el archivo recalboxOS.zip y copia todos los archivos descomprimidos a tu SD.
+* Ejecuta el **SDCard formatter** y formatea toda la tarjeta en _**FAT32**_.
 
-¡Ya puedes arrancar tu RPi e instalar recalboxOS!
+_Aviso: Si usas una tarjeta de 64GB el programa de formateo puede forzar el uso de exFAT. Si tienes este problema puedes probar con [minitool partition wizard ](http://www.partitionwizard.com/free-partition-manager.html) (solo para Windows)_
 
-Si utilizas una RPi 1 modelo B o B+, te podría interesar "overclockear" tu RPi para obtener el mejor rendimiento posible. Ve al menú System Settings y cambia la configuración de Overclock.
-Yo uso el overclock más alto, "EXTREM", en todas mis RPi1. Esto puede invalidar tu garantía pero mejora muchísimo la fluidez de los juegos respecto al resto de configuraciones.
+* Descarga el archivo recalboxOS.zip de la última versión de recalboxOS desde https://github.com/digitalLumberjack/recalbox-os/releases
+
+* Descomprime el archivo _**recalboxOS.zip**_ y copia todos los archivos descomprimidos a tu SD.
+
+* Introduce la tarjeta en tu Raspberry Pi, conecta el HDMI y el adaptador de corriente.
+
+* La instalación comenzará automáticamente y ¡**tendrás una recalbox en 5 minutos**!
+
+Al finalizar la instalación aparecerá la pantalla de Emulationstation y podrás disfrutar del increible tema de Zelda.
+
+Si utilizas una RPi 1 modelo B o B+, **deberías** "overclockear" tu RPi para obtener el mejor rendimiento posible. Ve al menú **Configuración del sistema** y cambia la configuración de Overclock.
+Yo uso el overclock más alto, "*EXTREM*", en todas mis RPi1. Esto puede invalidar tu garantía pero mejora muchísimo la fluidez de los juegos respecto al resto de configuraciones.
 
 Siguiente : lee el [[Manual|Manual-(ES)]] y el [[Mini COMO|Mini-COMO-(ES)]] 
