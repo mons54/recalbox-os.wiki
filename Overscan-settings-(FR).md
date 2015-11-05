@@ -10,3 +10,8 @@ overscan_top=24
 overscan_bottom=24
 ``` 
 Ces valeurs définissent le nombre de pixels à ne pas prendre en compte pour l'affichage de l'image, à partir du bord de l'écran. **Augmenter** ces valeurs va _décaler_ l'image vers le centre, créant progressivement une bordure noire; **diminuer** ces valeurs va _rapporcher_ l'image vers le bord de l'écran, diminuant la bordure noire présente entre le bords de l'écran et l'image.
+
+Si ces réglages d'overscan ne s'appliquent pas dans certains émulateurs ou sur emulationstation rajoutez ceci: 
+``` 
+overscan_scale=1
+``` 
