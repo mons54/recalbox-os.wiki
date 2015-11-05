@@ -14,7 +14,8 @@ Ce fichier n'est pas écrasé lors des mises à jour de recalbox, mais le fichie
 
 ## I - Options disponibles
 
-- **A - ES Options**
+- **A - Options Système**
+ - activer / désactiver le démarrage automatique de recalbox-manager
  - activer / désactiver un pré-écran de chargement (à utiliser dans le cadre d'un montage de /share sur un NAS)
  - défini le style de menu pour emulationstation
  - cacher kodi dans emulationstation
@@ -164,7 +165,10 @@ exemple : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 
-# ------------ A - ES Options ----------- #
+# ------------ A - System Options ----------- #
+## Recalbox Manager (http manager)
+system.manager.enabled=1
+
 ## Pre-boot splash
 system.splash.enable=0
 
