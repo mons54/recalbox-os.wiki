@@ -4,9 +4,16 @@ You can either start it by pressing the **X** button, or pressing START + Select
 
 The [[recalbox.conf|recalbox.conf-(EN)]] contains some Kodi options. You can enable or disable kodi, enable the X button shortcut or auto start kodi on boot.  
 
-Controllers are not supported in kodi. You can either use **HDMI CEC** feature of your TV, to control kodi from your tv remote, or **Yatse**, a kodi remote for smartphone.
+Controllers are not supported in Kodi. You can either use **HDMI CEC** feature of your TV, to control Kodi from your tv remote, or **Yatse**, a Kodi remote for smartphone.
 
-# Yatse configuration : 
+# Miscellaneous : 
+## Power management with **HDMI CEC**
+If you try to exit or to shutdown Kodi, your Raspberry will always send a shutdown HDMI order to your A/V amplifier + television. In consequence all your "peripherals" will be shut down.
+
+To avoid this behaviour you have to disable "Shutdown peripheral on exit" parameter by going into:
+> System -> Settings -> System -> Input Devices -> Peripherals -> CEC adapter 
+
+## Yatse configuration : 
 **First you'll have to start kodi on your recalbox.**
 
 After the installation of the Yatse application, Yatse will search on your network for available Kodis.  
