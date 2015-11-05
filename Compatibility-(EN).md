@@ -59,7 +59,7 @@ This is a project led by several members of the community to share all the Perip
 - DATEL ARCADE PRO JOYSTICK inc RAPID FIRE for PS3 Xbox360 PC :white_check_mark:
 
 ### Bluetooth Dongle
-- Logilink BT0007A : :white_check_mark:
+- Logilink BT0007A (_Warning, with officials PS3 DS3 sixaxis controllers, the bluetooth capture distance seems to be small_) : :white_check_mark:
 - BCM2046B1 : :white_check_mark:
 - Sitecom CN-512 v1 001: :white_check_mark:
 - Billionton USBBT02-B-DX: :x:
