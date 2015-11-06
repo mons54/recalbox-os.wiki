@@ -25,8 +25,14 @@ Ensuite éditez [[recalbox.conf|recalbox.conf-(FR)]] et réglez `global.videomod
 ```
 global.videomode=default
 ```
-
-
+Si vous utilisez l'emulateur n64 pensez aussi à commenter cette ligne : 
+```
+n64.videomode=DMT 9 HDMI
+```
+et décommenter celle-ci :
+```
+n64.videomode=default
+```
 Pour finir, désactivez le lissage des jeux et tous les shaders dans le menu ES (START -> OPTIONS DES JEUX) ce qui vous permettra d'avoir le rendu original sur tous les systèmes !
 
 Enjoy !
