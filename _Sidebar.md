@@ -34,6 +34,7 @@
 - [[Manual |Manual-(ES)]]
 - [[Manual 3.2.x (old)|Manual-3.2.x-(ES)]]
 - [[recalbox.conf|recalbox.conf-(ES)]]
+- [[recalbox.conf 3.2.0 (old)|recalbox.conf-3.2.x-(ES)]]
 - [[recalboxOS al detalle|recalboxOS-al-detalle-(ES)]]
 - [[Compilación y modificaciones|Compilación-y-modificaciones-(ES)]]
 - [[Reportar errores|Reportar-errores-(ES)]]
