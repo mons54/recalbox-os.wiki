@@ -20,104 +20,194 @@ Qué puedes hacer :
 
 Simplemente borra el ; delante de las opciones que quieras activar, y modifica el valor correspondiente a lo que necesites.
 
-Este es el archivo por defecto : 
+## II - recalbox.conf por defecto
 
 ```
-# WARNING - THOSES VARIABLE OVERRIDE EMULATIONSTATION SETTINGS. 
-
 # System Variable
 # You can configure your recalbox from here
 # To set a variable, remove the first ; on the line
 
 
-# ------------ A - Kodi ----------- #
-## Show or hide kodi in emulationstation
-;enable_kodi=1
-## Start kodi at launch
-;kodi_at_start=0
-## set x button shortcut (enabled by default)
-;kodi_by_xbutton=1
+
+# ------------ A - System Options ----------- #
+## Recalbox Manager (http manager)
+system.manager.enabled=1
+
+## Pre-boot splash
+system.splash.enable=0
+
+## EmulationStation menu style 
+## default -> default all options menu
+## none -> no menu except the game search menu
+## bartop -> less menu, only needed for bartops
+system.es.menu=default
+
+## Emulator special keys
+## default -> default all special keys
+## nomenu -> cannot popup the emulator menu
+## none -> no special keys in emulators
+system.emulators.specialkey=default
+
+## Show or hide kodi in emulationstation (0,1)
+kodi.enabled=1
+## Start kodi at launch (0,1)
+kodi.atstartup=0
+## set x button shortcut (0,1)
+kodi.xbutton=1
 
 
 
-# ------------ B - Wifi ------------ #
-## Set direclty your wifi key and ssid here
-;wifi_ssid=new ssid
-;wifi_key=new key
+# ------------ B - Network ------------ #
+## Set system hostname
+system.hostname=RECALBOX
+## Activate wifi (0,1)
+wifi.enabled=0
+## Wifi SSID (string)
+;wifi.ssid=new ssid
+## Wifi KEY (string)
+;wifi.key=new key
 
 
 
 # ------------ C - Audio ------------ #
-## Set the audio output 
-## select between auto, hdmi, jack
-;audio_output=jack
+## Set the audio device (auto, hdmi, jack)
+audio.device=auto
+## Set system volume (0..100)
+audio.volume=90
+## Enable or disable system sounds in ES (0,1)
+audio.bgmusic=1
 
 
 
-# ------------ D - XBOX Controllers ------------ #
+# -------------- D - Controllers ----------------- #
+# Enable support for standard bluetooth controllers
+controllers.bluetooth.enabled=1
+
+
+## Please enable only one of these
+# -------------- D1 - PS3 Controllers ------------ #
+##Enable PS3 controllers support
+controllers.ps3.enabled=1
+## Choose an driver beetween official, shanwan and gasia if you have dualshock clones (official,shanwan,gasia)
+controllers.ps3.driver=official
+
+
+# ------------ D2 - XBOX Controllers ------------ #
 ## Xbox controllers are already supported, but xboxdrv can solve some compatibility issues 
-## Disable this if you use ps3 controllers
-;enable_xbox_drv=0
-## set the amount of controllers to use with xboxdrv
-;xboxdrv_nb_controls=2
+## Enable xboxdrv driver, disable this if you enabled ps3 controllers (0,1)
+controllers.xboxdrv.enabled=0
+## Set the amount of controllers to use with xboxdrv (0..4)
+controllers.xboxdrv.nbcontrols=2
 
 
-
-# ------------ E - GPIO Controllers ------------ #
-## If one of the enable_[controller] is set to 1, set the other to 0
-
+# ------------ D3 - GPIO Controllers ------------ #
 ## GPIO Controllers
-## enable controllers on GPIO (mk_arcard_joystick_rpi)
-;enable_mk_gpio=0
-## mk_gpio arguments (map=1 for only one gpio controller)
-;mk_gpio_args=map=1,2
+## enable controllers on GPIO with mk_arcarde_joystick_rpi (0,1)
+controllers.gpio.enabled=0
+## mk_gpio arguments, map=1 for one controller, map=1,2 for 2 (map=1,map=1,2)
+controllers.gpio.args=map=1,2
 
 
 ## DB9 Controllers
-## enable db9 drivers
-;enable_db9=0
+## Enable DB9 drivers for atari, megadrive, amiga controllers (0,1)
+controllers.db9.enabled=0
 ## db9 arguments
-;db9_args=map=1
+controllers.db9.args=map=1
 
-## gamecon controllers
-## enable gamecon controllers, 
-;enable_gamecon=0
+## Gamecon controllers
+## Enable gamecon controllers, for nes, snes psx (0,1) 
+controllers.gamecon.enabled=0
 ## gamecon_args
-;gamecon_args=map=1
+controllers.gamecon.args=map=1
 
 
 
 # ------------ F - Language and keyboard ------------ #
-## Set the language of the system : fr_FR, en_US, en_GB, de_DE, pt_BR, es_ES
-;language=en_US
-## set the keyboard layout : fr, en, de, us, es
-;kb_layout=us
+## Set the language of the system (fr_FR,en_US,en_GB,de_DE,pt_BR,es_ES)
+system.language=en_US
+## set the keyboard layout (fr,en,de,us,es)
+;system.kblayout=us
 ## Set you local time
-## select your timezone from : ls /usr/share/zoneinfo/
-;time_zone=Europe/Paris
+## Select your timezone from : ls /usr/share/zoneinfo/ (string)
+;system.timezone=Europe/Paris
 
 
 
 # ------------ G - UPDATES ------------ #
-## automatically check for updates at start
-;enable_updates_check=1
+## Automatically check for updates at start (0,1)
+updates.enabled=1
 
 
 
-# ------------ H - GAMES RESOLUTION ------------ #
-## set game resolution for emulators
-## select your mode from the command : tvservice -m CEA
-## mode 5: 1920x1080 @ 60Hz 16:9, clock:74MHz interlaced 
-## mode 4: 1280x720 @ 60Hz 16:9, clock:74MHz progressive
-;game_hdmi_mode=5
+# ------------ H - HERE IT IS - GLOBAL EMULATOR CONFIGURATION ------------ #
+## The global value will be used for all emulators, exept if the value
+## is redifined in the emulator
 
+## Set game resolution for emulators
+## select your mode from the command : tvservice -m [MODE]
+## CEA 5 HDMI : 1920x1080 @ 60Hz 16:9, clock:74MHz interlaced 
+## CEA 4 HDMI : 1280x720 @ 60Hz 16:9, clock:74MHz progressive
+## use 'default' for using the default resolution
+## (string)
+global.videomode=CEA 4 HDMI
 
+## Shader set 
+## Automatically select shaders for all systems
+## (none, retro, scanlines)
+global.shaderset=none
+
+## Set gpslp shader for all emulators (prefer shadersets above). Absolute path (string)
+global.shaders=
+
+## Set ratio for all emulators (auto,4/3,16/9,16/10,custom)
+global.ratio=auto
+
+## Set smooth for all emulators (0,1)
+global.smooth=1
+
+## Set rewind for all emulators (0,1)
+global.rewind=0
+
+## Set retroarch input driver (auto, udev, sdl2)
+## If you don't have issues with your controllers, let auto
+global.inputdriver=auto
+
+## If you do not want recalboxOS to generate the configuration for all emulators (string)
+;global.configfile=/path/to/my/configfile.cfg
 
 # ------------ I - EMULATORS CHOICES ----------- #
-## If two emulators are available for a platform you can switch here
-## SNES : use pocketsnes (recommended for rpi1), catsfc or snes9x
-;snes_emulator=pocketsnes
+## You can override the global configuration here
+## Here is the snes example
+;snes.videomode=CEA 4 HDMI
+;snes.core=snes9x_next
+;snes.shaders=/recalbox/share/shaders/shaders_glsl/mysnesshader.gplsp
+;snes.ratio=16/9
+;snes.smooth=0
+;snes.rewind=1
+;snes.emulator=libretro
+## If you do not want recalboxOS to generate the configuration for the emulator : 
+;snes.configfile=/path/to/my/configfile.cfg
+
+## The rewind option is deactivated by default on these unsupported cores (don't edit please)
+virtualboy.rewind=0
+sega32x.rewind=0
+segacd.rewind=0
+psx.rewind=0
+fbalibretro.rewind=0
+vectrex.rewind=0
+
+## NeoGeo emulator 
+## You can use pifba or a libretro core (fba2x,libretro)
+neogeo.emulator=fba2x
+## If you set libretro as neogeo.emulator, uncomment the line below and set the retroarch core (fba,imame4all)
+;neogeo.core=fba
+
+## N64 core (gliden64,n64,rice)
+## The recommanded plugin is gliden64, but if your game is not compatible, you can try n64 or rice plugins.
+n64.core=gliden64
+n64.videomode=DMT 9 HDMI
+## If you are using a CRT screen, please change the setting above with this one : 
+;n64.videomode=default
+
 
 ```
-
-
