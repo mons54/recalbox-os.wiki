@@ -1,34 +1,69 @@
 Aquí tienes una lista de apaños prácticos. 
 Estos trucos no aparecen en el [[manual|Manual-(ES)]] ya que no son necesarios para la mayoría de los usuarios.
 
-Mientras los traducimos la lista enlaza a los artículos en inglés.
+Mientras los traducimos la lista también enlaza a los artículos en inglés.
 
 #### Juegos
+- [[Shaders configuration|Shaders-configuration-(EN)]]
+- [[Add arcade games on recalbox|Add-arcade-games-(EN)]]
 - [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
 - [[Add system bios|Add-system-bios-(EN)]]
-- [Cómo jugar a juegos multidisco en PSX](https://github.com/digitalLumberjack/recalbox-os/wiki/Cómo-jugar-a-juegos-multidisco)
+- [[Cómo jugar a juegos multidisco en PSX|Cómo-jugar-a-juegos-multidisco]]
+- [[Tags used in roms's name|Tags used in roms's name-(EN)]]
+- [[Use Neogeo Unibios|Use-Neogeo-Unibios-(EN)]]
+- [[How to use save .mcr (from ePsxe) with retroarch PSX | How-to-use-save-mcr-(from-ePsxe)-with-retroarch-PSX-(EN)]]
+- [[Install Cave Story|Cave-Story-(EN)]]
+- [[Play Doom with PRBOOM|PRBOOM-(EN)]]
+- [[Actived 6 buttons On retroarch emulator megadrive (old 3.2.11)|6 buttons for megadrive-(EN)]]
+- [[Setup Moonlight (3.3.x)|Setup-moonlight-(EN)]]
+- [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
+- [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
 
+#### Emuladores
+
+- [[Change controler mapping in FBA|Change controler mapping in FBA-(EN)]]
+- [[Compatibility list N64  (3.3.x)|Compatibility list N64-(EN)]]
+- [[N64 : sound ok but black screen (old 3.2.11)|N64 : sound ok but black screen-(EN)]]
+- [[Create custom config for emulators|How-to-use-custom-config-for-emulators-(EN)]]
+- [Prevent Enabling Rewind From Breaking Sega CD Emulation](https://github.com/digitalLumberjack/recalbox-os/wiki/Prevent-Enabling-Rewind-From-Breaking-Sega-CD-Emulation)
 
 #### Audio / Vídeo
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
 - [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
+- [[Set image size with overscan|Overscan-settings-(EN)]]
+- [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
 
 #### Mandos
+- [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 - [[Connect bluetooth controller with hcitool and hidd manually|Connect-bluetooth-controller-with-hcitool-and-hidd-manually-(EN)]]
+- [[Test your joysticks with jstest|Test-your-joystick-with-jstest-(EN)]]
+- [[GPIO Controllers|GPIO-controllers-(EN)]]
+- [[Play with your original controllers with DB9|DB9-controllers-(EN)]]
+- [[Play with your original controllers with Gamecon|Gamecon-controllers-(EN)]]
+- [[Play with your smartphone with Virtual Gamepads|Virtual-Gamepad-(EN)]]
+- [[Xin-mo configuration|Xin-mo-(EN)]]
+- [[Configure N64 controllers|Configure-N64-controllers-(EN)]]
+- [[Custom controller mapping for specific system|Custom-controller-mapping-for-specific-system-(EN)]]
 
 #### Sistema de archivos
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
 - [[Root access on terminal|Root-access-on-terminal-(EN)]]
+- [[Network acces with WinSCP|Network-access-with-WinSCP-(EN)]]
 - [[Auto mount of usb in place of share partition|Auto-mount-of-usb-in-place-of-share-partition-(EN)]]
 - [[Add your own startup script|Add-your-own-startup-script-(EN)]]
 - [[Edit emulationstation themes|Edit-emulationstation-themes-(EN)]]
 - [[Skip noobs screen|Skip-noobs-screen-(EN)]]
-- [[Install recalbox without keyboard|Auto install recalbox without keyboard (EN)]]
+- [[Backup your scrape|Backup your scrape (EN)]]
+- [[Clone your SD card|Clone your SD card (EN)]]
+- [[Scrape your games with your PC|Scrape your games with your PC (EN)]]
+- [[Acces in Read-Only to the recalbox's partitions using Windows|Acces-in-RO-recalbox-partitions-Windows-(EN)]]
+- [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
 
 #### Red 
 - [[Mount a remote samba share on system directory|Mount-a-remote-samba-share-on-system-directory-(EN)]]
 - [[Mount the remote recalbox share directory on your linux|Mount-the-remote-recalbox-share-directory-on-your-linux-(EN)]]
 - [[Manual IP settings|Manual-IP-settings-(EN)]]
+- [[Identify your recalbox's IP on your network|Identify your recalbox's IP on your network (EN)]]
 
 #### Información para resolver problemas
 - [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
@@ -37,3 +72,10 @@ Mientras los traducimos la lista enlaza a los artículos en inglés.
   - [[recalbox.log|Troubleshooting-recalbox.log-(EN)]]
   - generateconfig.log
   - controllers.log
+
+#### Otros
+- [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
+- [[Setup a dual boot archlinux/recalboxOS with noobs lite|Setup a dual boot archlinux/recalboxOS-(EN)]]
+- [[Check MD5 checksum|Check MD5 checksum-(EN)]]
+- [[Useful linux commands | Useful-linux-commands-(EN)]]
+- [[Configure recalbox for a Bartop/Cab|Configure-recalbox-for-a-Bartop-or-Arcade-Cab-(EN)]]
