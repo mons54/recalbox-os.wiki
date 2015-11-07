@@ -25,6 +25,10 @@ Además comprueba si existe una nueva versión disponible en la red antes de ins
 https://github.com/digitalLumberjack/recalbox-emulationstation/tree/recalbox-buildroot
 Basado en el increible emulationstation 2 de Aloshi, el interfaz ha sido ligeramente modificado para soportar música de fondo en formato ogg, selección de idioma, actualizaciones y la configuración de mandos.
 
+- **recalbox-configgen** :
+https://github.com/digitalLumberjack/recalbox-configgen
+La herramienta para configurar emuladores automáticamente.
+
 Si quieres saber más y aprender cómo compilar y modificar recalboxOS, ve a [[Compilación y modificaciones|Compilación-y-modificaciones-(ES)]]
 
 ## Particiones
@@ -32,24 +36,3 @@ RecalboxOS está configurado para funcionar en tres particiones :
 - La primera partición, de tipo FAT32, llamada BOOT, montada en /boot dentro del sistema, contiene los archivos de arranque.
 - La segunda partición, de tipo EXT4, llamada root, montada en / dentro del sistema, contiene el sistema.
 - La tercera partición, de tipo FAT32, llamada SHARE, montada en /recalbox/share dentro del sistema, contiene las roms, BIOS, partidas salvadas y capturas de pantalla.
-
-
-## Emuladores
-Aquí tienes una lista de los emuladores de recalboxOS y sus sistemas correspondientes : 
-- **FBA** : - piFBA portado a raspberry pi por Squid (https://code.google.com/p/pifba/) y modificado por digitalLumberjack (https://github.com/digitalLumberjack/pifba) / libretro-fba (https://github.com/libretro/libretro-fba)
-- **retroarch** creado por twinaphex (https://github.com/libretro/RetroArch)
-- **Atari 2600** : libretro-stella (https://github.com/libretro/stella-libretro)
-- **NES** :  libretro-fceu-next (https://github.com/libretro/fceu-next)
-- **Game Boy/Game Boy color** : libretro-gambatte (https://github.com/libretro/gambatte-libretro)
-- **Game Boy Advance** : libretro-gpsp (https://github.com/libretro/gpsp)
-- **Super Nintendo** : libretro-pocketsnes (https://github.com/libretro/pocketsnes-libretro) / CATSFC-libretro (https://github.com/libretro/CATSFC-libretro) / snes9x-next (https://github.com/libretro/snes9x-next)
-- **Master System** : libretro-picodrive (https://github.com/libretro/picodrive)
-- **Megadrive (Genesis)** : libretro-picodrive (https://github.com/libretro/picodrive)
-- **iMame4all** : libretro-imame4all (https://github.com/libretro/imame4all-libretro)
-- **PCEngine/PCEngine CD** : libretro-beetle-pce-fast (https://github.com/libretro/beetle-pce-fast-libretro)
-- **MSX1/2** : libretro-fmsx (https://github.com/libretro/fmsx-libretro)
-- **Playstation** : libretro-pcsx-rearmed (https://github.com/libretro/pcsx_rearmed)
-- **Sega SG1000** : libretro-genesis-plus-gx (https://github.com/libretro/Genesis-Plus-GX)
-- **Sega CD** : libretro-picodrive (https://github.com/libretro/picodrive)
-- **Sega 32x** : libretro-picodrive (https://github.com/libretro/picodrive)
-- **Famicom Disk System** : libretro-nestopia (https://github.com/libretro/nestopia)
