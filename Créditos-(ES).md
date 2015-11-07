@@ -7,7 +7,7 @@ EmulationStation : http://emulationstation.org/
 Diseño del IU de EmulationStation y tema original ’simple’: Nils Bonenberger - http://blog.nilsbyte.de/
 
 Emuladores :
-* retroarch cores : http://www.libretro.com/
+* retroarch y nucleos libretro : http://www.libretro.com/
 * piFBA : https://code.google.com/p/pifba/
 * mupen64 : https://github.com/mupen64plus/
 
