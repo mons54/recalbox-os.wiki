@@ -1,24 +1,161 @@
-La recalbox comparte en la red un directorio llamado `system` que contiene un archivo llamado `recalbox.conf`
+## Introducción
 
-En el sistema el archivo se encuentra en /recalbox/share/system/recalbox.conf
+La recalbox tiene una herramienta de configuración avanzada llamada `recalbox.conf` y que permite modificar algunas opciones no disponibles en emulationstation.
 
-Este archivo te permite modificar algunas opciones que no están disponibles en emulationstation. 
+Puedes editar este archivo :
+- Usando las carpetas compartidas de tu recalbox. El archivo destá disponible en el directorio **`system`**
+- También puedes [[conectar como root|Root-access-on-terminal-(EN)]] y editar el archivo que se encuentra en `/recalbox/share/system/recalbox.conf`
 
-Qué puedes hacer : 
-- ocultar kodi en emulationstation
-- iniciar kodi al arrancar el sistema
-- impedir que el botón x inicie kodi
-- activar controladores GPIO como mk_arcade, marqs DB9 y gamecon
-- configurar el SSID y la clave de la wifi
-- fijar la salida de audio
-- fijar el idioma (ignorando la configuración de emulationstation)
-- fijar la disposición del teclado
-- fijar la zona horaria
-- activar xboxdrv sustituyendo el módulo del kernel
-- desactivar la comprobación de actualizaciones
-- cambiar la resolución de los juegos
+**Para usuarios de Windows** : Debes usar un editor de texto decente, por ejemplo **Notepad++**. El editor de texto por defecto en windows (Bloc de notas) no mantiene los caracteres de final de linea.
 
-Simplemente borra el ; delante de las opciones que quieras activar, y modifica el valor correspondiente a lo que necesites.
+El **;** al principio de una linea indica que está desactivada. Borra el **;** para activarla.
+
+Este archivo no se sobrescribe cuando actualizas la recalbox pero sí `/recalbox/share/system/recalbox.conf.template`. Aquí podrás encontrar todas las nuevas opciones de la actualización. Asegúrate de actualizar tu `recalbox.conf` después de actualizar.
+
+## I - Opciones disponibles
+
+- **A - System Options** (opciones de sistema)
+ - activar o desactivar el arranque de recalbox-manager
+ - cambiar la pantalla de arranque (para arranques largos cuando /share está en un NAS)
+ - cambiar el tema del menú emulationstation
+ - ocultar Kodi en emulationstation
+ - arrancar Kodi durante el arranque
+ - deshabilitar el arranque de Kodi con el botón X
+- **B - Network** (red)
+ - establecer el nombre del equipo
+ - establecer el SSID y la clave WiFi
+- **C - Audio** (audio)
+ - establecer la salida de audio
+ - establecer el volumen del sistema
+ - activar o desactivar la música de fondo en emulationstation
+- **D - Controllers** (mandos)
+ - activar mandos bluetooth
+ - seleccionar el controlador PS3
+ - activar o desactivar xboxdrv
+ - establecer los mandos xboxdrv
+ - activar o desactivar mandos GPIO
+ - activar o desactivar mandos marqs DB9
+ - activar o desactivar mandos marqs gamecon
+- **F - Language and keyboard** (idioma y teclado)
+ - establecer el idioma
+ - establecer la configuración del teclado
+ - establecer la zona horaria
+- **G - UPDATES** (actualizaciones)
+ - activar o desactivar la búsqueda de actualizaciones
+- **H - EMULATOR CONFIGURATION - detalles a continuación** (configuración de los emuladores)
+
+### A - Configuración de los emuladores
+#### 1 - Configuración global
+Puedes ajustar los emuladores recalbox.conf. Las variables globales establecen preferencias para todos los emuladores.
+
+**Variables disponibles :**
+* **videomode** : establece el modo de vídeo (utiliza tvservice para obtener los valores disponibles). Utiliza _default_ para desactivar el cambio de modo (para monitores CRT)   
+ejemplo : `global.videomode=CEA 4 HDMI`
+* **shaderset** : establece el juego de filtros para todos los emuladores (ninguno, retro, scanlines) Más detalles en [[shaders configuration|Shaders-configuration-(EN)]]
+ejemplo : `global.shaderset=retro`
+* **shaders** : establece la ruta absoluta al filtro o juego de filtros (glsl o glslp)  
+ejemplo : `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`
+* **ratio** : establece el aspecto de los juegos (_16/9_, _4/3_, _16/10_, _auto_ o _custom_)  
+ejemplo : `global.ratio=16/9`
+* **smooth** : activa o desactiva el suavizado de los juegos (blur)
+ejemplo : `global.smooth=0`
+* **rewind** : activa o desactiva el rebobinado en los juegos (puede ralentizar la emulación)  
+ejemplo : `global.rewind=0`
+* **inputdriver** : fuerza el controlador de entrada en retroarch (auto, sdl2, udev)  
+ejemplo : `global.inputdriver=auto`
+
+Configuración por defecto : 
+```
+global.videomode=CEA 4 HDMI
+global.shaders=
+global.ratio=auto
+global.smooth=1
+global.rewind=0
+global.inputdriver=auto
+```
+Si quieres activar el suavizado para todos los emuladores utiliza `global.smooth=1`.  
+Si quieres activar el filtro scanlines para todos los emuladores utiliza `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`.
+
+#### 2 - Configuración específica por emulador
+Cada emulador puede ser configurado aquí. Simplemente usa el nombre del sistema y establece las variables.
+
+**Sistemas disponibles :**
+
+_snes_
+_, nes_
+_, n64_
+_, gba_
+_, gb_
+_, gbc_
+_, fds_
+_, virtualboy_
+_, sg1000_
+_, mastersystem_
+_, megadrive_
+_, gamegear_
+_, sega32x_
+_, segacd_
+_, neogeo_
+_, mame_
+_, fba_
+_, fbalibretro_
+_, ngp_
+_, gw_
+_, vectrex_
+_, lynx_
+_, lutro_
+_, wswan_
+_, pcengine_
+_, atari2600_
+_, atari7800_
+_, msx_
+_, prboom_
+_, psx_
+
+**Núcleos libretro disponibles :**  
+
+* **snes :** pocketsnes - snes9x_next - catsfc  
+* **nes / fds :** fceumm - fceunext - nestopia  
+* **n64 :** mupen64plus  
+* **gb/gbc :** gambatte - tgbdual  
+* **gba :** gpsp - mgba - meteor  
+* **virtualboy :** vb  
+* **megadrive / mastersystem / gamegear / sega32x / segacd / sg1000 :** genesisplusgx - picodrive  
+* **neogeo :** imame4all - fba  
+* **mame :** imame4all - mame2003
+* **fbalibretro :** fba  
+* **ngp :** mednafen_ngp  
+* **gw :** gw  
+* **vectrex :** vecx  
+* **lynx :** mednafen_lynx  
+* **lutro :** lutro  
+* **wswan :** mednafen_wswan  
+* **pcengine :** mednafen_supergrafx - pce  
+* **atari2600 :** stella  
+* **atari7800 :** prosystem  
+* **msx :** fmsx - bluemsx  
+* **prboom :** prboom  
+* **psx :** pcsx_rearmed  
+* **cavestory :** nxengine  
+
+**Variables disponibles :**
+* **videomode** : establece el modo de vídeo (utiliza tvservice para obtener los valores disponibles).
+ejemplo : `snes.videomode=CEA 4 HDMI`
+* **shaders** : establece la ruta absoluta al filtro o juego de filtros (glsl o glslp)  
+ejemplo : `snes.shaders=/recalbox/share/shaders/shaders_glsl/snes.glsl`
+* **ratio** : establece el aspecto de los juegos (_16/9_, _4/3_, _auto_ o _custom_)  
+ejemplo : `snes.ratio=4/3`
+* **smooth** : activa o desactiva el suavizado de los juegos (blur)
+ejemplo : `snes.smooth=0`
+* **rewind** : activa o desactiva el rebobinado en los juegos (puede ralentizar la emulación)  
+ejemplo : `snes.rewind=1`
+* **core** : selecciona el núcleo de emulación (los libretrocores están en /usr/lib/libretro)
+ejemplo : `snes.core=snes9x_next`
+* **emulator** : selecciona el emulador a utilizar (los emuladores son retorarch, fba2x y mupen64)
+ejemplo : `neogeo.emulator=fba2x`
+* **configfile** : fuerza la carga de tu configuración. La recalbox no automatizará la configuración del emulador
+ejemplo : `snes.configfile=/path/to/my/configfile.cfg`
+
 
 ## II - recalbox.conf por defecto
 
