@@ -19,8 +19,8 @@ Go to
 > Quick Menu > Core Options  
  
 and set :  
-> Diagnostics > enabled  
-> Neo geo Unibios > enabled 
+>
+> Neo geo mode > unibios 
   
 ###Usage:  
 
@@ -31,8 +31,8 @@ For Pifba
 
 For fba libretro
 * Start up any neogeo game, you will see the new UNIVERSE BIOS splash screen.  
-* During this startup screen, press and hold CBA for region/mode setup - Press C to exit 
-* To access the in-game menu, press and hold CBA+START at the same time.  
+* During this startup screen, press and hold CBA (XBA) for region/mode setup - Press C to exit 
+* To access the in-game menu, press and hold CBA (XBA) +START at the same time.  
 
 ### BIOS
  Neo Geo requires a neogeo.zip BIOS file. It will be placed with your ROMs in 
