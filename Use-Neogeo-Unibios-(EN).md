@@ -41,10 +41,14 @@ Setting up the soft dip :
 
 <a href="http://www.zimagez.com/zimage/retroarch-1108-152444.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/retroarch-1108-152444.png" alt="Visionner l'image" /></a>
 
+For active blood : Region Japan / Mode arcade
+
 slot metal slug
+
 <a href="http://www.zimagez.com/zimage/retroarch-1108-152450.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/retroarch-1108-152450.png" alt="Visionner l'image" /></a>
 
 blood > on
+
 <a href="http://www.zimagez.com/zimage/retroarch-1108-152456.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/retroarch-1108-152456.png" alt="Visionner l'image" /></a>
 
 Press C to exit.
