@@ -5,9 +5,9 @@ Compatibility list of N64 games on recalbox V3.3.0
 <br>
 <br>
 
-| Games  | Region | Plugin - N64 | Plugin - Rice |
-| :------------ | :--------------: | :--------------: | :--------------: |  
-| 1080 Snowboarding (japan-usa)  |   NTSC | :x: |  ?  |
+| Games | Region | Plugin - N64 | Plugin - Rice| Plugin - GLiden64 |   
+| :------------ | :--------------: | :--------------: | :--------------: | :--------------: |
+| 1080 Snowboarding (japan-usa)  |   NTSC | :x: |  ?  |  :white_check_mark:  |
 | Banjo Kazooie   |   PAL | :x:  |   :white_check_mark: |
 | Beast Wars Transmetal (usa)  |   NTSC | :eight_pointed_black_star: |  ?  |
 | Bomberman 64 - The second attack!(usa)  |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |
