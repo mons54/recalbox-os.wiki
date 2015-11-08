@@ -34,6 +34,21 @@ For fba libretro
 * During this startup screen, press and hold CBA (XBA) for region/mode setup - Press C to exit 
 * To access the in-game menu, press and hold CBA (XBA) +START at the same time.  
 
+For dip switch Menu in fba libretro
+During UNIVERSE BIOS Splash screen , hold  A+X+Y 
+
+Setting up the soft dip : 
+
+<a href="http://www.zimagez.com/zimage/retroarch-1108-152444.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/retroarch-1108-152444.png" alt="Visionner l'image" /></a>
+
+slot metal slug
+<a href="http://www.zimagez.com/zimage/retroarch-1108-152450.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/retroarch-1108-152450.png" alt="Visionner l'image" /></a>
+
+blood > on
+<a href="http://www.zimagez.com/zimage/retroarch-1108-152456.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/retroarch-1108-152456.png" alt="Visionner l'image" /></a>
+
+Press C to exit.
+
 ### BIOS
  Neo Geo requires a neogeo.zip BIOS file. It will be placed with your ROMs in 
 ```shell
