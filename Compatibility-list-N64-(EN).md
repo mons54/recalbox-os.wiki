@@ -8,26 +8,26 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Games | Region | Plugin - N64 | Plugin - Rice| Plugin - GLiden64 |   
 | :------------ | :--------------: | :--------------: | :--------------: | :--------------: |
 | 1080 Snowboarding (japan-usa)  |   NTSC | :x: |  ?  |  :white_check_mark:  |
-| Banjo Kazooie   |   PAL | :x:  |   :white_check_mark: |
-| Beast Wars Transmetal (usa)  |   NTSC | :eight_pointed_black_star: |  ?  |
-| Bomberman 64 - The second attack!(usa)  |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |
-| Bomberman 64 - Hero (europe)  |   PAL | :x: |  :white_check_mark:  |
-| Castlevania (usa)  |   NTSC | :white_check_mark: |  ?  |
-| Castlevania - Legacy of Darkness(usa)  |   NTSC | :white_check_mark: |  ?  |
-| Cruis'n USA (usa) (V1.2)  |   NTSC | :eight_pointed_black_star: |  ?  |
-| Didi Kong Racing   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
-| F-ZERO X   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
-| Flying Dragon (usa)   |  NTSC | :x:  |  ?  |
-| Jet Force Gemini (usa)   |  NTSC | :x:  |  ?  |
-| Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: |
-| Mortal Kombat 4 (usa) |  NTSC | :x:  |  ?  |
-| Ready 2 Rumble Boxing Round 2 (usa) |  NTSC | :eight_pointed_black_star:  |  ?  |
-| Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: |
-| Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |
-| Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  ?  |
-| Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |
-| Zelda Ocarina of Time   |   PAL | :x:  |   :white_check_mark: |
-| Zelda Majora's Mask   |   PAL | :x:  |   :white_check_mark: |
+| Banjo Kazooie   |   PAL | :x:  |   :white_check_mark: |  :white_check_mark:  |
+| Beast Wars Transmetal (usa)  |   NTSC | :eight_pointed_black_star: |  ?  |  ?  |
+| Bomberman 64 - The second attack!(usa)  |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |  ?  |
+| Bomberman 64 - Hero (europe)  |   PAL | :x: |  :white_check_mark:  |  ?  |
+| Castlevania (usa)  |   NTSC | :white_check_mark: |  ?  |  ?  |
+| Castlevania - Legacy of Darkness(usa)  |   NTSC | :white_check_mark: |  ?  |  ?  |
+| Cruis'n USA (usa) (V1.2)  |   NTSC | :eight_pointed_black_star: |  ?  | :eight_pointed_black_star: |
+| Didi Kong Racing   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |  
+| F-ZERO X   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |
+| Flying Dragon (usa)   |  NTSC | :x: |  ?  |  ?  |
+| Jet Force Gemini (usa)   |  NTSC | :x: |  ?  | :x: |
+| Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: |  :white_check_mark:  |
+| Mortal Kombat 4 (usa) |  NTSC | :x: |  ?  |  ?  |
+| Ready 2 Rumble Boxing Round 2 (usa) |  NTSC | :eight_pointed_black_star:  |  ?  |  ?  |
+| Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |
+| Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |
+| Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  ?  |  ?  |
+| Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |  ?  |
+| Zelda Ocarina of Time   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
+| Zelda Majora's Mask   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
 <br>
 <br>
 <br>
