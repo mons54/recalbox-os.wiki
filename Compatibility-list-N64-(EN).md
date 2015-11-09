@@ -16,6 +16,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Castlevania (usa)  |   NTSC | :white_check_mark: |  ?  |  ?  |
 | Castlevania - Legacy of Darkness(usa)  |   NTSC | :white_check_mark: |  ?  |  ?  |
 | Cruis'n USA (usa) (V1.2)  |   NTSC | :eight_pointed_black_star: |  ?  | :eight_pointed_black_star: |
+| Dezaemon 3D   |   NTSC | ? |  :white_check_mark:  |  Audio bug slowly  |
 | Didi Kong Racing   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |  
 | F-ZERO X   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |
 | Flying Dragon (usa)   |  NTSC | :x: |  ?  |  ?  |
@@ -28,6 +29,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Star Soldier Vanishing Earth  |   ? | :eight_pointed_black_star:  |  :white_check_mark:  |  :white_check_mark:|
 | Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  ?  |  ?  |
 | Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |  ?  |
+| Yoshi's Story  |   PAL | :x: |  ?  |  :white_check_mark: |
 | Zelda Ocarina of Time   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
 | Zelda Majora's Mask   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
 <br>
