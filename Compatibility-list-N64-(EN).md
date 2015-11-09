@@ -8,6 +8,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Games | Region | Plugin - N64 | Plugin - Rice| Plugin - GLiden64 |   
 | :------------ | :--------------: | :--------------: | :--------------: | :--------------: |
 | 1080 Snowboarding (japan-usa)  |   NTSC | :x: |  ?  |  :white_check_mark:  |
+| Bakuretsu Muteki Bangaioh   |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |  Audio bug slowly  |
 | Banjo Kazooie   |   PAL | :x:  |   :white_check_mark: |  :white_check_mark:  |
 | Beast Wars Transmetal (usa)  |   NTSC | :eight_pointed_black_star: |  ?  |  ?  |
 | Bomberman 64 - The second attack!(usa)  |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |  ?  |
@@ -24,6 +25,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Ready 2 Rumble Boxing Round 2 (usa) |  NTSC | :eight_pointed_black_star:  |  ?  |  ?  |
 | Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |
 | Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |
+| Star Soldier Vanishing Earth  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:|
 | Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  ?  |  ?  |
 | Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |  ?  |
 | Zelda Ocarina of Time   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
