@@ -25,7 +25,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Ready 2 Rumble Boxing Round 2 (usa) |  NTSC | :eight_pointed_black_star:  |  ?  |  ?  |
 | Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |
 | Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |
-| Star Soldier Vanishing Earth  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:|
+| Star Soldier Vanishing Earth  |   ? | :eight_pointed_black_star:  |  :white_check_mark:  |  :white_check_mark:|
 | Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  ?  |  ?  |
 | Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |  ?  |
 | Zelda Ocarina of Time   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
