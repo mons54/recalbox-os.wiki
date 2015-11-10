@@ -13,9 +13,12 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Banjo Kazooie   |   PAL | :x:  |   :white_check_mark: |  :white_check_mark:  |
 | Beast Wars Transmetal (usa)  |   NTSC | :eight_pointed_black_star: |  ?  |  ?  |
 | Bomberman 64 - The second attack!(usa)  |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |  ?  |
-| Bomberman 64 - Hero (europe)  |   PAL | :x: |  :white_check_mark:  |  ?  |
+| Bomberman 64 - Hero (europe)  |   PAL | :x: |  :white_check_mark:  |  :x:  |
+| Bust a move 3 DX (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
 | Castlevania (usa)  |   NTSC | :white_check_mark: |  ?  |  ?  |
 | Castlevania - Legacy of Darkness(usa)  |   NTSC | :white_check_mark: |  ?  |  ?  |
+| Charlie Blast's Territory (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
+| Conker's Bad Fur Day (Europe) |   PAL |   ? | ? |  :eight_pointed_black_star: |
 | Cruis'n USA (usa) (V1.2)  |   NTSC | :eight_pointed_black_star: |  ?  | :eight_pointed_black_star: |
 | Dezaemon 3D   |   NTSC | ? |  :white_check_mark:  |  Audio bug slowly  |
 | Didi Kong Racing   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |  
