@@ -22,9 +22,13 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Cruis'n USA (usa) (V1.2)  |   NTSC | :eight_pointed_black_star: |  ?  | :eight_pointed_black_star: |
 | Dezaemon 3D   |   NTSC | ? |  :white_check_mark:  |  Audio bug slowly  |
 | Didi Kong Racing   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |  
+| Duke Nukem - Zero Hour (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
 | F-ZERO X   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |
 | Flying Dragon (usa)   |  NTSC | :x: |  ?  |  ?  |
-| Jet Force Gemini (usa)   |  NTSC | :x: |  ?  | :x: |
+| Gex 3 - Deep Cover Gecko (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
+| Gex 64 - Enter The Gecko (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
+| Jet Force Gemini (usa)   |  NTSC | :x: |  ?  | :eight_pointed_black_star: (Screen blinking) |
+| Kirby 64 - The Crystal Shards (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
 | Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: |  :white_check_mark:  |
 | Mario Paper|   PAL |   ? | ? |  :white_check_mark:  |
 | Mortal Kombat 4 (usa) |  NTSC | :x: |  ?  |  ?  |
