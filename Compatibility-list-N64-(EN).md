@@ -8,6 +8,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Games | Region | Plugin - N64 | Plugin - Rice| Plugin - GLiden64 |   
 | :------------ | :--------------: | :--------------: | :--------------: | :--------------: |
 | 1080 Snowboarding (japan-usa)  |   NTSC | :x: |  ?  |  :white_check_mark:  |
+| A bug's life |   PAL |   ? | ? |  :white_check_mark:  |
 | Bakuretsu Muteki Bangaioh   |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |  Audio bug slowly  |
 | Banjo Kazooie   |   PAL | :x:  |   :white_check_mark: |  :white_check_mark:  |
 | Beast Wars Transmetal (usa)  |   NTSC | :eight_pointed_black_star: |  ?  |  ?  |
@@ -22,6 +23,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Flying Dragon (usa)   |  NTSC | :x: |  ?  |  ?  |
 | Jet Force Gemini (usa)   |  NTSC | :x: |  ?  | :x: |
 | Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: |  :white_check_mark:  |
+| Mario Paper|   PAL |   ? | ? |  :white_check_mark:  |
 | Mortal Kombat 4 (usa) |  NTSC | :x: |  ?  |  ?  |
 | Ready 2 Rumble Boxing Round 2 (usa) |  NTSC | :eight_pointed_black_star:  |  ?  |  ?  |
 | Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |
