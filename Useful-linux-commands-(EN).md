@@ -16,3 +16,14 @@ over_voltage=4<br>
 over_voltage_sdram=2<br>
 gpu_freq=350<br>
 `
+
+###Avoid to reboot the system if Mupen 64 (N64 emulator) freezes
+If you encounter some freezes with your Mupen 64 emulator due to ROM incompatibilities, you can easily kill the emulator instead of reboot your raspberry:<br>
+`ps aux | grep mupen64`<br>
+Identify the process id (PID) related to mupen64 (below it will be 26193):<br>
+`26193 root     mupen64plus --corelib /usr/lib/libmupen64plus.so.2.0.0 --gfx /usr/lib/mupen64plus/mupen64plus-video-gliden64.so --configdir /recalbox/configs/mupen64/ --datadir /recalbox/configs/mupen64/ /recalbox/share/roms/n64/007 - GoldenEye (Europe).n64`<br>
+`26196 root     grep mupen64`<br>
+Execute the following command with the identified PID of Mupen64:<br>
+`kill -1 26193`<br>
+Then you will be redirected to the main recalbox interface.
+
