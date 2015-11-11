@@ -44,6 +44,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Rayman 2 - The Great Escape |   PAL |   ? | ? |  :white_check_mark: |
 | Ready 2 Rumble Boxing Round 2 (usa) |  NTSC | :eight_pointed_black_star:  |  ?  |  ?  |
 | Shadow man |   PAL |   ? | ? |  :x:  |
+| Sin and Punishment |   NTSC |   ? | ? |   :eight_pointed_black_star: <br>(freeze after some use)  |
 | Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |
 | Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |
 | Star Soldier Vanishing Earth  |   ? | :eight_pointed_black_star:  |  :white_check_mark:  |  :white_check_mark:|
