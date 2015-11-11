@@ -30,7 +30,12 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Jet Force Gemini (usa)   |  NTSC | :x: |  ?  | :eight_pointed_black_star: <br>(Screen blinking) |
 | Kirby 64 - The Crystal Shards (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
 | Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: |  :white_check_mark:  |
-| Mario Paper|   PAL |   ? | ? |  :white_check_mark:  |
+| Mario Paper |   PAL |   ? | ? |  :white_check_mark:  |
+| Mario Party |   PAL |   ? | ? |  :white_check_mark:  |
+| Mario Party 2 |   PAL |   ? | ? |  :white_check_mark:  |
+| Mario Party 3 |   PAL |   ? | ? |  :eight_pointed_black_star: <br>(Game characters not visible on the map)  |
+| Mario Tennis |   PAL |   ? | ? |  :eight_pointed_black_star: <br>(Replays are laggy + freeze after some use)   |
+| Micro Machines 64 Turbo |   PAL |   ? | ? |   :white_check_mark:    |
 | Mortal Kombat 4 (usa) |  NTSC | :x: |  ?  |  ?  |
 | Ready 2 Rumble Boxing Round 2 (usa) |  NTSC | :eight_pointed_black_star:  |  ?  |  ?  |
 | Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |
@@ -39,8 +44,8 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  ?  |  ?  |
 | Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |  ?  |
 | Yoshi's Story  |   PAL | :x: |  ?  |  :white_check_mark: |
-| Zelda Ocarina of Time   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
-| Zelda Majora's Mask   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
+| The Legend of Zelda - The Ocarina of Time   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
+| The Legend of Zelda - Majora's Mask   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
 <br>
 <br>
 <br>
