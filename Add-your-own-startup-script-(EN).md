@@ -9,7 +9,7 @@ Follow these steps to create your own :
 ```
 cd /etc/init.d
 ```
-- execute ls to see current scripts
+- execute `ls` to see current scripts
 - copy S02serial to your new script :
 ```
 cp S02serial S99myscript
