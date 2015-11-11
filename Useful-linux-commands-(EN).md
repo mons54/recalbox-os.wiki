@@ -8,14 +8,13 @@ To check the overclock values, execute the following command:
 `cat /boot/config.txt`
 <br>The parameters are at the end of the file.
 <br>I.e.:<br>
-`arm_freq=1050<br>
-core_freq=525<br>
-sdram_freq=480<br>
-force_turbo=0<br>
-over_voltage=4<br>
-over_voltage_sdram=2<br>
-gpu_freq=350<br>
-`
+`arm_freq=1050`<br>
+`core_freq=525`<br>
+`sdram_freq=480`<br>
+`force_turbo=0`<br>
+`over_voltage=4`<br>
+`over_voltage_sdram=2`<br>
+`gpu_freq=350`<br>
 
 ###Avoid to reboot the system if Mupen 64 (N64 emulator) freezes
 If you encounter some freezes with your Mupen 64 emulator due to ROM incompatibilities, you can easily kill the emulator instead of reboot your raspberry:<br>
