@@ -30,7 +30,6 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Jet Force Gemini (usa)   |  NTSC | :x: |  ?  | :eight_pointed_black_star: <br>(Screen blinking) |
 | Kirby 64 - The Crystal Shards (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
 | Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: |  :white_check_mark:  |
-| Mario Paper |   PAL |   ? | ? |  :white_check_mark:  |
 | Mario Party |   PAL |   ? | ? |  :white_check_mark:  |
 | Mario Party 2 |   PAL |   ? | ? |  :white_check_mark:  |
 | Mario Party 3 |   PAL |   ? | ? |  :eight_pointed_black_star: <br>(Game characters not visible on the map)  |
@@ -40,7 +39,11 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Mystical Ninja 2 - Starring Goemon |   PAL |   ? | ? |    :eight_pointed_black_star: <br>(freeze after some use)    |
 | Mystical Ninja - Starring Goemon |   PAL |   ? | ? |    :eight_pointed_black_star: <br>(glitches sprites, freeze after some use)    |
 | Ogre Battle 64 |   PAL |   ? | ? |    :eight_pointed_black_star: <br>(glitches sprites / some lags during transitions / freeze after some use)    |
+| Paper Mario |   PAL |   ? | ? |  :white_check_mark:  |
+| Perfect Dark |   PAL |   ? | ? |   :eight_pointed_black_star: <br>(characters corrupted)  |
+| Rayman 2 - The Great Escape |   PAL |   ? | ? |  :white_check_mark: |
 | Ready 2 Rumble Boxing Round 2 (usa) |  NTSC | :eight_pointed_black_star:  |  ?  |  ?  |
+| Shadow man |   PAL |   ? | ? |  :x:  |
 | Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |
 | Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |
 | Star Soldier Vanishing Earth  |   ? | :eight_pointed_black_star:  |  :white_check_mark:  |  :white_check_mark:|
