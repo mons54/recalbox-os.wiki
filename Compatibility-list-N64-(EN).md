@@ -37,6 +37,9 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Mario Tennis |   PAL |   ? | ? |  :eight_pointed_black_star: <br>(Replays are laggy + freeze after some use)   |
 | Micro Machines 64 Turbo |   PAL |   ? | ? |   :white_check_mark:    |
 | Mortal Kombat 4 (usa) |  NTSC | :x: |  ?  |  ?  |
+| Mystical Ninja 2 - Starring Goemon |   PAL |   ? | ? |    :eight_pointed_black_star: <br>(freeze after some use)    |
+| Mystical Ninja - Starring Goemon |   PAL |   ? | ? |    :eight_pointed_black_star: <br>(glitches sprites, freeze after some use)    |
+| Ogre Battle 64 |   PAL |   ? | ? |    :eight_pointed_black_star: <br>(glitches sprites / some lags during transitions / freeze after some use)    |
 | Ready 2 Rumble Boxing Round 2 (usa) |  NTSC | :eight_pointed_black_star:  |  ?  |  ?  |
 | Super Mario 64      |   PAL | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |
 | Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |
