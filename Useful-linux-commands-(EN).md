@@ -27,3 +27,9 @@ Execute the following command with the identified PID of Mupen64:<br>
 `kill -1 <your_PID>`<br>
 Then you will be redirected to the main recalbox interface.
 
+### Stop / Start emulstation
+To stop emulstation:<br>
+`/etc/init.d/S31emulationstation stop`<br>
+<br>
+To start emulstation:<b>
+`/etc/init.d/S31emulationstation start`
