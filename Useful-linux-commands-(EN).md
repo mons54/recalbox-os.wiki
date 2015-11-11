@@ -31,5 +31,5 @@ Then you will be redirected to the main recalbox interface.
 To stop emulstation:<br>
 `/etc/init.d/S31emulationstation stop`<br>
 <br>
-To start emulstation:<b>
+To start emulstation:<br>
 `/etc/init.d/S31emulationstation start`
