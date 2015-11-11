@@ -9,7 +9,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | :------------ | :--------------: | :--------------: | :--------------: | :--------------: |
 | 1080 Snowboarding (japan-usa)  |   NTSC | :x: |  ?  |  :white_check_mark:  |
 | A bug's life |   PAL |   ? | ? |  :white_check_mark:  |
-| Bakuretsu Muteki Bangaioh   |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |  Audio bug slowly  |
+| Bakuretsu Muteki Bangaioh   |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |  :eight_pointed_black_star: <br>Audio bug slowly  |
 | Banjo Kazooie   |   PAL | :x:  |   :white_check_mark: |  :white_check_mark:  |
 | Beast Wars Transmetal (usa)  |   NTSC | :eight_pointed_black_star: |  ?  |  ?  |
 | Bomberman 64 - The second attack!(usa)  |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |  ?  |
@@ -20,14 +20,14 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Charlie Blast's Territory (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
 | Conker's Bad Fur Day (Europe) |   PAL |   ? | ? |  :eight_pointed_black_star: |
 | Cruis'n USA (usa) (V1.2)  |   NTSC | :eight_pointed_black_star: |  ?  | :eight_pointed_black_star: |
-| Dezaemon 3D   |   NTSC | ? |  :white_check_mark:  |  Audio bug slowly  |
+| Dezaemon 3D   |   NTSC | ? |  :white_check_mark:  |  :eight_pointed_black_star: <br>Audio bug slowly  |
 | Didi Kong Racing   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |  
 | Duke Nukem - Zero Hour (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
 | F-ZERO X   |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |
 | Flying Dragon (usa)   |  NTSC | :x: |  ?  |  ?  |
 | Gex 3 - Deep Cover Gecko (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
 | Gex 64 - Enter The Gecko (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
-| Jet Force Gemini (usa)   |  NTSC | :x: |  ?  | :eight_pointed_black_star: (Screen blinking) |
+| Jet Force Gemini (usa)   |  NTSC | :x: |  ?  | :eight_pointed_black_star: <br>(Screen blinking) |
 | Kirby 64 - The Crystal Shards (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
 | Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: |  :white_check_mark:  |
 | Mario Paper|   PAL |   ? | ? |  :white_check_mark:  |
