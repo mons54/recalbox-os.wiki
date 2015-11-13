@@ -108,4 +108,4 @@ This is a project led by several members of the community to share all the Perip
 - CSL 300 Mbit/s WLAN Stick with antenna (Realtek 8191SU chipset) :x:
 - [Ourlink (RTl8192cu Chipset)](http://www.adafruit.com/product/1012) :white_check_mark:
 - Canakit Wifi Adapter (Chipset Ralink 5370) :white_check_mark: 
-- Wi-Pi :tm: Wifi Dongle :white_check_mark: 
+- Wi-Pi Wifi Dongle :white_check_mark: 
