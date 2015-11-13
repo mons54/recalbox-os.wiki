@@ -10,9 +10,10 @@ OUTPUT_PORT = 1```
 
 En :
 
-```
+```shell
 # Audio output to go to (0) Analogue jack, (1) HDMI
 OUTPUT_PORT = 0```
+
 
 Enregistrer et rebooter votre rpi.
 
