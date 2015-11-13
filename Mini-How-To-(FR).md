@@ -21,6 +21,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
 - [[Liste de compatibilité N64 |Compatibility list N64-(EN)]]
 - [[N64 - Audio mais pas de vidéo (old 3.2.11)|N64---Audio-mais-pas-de-vidéo-(FR)]]
+- [[N64 - Pas de son avec prise jack |N64---pas-de-son-jack(FR)]]
 - [[Kodi dans recalbox|Kodi-dans-recalbox-(FR)]]
 
 #### Audio / Vidéo
