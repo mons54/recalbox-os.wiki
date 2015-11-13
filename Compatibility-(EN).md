@@ -58,6 +58,7 @@ This is a project led by several members of the community to share all the Perip
 - Venom - Arcade Stick PS4, PS3 : :white_check_mark:
 - Mortal Kombat - Edition Ultimate PS3  : :x:
 - DATEL ARCADE PRO JOYSTICK inc RAPID FIRE for PS3 Xbox360 PC :white_check_mark:
+- LIONCAST arcade fighting stick for PS2, PS3, PC :white_check_mark: 
 
 ### Bluetooth Dongle
 - Logilink BT0007A (_Warning, with officials PS3 DS3 sixaxis controllers, the bluetooth capture distance seems to be small_) : :white_check_mark:
