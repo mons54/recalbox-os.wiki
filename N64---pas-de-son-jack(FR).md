@@ -7,7 +7,7 @@ Modifier la ligne
 `# Audio output to go to (0) Analogue jack, (1) HDMI
 OUTPUT_PORT = 1`
 
-EN :
+En :
 
 `# Audio output to go to (0) Analogue jack, (1) HDMI
 OUTPUT_PORT = 0`
