@@ -1,15 +1,17 @@
 Si vous utilisez la prise jack de votre rpi
 
-Aller dans `/recalbox/configs/mupen64/mupen64plus.cfg`
+Editer le fichier `/recalbox/configs/mupen64/mupen64plus.cfg`
 
 Modifier la ligne
 
 `# Audio output to go to (0) Analogue jack, (1) HDMI
+
 OUTPUT_PORT = 1`
 
 EN :
 
 `# Audio output to go to (0) Analogue jack, (1) HDMI
+
 OUTPUT_PORT = 0`
 
 Enregistrer et rebooter votre rpi.
