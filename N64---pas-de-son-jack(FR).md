@@ -4,12 +4,14 @@ Editer le fichier `/recalbox/configs/mupen64/mupen64plus.cfg`
 
 Modifier la ligne
 
-```# Audio output to go to (0) Analogue jack, (1) HDMI
+```shell
+# Audio output to go to (0) Analogue jack, (1) HDMI
 OUTPUT_PORT = 1```
 
 En :
 
-```# Audio output to go to (0) Analogue jack, (1) HDMI
+```shell 
+# Audio output to go to (0) Analogue jack, (1) HDMI
 OUTPUT_PORT = 0```
 
 Enregistrer et rebooter votre rpi.
