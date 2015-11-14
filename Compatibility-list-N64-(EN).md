@@ -50,7 +50,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Star Soldier Vanishing Earth  |   ? | :eight_pointed_black_star:  |  :white_check_mark:  |  :white_check_mark:|
 | Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  ?  |  ?  |
 | Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |  ?  |
-| Yoshi's Story  |   PAL | :x: |  ?  |  :white_check_mark: |
+| Yoshi's Story  |   PAL | :x: |  ?  |   :eight_pointed_black_star: <br>(glitches sprites after some use)  |
 | The Legend of Zelda - The Ocarina of Time   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
 | The Legend of Zelda - Majora's Mask   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
 <br>
