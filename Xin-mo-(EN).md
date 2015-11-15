@@ -1,5 +1,5 @@
 USB Xin-Mo interfaces works natively on Recalbox.   
-You can use the 2 players interface version.   
+You can use the 2 players interface version **only since recalbox v3.3.0**.   
 
 ### Pinout ###
 In this example, we are using a bartop with a 6 buttons panel + stick + 1 credit / insert coins (select) + 1 start button.   
