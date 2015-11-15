@@ -1,6 +1,6 @@
 Les interfaces USB Xin Mo fonctionnent en natif avec Recalbox.
 
-L'interface gère 2 joueurs.
+L'interface gère 2 joueurs **depuis recalbox version 3.3.0 uniquement**.
 
 ### Pinout ###
 Prenons comme exemple un panel à 6 boutons + stick + 1 bouton crédit(select) + 1 bouton start (généralement bouton 1 player et 2 player) avec cette disposition pour chaque joueur :
