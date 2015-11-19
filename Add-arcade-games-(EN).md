@@ -9,7 +9,7 @@ In order to verify the roms your have, you can use clrmamepro, and use the [[clr
 
 ### Let's present the different way to emulate arcade games on the recalbox : 
 
-You have 3 systems in EmulationStation (mame, fba, fba libretro) and one "fake" system Neogeo. With 4 usable emulators cores in the last version of Recalbox. You can chose the core you want to use in [[recalbox.conf|recalbox.conf-(EN)]
+> You have 3 systems in EmulationStation (mame, fba, fba libretro) and one "fake" system Neogeo. With 4 usable emulators cores in the last version of Recalbox. You can chose the core you want to use in [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29)
 
 #### piFBA
 _Recalbox (all versions)_
@@ -76,10 +76,10 @@ _Recalbox (v3.3.0-beta-07)_
 
 _Recalbox (v3.3.0-beta-15)_
 *    It uses the FBA romset version : *FBA 0.2.97.37*
-*    You can find the changelog at [/view/227/](http://www.fbalpha.com/view/227/)
+*    You can find the changelog at [fbalpha changelog](http://www.fbalpha.com/view/227/)
 *    You can find the list of compatible games in your recalbox at [/libretro/libretro-fba/blob/master/gamelist.txt](https://github.com/libretro/libretro-fba/blob/master/gamelist.txt)
 *    You can find the .dat file with rom checksum for clrmamepro at [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat](https://raw.githubusercontent.com/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat)
 
 
 ##### Neogeo system    
-> the Neogeo  system is not an emulator itself. You need to configure the core to use, in [[recalbox.conf|recalbox.conf-(EN)]. This system allows you to visually separate the NeoGeo games, to the other arcade games.
+> the Neogeo  system is not an emulator itself. You need to configure the core to use, in [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29). This system allows you to visually separate the NeoGeo games, to the other arcade games.
