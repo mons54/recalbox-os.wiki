@@ -30,6 +30,19 @@ In order to verify the roms your have, you can use clrmamepro, and use the [[clr
 *    You can find the list of compatible games in your recalbox at  [/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt)
 *    You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/mame/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all.dat)
 
+####lr-mame2003
+*    lr-mame2003 is more recent mame emulator than imame4all. It brings new games compatibility and is only available on RPI2
+*    It uses the mame romset version : **0.78** (December 2003)
+ * Size : 1.86GB
+ * Romsets emulated : 4 705 (includes clones etc...)
+ * Active Sets 4705/4705
+ * ·Parents 1042/1042
+ * ·Clones 2039/2039
+ * ·Others 1624/1624
+ * ·BIOS 1/1
+*    You can find the list of compatible games in your recalbox at _(coming soon)_
+*    You can find the .dat file with rom checksum for clrmamepro at _(coming soon)_
+
 ####libretro FBA  
 *    libretro FBA is a libretro version of FBA. It brings new games compatibility and is only available on RPI2.  
 *    You can find the list of compatible games in your recalbox at  [/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt)
