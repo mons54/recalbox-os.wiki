@@ -66,7 +66,6 @@ _Recalbox (v3.2.11)_
 
 _Recalbox (v3.3.0-beta-07)_
 *    It uses the FBA romset version : *FBA 0.2.97.36* which is based on MAME 0.161(April 2015)
- * Size : 9.15GB
  * Romsets emulated : 3 743 (includes clones etc...)
  * Active Sets 3743/3743
  * ·Parents 802/802
