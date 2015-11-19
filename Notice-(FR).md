@@ -314,7 +314,7 @@ N'hésitez pas à venir parler de votre liste de jeux favoris sur le forum de re
 http://blog.recalbox.fr/forums/
 
 ### <a name='network-arcade'></a>B - Arcade games
-Si vous souhaitez ajouter des jeux d'arcade à votre recalbox, vous devez lire le *mini how to* [[Vérifier la version de vos roms|Vérifier-la-version-de-vos-roms-avec-clrmamepro-(FR)]].    
+Si vous souhaitez ajouter des jeux d'arcade à votre recalbox, vous devez lire le *mini how to* [Ajoutez des jeux d'arcade](https://github.com/recalbox/recalbox-os/wiki/Ajoutez-des-jeux-d'arcade-%28FR%29) et/ou, pour apprendre comment verifier ses romset avec [[Vérifier la version de vos roms|Vérifier-la-version-de-vos-roms-avec-clrmamepro-(FR)]].    
 Il est également possible d'activer [[l'Unibios NeoGeo|Use-Neogeo-Unibios-(EN)]] pour obtenir plus d'options dans vos jeux.   
 
 ### <a name='network-scummvm'></a>C - Jeux Scummvm
