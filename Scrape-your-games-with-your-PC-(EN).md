@@ -28,11 +28,11 @@ Now press enter, and wait...
 <br>
 <br>
 <br>
-If you want to scrape arcade roms (**MAME** or **FBA**) use this command :
+If you want to scrape arcade roms (**MAME** or **FBA** including **NEOGEO**) use this command :
 
-`scraper.exe -mame -mame_img "m,t,s" -image_path="~/.emulationstation/downloaded_images/mame_or_fba" -no_thumb=true -max_width=375` 
+`scraper.exe -mame -mame_img "m,t,s" -image_path="~/.emulationstation/downloaded_images/mame_or_fba_o_neogeo" -no_thumb=true -max_width=375` 
 <br>  
-(as previously, replaced “mame_or_fba” by mame or fab)
+(as previously, replaced “mame_or_fba_or_neogeo” by mame or fab or neogeo)
 
 For MAC 2 solutions:
 - Open a terminal window (Applications/Utilities) and drag/drop the folder snes you created previously in the terminal.
@@ -49,16 +49,17 @@ Now press enter, and wait...
 <br>
 <br>
 <br>
-If you want to scrape arcade roms (**MAME** or **FBA**) use this command :
+If you want to scrape arcade roms (**MAME** or **FBA** including **NEOGEO**) use this command :
 
-`scraper -mame -mame_img "m,t,s" -image_path="~/.emulationstation/downloaded_images/mame_or_fba" -no_thumb=true -max_width=375` 
+`scraper -mame -mame_img "m,t,s" -image_path="~/.emulationstation/downloaded_images/mame_or_fba_or_neogeo" -no_thumb=true -max_width=375` 
 <br>  
-(as previously, replaced “mame_or_fba” by mame or fba)
+(as previously, replaced “mame_or_fba_or_neogeo” by mame or fba or neogeo)
 
 **Third step (the same step for PC an MAC):**
 
 Well, now you have your roms set... you have the scrape files corresponding... So you have to copy them in your recalbox.
 But before starting to add files, you need to close emulationstation.
-So poweron your recalbox, and press alt + F4 if you have a keyboard connected to your recalbox. Or go in [root acces](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) and shutdown the emulationstation service, with the command ``` /etc/init.d/S31emulationstation stop ```.
- Now, to copy your files, go in the folder `system` shared on your network create a folder called `backup_scrape` and paste the folders `downloaded_images` and `gamelists`
-Now you can follow instructions of this [mini-how-to - section "restore "](https://github.com/digitalLumberjack/recalbox-os/wiki/Backup-your-scrape-%28EN%29).
+So poweron your recalbox, and press alt + F4 if you have a keyboard connected to your recalbox. Or go in [root acces](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) and shutdown the emulationstation service, with the command ``` /etc/init.d/S31emulationstation stop ```.<br><br>
+ Now, to copy your files, go in the folder `system` shared on your network create a folder called `backup_scrape` and paste the folders `downloaded_images` and `gamelists`.<br><br>
+Now you can follow instructions of this [mini-how-to - section "restore "](https://github.com/digitalLumberjack/recalbox-os/wiki/Backup-your-scrape-%28EN%29). <br><br>
+Once Finished, do not forget to restart emulationstation by executing the following command ``` /etc/init.d/S31emulationstation start ```.
