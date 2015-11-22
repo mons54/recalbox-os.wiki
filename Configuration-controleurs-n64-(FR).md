@@ -23,7 +23,7 @@ Utilisez cette commande :
 
    
 Maintenant, à la fin du fichier, ajoutez les informations de configuration, comme ceci :
-_ Ceci est un exemple, avec des information a propos de ma manette (nom de la manette, numéro de bouton etc...). Vous devez l'adapter avec les informations de votre manette._
+_ Ceci est un exemple, avec des information à propos de ma manette (nom de la manette, numéro de bouton etc...). Vous devez l'adapter avec les informations de votre manette._
 ```
 [Broadcom Bluetooth Wireless  Joystick                        ]
 plugged = True
@@ -53,7 +53,7 @@ Y Axis = axis(1-,1+)
 
   
 Une fois que votre configuration est bonne, faites `Ctrl+x` pour sortir de nano, acceptez de modifier le fichier avec 'y' et appuyez sur 'Entrée' pour sortir.
-Vous pouvez maintenant démarrer un jeu N64 et testez votre configuration.
+Vous pouvez maintenant démarrer un jeu N64 et tester votre configuration.
 Votre configuration est bonne, vous l'aimez?? Parfait ^^
 Mais il y a un "problème". Quand vous mettez à jour votre Recalbox, tous ces fichiers de configuration sont mis à jour également.
 Il y aura donc une remise à zéro.   
