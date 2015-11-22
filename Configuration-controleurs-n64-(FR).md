@@ -23,7 +23,7 @@ Utilisez cette commande :
 
    
 Maintenant, à la fin du fichier, ajoutez les informations de configuration, comme ceci : 
-_ Ceci est un exemple, avec des information à propos de ma manette (nom de la manette, numéro de bouton etc...). Vous devez l'adapter avec les informations de votre manette. _
+_Ceci est un exemple, avec des information à propos de ma manette (nom de la manette, numéro de bouton etc...). Vous devez l'adapter avec les informations de votre manette_
 ```
 [Broadcom Bluetooth Wireless  Joystick                        ]
 plugged = True
