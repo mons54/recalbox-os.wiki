@@ -1,44 +1,43 @@
 #**1 - Intro**
 
-ce tutoriel a pour But de paramétré Moonlight sur la recalbox
+Ce tutoriel a pour but de paramétrer Moonlight sur la Recalbox
 
-vous avez besoin de : 
-- la manette que vous utiliser 
-- le fichier Moonligth.sh.hide 
-- un compte Steam 
-- une carte Nvidia Compatible Gamestream 
+Vous avez besoin de : 
+- La manette que vous utilisez
+- Le fichier Moonlight.sh.hide 
+- Un compte Steam 
+- Une carte Nvidia compatible Gamestream 
 
 
 #**2 - Paramétrage de Moonlight**
 
-**_1-/ Si vous partez d'un frech install:_**
+**_1-/ Si vous partez d'une fresh install:_**
 
-aller dans le //recalbox/roms/moonlight ou via ssh dans /recalbox/share/roms/moonlight
+Aller dans le /recalbox/roms/moonlight ou via ssh dans /recalbox/share/roms/moonlight
 dans le répertoire vous devriez avoir : 
 - Moonlight.sh.hide
 - Moonlight.conf 
 
 **_2-/ Si vous partez d'une beta plus ancienne que la Beta7:_**
 
-recuperez le fichier **Moonlight.sh.hide**
-Ici => 
-
-renommez **Moonlight.sh.hide** en **Moonlight.sh**
-ouvrez avec notepad ++ ou autre le script Moonlight.sh
-supprimez tout et remplacer par ce qui suit 
+Récupérez le fichier **Moonlight.sh.hide**
+Ici => V2 Disponible plus bas
+Renommez **Moonlight.sh.hide** en **Moonlight.sh**
+Ouvrez avec notepad ++ ou autre le script Moonlight.sh
+Supprimez tout et remplacer par ce qui suit 
 [Moonlight.sh.hide_v2](https://github.com/steak3/recalbox-buildroot/blob/unified/board/recalbox/share/roms/moonlight/Moonlight.sh.hide_v2)
 
-remplacez aussi **moonlight_ip=YOUR_IP_HERE** par **moonlight_ip=192.168.x.x** <== Correspond a l'adresse de votre PC
+Remplacez aussi **moonlight_ip=YOUR_IP_HERE** par **moonlight_ip=192.168.x.x** <== Correspond a l'adresse de votre PC
 
-maintenant sauvegardez votre fichier
+Maintenant sauvegardez votre fichier
 
-supprimez **Moonlight.conf** il risque ce poser problème 
+Supprimez **Moonlight.conf** il risque de poser problème 
 
 
-en SSH dans /recalbox/share/roms/moonlight lancer la commande suivante : 
+En SSH dans /recalbox/share/roms/moonlight lancez la commande suivante : 
 - ./Moonlight.sh pair
 
-si tout ce passe bien vous aurez le message suivant :
+Si tout ce passe bien vous aurez le message suivant :
 
    **Too many options: No such file or directory    
    Can't open configuration file: hosts/192.168.x.x.conf    
@@ -46,19 +45,19 @@ si tout ce passe bien vous aurez le message suivant :
    Please enter the following PIN on the target PC: 9958    
    Succesfully paired**
 
-vous aurez alors une fenêtre popup Nvidia ou vous devrez rentrer votre pin    
+Vous aurez alors une fenêtre popup Nvidia où vous devrez rentrer votre pin    
 
-maintenant la configuration de la manette avec la commande suivante:    
+Maintenant la configuration de la manette avec la commande suivante:    
 - ./Moonlight.sh map    
 
-suivez les instructions a l'ecran.    
+Suivez les instructions a l'ecran.    
 
-rebootez la recalbox et profité de moonlight.    
+Rebootez la recalbox et profiter de moonlight.    
 
 
 #**3 - ANNEXE** 
 
-vous avez aussi la possibilité de paramétré l'affichage de votre moonlight
+Vous avez aussi la possibilité de paramétrer l'affichage de votre Moonlight
 
 720p en 30fps    
 1080p en 30fps    
@@ -66,9 +65,9 @@ vous avez aussi la possibilité de paramétré l'affichage de votre moonlight
 720p en 60fps    
 1080p en 60fps    
 
-il faut pour cela Modifier la Ligne 23 du Moonlight.sh comme ceci:    
+Il faut pour cela modifiez la Ligne 23 du Moonlight.sh comme ceci (uniquement pour la V1 du script, pour la V2 les réglages sont au début du fichier):    
 
 cmd="moonlight stream -remote **-1080 -60fps** -keydir ${moonlight_keydir} -mapping ${moonlight_mapping} ${moonlight_ip}" ;;    
-et remplacez les parametre **en gras** en fonction de la qualité souhaitées
+et remplacez les paramètres **en gras** en fonction de la qualité souhaitée
 
 
