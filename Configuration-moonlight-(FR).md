@@ -20,10 +20,9 @@ dans le répertoire vous devriez avoir :
 
 **_2-/ Si vous partez d'une beta plus ancienne que la Beta7:_**
 
-Récupérez le fichier **Moonlight.sh.hide**
-Ici => V2 Disponible plus bas
-Renommez **Moonlight.sh.hide** en **Moonlight.sh**
-Ouvrez avec notepad ++ ou autre le script Moonlight.sh
+Récupérez le fichier **Moonlight.sh.hide** ici => V2 Disponible plus bas  
+Renommez **Moonlight.sh.hide** en **Moonlight.sh**  
+Ouvrez avec notepad ++ ou autre le script Moonlight.sh  
 Supprimez tout et remplacer par ce qui suit 
 [Moonlight.sh.hide_v2](https://github.com/steak3/recalbox-buildroot/blob/unified/board/recalbox/share/roms/moonlight/Moonlight.sh.hide_v2)
 
