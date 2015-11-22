@@ -5,7 +5,7 @@ _Pour information : Le bouton **Hotkey** sera automatiquement assigné à la fon
 
 Pour configurer votre manette, vous avez besoin d'informations à son sujet.
 
-Allez à [[Accés root|https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29]] et utilisez [[Commande jstest|https://github.com/recalbox/recalbox-os/wiki/Testez-votre-joystick-avec-jstest-%28FR%29]] :
+Allez à [[Accès root|https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29]] et utilisez [[Commande jstest|https://github.com/recalbox/recalbox-os/wiki/Testez-votre-joystick-avec-jstest-%28FR%29]] :
 `jstest /dev/input/js0`
 
 
@@ -16,7 +16,7 @@ and 12 buttons (Trigger, ThumbBtn, ThumbBtn2, TopBtn, TopBtn2, PinkieBtn, BaseBt
 ```
 
 
-Une fois que le nom de la manette et que chaque bouton sont identifiés, vous devez editer ce fichier `/usr/share/mupen64plus/InputAutoCfg.ini`
+Une fois que le nom de la manette et que chaque bouton sont identifiés, vous devez éditer ce fichier `/usr/share/mupen64plus/InputAutoCfg.ini`
 
 Utilisez cette commande :
 `nano  /usr/share/mupen64plus/InputAutoCfg.ini`
@@ -69,7 +69,7 @@ Mais vous pouvez affecté des boutons inutilisés à des commandes spécifiques,
 
 Pour celà, dans un 1er temps, vous devez identifier tous les boutons inutilisés dans votre configuration.
 Comme on l'a vu auparavant allez à et utilisez, ensuite notez les codes de vos boutons inutilisés.
-Maintenant, toujours en accés root, editez votre fichier 'mupen64plus.cfg' avec cette commande :
+Maintenant, toujours en accés root, éditez votre fichier 'mupen64plus.cfg' avec cette commande :
 
 `nano /recalbox/configs/mupen64/mupen64plus.cfg`   
 
@@ -102,10 +102,10 @@ Joy Mapping Gameshark = ""
 ```
 
 Vous devez garder en tête que Mupen64plus identifie le joueur 1 comme 'J0' le joueur 2 comme 'J1' etc...   
-Donc par example, si vous voulez ajouter le bouton no 10 au joueur 1, pour la commande _"save savestates"_ , vous devez editer le fichier comme ceci :
+Donc par exemple, si vous voulez ajouter le bouton no 10 au joueur 1, pour la commande _"save savestates"_ , vous devez éditer le fichier comme ceci :
 `Joy Mapping Save State = "J0B10"`  
    
-Et si vous voulez ajouter le bouton 5 du joueur 2 à la commande _"load savestates"_ vous editerez votre fichier comme ceci :
+Et si vous voulez ajouter le bouton 5 du joueur 2 à la commande _"load savestates"_ vous éditerez votre fichier comme ceci :
 `Joy Mapping Load State = "J1B5"`   
 
 Une fois la configuration faite, appuyez sur 'Ctrl+x' pour sortir de nano, acceptez de modifier le fichier avec 'y' et appuyez sur 'Entrée' pour sortir.
