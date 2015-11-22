@@ -67,7 +67,7 @@ Ensuite nous l'ajouterons au système dans la prochaine mise à jour de Recalbox
 Mupen64plus ne supporte pas la combinaison de boutons, comme les émulateurs Retroarch, pour lancer des commandes spéciales.
 Mais vous pouvez affecter des boutons inutilisés à des commandes spécifiques, comme sauvegarder/charger une sauvegarde, basculer un slot de sauvegarde, etc... 
 
-Pour celà, dans un 1er temps, vous devez identifier tous les boutons inutilisés dans votre configuration.
+Pour cela, dans un 1er temps, vous devez identifier tous les boutons inutilisés dans votre configuration.
 Comme on l'a vu auparavant allez à [[Accès root|https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29]] et utilisez [[Commande jstest|https://github.com/recalbox/recalbox-os/wiki/Testez-votre-joystick-avec-jstest-%28FR%29]] , ensuite notez les codes de vos boutons inutilisés.
 Maintenant, toujours en accés root, éditez votre fichier 'mupen64plus.cfg' avec cette commande :
 
