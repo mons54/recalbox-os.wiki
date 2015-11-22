@@ -23,6 +23,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Compatibility list N64  (3.3.x)|Compatibility list N64-(EN)]]
 - [[N64 : sound ok but black screen (old 3.2.11)|N64 : sound ok but black screen-(EN)]]
 - [[N64 : no sound on jack outpout|N64 : no-sound-jack-output-(EN)]]
+- [[N64 : return to Emulationstation (3.3.x)|N64 : return-to-ES-(EN)]]
 - [[Create custom config for emulators|How-to-use-custom-config-for-emulators-(EN)]]
 - [Prevent Enabling Rewind From Breaking Sega CD Emulation](https://github.com/digitalLumberjack/recalbox-os/wiki/Prevent-Enabling-Rewind-From-Breaking-Sega-CD-Emulation)
 
