@@ -4,8 +4,8 @@ _Pour information : Le bouton **Hotkey** sera automatiquement assigné à la fon
 ### A - Ajoutez la configuration de votre manette au système :  
 
 Pour configurer votre manette, vous avez besoin d'informations à son sujet.
-Go in [[root acces|Root-access-on-terminal-(EN)]], and use the [[jstest command|Test-your-joystick-with-jstest-(EN)]] :
-Allez à [[Accés root|https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29]] et utilisez [[Commande jstest|https://github.com/recalbox/recalbox-os/wiki/Testez-votre-joystick-avec-jstest-%28FR%29]]
+
+Allez à [[Accés root|https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29]] et utilisez [[Commande jstest|https://github.com/recalbox/recalbox-os/wiki/Testez-votre-joystick-avec-jstest-%28FR%29]] :
 `jstest /dev/input/js0`
 
 
