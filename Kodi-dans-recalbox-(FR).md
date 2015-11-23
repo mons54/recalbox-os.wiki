@@ -7,7 +7,7 @@ Le fichier [[recalbox.conf|recalbox.conf-(FR)]] contient des options à propos d
 - le raccourci de démarrage sur le bouton **X**
 - l'auto-démarrage de Kodi au boot de recalbox
    
-Les manettes ne sont pas supportées dans Kodi. Vous pouvez néanmoins utiliser la fonction **HDMI CEC** de votre téléviseur, et controler Kodi avec la télécommandes de votre TV.   
+Les manettes sont supportées dans Kodi. Vous pouvez également utiliser la fonction **HDMI CEC** de votre téléviseur, et controler Kodi avec la télécommandes de votre TV.   
 Vous pouvez également utiliser des applications comme **Yatse**, pour piloter Kodi depuis votre smartphone/tablette.   
 
 # Configuration de Yatse : 
@@ -27,3 +27,5 @@ Votre application Yatse est alors connectée :
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/yatse/configure_yatse_for_kodi_recalbox_3-300px.png)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/yatse/configure_yatse_for_kodi_recalbox_3.png)
 
 Si vous aimez Yatse, n'oubliez pas d'acheter le débloqueur d'application afin d'obtenir de nouvelles fonctionnalités et soutenir les développeurs.
+
+ 
