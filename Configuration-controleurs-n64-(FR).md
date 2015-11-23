@@ -24,7 +24,7 @@ Utilisez cette commande :
 
 Maintenant, à la fin du fichier, ajoutez les informations de configuration, comme ceci :  
 
-_Ceci est un exemple, avec des informations à propos de ma manette (nom de la manette, numéro de bouton etc...). Vous devez l'adapter avec les informations de votre manette_
+_Ceci est un exemple, avec des informations provenant de ma manette (nom de la manette, numéro de bouton etc...). Vous devez l'adapter avec les paramètres de votre manette_
 
 ```
 [Broadcom Bluetooth Wireless  Joystick                        ]
@@ -53,7 +53,7 @@ X Axis = axis(0-,0+)
 Y Axis = axis(1-,1+)
 ```
   
-Une fois que votre configuration est bonne, faites `Ctrl+x` pour sortir de nano, acceptez de modifier le fichier avec `y` et appuyez sur `Entrée` pour sortir.  
+Une fois que votre configuration est finie, faites `Ctrl+x` pour sortir de nano, acceptez de modifier le fichier avec `y` et appuyez sur `Entrée` pour sortir.  
 Vous pouvez maintenant démarrer un jeu N64 et tester votre configuration.  
 
 Votre configuration est bonne, vous l'aimez?? Parfait ^^  
@@ -104,7 +104,7 @@ Joy Mapping Fast Forward = ""
 Joy Mapping Gameshark = ""
 ```
 
-Vous devez garder en tête que Mupen64plus identifie le joueur 1 comme 'J0' le joueur 2 comme 'J1' etc...   
+Vous devez garder à l'esprit que Mupen64plus identifie le joueur 1 comme 'J0' le joueur 2 comme 'J1' etc...   
 Donc par exemple, si vous voulez ajouter le bouton no 10 au joueur 1, pour la commande _"save savestates"_ , vous devez éditer le fichier comme ceci :  
 `Joy Mapping Save State = "J0B10"`  
    
