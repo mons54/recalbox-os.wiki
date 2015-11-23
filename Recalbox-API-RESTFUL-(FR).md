@@ -1,6 +1,4 @@
-# Pas encore disponible (Package en cours d’intégration) #
-
-### Ce contenu est pour les développeurs ###
+### Ce contenu s'adresse aux développeurs ###
 Une API REST est disponible sur la recalbox.
 Vous pouvez la lancer de deux manières:
 - Connectez-vous à votre recalbox en ssh et démarrer le service `/etc/init.d/S95api start`
