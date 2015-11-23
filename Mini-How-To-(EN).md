@@ -56,7 +56,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Backup your scrape|Backup your scrape (EN)]]
 - [[Clone your SD card|Clone your SD card (EN)]]
 - [[Scrape your games with your PC|Scrape your games with your PC (EN)]]
-- [[Acces in Read-Only to the recalbox's partitions using Windows|Acces-in-RO-recalbox-partitions-Windows-(EN)]]
+- [[TO TRANSLATE FORM FRENCH WIKI - Acces in Read-Only to the recalbox's partitions using Windows|Acces-in-RO-recalbox-partitions-Windows-(EN)]]
 - [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
 
 #### Network 
@@ -75,7 +75,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 #### Others
 - [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
-- [[Setup a dual boot archlinux/recalboxOS with noobs lite|Setup a dual boot archlinux/recalboxOS-(EN)]]
+- [[TO TRANSLATE FORM FRENCH WIKI - Setup a dual boot archlinux/recalboxOS with noobs lite|Setup a dual boot archlinux/recalboxOS-(EN)]]
 - [[Check MD5 checksum|Check MD5 checksum-(EN)]]
 - [[Useful linux commands | Useful-linux-commands-(EN)]]
 - [[Configure recalbox for a Bartop/Cab|Configure-recalbox-for-a-Bartop-or-Arcade-Cab-(EN)]]
