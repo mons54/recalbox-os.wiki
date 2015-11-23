@@ -1,5 +1,5 @@
 #recalbox 3.3.X
-#Notice v1.0.6
+#Notice v1.0.7
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
@@ -85,6 +85,15 @@ Ne branchez votre manette sur votre recalbox **uniquement** pour l'associer à c
 Afin d'associer une _manette PS3_, branchez la sur votre recalbox et **attendez 10 secondes**. Ce délai passé, vous pouvez alors la débrancher et appuyer sur le bouton Home.
 
 Concernant les copies asiatiques de manettes PS3 dualshock 3 (GASIA or SHANWAN) regardez [[Pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
+
+Rappelez vous que la configuration des manettes dans recalbox est basée sur une manette SNES concernant la disposition des boutons : 
+
+| ps3 pad | snes pad |
+| :--------------: | :--------------: |
+| x | B |
+| ◯ | A |
+| ⬜ | Y |
+| △ | X |
 
 #### <a name='xboxcontrollers'></a>2 – Manettes XBox 360
 Les manettes sans fil Xbox 360 nécessitent un dongle spécifique pour fonctionner.
@@ -231,8 +240,8 @@ B → Retour
 Y → Favoris  
 X → Démarrer Kodi  
 Start → Menu  
-Select → Options  
-R → Page Suivante   
+Select → Options (sur l'écran système, ouvre le menu de rédemarrage)  
+R → Page Suivante  
 L → Page Précédente 
 
 
@@ -337,6 +346,8 @@ Sur le réseau, la recalbox partage un dossier “sauvegardes”. Ce dossier vou
 En pressant le bouton X de votre manette, vous pouvez démarrer Kodi Media Center, aka XBMC. Vous pouvez également accéder à Kodi en pressant Start et en le démarrant depuis le menu.
 
 Pour quitter Kodi, sélectionnez "QUIT" dans le programme, et vous serez de retour sous emulationstation.
+
+Les manettes sont dorénavant supportées dans Kodi. Mais si vous préférez, vous pouvez également utiliser le HDMI CEC ou une application smartphone de contrôle à distance. Plus d'informations dans le mini how-to [[Kodi dans recalbox|Kodi-dans-recalbox-(FR)]]
 
 ## <a name='trouble'></a>VIII - Dépannage
 
