@@ -22,7 +22,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Liste de compatibilité N64 |Compatibility list N64-(EN)]]
 - [[N64 - Audio mais pas de vidéo (old 3.2.11)|N64---Audio-mais-pas-de-vidéo-(FR)]]
 - [[N64 - Pas de son avec prise jack |N64-pas-de-son-jack-(FR)]]
-- [[N64 - Retour sous Emulationstation (recalbox 3.3.x)|N64-retour-sous-ES-(FR)]]
+- [[A TRADUIRE DU WIKI ANGLAIS - N64 - Retour sous Emulationstation (recalbox 3.3.x)|N64-retour-sous-ES-(FR)]]
 - [[Kodi dans recalbox|Kodi-dans-recalbox-(FR)]]
 
 #### Audio / Vidéo
@@ -36,7 +36,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Testez votre joystick avec jstest | Testez-votre-joystick-avec-jstest-(FR)]]
 - [[Les contrôleurs GPIO | GPIO-controllers-(FR)]]
 - [[Jouez avec votre manette originale en utilisant DB9 | DB9-controllers-(FR)]]
-- [[Jouez avec votre manette originale en utilisant Gamecon | Gamecon-controllers-(FR)]]
+- [[A TRADUIRE DU WIKI ANGLAIS - Jouez avec votre manette originale en utilisant Gamecon | Gamecon-controllers-(FR)]]
 - [[Jouez avec votre smartphone en utilisant Virtual Gamepad | Virtual-Gamepad-(FR)]]
 - [[Configurez des contrôleurs Xin-mo | Xin-mo-(FR)]]
 - [[Comment personnaliser son mapping manette (recalbox 3.3.x) | Comment-personnaliser-mapping-manette-(FR)]]
@@ -75,4 +75,4 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Créer un dualboot archlinux/recalbox-OS 3.3 avec noobs lite | Creer un dualboot archlinux recalbox 3.3 avec noobs lite]]
 - [[Vérifier le MD5 CKECKSUM - signature des bios | Check md5 checksum]]
 - [[Commandes linux à connaître | Commandes linux (FR)]]
-- [[Configuration de recalbox pour un Bartop/Borne d'Arcade | Configuration-recalbox-pour-Bartop-Born-Arcade-(FR)]]
+- [[A TRADUIRE DU WIKI ANGLAIS - Configuration de recalbox pour un Bartop/Borne d'Arcade | Configuration-recalbox-pour-Bartop-Born-Arcade-(FR)]]
