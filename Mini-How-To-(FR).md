@@ -36,7 +36,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Testez votre joystick avec jstest | Testez-votre-joystick-avec-jstest-(FR)]]
 - [[Les contrôleurs GPIO | GPIO-controllers-(FR)]]
 - [[Jouez avec votre manette originale en utilisant DB9 | DB9-controllers-(FR)]]
-- [[Jouez avec votre manette originale en utilisant Gamecon | Gamecon-controllers-(FR)]]
+- [[Jouez avec votre manette originale en utilisant Gamecon | Contrôleur-Gamecon-(FR)]]
 - [[Jouez avec votre smartphone en utilisant Virtual Gamepad | Virtual-Gamepad-(FR)]]
 - [[Configurez des contrôleurs Xin-mo | Xin-mo-(FR)]]
 - [[Comment personnaliser son mapping manette (recalbox 3.3.x) | Comment-personnaliser-mapping-manette-(FR)]]
