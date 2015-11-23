@@ -1,15 +1,15 @@
 Mupen64plus is not auto-configured by recalbox as the other emulators. So you need to do it manually.  
 
-The N64 video mod is set in your [recalbox.conf file](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29).   
-By default, we are using the video mod : `n64.videomode=DMT 9 HDMI`   
+The N64 video mode is set in your [recalbox.conf file](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29).   
+By default, we are using the video mode : `n64.videomode=DMT 9 HDMI`   
 
-This mod display a resolution of **800x600**.   
+This mode display a resolution of **800x600**.   
 We defined this resolution by default, because RPI2 can't emulate N64 at a higher resolution with a good framerate.   
 So **800x600** is the **resolution max** to use on recalbox.   
 
-But, every screens don't have the same video mod compatibility.   
+But, every screens don't have the same video mode compatibility.   
 So, when you try to start a N64 game, you may have a black screen with a return to Emulationstation.   
-In this case, you must determine which video mods are compatible with your own screen.   
+In this case, you must determine which video modes are compatible with your own screen.   
 <br>
 <br>
 Get [a root access](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29), then type these 2 commands :   
@@ -53,19 +53,19 @@ Group CEA has 5 modes:
            mode 16: 1920x1080 @ 60Hz 16:9, clock:148MHz progressive 
 ```
 
-Ok now we have all video mods which can be used on this monitor.   
-We have to find a video mode, with a resolution **equal or below** to 800x600, then define this mod  in the [recalbox.conf file](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29).   
+Ok now we have all video modes which can be used on this monitor.   
+We have to find a video mode, with a resolution **equal or below** to 800x600, then define this mode  in the [recalbox.conf file](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29).   
 
-If I choose this video mod :   
+If I choose this video mode :   
 ```
 Group CEA has 5 modes:
            mode 1: 640x480 @ 60Hz 4:3, clock:25MHz progressive
 ```
 
 I'll edit my [recalbox.conf file](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29) like this :   
-- video mod by default : `n64.videomode=DMT 9 HDMI`   
-- new video mod : `n64.videomode=CEA 1 HDMI`  
+- video mode by default : `n64.videomode=DMT 9 HDMI`   
+- new video mode : `n64.videomode=CEA 1 HDMI`  
 
 ###Particular case : CRT screen  
-If you are using a **CRT** screen, you must edit your video mod like this :   
+If you are using a **CRT** screen, you must edit your video mode like this :   
 `n64.videomode=default`  
