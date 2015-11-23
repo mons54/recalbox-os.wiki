@@ -346,7 +346,7 @@ By pressing X button on your controller, you can launch Kodi Media Center, aka X
 
 To quit Kodi, select "QUIT" in the program, and you will come back to recalboxOS.
 
-The controllers are not supported yet in kodi, but you can use HDMI CEC or a smartphone remote application. More info on the mini how to [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
+The controllers are now supported in kodi, but if you prefer, you can use HDMI CEC or a smartphone remote application. More info on the mini how to [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
 
 
 ## <a name='trouble'></a>VIII - Troubleshooting
