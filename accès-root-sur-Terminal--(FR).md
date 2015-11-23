@@ -1,9 +1,9 @@
 Afin d'obtenir un terminal avec un accès root sur la recalbox, vous avez deux options:
 
 - **SSH**
-Se connecter via ssh à la recalbox, avec les informations d'identification suivantes: nom d'hôte (recalbox) ou ip, "root" comme login et "recalboxroot" comme mot de passe. Vous pouvez utiliser un terminal à partir d'un Mac, Putty sur Windows, ou un Shell sous linux.  
+Se connecter via ssh à la recalbox, avec les informations d'identification suivantes: nom d'hôte (recalbox) ou ip, "root" comme login et "recalboxroot" comme mot de passe. Vous pouvez utiliser un terminal à partir d'un Mac, [MobaXterm](http://mobaxterm.mobatek.net/) or [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/) sur Windows, ou un Shell sous linux.  
 Tapez : `ssh root@the_recalbox_ip`
-
+<br><br>
 - **Accès direct**
 Sur l'interface emulationstation, appuyez sur F4 pour quitter, puis sur Alt + F2 pour obtenir un terminal et utilisez les mêmes identifiants que ci-dessus.
 
