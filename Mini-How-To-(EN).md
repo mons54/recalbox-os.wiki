@@ -56,7 +56,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Backup your scrape|Backup your scrape (EN)]]
 - [[Clone your SD card|Clone your SD card (EN)]]
 - [[Scrape your games with your PC|Scrape your games with your PC (EN)]]
-- [[TO TRANSLATE FROM FRENCH WIKI - Acces in Read-Only to the recalbox's partitions using Windows|Acces-in-RO-recalbox-partitions-Windows-(EN)]]
+- [[Access in Read-Only to the recalbox's partitions using Windows|Acces-in-RO-recalbox-partitions-Windows-(EN)]]
 - [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
 
 #### Network 
