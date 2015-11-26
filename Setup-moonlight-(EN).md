@@ -1,21 +1,31 @@
 #**1 - Intro**
-This tutoriel allows you to configure Moonlight on the recalbox
+This tutorial allows you to configure Moonlight on the recalbox
 
 You Need :    
 
 - A Controller
 - The file Moonligth.sh.hide
 - Steam Account
-- A Nvidia supported Graphique Card
+- A Nvidia supported Graphic Card
 
 #**2 - Moonlight Configuration**
-**_1-/ If you have a New Install:_**
+Please check first your moonlight version
+## a.Version >= 3.3.0 beta15
+1. Quit EmulationStation (through SSH or pressing F4)
+2. login as root
+3. `cd /recalbox/scripts/moonlight`
+4. edit Moonlight.sh and set "moonlight_ip=" to the IP you want to stream from. For example, if your PC IP is "192.168.1.1", edit like "moonlight_ip=192.168.1.1", save and quit your text editor
+5. run `./Moonlight.sh pair`, and enter the given digit on your computer
+6. Once paired, run `./Moonlight.sh init` to create rom links for Emulation Station + scraping data
+7. run `./Moonlight.sh map` to configure your controller (single player pad only supported for now, keyboard + mouse work flawlessly)
+7. restart EmulationStation and enjoy Moonlight !
+
+## b.3.3.0 beta7 <= Version < 3.3.0 beta15 **
 
 Go to //recalbox/roms/moonlight or by ssh in /recalbox/share/roms/moonlight in this folder you have :    
 - Moonlight.sh.hide
 - Moonlight.conf    
-
-**_2-/ if yous start with an older Beta ( Under Beta7 ):_**
+## c.Version < 3.3.0 beta7 :
 
 Get the Moonlight.sh.hide here =>
 
