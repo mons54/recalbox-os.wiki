@@ -52,8 +52,26 @@ To get
 
  dtoverlay=lirc-rpi
 
+[Image to put here]
+
 ## B - Remote configuration
 ### 1. IR events check
+Check that the hardware is working.
+Connect to the Recalbox via ssh (using ssh or putty)
+and run the following commands :
+`lsmod`
+
+You must find 1 line starting by lirc_rpi.
+
+[Image to put here]
+
+Then, run the following command :
+`mode2 -d /dev/lirc0 -r -m`
+
+Each time you press a key on any remote control in the direction of the Recalbox, it will display numbers.
+
+[Image to put here]
+
 ### 2. Record your remote
 ### 3. Check custom remote event
 ### 4. Configuration file
