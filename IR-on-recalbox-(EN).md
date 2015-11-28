@@ -32,7 +32,7 @@ At the end, it looks like this :
 ## D - Remote control
 Almost any remote control is supported, as soon it uses standards.
 
-Personnaly, i've tested with success all the remote controls of the house :
+Personnaly, i've tested with success all the remotes of the house :
 - the remote of the Philips hifi.
 - the remote of the Samsung video recorder.
 - an universal remote control.
@@ -42,6 +42,16 @@ Personnaly, i've tested with success all the remote controls of the house :
 
 # II - Configuration
 ## A - config.txt
+Open the file config.txt at the top of your sdcard (or /boot/config.txt)
+
+Edit the following line and remove the #
+
+ #dtoverlay=lirc-rpi
+
+To get
+
+ dtoverlay=lirc-rpi
+
 ## B - Remote configuration
 ### 1. IR events check
 ### 2. Record your remote
