@@ -58,6 +58,8 @@ Clic sur le bouton tools en bas à gauche choisir préférences.
 A gauche en haut, environnements > languages > french - français doit apparaître
 sélectionne le puis clic sur ok.
 
+<a href="http://www.zimagez.com/zimage/winscplangue.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winscplangue.png" alt="Visionner l'image" /></a>
+
 ### Ajouter putty : 
 
 il suffit de placer l executable de putty dans le dossier %programfiles%\WinSCP\Putty
