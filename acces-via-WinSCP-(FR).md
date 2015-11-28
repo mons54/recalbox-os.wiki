@@ -29,7 +29,11 @@
 * Une autre pop-in peut s'ouvrir vous demandant de `Continuer la connexion au serveur inconnu et ajouter la clé d'hôte dans le cache ?` puis cliquez sur `oui`
 * Vous voilà connecté
 
+### Afficher les fichiers cachés
+
 * Allez dans `Préférences` (CTRL+ALT+P) puis `Panneaux` et enfin, cochez la case `Afficher les fichiers cachés`. Cela vous sera utile pour accéder au dossier .emulationstation pour modifier le thème par exemple.
+
+<a href="http://www.zimagez.com/zimage/winscphidden.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winscphidden.png" alt="Visionner l'image" /></a>
 
 
 ### Utilisation
