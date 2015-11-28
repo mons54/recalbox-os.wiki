@@ -44,7 +44,7 @@ Quelques astus :
 ### Mettre winscp en français
 
 Une fois winscp installé
-Télécharge le fichier de langue français : http://winscp.net/translations/dll/572/fr.zip
+Télécharge le fichier de langue français sur cette page (French) : http://winscp.net/eng/translations.php
 
 Décompresse-le et place le fichier dans C:\Program Files(x86)\winscp\
 
