@@ -46,7 +46,7 @@ Quelques astus :
 Une fois winscp installé
 Télécharge le fichier de langue français : http://winscp.net/translations/dll/572/fr.zip
 
-Décompresse-le et place le fichier dans C:\Program Files(x89)\winscp\
+Décompresse-le et place le fichier dans C:\Program Files(x86)\winscp\
 
 Puis execute winscp,si l interface est toujours en anglais, nous allons modifier la langue en français.
 Clic sur le bouton tools en bas à gauche choisir préférences.
