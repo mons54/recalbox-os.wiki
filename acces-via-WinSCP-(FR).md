@@ -54,4 +54,23 @@ Clic sur le bouton tools en bas à gauche choisir préférences.
 A gauche en haut, environnements > languages > french - français doit apparaître
 sélectionne le puis clic sur ok.
 
+### Ajouter putty : 
+
+il suffit de placer l executable de putty dans le dossier %programfiles%\WinSCP\Putty
+Puis de le configurer dans winscp &gt; outils &gt; Préférences &gt; Intégration &gt; Applications
+comme indiqué sur la capture d écran suivante 
+
+<a href="http://www.zimagez.com/zimage/winscpputty.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winscpputty.png" alt="Visionner l'image" /></a>
+
+
+### Ajouter notepad++ 
+il suffit de l ajouter à winscp en l'ajoutant comme éditeur externe : 
+&gt; outils &gt; Préférences &gt;  Editeurs &gt; Ajouter
+indiquer le chemin vers l application notepad++ , coche les cases comme indiqué sur la capture d'écran
+puis cliquer sur le bouton monter pour qu il soit en haut ds la liste des choix.
+
+<a href="http://www.zimagez.com/zimage/winscpnotepadplus01.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winscpnotepadplus01.png" alt="Visionner l'image" /></a>
+
+<a href="http://www.zimagez.com/zimage/winscpnotepadplus02.php" target="_blank" title="config"><img src="http://www.zimagez.com/miniature/winscpnotepadplus02.png" alt="config" /></a>
+
 /play yeah
