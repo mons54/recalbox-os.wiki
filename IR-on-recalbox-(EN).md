@@ -4,6 +4,8 @@ It works only in the media center Kodi.
 
 The cost is about 2€ and it is quite simple to do.
 
+**Warning**: in case you updated the Recalbox from a version below beta 17, some files will be missing in the configuration. See "Advanced Configuration" paragraph to get them.
+
 # I - Requirements
 ## A - IR receiver
 To make all this work, you need mainly one thing, an IR receiver : a 38KHz TSOP4838 module (it works with some other modules).
@@ -77,6 +79,20 @@ Each time you press a key on any remote control in the direction of the Recalbox
 ### 4. Configuration file
 
 # III - Advanced configuration
-## A - lircd.conf
-## B - Lircmap.xml
-## C - remote.xml
+## A - Get configuration when upgrading from Recalbox < 3.3.0 beta17
+The Recalbox includes some configuration files to make it easier to configure the remote.
+However, so that you can change them as you want, the upgrade process doesn't update some directories, mainly the .kodi directory. So, if you upgraded from a previous version of Recalbox, you've to connect to the Recalbox using ssh and type the following commands :
+
+`mkdir -p /root/.kodi/userdata/keymaps`
+
+`cd /root/.kodi/userdata`
+
+`wget http://xxx/Lircmap.xml`
+
+`cd keymaps`
+
+`wget http://xxx/remote.xml`
+
+## B - lircd.conf
+## C - Lircmap.xml
+## D - remote.xml
