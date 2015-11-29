@@ -44,7 +44,7 @@ Personnaly, i've tested with success all the remotes of the house :
 
 # II - Configuration
 ## A - config.txt
-Open the file config.txt at the top of your sdcard (or /boot/config.txt)
+Open the file config.txt at the top of your sdcard (or /boot/config.txt from ssh)
 
 Edit the following line and remove the #
 
@@ -54,12 +54,14 @@ To get
 
  dtoverlay=lirc-rpi
 
+Reboot the system.
+
 [Image to put here]
 
 ## B - Remote configuration
 ### 1. IR events check
 Check that the hardware is working.
-Connect to the Recalbox via ssh (using ssh or putty)
+Connect to the Recalbox via ssh or directly on the terminal (see [[Root access on terminal|Root-access-on-terminal-(EN)]])
 and run the following commands :
 `lsmod`
 
