@@ -1,6 +1,6 @@
 The Recalbox can be controlled by any remote control.
 
-It works only in the media center Kodi.
+This feature is for the Kodi media center.
 
 The cost is about 2€ and it is quite simple to do.
 
