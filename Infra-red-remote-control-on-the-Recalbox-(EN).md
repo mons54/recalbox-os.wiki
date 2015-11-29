@@ -15,21 +15,21 @@ For example, i got mine here :
 - http://www.amazon.fr/s/field-keywords=38KHz+TSOP4838
 - http://www.amazon.com/s/field-keywords=38KHz+TSOP4838
 
-[Image to put here]
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/tsop.jpg)
 
 ## B - Jumpers female/female
 To plug easyly your IR receiver, you need 3 jumpers. You can get them at the same place you get your IR receiver for some cents.
 
-[Image to put here]
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/jumpers.jpg)
 
 ## C - Schema
 To plug the IR and the jumpers, use the following schema :
 
-[Image to put here]
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/schema.png)
 
 At the end, it looks like this :
 
-[Image to put here]
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/montage.jpg)
 
 ## D - Remote control
 Almost any remote control is supported, as soon it uses standards.
@@ -40,7 +40,7 @@ Personnaly, i've tested with success all the remotes of the house :
 - an universal remote control.
 - the remote of the Apple computer.
 
-[Image to put here]
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/remotes.jpg)
 
 # II - Configuration
 ## A - config.txt
