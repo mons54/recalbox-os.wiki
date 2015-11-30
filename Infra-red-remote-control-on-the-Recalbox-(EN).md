@@ -1,4 +1,4 @@
-The Recalbox can be controlled by any remote control.
+The Recalbox can be controlled by almost any infra red remote control.
 
 This feature is for the Kodi media center.
 
