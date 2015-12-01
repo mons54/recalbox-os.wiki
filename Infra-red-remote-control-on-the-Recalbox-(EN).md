@@ -102,6 +102,10 @@ Enter the name of a button among the following names and press the button on you
 - KEY_STOP
 - KEY_VOLUMEUP
 - KEY_VOLUMEDOWN
+- KEY_INFO
+- KEY_MUTE
+- KEY_POWER
+- KEY_MENU
 
 And eventually the following one :
 - KEY_ENTER
@@ -118,11 +122,7 @@ And eventually the following one :
 - KEY_EPG
 - KEY_SUBTITLE
 - KEY_LANGUAGE
-- KEY_INFO
 - KEY_ZOOM
-- KEY_MUTE
-- KEY_POWER
-- KEY_MENU
 - KEY_VIDEO
 - KEY_AUDIO
 - KEY_NUMERIC_1
@@ -151,6 +151,8 @@ Do the same for all (or a maximum) buttons of the remote.
 When all the buttons are registered. Press 2 times enter to close the program.
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord5.png)
+
+Edit the file by running the command : `nano /tmp/custom.conf`
 
 ### 3. Check custom remote event
 ### 4. Configuration file
