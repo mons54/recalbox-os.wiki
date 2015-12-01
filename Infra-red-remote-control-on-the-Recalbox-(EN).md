@@ -81,7 +81,7 @@ Press Ctrl+c to quit.
 
 ### 2. Record your remote
 
-Type the following command : `irrecord /tmp/custom.conf`
+Type the following command : `irrecord -H default /tmp/custom.conf`
 
 Press enter to continue.
 
