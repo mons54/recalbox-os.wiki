@@ -152,15 +152,35 @@ When all the buttons are registered. Press 2 times enter to close the program.
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord5.png)
 
+If you want to restart, remove the file by running : `rm /tmp/custom.conf` and restart the irrecord.
+
 Edit the file by running the command : `nano /tmp/custom.conf`
 
+Replace
+
+ name  /tmp/custom.conf
+
+by
+
+ name  customremote
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/customremote.png)
+
+Keep the file by running: `mv /tmp/custom.conf /root/.config/lirc/lirc.conf`
+
+Restart your Recalbox or just run the following command : `/etc/init.d/S25lircd restart`
+
 ### 3. Check custom remote event
+Type the command `irw`
+
 ### 4. Configuration file
 
 # III - Advanced configuration
 ## A - Get configuration when upgrading from Recalbox < 3.3.0 beta17
 The Recalbox includes some configuration files to make it easier to configure the remote.
 However, so that you can change them as you want, the upgrade process doesn't update some directories, mainly the .kodi directory. So, if you upgraded from a previous version of Recalbox, you've to connect to the Recalbox using ssh and type the following commands :
+
+`mkdir -p /root/.config/lirc`
 
 `mkdir -p /root/.kodi/userdata/keymaps`
 
