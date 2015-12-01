@@ -54,9 +54,11 @@ To get
 
  dtoverlay=lirc-rpi
 
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/config.png)
+
 Reboot the system.
 
-[Image to put here]
+`reboot`
 
 ## B - Remote configuration
 ### 1. IR events check
@@ -67,16 +69,29 @@ and run the following commands :
 
 You must find 1 line starting by lirc_rpi.
 
-[Image to put here]
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/lsmod.png)
 
 Then, run the following command :
 `mode2 -d /dev/lirc0 -r -m`
 
 Each time you press a key on any remote control in the direction of the Recalbox, it will display numbers.
+Press Ctrl+c to quit.
 
-[Image to put here]
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/mode2.png)
 
 ### 2. Record your remote
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord1.png)
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord2.png)
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord3.png)
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord4.png)
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord5.png)
+
+
 ### 3. Check custom remote event
 ### 4. Configuration file
 
