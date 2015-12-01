@@ -81,16 +81,76 @@ Press Ctrl+c to quit.
 
 ### 2. Record your remote
 
+Type the following command : `irrecord /tmp/custom.conf`
+
+Press enter to continue.
+
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord1.png)
+
+Hold down an arbitrary button.
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord2.png)
 
+Enter the name of a button among the following names and press the button on your remote :
+- KEY_LEFT
+- KEY_RIGHT
+- KEY_UP
+- KEY_DOWN
+- KEY_OK
+- KEY_EXIT
+- KEY_PAUSE
+- KEY_STOP
+- KEY_VOLUMEUP
+- KEY_VOLUMEDOWN
+
+And eventually the following one :
+- KEY_ENTER
+- KEY_DELETE
+- KEY_MEDIA
+- KEY_RECORD
+- KEY_PLAY
+- KEY_FASTFORWARD
+- KEY_REWIND
+- KEY_CHANNELUP
+- KEY_CHANNELDOWN
+- KEY_NEXT
+- KEY_PREVIOUS
+- KEY_EPG
+- KEY_SUBTITLE
+- KEY_LANGUAGE
+- KEY_INFO
+- KEY_ZOOM
+- KEY_MUTE
+- KEY_POWER
+- KEY_MENU
+- KEY_VIDEO
+- KEY_AUDIO
+- KEY_NUMERIC_1
+- KEY_NUMERIC_2
+- KEY_NUMERIC_3
+- KEY_NUMERIC_4
+- KEY_NUMERIC_5
+- KEY_NUMERIC_6
+- KEY_NUMERIC_7
+- KEY_NUMERIC_8
+- KEY_NUMERIC_9
+- KEY_NUMERIC_0
+- KEY_RED
+- KEY_GREEN
+- KEY_YELLOW
+- KEY_BLUE
+- KEY_PVR
+- KEY_RADIO
+
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord3.png)
+
+Do the same for all (or a maximum) buttons of the remote.
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord4.png)
 
-![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord5.png)
+When all the buttons are registered. Press 2 times enter to close the program.
 
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord5.png)
 
 ### 3. Check custom remote event
 ### 4. Configuration file
@@ -113,3 +173,5 @@ However, so that you can change them as you want, the upgrade process doesn't up
 ## B - lircd.conf
 ## C - Lircmap.xml
 ## D - remote.xml
+## E - EXIT / STOP
+## F - PAUSE on OK
