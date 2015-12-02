@@ -20,6 +20,7 @@ This is a project led by several members of the community to share all the Perip
 - Bigben Pad Luxe PS3 : :white_check_mark:
 - Freebox controller : :white_check_mark: (analogique mode)
 - iBuffalo SNES Classic USB Gamepad : :white_check_mark:
+- Logitech Rumblepad 2 USB : :white_check_mark: 
 - Logitech Cordless Rumblepad 2 (with 2.4GHz RF USB dongle) : :white_check_mark: 
 - Logitech Gamepad F310 (USB) : :white_check_mark: 
 - Logitech Wireless Gamepad F710 :  :white_check_mark: 
