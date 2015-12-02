@@ -87,9 +87,13 @@ Press enter to continue.
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord1.png)
 
-Hold down an arbitrary button.
+Press enter to continue.
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord2.png)
+
+Now start pressing buttons on your remote control for approximately one second.
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord3.png)
 
 Enter the name of a button among the following names and press the button on your remote :
 - KEY_LEFT
@@ -142,17 +146,21 @@ And eventually the following one :
 - KEY_PVR
 - KEY_RADIO
 
-![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord3.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord4.png)
 
 Do the same for all (or a maximum) buttons of the remote.
 
-![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord4.png)
-
-When all the buttons are registered. Press 2 times enter to close the program.
-
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord5.png)
 
+When all the buttons are registered, press enter to continue and press an arbitrary button repeatedly as fast as possible. Make sure you keep pressing the SAME button and that you DON'T HOLD the button down!.
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord6.png)
+
+At the end, the program is automatically closed.
+
 If you want to restart, remove the file by running : `rm /tmp/custom.conf` and restart the irrecord.
+
+### 3. Configuration file
 
 Edit the file by running the command : `nano /tmp/custom.conf`
 
@@ -166,14 +174,22 @@ by
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/customremote.png)
 
-Keep the file by running: `mv /tmp/custom.conf /root/.config/lirc/lirc.conf`
+Keep the file by running: `mv /tmp/custom.conf /root/.config/lirc/lircd.conf`
 
 Restart your Recalbox or just run the following command : `/etc/init.d/S25lircd restart`
 
-### 3. Check custom remote event
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/keeprestart.png)
+
+### 4. Check custom remote event
 Type the command `irw`
 
-### 4. Configuration file
+Each time your press a button on the remote, you will see a line with the name of the button.
+
+Press ctrl+c to quit.
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irw.png)
+
+Now start Kodi and check it works ;-)
 
 # III - Advanced configuration
 ## A - Get configuration when upgrading from Recalbox < 3.3.0 beta17
