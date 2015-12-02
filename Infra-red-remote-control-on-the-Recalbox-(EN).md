@@ -96,27 +96,27 @@ Now start pressing buttons on your remote control for approximately one second.
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord3.png)
 
 Enter the name of a button among the following names and press the button on your remote :
-- KEY_LEFT
-- KEY_RIGHT
-- KEY_UP
-- KEY_DOWN
-- KEY_OK
-- KEY_EXIT
-- KEY_PAUSE
-- KEY_STOP
-- KEY_VOLUMEUP
-- KEY_VOLUMEDOWN
-- KEY_INFO
-- KEY_MUTE
-- KEY_POWER
-- KEY_MENU
+- KEY_LEFT (left)
+- KEY_RIGHT (right)
+- KEY_UP (up)
+- KEY_DOWN (down)
+- KEY_OK (ok)
+- KEY_EXIT (back/quit)
+- KEY_PLAY (play and pause)
+- KEY_STOP (stop)
+- KEY_VOLUMEUP (volume up)
+- KEY_VOLUMEDOWN (volume down)
+- KEY_INFO (display information about the playing media)
+- KEY_MUTE (mute volume)
+- KEY_POWER (quit)
+- KEY_MENU (menu)
 
 And eventually the following one :
 - KEY_ENTER
 - KEY_DELETE
 - KEY_MEDIA
 - KEY_RECORD
-- KEY_PLAY
+- KEY_PAUSE
 - KEY_FASTFORWARD
 - KEY_REWIND
 - KEY_CHANNELUP
