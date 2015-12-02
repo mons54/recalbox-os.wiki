@@ -202,11 +202,11 @@ However, so that you can change them as you want, the upgrade process doesn't up
 
 `cd /root/.kodi/userdata`
 
-`wget http://xxx/Lircmap.xml`
+`wget https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/files/ir/Lircmap.xml`
 
 `cd keymaps`
 
-`wget http://xxx/remote.xml`
+`wget https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/files/ir/remote.xml`
 
 ## B - lircd.conf
 ## C - Lircmap.xml
