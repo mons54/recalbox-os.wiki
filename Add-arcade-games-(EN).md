@@ -11,6 +11,9 @@ In order to verify the roms your have, you can use clrmamepro, and use the [[clr
 
 > You have 3 systems in EmulationStation (mame, fba, fba libretro) and one "fake" system Neogeo. With 4 usable emulators cores in the last version of Recalbox. You can chose the core you want to use in [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29)
 
+If you want to gain time, you can find here a list of the most important mame games and their working status on mame and fba_libretro :
+[BestArcade4Recalbox-3.3.0b16_v1.1](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit#gid=131171669&vpid=A179)
+
 #### piFBA
 _Recalbox (all versions)_
 *    pifba is the most powerful arcade emulator on recalbox.  
