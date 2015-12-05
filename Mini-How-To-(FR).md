@@ -55,6 +55,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Scrapez vos jeux avec votre PC | Scrapez vos jeux avec votre PC (FR)]]
 - [[Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows| Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows (FR)]]
 - [[Installation auto de recalbox sans clavier (old 3.2.11)| Installation auto de recalbox sans clavier (FR)]]
+- [[ RPI2 - Augmenter le courant disponible sur les ports usb| RPi2-:-Augmenter-le-courant-disponible-sur-les-ports-USB]]
 
 #### Réseau
 - [[Montez un partage Samba à distance sur le répertoire du système | Monter-a-distance-samba-partage-sur-système- (FR)]]
