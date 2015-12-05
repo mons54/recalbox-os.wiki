@@ -59,6 +59,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Scrape your games with your PC|Scrape your games with your PC (EN)]]
 - [[Access in Read-Only to the recalbox's partitions using Windows|Acces-in-RO-recalbox-partitions-Windows-(EN)]]
 - [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
+- [[RPI2 more power to usb ports| RPI2-more power to usb ports (EN)]]
 
 #### Network 
 - [[Mount a remote samba share on system directory|Mount-a-remote-samba-share-on-system-directory-(EN)]]
