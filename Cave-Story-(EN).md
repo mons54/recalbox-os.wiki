@@ -45,4 +45,7 @@ Add the cave story data directory in the share partition by scp ou winscp to do 
 3) extract the zip file to a directory named something like cave_story or so  
 4) rename the DoConfig.exe to DoConfig.exe.old or so  
 5) upload the entire directory to your recalbox in /recalbox/share/roms/cavestory/  
+`` with winscp under windows  ``  
+``          scp cave_story root@RECALBOXIP:/recalbox/share/roms/cavestory/ (for example under linux)  
+``  
 6) reboot your recalbox and voilà!  
