@@ -13,12 +13,12 @@ Please check first your moonlight version
 ## a.Version >= 3.3.0 beta15
 1. Quit EmulationStation (through SSH or pressing F4)
 2. login as root
-3. `cd /recalbox/scripts/moonlight`
-4. edit Moonlight.sh and set "moonlight_ip=" to the IP you want to stream from. For example, if your PC IP is "192.168.1.1", edit like "moonlight_ip=192.168.1.1", save and quit your text editor
-5. run `./Moonlight.sh pair`, and enter the given digit on your computer
-6. Once paired, run `./Moonlight.sh init` to create rom links for Emulation Station + scraping data
-7. run `./Moonlight.sh map` to configure your controller (single player pad only supported for now, keyboard + mouse work flawlessly)
-8. make sure /recalbox/share/roms/moonlight exists. Otherwise, `mkdir -p /recalbox/share/roms/moonlight`
+3. make sure /recalbox/share/roms/moonlight exists. Otherwise, `mkdir -p /recalbox/share/roms/moonlight`
+4. `cd /recalbox/scripts/moonlight`
+5. edit Moonlight.sh and set "moonlight_ip=" to the IP you want to stream from. For example, if your PC IP is "192.168.1.1", edit like "moonlight_ip=192.168.1.1", save and quit your text editor
+6. run `./Moonlight.sh pair`, and enter the given digit on your computer
+7. Once paired, run `./Moonlight.sh init` to create rom links for Emulation Station + scraping data
+8. run `./Moonlight.sh map` to configure your controller (single player pad only supported for now, keyboard + mouse work flawlessly)
 9. restart EmulationStation and enjoy Moonlight !
 
 ## b.3.3.0 beta7 <= Version < 3.3.0 beta15 **
