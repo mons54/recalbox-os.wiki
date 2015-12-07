@@ -18,7 +18,8 @@ Please check first your moonlight version
 5. run `./Moonlight.sh pair`, and enter the given digit on your computer
 6. Once paired, run `./Moonlight.sh init` to create rom links for Emulation Station + scraping data
 7. run `./Moonlight.sh map` to configure your controller (single player pad only supported for now, keyboard + mouse work flawlessly)
-7. restart EmulationStation and enjoy Moonlight !
+8. make sure /recalbox/share/roms/moonlight exists. Otherwise, `mkdir -p /recalbox/share/roms/moonlight`
+9. restart EmulationStation and enjoy Moonlight !
 
 ## b.3.3.0 beta7 <= Version < 3.3.0 beta15 **
 
