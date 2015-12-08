@@ -18,7 +18,7 @@ With Ⓡ _= Right trigger = TR_, Ⓛ _= Left trigger = TL_ and Ⓗ _= HK = Hotke
 
 On RPI B+ and RPI2 you must connect your buttons as specified by this pinout :  
 
-![rpi2 pinout](https://github.com/DigitalLumberjack/mk_arcade_joystick_rpi/raw/hotkeybtn/wiki/images/mk_joystick_arcade_GPIOsb+-hk.png)
+![rpi2 pinout](https://www.dropbox.com/s/cxxl8fghke7xo4j/mk_joystick_arcade_GPIOsb%2B-hk-V2.jpg?dl=0)
 
 You can connect you button **directly to the ground** as the driver enable _gpio internal pullups_.
 
