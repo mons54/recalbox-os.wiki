@@ -14,6 +14,7 @@ This is a project led by several members of the community to share all the Perip
 - Transcend 8gb class 10 :white_check_mark:
 - Transcend Premium 300x class 10 :  :x:  
 - Verbatim Micro SDHC Card 32GB Class 10 :  :x:
+- Lexar 633x UHC-i 16 GB :  :x:
 
 ### Pad Controller
 - 8BITDO pad collection : :white_check_mark: see [[8bitdo on recalbox|8bitdo on recalbox (EN)]]
@@ -35,6 +36,7 @@ This is a project led by several members of the community to share all the Perip
 - PlayStation 3 GASIA Clone : :white_check_mark: see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 - PlayStation 3 ShanwWan Clone : :white_check_mark: see [[PS3 controllers|PS3-controllers-drivers-(EN)]] 
 - PlayStation 3 Sixaxis (With bluetooth dongle) : :white_check_mark:
+- PlayStation 3 Rock Candy (With bluetooth dongle) : :white_check_mark:
 - PlayStation 4 DualShock 4 (USB): :white_check_mark:
 - RetroUSB SNES pad : :white_check_mark:
 - Saitek P380: :white_check_mark: 
