@@ -34,9 +34,9 @@ Quittez et sauvegardez :
 * Y
 * ENTER
 
-maintenant éditez le fichier **S30emulationstation**
+maintenant éditez le fichier **S31emulationstation**
 
-> nano /etc/init.d/S30emulationstation
+> nano /etc/init.d/S31emulationstation
 
 ajoutez _mount -a_ juste après
 
@@ -53,7 +53,7 @@ Quittez et sauvegardez :
 
 Il ne reste plus qu' à déplacer S30emulationstation pour qu'il démarre après le réseau : 
 
-> mv /etc/init.d/S30emulationstation /ect/init.d/S92emulationstation
+> mv /etc/init.d/S31emulationstation /ect/init.d/S92emulationstation
 
 Redémarrez enfin la recalbox : 
 
