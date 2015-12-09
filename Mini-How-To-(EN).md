@@ -62,7 +62,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[RPI2 more power to usb ports| RPI2-more power to usb ports (EN)]]
 
 #### Network 
-- [[Mount a remote samba share on system directory|Mount-a-remote-samba-share-on-system-directory-(EN)]]
+- [[Load your roms from a network shared folder|Load-your-roms-from-a-network-shared-folder-(EN)]]
 - [[Mount the remote recalbox share directory on your linux|Mount-the-remote-recalbox-share-directory-on-your-linux-(EN)]]
 - [[Manual IP settings|Manual-IP-settings-(EN)]]
 - [[Identify your recalbox's IP on your network|Identify your recalbox's IP on your network (EN)]]
