@@ -49,7 +49,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Star Fox 64  |   PAL | :white_check_mark:  |  :eight_pointed_black_star:  |  :white_check_mark:  |
 | Star Soldier Vanishing Earth  |   ? | :eight_pointed_black_star:  |  :white_check_mark:  |  :white_check_mark:|
 | Star Wars Episode 1 : Racer (E)  |   PAL | ? |  ?  |  ?  |
-| Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  :eight_pointed_black_star: lags with a lot or race  |  :eight_pointed_black_star: main menu lag, race are OK  |
+| Star Wars - Shadows of the Empire (usa) (V1.2)  |   NTSC | :x: |  :eight_pointed_black_star: <br>lags with a lot or race  |  :eight_pointed_black_star: <br>main menu lag, race are OK  |
 | Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |  ?  |
 | Yoshi's Story  |   PAL | :x: |  ?  |   :eight_pointed_black_star: <br>(glitches sprites after some use)  |
 | The Legend of Zelda - The Ocarina of Time   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
