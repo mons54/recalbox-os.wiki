@@ -14,7 +14,7 @@ Retrouvez la portable de Bandai, en noir et blanc et en couleur !
 ### NeoGeo
 ### NeoGeo Pocket Color
 ### Vectrex
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Vectrex-Console-Set.png/192px-Vectrex-Console-Set.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Vectrex-Console-Set.png/192px-Vectrex-Console-Set.png)  
 [https://en.wikipedia.org/wiki/Vectrex](https://en.wikipedia.org/wiki/Vectrex)
 ### Game And Watch
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Game_%26_Watch.png/250px-Game_%26_Watch.png)  
