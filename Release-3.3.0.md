@@ -6,20 +6,23 @@ Téléchargez le à l'adresse <a href="https://github.com/digitalLumberjack/reca
 
 
 ## Les nouveaux systèmes : 
-* Wonderswan Color
-* Lutro libretro core (LUA framework)
-* NeoGeo
-* NeoGeo Pocket Color
-* Vectrex
-* Game And Watch
-* Lynx
-* PRBoom
-* Atari 7800
-* Tgbdual
-* NXengine - Cavestory
-* SuperGrafx
-* Moonlight - Streaming nvidia
-* mame2003 - utilisé par defaut pour mame
+### Wonderswan Color
+Retrouvez la portable de Bandai, en noir et blanc et en couleur !  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/WonderSwan-Color-Blue-Left.jpg/175px-WonderSwan-Color-Blue-Left.jpg)  
+[https://en.wikipedia.org/wiki/WonderSwan](https://en.wikipedia.org/wiki/WonderSwan)
+### Lutro libretro core (LUA framework)
+### NeoGeo
+### NeoGeo Pocket Color
+### Vectrex
+### Game And Watch
+### Lynx
+### PRBoom
+### Atari 7800
+### Tgbdual
+### NXengine - Cavestory
+### SuperGrafx
+### Moonlight - Streaming nvidia
+### mame2003 - utilisé par defaut pour mame
 
 ## Les systèmes mis à jour : 
 * libretro-fba 0.2.97.37
