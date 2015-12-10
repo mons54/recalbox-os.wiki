@@ -7,6 +7,8 @@ If you have a mame emulator in 3.1 version, it will run roms in their 3.1 versio
 
 In order to verify the roms your have, you can use clrmamepro, and use the [[clrmamepro tutorial|Check-your-roms-version-with-clrmamepro-(EN)]]
 
+Or you can read the [[Easy Arcade on Recalbox]] page which will guide you through the most easy configuration for arcade games on recalbox
+
 ### Let's present the different way to emulate arcade games on the recalbox : 
 
 > You have 3 systems in EmulationStation (mame, fba, fba libretro) and one "fake" system Neogeo. With 4 usable emulators cores in the last version of Recalbox. You can chose the core you want to use in [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29)
