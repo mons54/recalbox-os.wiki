@@ -83,4 +83,4 @@ _Recalbox (since v3.3.0-b15)_
 
 
 ##### Neogeo system    
-> the Neogeo  system is not an emulator itself. You need to configure the core to use, in [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29). This will allow you to visually separate the NeoGeo games, to the other arcade games, they will appear as a dedicated system in the inferface
+The Neogeo  system is not an emulator itself. You need to configure the core to use in [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29). This will allow you to visually separate the NeoGeo games from the other arcade games, they will appear as a dedicated system in Emulation Station
