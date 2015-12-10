@@ -1,0 +1,81 @@
+# Introduction (recalbox 3.3.0b17)
+
+Ce tutoriel est destiné aux débutants, afin de les aider à jouer facilement aux jeux arcade sur Recalbox.
+
+L'arcade est depuis longtemps l'émulation la plus compliquée à cause de sa nature : Les bornes d'arcade n'utilisent pas toutes le même hardware, et doivent donc toutes être émulées indépendamment. Imaginez que vous voulez jouer à 5 jeux d'arcade différents, vous pourriez avoir à utiliser cinq émulateurs différents. Alors que si vous souhaitez jouer à cinq jeux SNES vous pourrez utiliser un seul et même émulateur SNES.
+
+Et c'est pour cela que MAME a été inventé : Mame peut être assimilé à un meta-émulateur, rassemblant les différents émulateurs de chaque borne d'arcade en un seul système, ce qui permet à l'utilisateur de jouer facilement à des jeux d'arcade sans aucune connaissance du hardware de la borne d'arcade faisant tourner ceux ci.
+
+Ce n'est pas un petit exploit, et c'est pourquoi MAME est si compliqué à utiliser.
+
+
+# Principes généraux de l'émulation MAME
+
+Il n'y a que deux principes généraux à comprendre pour utiliser facilement MAME sur votre Recalbox : les romsets et les fichiers de BIOS/drivers
+
+## Les romsets
+
+Un romset est l'ensemble des différentes roms de jeux émulés par une version donné de MAME.
+Un romset contient des roms parents qui sont des roms contenant la version 'principale' d'un jeu et des roms clones qui sont des versions 'alternatives' des roms parents. Comme vous vous en doutez, dans la plupart des cas on peut se débarasser des roms clones pour n'utiliser que les roms principales (ou parent)
+
+La majorité du code utilisé pour faire fonctionner ces roms de jeux est inclus dans l'exécutable de MAME. Malheureusement, cela veut dire qu'il y a une relation forte et interdépendante entre une version de MAME et les versions des roms de jeux : quand une nouvelle version de MAME sort, il est parfois nécessaire pour les développeurs d'updater les roms de jeux pour qu'elles fonctionnent parfaitement avec la nouvelle version de l'émulateur
+
+Pour dire les choses simplement : si vous utilisez une version précise de l'émulateur MAME, par exemple la version 0.78, vous devez récupérer et utiliser la version 0.78 du romset. Certains jeux d'un autre romset peuvent marcher avec votre version 0.78 de MAME mais **le seul moyen d'être absolument sûr que la grande majorité des jeux fonctionnent est de toujours utiliser une version de MAME avec le romset de même version**.
+
+Pour des version récentes de MAME (comme celle utilisée par fba_libretro) il y a de moins en moins de roms de jeux mises à jour et il est parfois possible  d'utiliser un romset plus ancien et d'avoir tout de même la plupart de jeux jouables.
+
+##  BIOS / Drivers
+
+Certains roms de jeux d'un romset peuvent nécessiter des fichiers de BIOS, le cas le plus connu étant les jeux neogeo. Utilisons ceux ci comme exemple :
+Si vous voulez utiliser des jeux neogeo, vous allez devoir copier le fichier de BIOS/driver (dans ce cas neogeo.zip) dans le même répertoire que la rom du jeu. C'est tout !
+
+Bien sûr si vous utilisez des sous répertoires pour vos jeux (genre ou hardware par exemple), vous devrez copier les fichiers de BIOS dans chaque répertoire contenant des jeux qui les nécessitent. **Etant donné que ces fichiers de BIOS sont plutôt petits en taille, il est plus simple de les copiers tous dans chacun de vos sous-répertoire.**
+
+Où trouver ces fichiers de BIOS me dites vous ? Eh bien c'est plutôt simple : dans votre romset !
+
+Si un jeu ne se lance pas et revient directement à l'écran d'Emulation Station, essayer de trouver le BIOS correspondant et copier le dans le répertoire de votre rom de jeu.
+
+
+# L'emulation arcade sur Recalbox
+
+Comme la page wiki [Ajoutez des jeux arcades](https://github.com/recalbox/recalbox-os/wiki/Ajoutez-des-jeux-d'arcade-%28FR%29) l'explique, il y a plusieurs émulateurs arcade inclus dans Recalbox.
+
+Nous n'aurons besoin que de deux d'entre eux pour lancer la majorité des jeux arcades sur votre Raspberry Pi.
+
+Ces deux systèmes sont :
+
+* Mame
+_mame/romset version :_ 0.78
+_répertoire des roms :_ mame
+
+* FBA_libretro
+
+FBA est une version alternative de MAME (émulant moins de bornes d'arcade) mais il fonctione suivant les mêmes principes que je je viens juste d'expliquer.
+_mame/romset version :_ 0.167
+_répertoire des roms:_ fba_libretro
+
+Certains jeux ne fonctionneront sur Recalbox qu'avec Mame et d'autres qu'avec FBA_libretro.
+
+Suivez le document [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) pour déterminer quel est le bon émulateur pour le jeu auquel vous souhaitez jouer.
+
+Vous n'êtes plus qu'à quelques minutes avant de jouer à des jeux d'arcade excellents sur votre Recalbox :
+
+* Téléchargez le romset complet pour mame : c'est le romset 0.78
+
+* Téléchargez le romset complet pour fba_libretro : c'est le romset 0.167 mais vous pouvez aussi utiliser le romset 0.161 qui devrait bien marcher
+
+*  Copiez les fichiers de BIOS/drivers du romset 0.78 pour MAME dans le répertoire des roms mame, la liste complète de ces fichiers est la suivante :
+_acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.ZIP, megatech.ZIP, neogeo.ZIP, nss.ZIP, pgm.ZIP, playch10.ZIP, skns.ZIP, stvbios.ZIP, taitofx1.ZIP, tps.ZIP_
+* Copiez les fichiers de BIOS/drivers du romset 0.167 ou 0.161 pour fba_libretro dans le répertoire des roms fba_libretro, je n'ai eu besoin que de deux d'entre eux : _neogeo.ZIP_ et _pgm.ZIP_
+
+* Vérifiez dans le document [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) quel est le bon émulateur à utiliser pour le jeu que vous souhaitez émuler :
+** si le jeu est dans l'onglet mame, copiez la rom du jeu depuis votre romset 0.78 vers votre répertoire de roms mame
+** si le jeu est dans l'onglet fba_libretro, copiez la rom du jeu depuis votre romset 0.167 ou 0.161 vers votre répertoire de roms fba_libretro
+** si le jeu est dans l'onglet not found or not working tab, devinez quoi ?
+** JOUEZ ! (ou pas)
+
+
+# Trucs supplémentaires
+
+* Si vous voulez cacher vos fichiers de BIOS dans Emulation Station, renommez les avec une extension .ZIP (extension .zip passée en majuscules) and enlevez l'usage des .ZIP pour le système arcade correspondant dans votre fichier es_system.cfg
+* Rappelez vous, si voyus voulez utiliser des sous répertoires dans vos répertoires de roms, faites une copiez des fichiers de BIOS/drivers dans chacun des sous-répertoires et déplacez ensuite vos jeux dans les sous-répertoires
