@@ -54,7 +54,7 @@ _Recalbox (since v3.3.0-beta-11)_
 #### libretro FBA  
 *  libretro FBA is a libretro version of FBA. It brings new games compatibility and is only available on RPI2. For exemple, it's the only one can lauch capcom [CPSIII](https://en.wikipedia.org/wiki/CP_System_III#List_of_games) games.
 
-_Recalbox (since v3.2.11)_
+_Recalbox (v3.2.11)_
 * It uses the FBA romset version : *FBA 0.2.97.30** which is based on MAME 0.154 (Jul 2014)
  * Size : 9.15GB
  * Romsets emulated : 3 369 (includes clones etc...)
@@ -66,7 +66,7 @@ _Recalbox (since v3.2.11)_
 * You can find the list of compatible games in your recalbox at  [/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt)
 * You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/fba_libretro/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/clrmamepro/fbalibretro.dat)
 
-_Recalbox (since v3.3.0-b7)_
+_Recalbox (v3.3.0-b7 to v3.3.0-b14)_
 * It uses the FBA romset version : *FBA 0.2.97.36* which is based on MAME 0.161(April 2015)
  * Romsets emulated : 3 743 (includes clones etc...)
  * Active Sets 3743/3743
@@ -75,7 +75,7 @@ _Recalbox (since v3.3.0-b7)_
  * ·Others 533/533
  * ·BIOS 6/6  
 
-_Recalbox (since v3.3.0-beta-15)_
+_Recalbox (since v3.3.0-b15)_
 * It uses the FBA romset version : *FBA 0.2.97.37* which is based on MAME 0.167(November 2015)
 * You can find the changelog at [fbalpha changelog](http://www.fbalpha.com/view/227/)
 * You can find the list of compatible games in your recalbox at [/libretro/libretro-fba/blob/master/gamelist.txt](https://github.com/libretro/libretro-fba/blob/master/gamelist.txt)
