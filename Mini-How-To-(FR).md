@@ -3,6 +3,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 
 #### Jeux
 - [[Configuration des shaders | Shaders-configuration-(FR)]]
+- [[L'arcade facile sur Recalbox]]
 - [[Ajoutez des jeux d'arcade | Ajoutez des jeux d'arcade (FR)]]
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
