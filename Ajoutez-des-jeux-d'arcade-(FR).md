@@ -7,6 +7,8 @@ Pour vérifier cette compatibilité, vous devez utiliser clrmamepro et le [[tuto
 Si vous voulez gagner du temps, vous pouvez trouver ici la list des jeux mame les plus importants et leur état de fonctionnement sur mame et fba_libretro :
 [BestArcade4Recalbox-3.3.0b16_v1.1](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit#gid=131171669&vpid=A179)
 
+Si vous êtes débutants la page suivante vous expliquera la configuration la plus simple pour jouer rapidement à des jeu arcade : [[L'arcade facile sur Recalbox]]
+
 ### Il y a quatre systèmes différents pour émuler les jeux d'arcade sur la RecalBox:
 
 #### piFBA
