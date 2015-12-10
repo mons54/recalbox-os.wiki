@@ -10,7 +10,7 @@ Pour vérifier la compatibilité de vos jeux, vous pouvez utiliser clrmamepro et
 
 
 ## Tous les émulateurs arcades sur la Recalbox
-> Vous pouvez maintenant utiliser jusqu'à quatre émulateurs arcade différents dans la dernière version de Recalbox (mame, imame4all, piFba, fba libretro) and émulateur "simulé" Neogeo. Vous pouvez choisir le core que vous souhaitez utiliser dans [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29)
+> Vous pouvez maintenant utiliser jusqu'à quatre émulateurs arcade différents dans la dernière version de Recalbox (mame, imame4all, piFba, fba libretro) and émulateur "simulé" Neogeo. Vous pouvez choisir le core que vous souhaitez utiliser dans [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29)
 
 
 #### piFBA
@@ -83,5 +83,5 @@ _Recalbox (depuis la v3.3.0-b15)_
 
 
 ##### Neogeo (simulé)    
-> Le système Neogeo n'est pas un émulateur en soit. Vous devez configurer le core que vous utiliserez dans [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29). 
+Le système Neogeo n'est pas un émulateur en soit. Vous devez configurer le core que vous utiliserez dans [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29). 
 Ceci vous permettra d'isoler séparemment les jeux neogeo des autres jeux d'arcade, ils apparaitront alors comme un système dédié dans EmulationStation
