@@ -1,4 +1,4 @@
-This page is the follow-up to [[Easy Arcade on Recalbox]]
+This page is the follow-up to [[Easy Arcade on Recalbox|Easy Arcade on Recalbox (EN)]]
 
 ## BestArcade4Recalbox 
 
