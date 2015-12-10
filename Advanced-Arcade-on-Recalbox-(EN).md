@@ -1,6 +1,6 @@
 This page is the follow-up to [[Easy Arcade on Recalbox]]
 
-## BestArcade4Reclabox 
+## BestArcade4Recalbox 
 
 You can find here a list of the most important mame games and their working status on mame and fba_libretro :
 [BestArcade4Recalbox-3.3.0b16_v1.1](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit#gid=131171669&vpid=A179)
