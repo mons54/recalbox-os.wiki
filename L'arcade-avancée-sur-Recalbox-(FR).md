@@ -1,4 +1,4 @@
-Cette page est la suite de [[L'arcade facile pour Recalbox||L'arcade facile pour Recalbox (FR)]]
+Cette page est la suite de [[L'arcade facile pour Recalbox|L'arcade facile pour Recalbox (FR)]]
 
 ## BestArcade4Recalbox
 Vous pouvez trouver ici la liste des jeux mame les plus importants et leur état de fonctionnement sur mame et fba_libretro :
