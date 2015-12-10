@@ -33,7 +33,7 @@ So if a game doesn't launch and goes back right away to the Emulation Station sc
 
 # Arcade Emulation on Recalbox
 
-As the [https://github.com/recalbox/recalbox-os/wiki/Add-arcade-games-%28EN%29](Add arcade games) wiki page for recalbox explains to us there are several arcade emulators included in recalbox.
+As the [[Add arcade games on recalbox|Add-arcade-games-(EN)]] wiki page for recalbox explains to us there are several arcade emulators included in recalbox.
 Just using two of them will be enough for running the majority of games on your Raspberry Pi.
 
 Those two systems are :
@@ -49,7 +49,7 @@ _roms folder :_ fba_libretro
 
 Now some games will only work on Recalbox with Mame and some others only with FBA_libretro.
 
-As a guideline, please use the [https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing](BestArcade4Recalbox) document to get the correct emulator to use for each game
+As a guideline, please use the (BestArcade4Recalbox)[https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing] document to get the correct emulator to use for each game
 
 You're now just a few steps away from playing some awesome arcade games on your recalbox :
 * Download the full romset for mame: this is the 0.78 romset
