@@ -45,13 +45,13 @@ Nous n'aurons besoin que de deux d'entre eux pour lancer la majorité des jeux a
 Ces deux systèmes sont :
 
 - Mame
-* _mame/romset version :_ 0.78
-* _répertoire des roms :_ mame
+  * _mame/romset version :_ 0.78
+  * _répertoire des roms :_ mame
 
 - FBA_libretro
-* FBA est une version alternative de MAME (émulant moins de bornes d'arcade) mais il fonctione suivant les mêmes principes que je je viens juste d'expliquer.
-* _mame/romset version :_ 0.167
-* _répertoire des roms:_ fba_libretro
+  * FBA est une version alternative de MAME (émulant moins de bornes d'arcade) mais il fonctione suivant les mêmes principes que je je viens juste d'expliquer.
+  * _mame/romset version :_ 0.167
+  * _répertoire des roms:_ fba_libretro
 
 Certains jeux ne fonctionneront sur Recalbox qu'avec Mame et d'autres qu'avec FBA_libretro.
 
@@ -69,9 +69,9 @@ _acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.
 - Copiez les fichiers de BIOS/drivers du romset 0.167 ou 0.161 pour fba_libretro dans le répertoire des roms fba_libretro, je n'ai eu besoin que de deux d'entre eux : _neogeo.ZIP_ et _pgm.ZIP_
 
 - Vérifiez dans le document [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) quel est le bon émulateur à utiliser pour le jeu que vous souhaitez émuler :
-* si le jeu est dans l'onglet mame, copiez la rom du jeu depuis votre romset 0.78 vers votre répertoire de roms mame
-* si le jeu est dans l'onglet fba_libretro, copiez la rom du jeu depuis votre romset 0.167 ou 0.161 vers votre répertoire de roms fba_libretro
-* si le jeu est dans l'onglet not found or not working tab, devinez quoi ?
+  * si le jeu est dans l'onglet mame, copiez la rom du jeu depuis votre romset 0.78 vers votre répertoire de roms mame
+  * si le jeu est dans l'onglet fba_libretro, copiez la rom du jeu depuis votre romset 0.167 ou 0.161 vers votre répertoire de roms fba_libretro
+  * si le jeu est dans l'onglet not found or not working tab, devinez quoi ?
 * JOUEZ ! (ou pas)
 
 
