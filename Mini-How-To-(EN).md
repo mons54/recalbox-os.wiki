@@ -4,7 +4,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 #### Games
 - [[Shaders configuration|Shaders-configuration-(EN)]]
 - [[Easy Arcade on Recalbox (EN)]]
-- [[Add arcade games on recalbox|Add-arcade-games-(EN)]]
+- [[Advanced Arcade on Recalbox|Advanced Arcade on Recalbox (EN)]]
 - [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
 - [[Add system bios|Add-system-bios-(EN)]]
 - [[Management multi-disc in PS1 games|How to switch multi-disc PS1 games-(EN)]]
