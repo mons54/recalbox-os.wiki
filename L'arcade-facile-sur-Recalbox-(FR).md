@@ -38,7 +38,7 @@ Si un jeu ne se lance pas et revient directement à l'écran d'Emulation Station
 
 ## L'emulation arcade sur Recalbox
 
-Comme la page wiki [Ajoutez des jeux arcades](https://github.com/recalbox/recalbox-os/wiki/Ajoutez-des-jeux-d'arcade-%28FR%29) l'explique, il y a plusieurs émulateurs arcade inclus dans Recalbox.
+Comme la page wiki [[L'arcade avancée sur Recalbox|L'arcade-avancée-sur-Recalbox-(FR)]] l'explique, il y a plusieurs émulateurs arcade inclus dans Recalbox.
 
 Nous n'aurons besoin que de deux d'entre eux pour lancer la majorité des jeux arcades sur votre Raspberry Pi.
 
