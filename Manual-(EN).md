@@ -1,5 +1,5 @@
 # recalbox 3.3.X
-## Manual v1.0.7
+## Manual v1.0.8
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
@@ -322,7 +322,7 @@ Don’t hesitate to talk about your favorite games in the recalbox forum !
 http://blog.recalbox.fr/forums/
 
 ### <a name='network-arcade'></a>B - Arcade games
-If you want to add arcade games on your recalbox, you should read the mini how to [[Add Arcade Games|Add-arcade-games-(EN)]] and learn how to [[check your roms version|Check-your-roms-version-with-clrmamepro-(EN)]].   
+If you want to add arcade games on your recalbox, you should read the mini how to [[Easy Arcade on Recalbox|Easy-Arcade-on-Recalbox-(EN)]] and learn how to [[check your roms version|Check-your-roms-version-with-clrmamepro-(EN)]].   
 Then you can also enable the [[Neogeo Unibios|Use-Neogeo-Unibios-(EN)]] to have more options in your games.
 
 ### <a name='network-scummvm'></a>C - Scummvm games
