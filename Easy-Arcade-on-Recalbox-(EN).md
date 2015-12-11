@@ -33,7 +33,7 @@ So if a game doesn't launch and goes back right away to the Emulation Station sc
 
 # Arcade Emulation on Recalbox
 
-As the [[Add arcade games on recalbox|Add-arcade-games-(EN)]] wiki page for recalbox explains to us there are several arcade emulators included in recalbox.
+As the [[Advanced Arcade on recalbox|Advanced-Arcade-on-Recalbox-(EN)]] wiki page for recalbox explains to us there are several arcade emulators included in recalbox.
 Just using two of them will be enough for running the majority of games on your Raspberry Pi.
 
 Those two systems are :
