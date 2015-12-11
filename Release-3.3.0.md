@@ -6,27 +6,20 @@ Téléchargez le à l'adresse <a href="https://github.com/digitalLumberjack/reca
 
 
 ## Les nouveaux systèmes : 
-### Wonderswan Color
-Retrouvez la portable de Bandai, en noir et blanc et en couleur !  
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/WonderSwan-Color-Blue-Left.jpg/175px-WonderSwan-Color-Blue-Left.jpg)  
-[https://en.wikipedia.org/wiki/WonderSwan](https://en.wikipedia.org/wiki/WonderSwan)
-### Lutro libretro core (LUA framework)
-### NeoGeo
-### NeoGeo Pocket Color
-### Vectrex
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Vectrex-Console-Set.png/192px-Vectrex-Console-Set.png)  
-[https://en.wikipedia.org/wiki/Vectrex](https://en.wikipedia.org/wiki/Vectrex)
-### Game And Watch
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Game_%26_Watch.png/250px-Game_%26_Watch.png)  
-[https://en.wikipedia.org/wiki/Game_%26_Watch](https://en.wikipedia.org/wiki/Game_%26_Watch)
-### Lynx
-### PRBoom
-### Atari 7800
-### Tgbdual
-### NXengine - Cavestory
-### SuperGrafx
-### Moonlight - Streaming nvidia
-### mame2003 - utilisé par defaut pour mame
+* Wonderswan Color
+* Lutro : LUA framework
+* NeoGeo
+* NeoGeo Pocket Color
+* Vectrex
+* Game And Watch
+* Lynx
+* PRBoom
+* Atari 7800
+* Tgbdual
+* NXengine - Cavestory
+* SuperGrafx
+* Moonlight - Streaming nvidia
+* mame2003 - utilisé par defaut pour mame
 
 ## Les systèmes mis à jour : 
 * libretro-fba 0.2.97.37
@@ -35,16 +28,15 @@ Retrouvez la portable de Bandai, en noir et blanc et en couleur !
 * atari 2600 stella core for 2 players support
 
 
-## Kodi :
 
 ## Features : 
-### Shadersets
-### Favoris
-### Support des manettes dans kodi
-### Recalbox Manager
-### Virtual Gamepad
-### Cheats
-### Silent Install
+* Shadersets - set de shaders automatiquement optimisé pour chaque systeme
+* Favoris - Ajoutez vos jeux en favoris
+* Support des manettes dans kodi
+* Recalbox Manager - configurez votre recalbox depuis son interface web
+* Virtual Gamepad - jouez avec votre smartphone !
+* Cheats - trichez !
+* Silent Install - installation automatique de recalbox (plus besoin du clavier)
 
 
 
