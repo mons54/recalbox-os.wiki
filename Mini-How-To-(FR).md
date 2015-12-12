@@ -36,6 +36,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Connectez manuellement votre contrôleur de bluetooth avec hcitool et hidd | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
 - [[Testez votre joystick avec jstest | Testez-votre-joystick-avec-jstest-(FR)]]
 - [[Les contrôleurs GPIO | GPIO-controllers-(FR)]]
+- [[Touches du clavier via GPIO | Touches-du-clavier-via-GPIO-(FR)]]
 - [[Jouez avec votre manette originale en utilisant DB9 | DB9-controllers-(FR)]]
 - [[Jouez avec votre manette originale en utilisant Gamecon | Contrôleur-Gamecon-(FR)]]
 - [[Jouez avec votre smartphone en utilisant Virtual Gamepad | Virtual-Gamepad-(FR)]]
