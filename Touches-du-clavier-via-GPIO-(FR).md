@@ -2,7 +2,7 @@ Recalbox comporte le module retrogame sous le nom de **recalbox-retrogame** qui 
 
 Ce module va permettre d'utiliser les GPIO afin de reproduire le comportement d'un vrai clavier USB sous Recalbox.
 
-_**Attention : Ne fonctionne que si on retrouve la ligne `controllers.gpio.enabled=0` dans recalbox.conf**_
+_**Attention : Ne fonctionne que si on retrouve la ligne**_ `controllers.gpio.enabled=0` _**dans recalbox.conf**_
 
 ## Exemples
 
@@ -23,3 +23,13 @@ Il faut utiliser des boutons poussoir (qui remonte après un appui) et relier un
 ### Script
 
 Afin de lancer automatiquement le module au démarrage de Recalbox il est important d'ajouter un script.
+
+1. Créer un script "S99retrogame"
+2. Ajouter y les deux lignes de codes suivantes : 
+```   
+/usr/bin/recalbox-retrogame
+exit 0
+```
+3. Donner lui les droits : `chmod 775 /etc/init.d/S99retrogame`
+4. Placer le dans : `/etc/init.d/`
+5. Rebooter et vérifier en SSH (via Putty par exemple) si le module c'est bien lancé grâce à la commande : `ps aux|grep recalbox-retrogame`. Si la commande retourne un identifiant c'est que vous avez réussi :+1: 
