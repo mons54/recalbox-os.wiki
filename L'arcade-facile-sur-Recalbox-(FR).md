@@ -33,7 +33,7 @@ Bien sûr si vous utilisez des sous répertoires pour vos jeux (genre ou hardwar
 
 Où trouver ces fichiers de BIOS me dites vous ? Eh bien c'est plutôt simple : dans votre romset !
 
-Si un jeu ne se lance pas et revient directement à l'écran d'Emulation Station, essayer de trouver le BIOS correspondant et copier le dans le répertoire de votre rom de jeu.
+Si un jeu ne se lance pas et revient directement à l'écran d'Emulation Station, essayez de trouver le BIOS correspondant et copier le dans le répertoire de votre rom de jeu.
 
 
 ## L'emulation arcade sur Recalbox
@@ -77,6 +77,6 @@ _acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.
 
 ## Trucs supplémentaires
 
-* Si vous voulez cacher vos fichiers de BIOS dans Emulation Station, renommez les avec une extension .ZIP (extension .zip passée en majuscules) and enlevez l'usage des .ZIP pour le système arcade correspondant dans votre fichier es_system.cfg
+* Si vous voulez cacher vos fichiers de BIOS dans Emulation Station, renommez les avec une extension .ZIP (extension .zip passée en majuscules) et enlevez l'usage des .ZIP pour le système arcade correspondant dans votre fichier es_system.cfg
 
-* Rappelez vous, si voyus voulez utiliser des sous répertoires dans vos répertoires de roms, faites une copiez des fichiers de BIOS/drivers dans chacun des sous-répertoires et déplacez ensuite vos jeux dans les sous-répertoires
+* Rappelez vous, si vous voulez utiliser des sous répertoires dans vos répertoires de roms, faites une copie des fichiers de BIOS/drivers dans chacun des sous-répertoires et déplacez ensuite vos jeux dans les sous-répertoires
