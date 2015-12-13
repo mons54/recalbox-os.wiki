@@ -54,7 +54,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Tom and Jerry in Fists of Furry (usa)  |   NTSC | :x: |  ?  |  ?  |
 | Yoshi's Story  |   PAL | :x: |  ?  |   :eight_pointed_black_star: <br>(glitches sprites after some use)  |
 | The Legend of Zelda - The Ocarina of Time   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
-| The Legend of Zelda - Majora's Mask   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
+| The Legend of Zelda - Majora's Mask   |   PAL | :x: |   :white_check_mark: |  :eight_pointed_black_star: (A lot of Random frezze) |
 <br>
 <br>
 <br>
