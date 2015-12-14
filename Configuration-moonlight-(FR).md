@@ -1,3 +1,5 @@
+###Ce wiki n'est plus à jour, veuillez vous référer à la version anglaise : https://github.com/recalbox/recalbox-os/wiki/Setup-moonlight-%28EN%29
+
 #**1 - Intro**
 
 Ce tutoriel a pour but de paramétrer Moonlight sur la Recalbox
