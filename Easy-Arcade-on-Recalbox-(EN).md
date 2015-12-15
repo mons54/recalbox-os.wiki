@@ -76,7 +76,7 @@ _acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.
 * PLAY ! (or not)
 
 
-# Further Tricks
+## Further Tricks
 
 * If you want to hide your BIOS  files in Emulation Station, just rename them with a .ZIP extension (putting the zip extension in caps) and remove .ZIP use for the related arcade system in es_system.cfg
 
