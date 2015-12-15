@@ -57,6 +57,14 @@ Certains jeux ne fonctionneront sur Recalbox qu'avec Mame et d'autres qu'avec FB
 
 Suivez le document [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) pour déterminer quel est le bon émulateur pour le jeu auquel vous souhaitez jouer.
 
+
+# Configurons votre recalbox !
+
+Tout d'abord téléchargez les full romsets pour les deux émulateurs : romset 0.78 pour mame et romset 0.167 pourr fba_libretro (éventuellement le romset 0.161 devrait fonctionner sans problème).  
+Si vous avez besoin d'aide, demandez sur l'IRC Recalbox.  
+Vous préféreriez surement télécharger chaque jeu un par un car les full romsets ont une taille plutôt énorme, mais il est rarement facile de trouver des roms individuelles et d'être sûr qu'elles sont dans la bonne version.  
+Les full romsets sont le seul moyen sûr d'éviter les prises de tête !
+
 Vous n'êtes plus qu'à quelques minutes avant de jouer à des jeux d'arcade excellents sur votre Recalbox :
 
 - Téléchargez le romset complet pour mame : c'est le romset 0.78
