@@ -19,6 +19,7 @@ _Recalbox (all versions)_
 * It uses the FBA romset version : **FBA 0.2.96.71** which is based on MAME 0.114 (April 2007)
  * Size : 3.62GB
  * Romsets emulated : 684 (no clones in this)
+* _roms folder :_ fba
 *    You can find the list of compatible games in your recalbox at [/recalbox/share/roms/fba/clrmamepro/piFBA_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba/clrmamepro/piFBA_gamelist.txt)
 *    You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/fba/clrmamepro/fba_029671_od_release_10_working_roms.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba/clrmamepro/fba_029671_od_release_10_working_roms.dat)
 
@@ -34,6 +35,7 @@ _Recalbox (all versions)_
  * ·Others 690/690
  * ·BIOS 1/1
  * _(If one game doesn't work on romset 0.37b5, you can try the romset mame 0.81 version)_
+* _roms folder :_ mame
 * You can find the list of compatible games in your recalbox at  [/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt)
 * You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/mame/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all.dat)
 
@@ -48,6 +50,7 @@ _Recalbox (since v3.3.0-beta-11)_
  * ·Clones 2039/2039
  * ·Others 1624/1624
  * ·BIOS 1/1
+* _roms folder :_ mame
 * You can find the list of compatible games in your recalbox at _(coming soon)_
 * You can find the .dat file with rom checksum for clrmamepro at [/recalbox/recalbox-os/master/wiki/dat/mame2003.dat](https://raw.githubusercontent.com/recalbox/recalbox-os/master/wiki/dat/mame2003.dat)
 
@@ -63,6 +66,7 @@ _Recalbox (v3.2.11)_
  * ·Clones 2146/2146
  * ·Others 508/508
  * ·BIOS 5/5  
+* _roms folder :_ fba_libretro
 * You can find the list of compatible games in your recalbox at  [/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt)
 * You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/fba_libretro/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/clrmamepro/fbalibretro.dat)
 
