@@ -90,3 +90,5 @@ _acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.
 * Si vous voulez cacher vos fichiers de BIOS dans Emulation Station, renommez les avec une extension .ZIP (extension .zip passée en majuscules) et enlevez l'usage des .ZIP pour le système arcade correspondant dans votre fichier es_system.cfg
 
 * Rappelez vous, si vous voulez utiliser des sous répertoires dans vos répertoires de roms, faites une copie des fichiers de BIOS/drivers dans chacun des sous-répertoires et déplacez ensuite vos jeux dans les sous-répertoires
+
+* Lire [[L'arcade avancée sur Recalbox | L'arcade avancée sur Recalbox (FR)]]
