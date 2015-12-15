@@ -51,9 +51,15 @@ Now some games will only work on Recalbox with Mame and some others only with FB
 
 As a guideline, please use the [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) document to get the correct emulator to use for each game
 
+
+# Let's configure your recalbox !
+
+First download the full romsets for both emulators : romset 0.78 for mame and romset 0.167 for fba_libretro (alternativelly 0.161 should work fine).
+If you need help, you can ask on Recalbox IRC.
+You may rather download each game one by one because full romsets are quite large, but it's usually not easy to find individual roms and to be sure that they are in the right version.
+Full romsets are the only way to avoid headaches !
+
 You're now just a few steps away from playing some awesome arcade games on your recalbox :
-* Download the full romset for mame: this is the 0.78 romset
-* Download the full romset for FBA_libretro : this is the 0.167 romset for fba_libretro but you could also use the 0.161, it should work fine
 * Copy the BIOS/Drivers files for MAME into the mame roms folder, here is the complete list :
 _acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.ZIP, megatech.ZIP, neogeo.ZIP, nss.ZIP, pgm.ZIP, playch10.ZIP, skns.ZIP, stvbios.ZIP, taitofx1.ZIP, tps.ZIP_
 * Copy the BIOS/Drivers files for FBA_libretro into the fba_libretro roms folder, I only needed two of them : _neogeo.ZIP_ and _pgm.ZIP_
