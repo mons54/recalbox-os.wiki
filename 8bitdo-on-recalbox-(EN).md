@@ -7,7 +7,7 @@ List of supported ![8bitdo](http://www.8bitdo.com/images/logo.png) controllers :
 | [NES30 PRO](http://www.8bitdo.com/nes30pro/)      | [1.62](http://www.8bitdo.com/nes30pro/Firmware.html) | :white_check_mark: | :white_check_mark: | POWER 
 | [FC30 PRO](http://www.8bitdo.com/fc30pro/)      | [1.62](http://www.8bitdo.com/fc30pro/Support.html) | :white_check_mark: | :white_check_mark: | POWER 
 | [SNES30](http://www.8bitdo.com/snes30/)      | [2.62](http://www.8bitdo.com/snes30/support.html) | :white_check_mark: | :white_check_mark: | START 
-| [SFC30](http://www.8bitdo.com/sfc30/)      | [2.62](http://www.8bitdo.com/sfc30/support.html) | :white_check_mark: | :white_check_mark: | START
+| [SFC30](http://www.8bitdo.com/sfc30/)      | [2.62](http://www.8bitdo.com/sfc30/support.html) | :white_check_mark: | :white_check_mark: | START + R
 | [NES Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.35](http://www.8bitdo.com/fc30joystick/support.html) | :white_check_mark: | :x: | HOME
 | [FC30 Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.35](http://www.8bitdo.com/fc30joystick/support.html) | :white_check_mark: | :x: | HOME
 | [Zero](http://www.8bitdo.com/zero/)      | n/a | :x: | :white_check_mark: | START + R
