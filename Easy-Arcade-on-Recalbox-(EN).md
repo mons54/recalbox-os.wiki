@@ -1,19 +1,20 @@
-# Introduction (recalbox 3.3.0b17)
+## Introduction (recalbox 3.3.0b17)
 
 This page is dedicated to beginners for helping them to easily play arcade games on the recalbox.
 
-Arcade has long been the most complicated of emulations due to its very own nature : arcade machines don't all use the same hardware, so they all have to be emulated independently. Imagine you want to play 5 different arcade games, you could have to use 5 different hardware emulators, whereas playing 5 different SNES games will only need the one and only SNES emulator.
+Arcade has long been the most complicated of emulations due to its very own nature : arcade machines don't all use the same hardware, so they all have to be emulated independently.  
+Imagine you want to play 5 different arcade games, you could have to use 5 different hardware emulators, whereas playing 5 different SNES games will only need the one and only SNES emulator.
 
 That's why MAME has been invented : MAME is kind of a meta-emulator, it brings all the different emulated hardwares of arcade machines into one system, making it simpler for the user to play arcade games without any knowledge of the underlying arcade machine on wich the games are launched. It is no small feat and this is why MAME is so complicated to use.
 
 
-# General MAME Principles
+### General MAME Principles
 
 There are only two main principles to know to get a good grasp of how to use MAMEon your recalbox : Romsets and BIOS/driver files
 
-## Romsets
+### Romsets
 
-A romset is a set of all the different game roms emulated by a MAME version.
+A romset is a set of all the different game roms emulated by a MAME version.  
 A romset contains parent game roms wich are roms corresponding to the 'main' version of a game and clone game roms which are 'alternative' versions of a parent rom. As you can guess, in most cases we will discard all clone roms and only used the main (or parent) ones.
 
 Most of the code used to make those game roms playable is included in the MAME emulator. Sadly this means that there is a strong and close relationship between a MAME version and the game roms versions : When MAME releases a new version, game roms may need to be updated to fit to the new emulator version.
@@ -22,18 +23,19 @@ To keep it simple : if you use a certain MAME emulator, say version 0.78, you al
 
 For recent versions (such as the one used by fba_librero, see below) there are less and less modifications of game roms, so it is sometime possible to use an older set and still have most of the games playable.
 
-## BIOS / Drivers
-Some of the game roms from a romset may additionaly need BIOS files, the most well known case beeing neogeo games. Let's use that as an example :
+### BIOS / Drivers
+Some of the game roms from a romset may additionaly need BIOS files, the most well known case beeing neogeo games. Let's use that as an example :  
 If you want to use neogeo games, you'll have to copy the needed bios/driver file (in that case neogeo.zip) in the same folder as the game. That's all !
+
 Off course if you use different subfolders for your games (genre subfolders or hardware type subfolders for instance) you'll have to copy the BIOS file in every folder containing games which may need it. **Given that they are pretty small sized, it's better to copy them all in each of your subfolders**.
 
 Where do i find the BIOS files do you say ? Well it's very simple : they are included in your romset !
 So if a game doesn't launch and goes back right away to the Emulation Station screen, just try to find the relevant BIOS file and copy it in the game folder.
 
 
-# Arcade Emulation on Recalbox
+## Arcade Emulation on Recalbox
 
-As the [[Advanced Arcade on recalbox|Advanced-Arcade-on-Recalbox-(EN)]] wiki page for recalbox explains to us there are several arcade emulators included in recalbox.
+As the [[Advanced Arcade on recalbox|Advanced-Arcade-on-Recalbox-(EN)]] wiki page for recalbox explains to us there are several arcade emulators included in recalbox.  
 Just using two of them will be enough for running the majority of games on your Raspberry Pi.
 
 Those two systems are :
@@ -52,10 +54,11 @@ Now some games will only work on Recalbox with Mame and some others only with FB
 As a guideline, please use the [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) document to get the correct emulator to use for each game
 
 
-# Let's configure your recalbox !
+## Let's configure your recalbox !
 
-First download the full romsets for both emulators : romset 0.78 for mame and romset 0.167 for fba_libretro (alternativelly 0.161 should work fine).
+First download the full romsets for both emulators : romset 0.78 for mame and romset 0.167 for fba_libretro (alternativelly 0.161 should work fine).  
 If you need help, you can ask on Recalbox IRC.
+
 You may rather download each game one by one because full romsets are quite large, but it's usually not easy to find individual roms and to be sure that they are in the right version.
 Full romsets are the only way to avoid headaches !
 
