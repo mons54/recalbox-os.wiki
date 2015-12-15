@@ -69,10 +69,6 @@ Les full romsets sont le seul moyen sûr d'éviter les prises de tête !
 
 Vous n'êtes plus qu'à quelques minutes avant de jouer à des jeux d'arcade excellents sur votre Recalbox :
 
-- Téléchargez le romset complet pour mame : c'est le romset 0.78
-
-- Téléchargez le romset complet pour fba_libretro : c'est le romset 0.167 mais vous pouvez aussi utiliser le romset 0.161 qui devrait bien marcher
-
 - Copiez les fichiers de BIOS/drivers du romset 0.78 pour MAME dans le répertoire des roms mame, la liste complète de ces fichiers est la suivante :
 _acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.ZIP, megatech.ZIP, neogeo.ZIP, nss.ZIP, pgm.ZIP, playch10.ZIP, skns.ZIP, stvbios.ZIP, taitofx1.ZIP, tps.ZIP_
 
