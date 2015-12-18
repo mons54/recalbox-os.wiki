@@ -55,6 +55,8 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Yoshi's Story  |   PAL | :x: |  ?  |   :eight_pointed_black_star: <br>(glitches sprites after some use)  |
 | The Legend of Zelda - The Ocarina of Time   |   PAL | :x: |   :white_check_mark: |  :white_check_mark:  |
 | The Legend of Zelda - Majora's Mask   |   PAL | :x: |   :white_check_mark: |  :eight_pointed_black_star: (A lot of Random frezze) |
+| Ridge Racer 64   |   PAL | :eight_pointed_black_star: Missing textures, very slow |   :eight_pointed_black_star: Missing textures, very slow |  :eight_pointed_black_star: works best but freezes  |
+| DOOM 64   |   PAL | :eight_pointed_black_star: very slow intro |   :eight_pointed_black_star: very slow intro |  :eight_pointed_black_star: works best in game but very slow intro  |
 <br>
 <br>
 <br>
