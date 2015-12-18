@@ -81,7 +81,7 @@ This is a project led by several members of the community to share all the Perip
 - Energy Sistem 1550T : :white_check_mark: 
 - Essentiel B Micro dongle bluetooth 2.0 :x:
 - ESSENTIEL B Bluetooth  USB Bluetooth 4.0 : :white_check_mark:
-- Generic Bluetooth 4.0 dongle / adapter. USB 2.0. [lien sur amazon.fr](http://www.amazon.fr/gp/product/B00PXYH3J4?psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00)
+- Generic Bluetooth 4.0 dongle / adapter. USB 2.0. [lien sur amazon.fr](http://www.amazon.fr/gp/product/B00PXYH3J4?psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00) :white_check_mark:
 - ieGeek® Mini USB Bluetooth CSR V4.0 Dongle Dual Mode :white_check_mark:
 - IOGEAR Bluetooth 4.0 USB Micro Adapter (GBU521) :white_check_mark:
 - Inateck (BTA-BC4B6) Bluetooth 4.0+EDR :white_check_mark:
