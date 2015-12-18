@@ -80,6 +80,8 @@ This is a project led by several members of the community to share all the Perip
 - EMTEC USB Bluetooth dongle 100m : :white_check_mark: 
 - Energy Sistem 1550T : :white_check_mark: 
 - Essentiel B Micro dongle bluetooth 2.0 :x:
+- ESSENTIEL B Bluetooth  USB Bluetooth 4.0 : :white_check_mark:
+- Generic Bluetooth 4.0 dongle / adapter. USB 2.0. [lien sur amazon.fr](http://www.amazon.fr/gp/product/B00PXYH3J4?psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00)
 - ieGeek® Mini USB Bluetooth CSR V4.0 Dongle Dual Mode :white_check_mark:
 - IOGEAR Bluetooth 4.0 USB Micro Adapter (GBU521) :white_check_mark:
 - Inateck (BTA-BC4B6) Bluetooth 4.0+EDR :white_check_mark:
@@ -95,7 +97,7 @@ This is a project led by several members of the community to share all the Perip
 - Trendnet TBW-107UB : :white_check_mark:
 - Trust Ultra Small Bluetooth 2 USB Adapter 10m BT-2400p (15542) :white_check_mark: 
 - Trust nano Bluetooth universal 4.0 Adapter :white_check_mark: 
-- USB Bluetooth ESSENTIELB USB Bluetooth 4.0 : :white_check_mark:
+
 
 ### Wifi Dongle
 - Belkin N300 F7D2102 :white_check_mark:
