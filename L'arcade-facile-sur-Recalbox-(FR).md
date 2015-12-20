@@ -14,7 +14,7 @@ Ce n'est pas un petit exploit, et c'est pourquoi MAME est si compliqué à utili
 
 Il n'y a que deux principes généraux à comprendre pour utiliser facilement MAME sur votre Recalbox : les romsets et les fichiers de BIOS/drivers
 
-### **Les romsets**
+### Les romsets
 
 Un romset est l'ensemble des différentes roms de jeux émulés par une version donné de MAME.  
 Un romset contient des roms parents qui sont des roms contenant la version 'principale' d'un jeu et des roms clones qui sont des versions 'alternatives' des roms parents. Comme vous vous en doutez, dans la plupart des cas on peut se débarasser des roms clones pour n'utiliser que les roms principales (ou parent)
@@ -25,7 +25,7 @@ Pour dire les choses simplement : si vous utilisez une version précise de l'ém
 
 Pour des version récentes de MAME (comme celle utilisée par fba_libretro) il y a de moins en moins de roms de jeux mises à jour et il est parfois possible  d'utiliser un romset plus ancien et d'avoir tout de même la plupart de jeux jouables.
 
-### ** BIOS / Drivers**
+### BIOS / Drivers
 
 Certains roms de jeux d'un romset peuvent nécessiter des fichiers de BIOS, le cas le plus connu étant les jeux neogeo. Utilisons ceux ci comme exemple :  
 Si vous voulez utiliser des jeux neogeo, vous allez devoir copier le fichier de BIOS/driver (dans ce cas neogeo.zip) dans le même répertoire que la rom du jeu. C'est tout !
@@ -37,7 +37,7 @@ Où trouver ces fichiers de BIOS me dites vous ? Eh bien c'est plutôt simple : 
 Si un jeu ne se lance pas et revient directement à l'écran d'Emulation Station, essayez de trouver le BIOS correspondant et copier le dans le répertoire de votre rom de jeu.
 
 
-##** L'emulation arcade sur Recalbox**
+## L'emulation arcade sur Recalbox
 
 Comme la page wiki [[L'arcade avancée sur Recalbox|L'arcade-avancée-sur-Recalbox-(FR)]] l'explique, il y a plusieurs émulateurs arcade inclus dans Recalbox.
 
@@ -59,7 +59,7 @@ Certains jeux ne fonctionneront sur Recalbox qu'avec Mame et d'autres qu'avec FB
 Suivez le document [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) pour déterminer quel est le bon émulateur pour le jeu auquel vous souhaitez jouer.
 
 
-##** Configurons votre recalbox **!
+## Configurons votre recalbox !
 
 Tout d'abord téléchargez les full romsets pour les deux émulateurs : romset 0.78 pour mame et romset 0.167 pour fba_libretro (éventuellement le romset 0.161 devrait fonctionner sans problème).  
 Si vous avez besoin d'aide, demandez sur l'IRC Recalbox.
