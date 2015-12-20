@@ -17,11 +17,11 @@ Il n'y a que deux principes généraux à comprendre pour utiliser facilement MA
 ### Les romsets
 
 Un romset est l'ensemble des différentes roms de jeux émulés par une version donné de MAME.  
-Un romset contient des roms parents qui sont des roms contenant la version 'principale' d'un jeu et des roms clones qui sont des versions 'alternatives' des roms parents. Comme vous vous en doutez, dans la plupart des cas on peut se débarasser des roms clones pour n'utiliser que les roms principales (ou parent)
+Un romset contient des roms parents qui sont des roms contenant la version 'principale' d'un jeu et des roms clones qui sont des versions 'alternatives' des roms parents. Comme vous vous en doutez, dans la plupart des cas on peut se débarrasser des roms clones pour n'utiliser que les roms principales (appelé parent en arcade)
 
-La majorité du code utilisé pour faire fonctionner ces roms de jeux est inclus dans l'exécutable de MAME.  Malheureusement, cela veut dire qu'il y a une relation forte et interdépendante entre une version de MAME et les versions des roms de jeux : quand une nouvelle version de MAME sort, il est parfois nécessaire pour les développeurs d'updater les roms de jeux pour qu'elles fonctionnent parfaitement avec la nouvelle version de l'émulateur.
+La majorité du code utilisé pour faire fonctionner ces roms de jeux est inclus dans l'exécutable de MAME.  Malheureusement, cela veut dire qu'il y a une relation forte et interdépendante entre une version de MAME et les versions des roms de jeux : quand une nouvelle version de MAME sort, il est parfois nécessaire pour les développeurs de mettre à jour les roms de jeux pour qu'elles fonctionnent parfaitement avec la nouvelle version de l'émulateur.
 
-Pour dire les choses simplement : si vous utilisez une version précise de l'émulateur MAME, par exemple la version 0.78, vous devez récupérer et utiliser la version 0.78 du romset. Certains jeux d'un autre romset peuvent marcher avec votre version 0.78 de MAME mais **le seul moyen d'être absolument sûr que la grande majorité des jeux fonctionnent est de toujours utiliser une version de MAME avec le romset de même version**.
+Pour dire les choses simplement : si vous utilisez une version précise de l'émulateur MAME, par exemple la version 0.78, vous devez récupérer et utiliser la version 0.78 du romset. Certains jeux d'un autre romset peuvent marcher avec votre version 0.78 de MAME mais **le seul moyen d'être absolument sûr que la grande majorité des jeux fonctionnent, est de toujours utiliser une version de MAME avec le romset de même version**.
 
 Pour des version récentes de MAME (comme celle utilisée par fba_libretro) il y a de moins en moins de roms de jeux mises à jour et il est parfois possible  d'utiliser un romset plus ancien et d'avoir tout de même la plupart de jeux jouables.
 
@@ -34,7 +34,7 @@ Bien sûr si vous utilisez des sous répertoires pour vos jeux (genre ou hardwar
 
 Où trouver ces fichiers de BIOS me dites vous ? Eh bien c'est plutôt simple : dans votre romset !
 
-Si un jeu ne se lance pas et revient directement à l'écran d'Emulation Station, essayez de trouver le BIOS correspondant et copier le dans le répertoire de votre rom de jeu.
+Si un jeu ne se lance pas et revient directement à l'écran d'Emulationstation, essayez de trouver le BIOS correspondant et copier le dans le répertoire de votre rom de jeu.
 
 
 ## L’émulation arcade sur Recalbox
@@ -83,7 +83,7 @@ _acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.
 
 ## Trucs supplémentaires
 
-* Si vous voulez cacher vos fichiers de BIOS dans EmulationStation, renommez-les avec une extension .ZIP (extension .zip passée en majuscules) et enlevez l'usage des .ZIP pour le système arcade correspondant dans votre fichier es_system.cfg
+* Si vous voulez cacher vos fichiers de BIOS dans EmulationStation, renommez-les avec une extension .ZIP (extension .zip passée en majuscules) et enlevez l'usage des .ZIP pour le système arcade correspondant dans votre fichier /root/.emulationstation/es_system.cfg
 
 * Rappelez vous, si vous voulez utiliser des sous répertoires dans vos répertoires de roms, faites une copie des fichiers de BIOS/drivers dans chacun des sous-répertoires et déplacez ensuite vos jeux dans les sous-répertoires
 
