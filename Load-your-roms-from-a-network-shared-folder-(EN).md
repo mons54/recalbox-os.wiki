@@ -3,7 +3,7 @@ This is a compilation of forum users (thanks to @nesousx, @kevean, @FunkyBeef an
  
 **First on the NAS** _(tested on a Synology NAS, but it will be the same on other)_ : 
 * Create a shared folder (for exemple call it "/roms/")
-* Create a user with write/read rights on this folder (or have a user how have it)
+* Create a user with write/read rights on this folder (or have a user who have it)
 * Recreate the same folder as the Roms recalbox folder (with SMB network, FTP, or with your little finger if you want ;) The aim is to have the exact same folder, one by emulator.
 
 Option :
@@ -12,8 +12,7 @@ _You can do the same thing on a PC, the problem is you need to turn on your PC t
 
 **Now on Recalbox** 
 
-With a terminal or via SSH (
-depuis un terminal ou depuis une connexion SSH ([See the Tuto](https://github.com/recalbox/recalbox-os/wiki/Network-access-with-WinSCP-%28EN%29))
+With a terminal or via SSH ([See the Tuto](https://github.com/recalbox/recalbox-os/wiki/Network-access-with-WinSCP-%28EN%29))
 
 edit **fstab**
 
@@ -55,10 +54,15 @@ Quit & Save :
 
 Now you need to move S30emulationstation after the network start : 
 
-> mv /etc/init.d/S30emulationstation /ect/init.d/S92emulationstation
+> cd ~/etc/init.d/
+> mv S30emulationstation S92emulationstation
 
 restart recalbox : 
 
 > reboot
 
 Tadaa, you have all your roms from the NAS.
+
+Warning : 
+
+If you update Recalbox, a new S30emulationstation will be created. So restart from : Now edit **S30emulationstation**
