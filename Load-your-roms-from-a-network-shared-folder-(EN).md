@@ -55,6 +55,7 @@ Quit & Save :
 Now you need to move S30emulationstation after the network start : 
 
 > cd ~/etc/init.d/
+
 > mv S30emulationstation S92emulationstation
 
 restart recalbox : 
