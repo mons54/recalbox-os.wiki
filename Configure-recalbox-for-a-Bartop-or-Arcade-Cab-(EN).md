@@ -24,5 +24,10 @@ You can select the output audio peripheral in [[recalbox.conf|recalbox.conf-(EN)
 ### D - Menu Configuration
 You might want to disable kodi in [[recalbox.conf|recalbox.conf-(EN)]] (`kodi.enabled=0`) in order to remove the kody shortcut on X button. That will also remove the Kodi entry in the menu.  
 You might also want to change the menu settings, still in [[recalbox.conf|recalbox.conf-(EN)]] :
-- By setting the `system.es.menu` to `bartop`, you will only have access to few options when you press Start to go to the EmulationStation menu.   
-- By setting the `system.es.menu` to `none`, only the game selection menu (SELECT) will be available.
+- For ES : 
+ - By setting the `system.es.menu` to `bartop`, you will only have access to few options when you press Start to go to the EmulationStation menu.   
+ - By setting the `system.es.menu` to `none`, only the game selection menu (SELECT) will be available.
+- For emulators :
+ - By setting the `system.emulators.specialkey` to `nomenu` you will disable the access to emulators menus
+ - By setting the `system.emulators.specialkey` to `none` you will disable all specials keys in games except the exit combination.
+
