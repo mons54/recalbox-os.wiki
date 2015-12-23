@@ -20,5 +20,9 @@ Vous pouvez sélectionner le périphérique de sortie audio dans le fichier [rec
 Vous pouvez désactiver Kodi dans le fichier [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29) en positionnant le paramètre suivant `kodi.enable=0`dans le but de supprimer le raccourci affecté au bouton "X". Cela supprimera aussi l'entrée Kodi dans le menu d'Emulationstation.
 
 Vous pouvez aussi vouloir changer les réglages du menu : 
-* En positionnant `system.es.menu=bartop`, vous aurez accès à un minimum d'options quand vous presserez le bouton "start" sous Emulationstation
-* En positionnant `system.es.menu=none`, seul le menu de sélection du jeu (bouton select) sera disponible
+- Pour ES : 
+ - En positionnant `system.es.menu=bartop`, vous aurez accès à un minimum d'options quand vous presserez le bouton "start" sous Emulationstation
+ - En positionnant `system.es.menu=none`, seul le menu de sélection du jeu (bouton select) sera disponible
+- Pour les émulateurs : 
+ - En positionnant `system.emulators.specialkey` sur `nomenu` vous désactiverez les menus dans les emulateurs.
+ - En positionnant `system.emulators.specialkey` sur `none` vous desactiverez les menus et toutes les fonctions spéciales dans les émulateurs. Sauf la combinaison pour sortir d'un jeu bien entendu.
