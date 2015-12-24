@@ -1,5 +1,6 @@
 If you want to configure the controller mapping for a libretro core, you can create a configuration file directly with retroarch and use the [[recalbox.conf|recalbox.conf-(EN)]] `[system].configfile=/path/to/my/configfile.cfg` option.
 
+That means that the system will have its own configuration file, and the recalbox configgen feature will not work anymore for this system.
 
 1) start a game in the system you want to configure,
 
