@@ -1,5 +1,7 @@
 Certains émulateurs nécessitent un bios afin d'émuler les jeux correctement. Si vous souhaitez ajouter bios dans votre système, ouvrez le dossier bios partagé via samba ou aller directement à /recalbox/share/bios/
 
+Pour vérifier la signature d'un bios, se référer au mini How-To [[Verifier la signature md5|Check-md5-checksum-(FR)]]
+
 Vos noms de bios et crc doivent correspondre à cette liste : 
 
 ```
