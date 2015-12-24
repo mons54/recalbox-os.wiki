@@ -76,6 +76,6 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 #### Autres
 - [[Créer un dualboot raspbian/recalbox-OS | Créer un dualboot raspbian-recalbox]]
 - [[Créer un dualboot archlinux/recalbox-OS 3.3 avec noobs lite | Creer un dualboot archlinux recalbox 3.3 avec noobs lite]]
-- [[Vérifier le MD5 CKECKSUM - signature des bios | Check md5 checksum]]
+- [[Vérifier le CHECKSUM MD5 - signature des bios |Check-md5-checksum-(FR)]]
 - [[Commandes linux à connaître | Commandes linux (FR)]]
 - [[Configuration de recalbox pour un Bartop/Borne d'Arcade | Configuration-recalbox-pour-Bartop-Born-Arcade-(FR)]]
