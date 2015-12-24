@@ -11,3 +11,7 @@ Comparez le résultat avec le checksum avec celui recommandé sur cette page :
 
 
 <a href="https://github.com/digitalLumberjack/recalbox-os/wiki/Ajoutez-des-bios-%28FR%29">Voir ajouter des bios</a>
+
+
+### Linux / MacOSX : 
+Utilisez la commande `md5sum`.
