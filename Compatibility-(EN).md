@@ -7,7 +7,8 @@ This is a project led by several members of the community to share all the Perip
 - Energizer 8GB Micro Sd Card Class 10 UHS-I :white_check_mark: 
 - QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I :white_check_mark: 
 - Samsung Evo MB-MP16D (UHS-I Grade 1 Class 10) :  :white_check_mark: 
-- Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) :  :x: 
+- Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) :  :x:
+- Adata Premier 32GB microSDHC Card (UHS-I Class 10) :  :x: 
 - Samsung Evo MB-MP32D (UHS-I Grade 1 Class 10) :  :white_check_mark:  
 - Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) :  :x: 
 - Sandisk Ultra Series class 10 :  :white_check_mark:  
