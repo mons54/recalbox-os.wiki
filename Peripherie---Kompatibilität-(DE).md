@@ -16,6 +16,7 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 - PlayStation 3 ShanwWan Clone : :white_check_mark: siehe [[PS3 Controller|PS3-controllers-drivers-(DE)]] 
 - PlayStation 3 GASIA Clone : :white_check_mark: siehe [[PS3 Controller|PS3-controllers-drivers-(DE)]]
 - PlayStation 3 BigBen interactive BB4259 :white_check_mark:
+- PlayStation 3 BigBen interactive BB4401 :white_check_mark:
 - PlayStation 4 DualShock 4 (USB): :white_check_mark:
 - MadCatz Wireless FightPad für PlayStation 3 (mit 2.4GHz RF USB Dongle) :white_check_mark:
 - Logitech Cordless Rumblepad 2 (mit 2.4GHz RF USB Dongle) : :white_check_mark: 
