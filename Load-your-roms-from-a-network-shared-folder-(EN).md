@@ -28,7 +28,7 @@ With :
 * XXX : User name
 * YYY : User Password
 
-> Exemple : _//192.168.0.1/roms  /recalbox/share/roms cifs user=recalbox,password=recalbox,uid=0,gid=0,rw 0 0_
+> Exemple : _//192.168.0.1/roms /recalbox/share/roms cifs user=recalbox,password=recalbox,uid=0,gid=0,rw 0 0_
 
 Quit & Save : 
 * CTRL+X
@@ -39,7 +39,7 @@ Now edit **S30emulationstation**
 
 > nano /etc/init.d/S30emulationstation
 
-Add _mount -a_ juste after
+Add _mount -a_ just after
 
 > case "$1" in
 
