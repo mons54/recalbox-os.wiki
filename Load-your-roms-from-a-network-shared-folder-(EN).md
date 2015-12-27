@@ -35,9 +35,9 @@ Quit & Save :
 * Y
 * ENTER
 
-Now edit **S30emulationstation**
+Now edit **S31emulationstation**
 
-> nano /etc/init.d/S30emulationstation
+> nano /etc/init.d/S31emulationstation
 
 Add _mount -a_ just after
 
@@ -52,11 +52,11 @@ Quit & Save :
 * Y
 * ENTER
 
-Now you need to move S30emulationstation after the network start : 
+Now you need to move S31emulationstation after the network start : 
 
 > cd ~/etc/init.d/
 
-> mv S30emulationstation S92emulationstation
+> mv S31emulationstation S92emulationstation
 
 restart recalbox : 
 
@@ -66,4 +66,4 @@ Tadaa, you have all your roms from the NAS.
 
 Warning : 
 
-If you update Recalbox, a new S30emulationstation will be created. So restart from : Now edit **S30emulationstation**
+If you update Recalbox, a new S31emulationstation will be created. So restart from : Now edit **S31emulationstation**
