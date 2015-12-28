@@ -21,6 +21,7 @@ This is a project led by several members of the community to share all the Perip
 - 8BITDO pad collection : :white_check_mark: see [[8bitdo on recalbox|8bitdo on recalbox (EN)]]
 - Akishop PS360+ : :white_check_mark:
 - Bigben Pad Luxe PS3 : :white_check_mark:
+- CSL - Gamepad USB SNES : :white_check_mark:
 - Freebox controller : :white_check_mark: (analogique mode)
 - iBuffalo SNES Classic USB Gamepad : :white_check_mark: (The 2 Special Button "Turbo" and "Clear" are not working)
 - Logitech Rumblepad 2 USB : :white_check_mark: 
