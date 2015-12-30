@@ -90,6 +90,7 @@ This is a project led by several members of the community to share all the Perip
 - IOGEAR Bluetooth 4.0 USB Micro Adapter (GBU521) :white_check_mark:
 - Inateck (BTA-BC4B6) Bluetooth 4.0+EDR :white_check_mark:
 - Inateck USB Bluetooth 4.0 (B00N2E3ZHG) : :white_check_mark: 
+- IT Works (DONGLE BT-150) USB Bluetooth 4.0 : :white_check_mark: 
 - Lindy 52213 Dongle USB 3.0 WiFi Bluetooth :white_check_mark:
 - LogiLink BT0006A :x: 
 - Logilink BT0007A (_Warning, with officials PS3 DS3 sixaxis controllers, the bluetooth capture distance seems to be small_) : :white_check_mark:
