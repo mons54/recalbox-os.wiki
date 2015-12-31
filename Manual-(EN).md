@@ -76,7 +76,7 @@ You can then unplug the power cable.
 ## <a name='configuration'></a>II - Configuration
 
 ### <a name='controllers'></a>A - Controllers
-_PS3 Dualshock_ and _Xbox 360_ controllers are supported wireless. Many **USB** and **Bluetooth** controllers are supported too. For more information see the [peripheral compatibility list](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29) Note: By default the PS3 controller is selected in the config (/recalbox/share/system/recalbox.conf). If you are using other controller it may be necessary to de-select the PS3 and Select the controller you are using and save the config. _(e.g. to enable 360 controllers change controllers.ps3.enabled=1 to controllers.ps3.enabled=0 and controllers.xboxdrv.enabled=1 to controllers.xboxdrv.enabled=0)_ to do this easily visit the configuration tab by pulling up your recalbox IP address in a browser. Then reboot. 
+_PS3 Dualshock_ and _Xbox 360_ controllers are supported wireless. Many **USB** and **Bluetooth** controllers are supported too. For more information see the [peripheral compatibility list](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29) Note: By default the PS3 controller is selected in the config. If you are using other controller it may be necessary to de-select the PS3 and Select the controller you are using, save the config & reboot. Find your controller below for more specifics. 
 
 #### <a name='ps3controllers'></a>1 - PS3 controllers
 You must have a bluetooth dongle to use a PS3 wireless controller.
@@ -99,7 +99,11 @@ Remember that the configuration of the controllers in recalbox is based on the S
 XBox 360 Wireless controllers need a specific wireless receiver.  
 If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) to have the best support possible.
 
-Then reboot with your controller or wireless receiver plugged.
+To enable 360 controllers you need to adjust the recalbox.conf file. To do this easily visit the configuration tab by pulling up your recalbox IP address in a browser. 
+First de-select the PS3 controller(default) change controllers.ps3.enabled=**1** to controllers.ps3.enabled=**0** 
+Then change the xBox settings from controllers.xboxdrv.enabled=**0** to controllers.xboxdrv.enabled=**1** 
+
+Then reboot with your controller or wireless receiver plugged. (recommended to "wake up" the controllers before starting the PI")
 
 Remember that the configuration of the controllers in recalbox is based on the SNES buttons assignment : 
 
