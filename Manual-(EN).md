@@ -61,7 +61,7 @@ The necessary package :
 - a micro USB power cable **> 1.5AMP**
 - a USB or a Bluetooth controller
 
-See **[recalbox.com/diy](http://www.recalbox.com/diy)** for more information on the first install.
+See **[recalbox.com/diy](http://www.recalbox.com/diyrecalbox)** for more information on the first install.
 
 After the [[Installation|Installation-(EN)]], the first thing you have to do is to connect the recalbox to the TV with the HDMI cable.
 
