@@ -59,7 +59,7 @@ The necessary package :
 - 16GB or more SD/microSD card
 - HDMI cable
 - a micro USB power cable **> 1.5AMP**
-- a USB or a Bluetooth controller
+- a USB or a Bluetooth* controller (*_and Bluetooth>USB dongle_)
 
 See **[recalbox.com/diy](http://www.recalbox.com/diyrecalbox)** for more information on the first install.
 
