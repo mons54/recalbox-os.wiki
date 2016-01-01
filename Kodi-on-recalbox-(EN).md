@@ -11,7 +11,7 @@ Notes:
 * Some of the "Addons" may require a subscription, like Netflix or Amazon Video, others may simply require you set up an account like Pandora. 
 * If your controllers are going crazy when you enter KODI, they are not set up correctly. Revisit setting up controllers. [Recalbox Controller Section](https://github.com/recalbox/recalbox-os/wiki/Manual-%28EN%29#controllers)
 * Not all features and Add-Ons are available to PI version of KODI, but most are.
-* the first time and each time you start KODI it will do some background updates or checks. This may lead to some inconsistent or delayed use of certain features. Usually just waiting a moment, will clear those up. The more add ons you have the longer this may take and smoe may be changed in settings to not be automatic. 
+* The first time and each time you start KODI it will do some background updates or checks. This may lead to some inconsistent or delayed use of certain features. Usually just waiting a moment, will clear those up. The more addons you have the longer this may take and some may be changed in settings to not be automatic. 
 * Current Recalbox version of KODI is "Helix"
 
 # OPTIONS:
