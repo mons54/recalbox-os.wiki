@@ -71,7 +71,7 @@ Many controllers work out of the box, but if you want to configure directly an U
 
 To shut down the system : push on the start button and choose “QUIT” and “SHUTDOWN SYSTEM”. _(Shortcut: Press "Select" for shut down only menu)_  
 
-You can then unplug the power cable.
+You can then unplug the power cable. _(Best Practice: wait for green light on PI to stop flashing)_
 
 ## <a name='configuration'></a>II - Configuration
 
