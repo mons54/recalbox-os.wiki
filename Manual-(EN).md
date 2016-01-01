@@ -100,8 +100,8 @@ XBox 360 Wireless controllers need a specific wireless receiver.
 If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) to have the best support possible.
 
 To enable 360 controllers you need to adjust the recalbox.conf file. To do this easily visit the configuration tab by pulling up your recalbox IP address in a browser. 
-First de-select the PS3 controller(default) change controllers.ps3.enabled=**1** to controllers.ps3.enabled=**0** 
-Then change the xBox settings from controllers.xboxdrv.enabled=**0** to controllers.xboxdrv.enabled=**1** 
+First de-select the PS3 controller(default) change `controllers.ps3.enabled=1` to `controllers.ps3.enabled=0`
+Then change the xBox settings from `controllers.xboxdrv.enabled=0` to `controllers.xboxdrv.enabled=1`
 
 Then reboot with your controller or wireless receiver plugged. (recommended to "wake up" the controllers before starting the PI")
 
