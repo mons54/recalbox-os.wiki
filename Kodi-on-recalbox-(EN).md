@@ -11,9 +11,13 @@ Controllers are supported in Kodi. You can use **HDMI CEC** feature of your TV, 
 If you try to exit or to shutdown Kodi, your Raspberry will always send a shutdown HDMI order to your A/V amplifier + television. In consequence all your "peripherals" will be shut down.
 
 To avoid this behaviour you have to disable "Shutdown peripheral on exit" parameter by going into:
-> System -> Settings -> System -> Input Devices -> Peripherals -> CEC adapter 
+> System -> Settings -> System -> Input Devices -> Peripherals -> CEC adapter
 
-## Yatse configuration : 
+CEC Adapter, will in some cases allow control of your KODI via your regular TV remote if they all support CEC. _(Sends remote commands VIA HDMI cable to your PI. [Kodi CEC Wiki](http://kodi.wiki/view/CEC)) _
+
+## Yatse configuration:
+Yatse and some other APP's are remote controls for KODI. These apps often offer more control and more intuitive control of KODI. It's not required but if you find you like KODI, you will probably enjoy the experience with the APP remote better.
+ 
 **First you'll have to start kodi on your recalbox.**
 
 After the installation of the Yatse application, Yatse will search on your network for available Kodis.  
