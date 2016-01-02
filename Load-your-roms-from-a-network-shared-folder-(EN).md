@@ -54,7 +54,7 @@ Quit & Save :
 
 Now you need to move S31emulationstation after the network start : 
 
-> cd ~/etc/init.d/
+> cd /etc/init.d/
 
 > mv S31emulationstation S92emulationstation
 
