@@ -121,3 +121,4 @@ This is a project led by several members of the community to share all the Perip
 - Tenda W311Ma Wireless N150 Mini High Gain USB Adapter :white_check_mark:
 - Wi-Pi Wifi Dongle :white_check_mark: 
 - Wi-key 150 :white_check_mark:
+- D-link dwl 123 :x: 
