@@ -53,7 +53,7 @@ Quittez et sauvegardez :
 
 Il ne reste plus qu' à déplacer S30emulationstation pour qu'il démarre après le réseau : 
 
-> mv /etc/init.d/S31emulationstation /ect/init.d/S92emulationstation
+> mv /etc/init.d/S31emulationstation /etc/init.d/S92emulationstation
 
 Redémarrez enfin la recalbox : 
 
