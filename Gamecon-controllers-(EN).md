@@ -102,7 +102,8 @@ where <pad...> is a number defining the pad type:
 	
 For example, if a snes pad is connected to GPIO4 and a N64 pad to GPIO7, the map would be `map=0,0,1,6`.
 
-**NOTE**: pad1 & pad2 are only used with rev.1 board, and pad5 and pad6 with rev.2. So if you have rev.2 board (rpi b+, zero and rpi2 are rev2) , pad1 and pad2 must be set as 0.
+**IMPORTANT NOTE**: **pad1 & pad2 are only used with rev.1 board, and pad5 and pad6 with rev.2. So if you have rev.2 board (rpi b+, zero and rpi2 are rev2) , pad1 and pad2 must be set as 0.
+So you will probably have : `controllers.gamecon.args=map=0,0,X,X`**
 
 The final pad index (used by the programs) is assigned sequentially for connected pads starting from 0. So in the previous example, snes pad would get index 0 and N64 pad index 1.
 
