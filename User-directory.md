@@ -16,8 +16,6 @@ Create them if you want to customize them.
 <pre>
 bios
 cheats
-   /cht
-   /custom
 extractions
 kodi 
 roms
@@ -54,5 +52,36 @@ The system directory is available :
 | Directory or file | Usage | Initialisation on the user directory |
 | :--------------: | :--------------: | :--------------: |
 | bios | Emulation bios directory | copied
+| cheats | Emulation cheats files | merged
+| extractions | | copied
+| kodi | Musics and videos | copied
+| roms/snes(1) | Emulation system roms | copied
+| saves | Emulation saves | copied
+| screenshots | Emulation screenshots | copied
+| shaders | Shaders | system
+| system/bluetooth | Bluetooth associated devices | copied
+| system/configs | Emulation and kodi automatic configurations | best for Kodi, copied for others
+| system/logs | Recalbox logs | copied
+| system/recalbox.conf | Recalbox configuration file | copied
+| system/ssh | Recalbox ssh server side key | 
+| system/.config | Applications configurations (lirc) | 
+| system/.emulationstation/es_input.cfg | Joystick configurations | copied
+| system/.emulationstation/es_settings.cfg | EmulationStation configuration | copied
+| system/.emulationstation/es_systems.cfg | Recalbox emulator definition | best
+| system/.emulationstation/themes | EmulationStation themes | merged
+| system/.kodi | Kodi files | copied
+| system/.ssh | Ssh client side key | copied
 
-copied : at boot time, if the directory doesn't exist, it is created from the system directory.
+(1) When new systems are available, the new directory is created. If you want to reset the roms for a system, delete the directory and reboot.
+
+copied : at boot time, if the directory doesn't exist, it is created from the system directory. You can delete it to reinitialiaze it. Note that almost all copied directories are empty or just contain a readme file.
+
+merged : both directories, user and system are visible
+
+system : the feature is not complete. The shader customisation is still not possible. Only the system directory is considered.
+
+best : use the user directory if it exists or fall back to the system directory.
+
+Merged and best allows the Recalbox developpers to upgrade system files. However, it is not always wanted or possible without a big work.
+
+
