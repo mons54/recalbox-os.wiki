@@ -114,7 +114,7 @@ Remember that the configuration of the controllers in recalbox is based on the S
 | X | Y |
 | Y | X |
 
-#### <a name='btcontrollers'></a>3 - Add an bluetooth controller
+#### <a name='btcontrollers'></a>3 - Add a bluetooth controller
 To add a bluetooth controller, set your controller in pairing mode.  
 Then go to the menu with start button or a keyboard and select **Controller Settings**. 
 
