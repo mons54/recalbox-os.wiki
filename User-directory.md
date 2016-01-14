@@ -63,8 +63,8 @@ The system directory is available :
 | system/configs | Emulation and kodi automatic configurations | best for Kodi, copied for others
 | system/logs | Recalbox logs | copied
 | system/recalbox.conf | Recalbox configuration file | copied
-| system/ssh | Recalbox ssh server side key | 
-| system/.config | Applications configurations (lirc) | 
+| system/ssh | Recalbox ssh server side key | copied
+| system/.config | Applications configurations (lirc) | copied
 | system/.emulationstation/es_input.cfg | Joystick configurations | copied
 | system/.emulationstation/es_settings.cfg | EmulationStation configuration | copied
 | system/.emulationstation/es_systems.cfg | Recalbox emulator definition | best
