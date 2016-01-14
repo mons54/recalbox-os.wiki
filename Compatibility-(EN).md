@@ -69,7 +69,7 @@ This is a project led by several members of the community to share all the Perip
 - XBOX 360 / PS3 / PC Arcade Stick Tournament Edition (round1&2) :white_check_mark:
 - XBOX 360/ PS3 /PC Arcade QanBa Q4 RAF :white_check_mark:
 - Xbox 360 / PC Street Fighter IV FightStick :white_check_mark:
-- HORI Fighting Stick MINI 4 for PS4: white_check_mark:
+- HORI Fighting Stick MINI 4 for PS4 :white_check_mark:
 
 ### Bluetooth Dongle
 - Asus USB-BT400 Bluetooth 4.0 :white_check_mark: 
