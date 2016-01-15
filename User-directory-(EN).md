@@ -29,6 +29,7 @@ system
    /configs
    /logs
    /recalbox.conf
+   /upgrade
    /ssh
    /.config
    /.emulationstation
@@ -63,6 +64,7 @@ The system directory is available :
 | system/configs | Emulation and kodi automatic configurations | best for Kodi, copied for others
 | system/logs | Recalbox logs | copied
 | system/recalbox.conf | Recalbox configuration file | copied
+| system/upgrade | Place for boot and root.tar.xz for upgrade | created when needed
 | system/ssh | Recalbox ssh server side key | copied
 | system/.config | Applications configurations (lirc) | copied
 | system/.emulationstation/es_input.cfg | Joystick configurations | copied
