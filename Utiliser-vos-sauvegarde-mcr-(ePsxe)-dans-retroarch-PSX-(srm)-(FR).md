@@ -4,7 +4,7 @@ Récupérez votre fichier de sauvegarde sur Epsxe ( Epsxe\memcards\Votre_Sauvega
 
 Identifiez le nom EXACTE de votre rom ( NomDeVotreRom.bin )
 
-Renommez le fichier "Votre_Sauvegarde.mcr" en "NomDeVotreRom.smr"
+Renommez le fichier "Votre_Sauvegarde.mcr" en "NomDeVotreRom.srm"
 
 Déplacez votre fichier fraîchement renommé dans le dossier " sauvegardes " de recalbox
 
