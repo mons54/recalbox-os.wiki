@@ -19,7 +19,7 @@ Then clone the repository and select the unified branch. We will use the arch va
 
 ```
 arch=rpi2
-git clone https://github.com/digitalLumberjack/recalbox-buildroot.git recalbox-buildroot-${arch}
+git clone https://github.com/recalbox/recalbox-buildroot.git recalbox-buildroot-${arch}
 cd recalbox-buildroot-${arch}
 ```
 
