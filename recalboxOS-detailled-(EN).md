@@ -36,3 +36,6 @@ The recalboxOS is set up to run on 3 partitions :
 - The first partition of type FAT32, named BOOT, mounted on /boot on the system, contains all boot files
 - The second partition of type EXT4, named root, mounted on / on the system, contains all the system
 - The third partition of type FAT32, named SHARE, mounted on /recalbox/share on the system, contains all roms, bios, saves and screenshots.
+
+## User directory
+The user data are explained here : [[User directory|User directory (EN)]]
