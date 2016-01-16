@@ -192,24 +192,8 @@ Press ctrl+c to quit.
 Now start Kodi and check it works ;-)
 
 # III - Advanced configuration
-## A - Get configuration when upgrading from Recalbox < 3.3.0 beta17
-The Recalbox includes some configuration files to make it easier to configure the remote.
-However, so that you can change them as you want, the upgrade process doesn't update some directories, mainly the .kodi directory. So, if you upgraded from a previous version of Recalbox, you've to connect to the Recalbox using ssh and type the following commands :
-
-`mkdir -p /root/.config/lirc`
-
-`mkdir -p /root/.kodi/userdata/keymaps`
-
-`cd /root/.kodi/userdata`
-
-`wget https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/files/ir/Lircmap.xml`
-
-`cd keymaps`
-
-`wget https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/files/ir/remote.xml`
-
-## B - lircd.conf
-## C - Lircmap.xml
-## D - remote.xml
-## E - EXIT / STOP
-## F - PAUSE on OK
+## A - lircd.conf
+## B - Lircmap.xml
+## C - remote.xml
+## D - EXIT / STOP
+## E - PAUSE on OK
