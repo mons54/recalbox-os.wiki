@@ -4,19 +4,21 @@ This is a project led by several members of the community to share all the Perip
 
 ***
 ### SD CARDS
-- Energizer 8GB Micro Sd Card Class 10 UHS-I :white_check_mark: 
-- QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I :white_check_mark: 
-- Samsung Evo MB-MP16D (UHS-I Grade 1 Class 10) :  :white_check_mark: 
-- Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) :  :x:
-- Adata Premier 32GB microSDHC Card (UHS-I Class 10) :  :x: 
-- Samsung Evo MB-MP32D (UHS-I Grade 1 Class 10) :  :white_check_mark:  
-- Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) :  :x: 
-- Sandisk Ultra Series class 10 :  :white_check_mark:  
-- SanDisk Extreme Plus microSDHC : :white_check_mark: 
-- Transcend 8gb class 10 : :white_check_mark:
-- Transcend Premium 300x class 10 :  :x:  
-- Verbatim Micro SDHC Card 32GB Class 10 :  :x:
-- Lexar 633x UHC-i 16 GB :  :x:
+| Device | Status | Last tested version |
+| :--------------: | :--------------: | :--------------: |
+| Energizer 8GB Micro Sd Card Class 10 UHS-I | :white_check_mark: | Unknown
+| QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I | :white_check_mark: | Unknown
+| Samsung Evo MB-MP16D (UHS-I Grade 1 Class 10) | :white_check_mark: | Unknown
+| Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) | :x: | Unknown
+| Adata Premier 32GB microSDHC Card (UHS-I Class 10) | :x: | Unknown
+| Samsung Evo MB-MP32D (UHS-I Grade 1 Class 10) | :white_check_mark: | Unknown
+| Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :x: | Unknown
+| Sandisk Ultra Series class 10 | :white_check_mark: | Unknown
+| SanDisk Extreme Plus microSDHC | :white_check_mark: | Unknown
+| Transcend 8gb class 10 | :white_check_mark: | Unknown
+| Transcend Premium 300x class 10 | :x: | Unknown
+| Verbatim Micro SDHC Card 32GB Class 10 | :x: | Unknown
+| Lexar 633x UHC-i 16 GB | :x: | Unknown
 
 ### Pad Controller
 - 8BITDO pad collection : :white_check_mark: see [[8bitdo on recalbox|8bitdo on recalbox (EN)]]
