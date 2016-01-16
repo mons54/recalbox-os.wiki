@@ -21,44 +21,46 @@ This is a project led by several members of the community to share all the Perip
 | Lexar 633x UHC-i 16 GB | :x: | Unknown
 
 ### Pad Controller
-- 8BITDO pad collection : :white_check_mark: see [[8bitdo on recalbox|8bitdo on recalbox (EN)]]
-- Akishop PS360+ : :white_check_mark:
-- Bigben Pad Luxe PS3 : :white_check_mark:
-- CSL - Gamepad USB SNES : :white_check_mark:
-- CronusMAX Adapter (Xbox360 Out) : :white_check_mark:
-- Freebox controller : :white_check_mark: (analogique mode)
-- iBuffalo SNES Classic USB Gamepad : :white_check_mark: (The 2 Special Button "Turbo" and "Clear" are not working)
-- Logitech Rumblepad 2 USB : :white_check_mark: 
-- Logitech Cordless Rumblepad 2 (with 2.4GHz RF USB dongle) : :white_check_mark: 
-- Logitech Gamepad F310 (USB) : :white_check_mark: 
-- Logitech Dual Action Gamepad (USB) : :white_check_mark:
-- Logitech Wireless Gamepad F710 (with 2.4GHz RF USB dongle) :  :white_check_mark: 
-- MadCatz wireless FightPad for PlayStation 3 (with 2.4GHz RF USB dongle) :white_check_mark:
-- NGS Maverick PS3/PC : :white_check_mark:
-- Official Wii Classic Controller Pro w/ Mayflash USB Converter :white_check_mark: 
-- PlayStation 3 Afterglow Wireless Controller (with 2.4GHz RF USB dongle) :white_check_mark:
-- PlayStation 3 BigBen interactive BB4259 :white_check_mark:
-- PlayStation 3 BigBen interactive BB4401 :white_check_mark:
-- PlayStation 3 DualShock 3 (With bluetooth dongle) : :white_check_mark:
-- PlayStation 3 GASIA Clone : :white_check_mark: see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
-- PlayStation 3 ShanwWan Clone : :white_check_mark: see [[PS3 controllers|PS3-controllers-drivers-(EN)]] 
-- PlayStation 3 Sixaxis (With bluetooth dongle) : :white_check_mark:
-- PlayStation 3 Rock Candy (With bluetooth dongle) : :white_check_mark:
-- PlayStation 4 DualShock 4 (USB): :white_check_mark:
-- RetroUSB SNES pad : :white_check_mark:
-- Saitek P380: :white_check_mark: 
-- Saitek P480: :white_check_mark: 
-- Saitek P880: :white_check_mark: 
-- Slickblue(TM) Wireless Bluetooth Game Pad Controller For Sony Playstation 3 :x:
-- Snakebyte idroid:con (with bluetooth dongle) : :white_check_mark:
-- Subsonic Bluetooth Controller PS3 :white_check_mark: (gasia driver) see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
-- Thrustmaster T-Wireless : :white_check_mark: 
-- Wii U Pro Controller (With bluetooth dongle) : :white_check_mark:
-- XBox One (USB only) : :white_check_mark:
-- XBox360 USB : :white_check_mark:
-- XBox360 Wireless : :white_check_mark:
-- Xbox controller from original Xbox with USB modification : :white_check_mark:
-- Xiaomi Controller : :white_check_mark: (need to pair after every disconnect)
+| Device | Status | Comment | Last tested version |
+| :--------------: | :--------------: | :--------------: | :--------------: |
+| 8BITDO pad collection | :white_check_mark: | see [[8bitdo on recalbox|8bitdo on recalbox (EN)]] | Unknown
+| Akishop PS360+ | :white_check_mark: | | Unknown
+| Bigben Pad Luxe PS3 | :white_check_mark: | | Unknown
+| CSL - Gamepad USB SNES | :white_check_mark: | | Unknown
+| CronusMAX Adapter (Xbox360 Out) | :white_check_mark: | | Unknown
+| Freebox controller | :white_check_mark: | analogique mode | Unknown
+| iBuffalo SNES Classic USB Gamepad | :white_check_mark: | The 2 Special Button "Turbo" and "Clear" are not working | Unknown
+| Logitech Rumblepad 2 USB | :white_check_mark: | | Unknown
+| Logitech Cordless Rumblepad 2 (with 2.4GHz RF USB dongle) | :white_check_mark: | | Unknown
+| Logitech Gamepad F310 (USB) | :white_check_mark: | | Unknown
+| Logitech Dual Action Gamepad (USB) | :white_check_mark: | | Unknown
+| Logitech Wireless Gamepad F710 (with 2.4GHz RF USB dongle) | :white_check_mark: | | Unknown
+| MadCatz wireless FightPad for PlayStation 3 (with 2.4GHz RF USB dongle) | :white_check_mark: | | Unknown
+| NGS Maverick PS3/PC | :white_check_mark: | | Unknown
+| Official Wii Classic Controller Pro w/ Mayflash USB Converter | :white_check_mark: | | Unknown
+| PlayStation 3 Afterglow Wireless Controller (with 2.4GHz RF USB dongle) | :white_check_mark: | | Unknown
+| PlayStation 3 BigBen interactive BB4259 | :white_check_mark: | | Unknown
+| PlayStation 3 BigBen interactive BB4401 | :white_check_mark: | | Unknown
+| PlayStation 3 DualShock 3 (With bluetooth dongle) | :white_check_mark: | | Unknown
+| PlayStation 3 GASIA Clone | :white_check_mark: | see [[PS3 controllers|PS3-controllers-drivers-(EN)]] | Unknown
+| PlayStation 3 ShanwWan Clone | :white_check_mark: | see [[PS3 controllers|PS3-controllers-drivers-(EN)]] | Unknown
+| PlayStation 3 Sixaxis (With bluetooth dongle) | :white_check_mark: | | Unknown
+| PlayStation 3 Rock Candy (With bluetooth dongle) | :white_check_mark: | | Unknown
+| PlayStation 4 DualShock 4 (USB) | :white_check_mark: | | Unknown
+| RetroUSB SNES pad | :white_check_mark: | | Unknown
+| Saitek P380 | :white_check_mark: | | Unknown
+| Saitek P480 | :white_check_mark: | | Unknown
+| Saitek P880 | :white_check_mark: | | Unknown
+| Slickblue(TM) Wireless Bluetooth Game Pad Controller For Sony Playstation 3 | :x: | | Unknown
+| Snakebyte idroid:con (with bluetooth dongle) | :white_check_mark: | | Unknown
+| Subsonic Bluetooth Controller PS3 | :white_check_mark: | (gasia driver) see [[PS3 controllers|PS3-controllers-drivers-(EN)]] | Unknown
+| Thrustmaster T-Wireless | :white_check_mark: | | Unknown
+| Wii U Pro Controller (With bluetooth dongle) | :white_check_mark: | | Unknown
+| XBox One (USB only) | :white_check_mark: | | Unknown
+| XBox360 USB | :white_check_mark: | | Unknown
+| XBox360 Wireless | :white_check_mark: | | Unknown
+| Xbox controller from original Xbox with USB modification| :white_check_mark: | | Unknown
+| Xiaomi Controller | :white_check_mark: | need to pair after every disconnect | Unknown
 
 ### Arcade Stick
 - 8BITDO FC30 / NES30 Arcade Joystick (USB only) : :white_check_mark:
