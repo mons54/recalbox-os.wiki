@@ -192,8 +192,15 @@ Press ctrl+c to quit.
 Now start Kodi and check it works ;-)
 
 # III - Advanced configuration
-## A - lircd.conf
-## B - Lircmap.xml
-## C - remote.xml
-## D - EXIT / STOP
-## E - PAUSE on OK
+## A - Lircmap.xml
+You can customize the remote mapping by editing this file :
+
+/recalbox/share/system/.kodi/userdata/Lircmap.xml
+
+## B - remote.xml
+You can edit the mapping between buttons and kodi action in this file :
+
+/recalbox/share/system/.kodi/userdata/keymaps/remote.xml
+
+## C - EXIT / STOP
+## D - PAUSE on OK
