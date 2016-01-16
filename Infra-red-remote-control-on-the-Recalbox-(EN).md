@@ -4,7 +4,7 @@ This feature is for the Kodi media center.
 
 The cost is about 2€ and it is quite simple to do.
 
-**Warning**: in case you updated the Recalbox from a version below beta 17, some files will be missing in the configuration. See "Advanced Configuration" paragraph to get them.
+**Warning**: require Recalbox 4.0.0 or over
 
 # I - Requirements
 ## A - IR receiver
@@ -174,7 +174,7 @@ by
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/customremote.png)
 
-Keep the file by running: `mv /tmp/custom.conf /root/.config/lirc/lircd.conf`
+Keep the file by running: `mv /tmp/custom.conf /recalbox/share/system/.config/lirc/lircd.conf`
 
 Restart your Recalbox or just run the following command : `/etc/init.d/S25lircd restart`
 
