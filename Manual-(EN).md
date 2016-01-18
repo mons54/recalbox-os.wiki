@@ -71,7 +71,7 @@ Many controllers work out of the box, but if you want to configure directly an U
 
 To shut down the system : push on the start button and choose “QUIT” and “SHUTDOWN SYSTEM”. _(Shortcut: Press "Select" for shut down only menu)_  
 
-You can then unplug the power cable. _(Best Practice: wait for green light on PI to stop flashing)_
+You can then unplug the power cable. _(Best Practice: wait for green/orange light on PI to stop flashing)_
 
 ## <a name='configuration'></a>II - Configuration
 
@@ -136,7 +136,7 @@ After plugging your usb controller or pairing your bluetooth controller, press S
 
 Then follow instructions. 
 
-The last button, the **HOTKEY** is a button that will activate buttons combination (see [Special commands](#duringgame-special)). It is recommended to use **L3** (the joystick click on dualshock) or _**SELECT**_  
+The last button, the **HOTKEY** is a button that will activate buttons combination (see [Special commands](#duringgame-special)). For xbox 360 and PS3 gamepads, the default hotkey button is **HOME**. It is recommended to use **L3** (the joystick click on dualshock) or _**SELECT**_  
 
 Buttons assignment is based on the Super Nintendo controller :  
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
