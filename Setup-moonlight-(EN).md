@@ -6,10 +6,10 @@ You Need :
 - A Controller
 - The file Moonligth.sh.hide
 - Steam Account
-- A Nvidia supported Graphic Card
+- A Nvidia supported Graphic Card (http://www.geforce.com/geforce-experience/system-requirements)
 
 #**2 - Moonlight Configuration**
-Please check first your moonlight version
+Please check first your recalbox version
 ## a.Version >= 3.3.0 beta15
 1. Quit EmulationStation (through SSH or pressing F4)
 2. login as root
