@@ -70,7 +70,7 @@ Une fois [[l'installation|Installation-(FR)]] réalisée, la première chose à 
 Pour allumer la recalbox, il vous suffit de brancher l'alimentation micro USB sur votre recalbox.
 De nombreuses manettes fonctionnent "out the box", mais si vous voulez configurer une manette USB, alors branchez un clavier USB à votre recalbox et regardez [Ajouter une manette USB](#configurecontrollers)
 
-Pour éteindre le système :  pressez le bouton start de la manette et choisissez “Quitter” et “Éteindre le système”
+Pour éteindre le système :  pressez le bouton start de la manette et choisissez “Quitter” et “Éteindre le système”.
 Vous pouvez ensuite débrancher l’alimentation dès que l’écran est en veille.
 
 ## <a name='configuration'></a>II - Configuration
