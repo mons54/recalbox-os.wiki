@@ -187,7 +187,7 @@ Le premier écran est celui des Systèmes :
 Il liste les consoles et systèmes disponibles. 
 
 
-### <a name='es-settings'></a>B - OPTIONS dans Emulationstion
+### <a name='es-settings'></a>B - OPTIONS dans Emulationstation
 
 En pressant start, vous serez en mesure de modifier certains réglages système.
 
@@ -199,13 +199,13 @@ Vous pouvez modifier l'overclock de votre RPi. Le classement des presets d'overc
 *NONE* < *HIGH* < *TURBO* < *EXTREM*
 Le réglage Extrem peut annuler la garanti de votre RPi, mais il s'agit **du seul** qui vous donnera de bonnes performance avec tous les émulateurs du RPi1.
 
-Il est également conseiller d'overclocker le RPi2 si vous voulez émuler la N64 and  obtenir la meilleur expérience de jeu.
+Il est également conseiller d'overclocker le RPi2 si vous voulez émuler la N64 et obtenir la meilleur expérience de jeu.
 
 #### <a name='es-settings-games'></a>2 - OPTIONS DES JEUX
 Ce menu propose comme réglages :  **format jeux** (16/9, 4/3), **lisser les jeux** et **rembobinage**
 L'option **rembobinage** vous authorise à effectuer des retours dans le temps lors de votre partie.
 
-:warning: _Cela peut ralentir certains émulateurs (snes, psx)_ si vous l'activez par défaut. Vous pouvez l'activer que pour certains émulateur via [[recalbox.conf|recalbox.conf-(FR)]].   
+:warning: _Cela peut ralentir certains émulateurs (snes, psx)_ si vous l'activez par défaut. Vous pouvez l'activer seulement pour certains émulateur via [[recalbox.conf|recalbox.conf-(FR)]].   
 
 Vous pouvez également configurer facilement les *shaders* pour les différents systèmes. L'option **shader set** permet de sélectionner les différents pack de shaders disponibles avec recalbox. Les shaders **scanlines** activent les scanlines sur tous les systèmes afin d'obtenir un rendu proche d'un écran CRT. Les shaders **retro** sont un pack de shaders, correspondant au meilleur shader à appliquer à chaque système. Les shaders composant ce pack, sont choisis par la communautée et vous apporteront l'expérience de jeux la plus proche de l'expérience originale pour chaque système !   
 Pour plus d'informations, regardez [[Configuration des shaders|Shaders-configuration-(FR)]].   
