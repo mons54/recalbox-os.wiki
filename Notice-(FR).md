@@ -265,11 +265,11 @@ Pour chaque jeu, vous pouvez obtenir des informations (pochette, résumé, etc..
 ## <a name='duringgame'></a>IV - Pendant le jeu
 
 ### <a name='duringgame-saves'></a>A - Sauvegarde 
-Les émulateurs proposent une option très utile : la "save state". C’est une sauvegarde rapide du jeu qui vous permet de le recharger, plus tard, à cet endroit précis.
+Les émulateurs proposent une option très utile : la "save state" (sauvegarde d'état). C’est une sauvegarde rapide du jeu qui vous permet de le recharger, plus tard, à cet endroit précis.
 
 Avec ce système, plus besoin d’aller chercher un point de sauvegarde ou de recommencer les jeux depuis le début !
 
-Vous pouvez utiliser ce que l’on appelle des "slots" pour sauvegarder plusieurs "save state" pour le même jeu.
+Vous pouvez utiliser ce que l’on appelle des "slots" (emplacements) pour sauvegarder plusieurs "save state" pour le même jeu.
 
 Pour effectuer une "save state", faites la combinaison **Hotkey** + **Y** en jeu.
 
