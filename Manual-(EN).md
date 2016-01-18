@@ -141,7 +141,7 @@ The last button, the **HOTKEY** is a button that will activate buttons combinati
 Buttons assignment is based on the Super Nintendo controller :  
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
-The L and R buttons (with L2 R2 L3 L3) are based on Playstation controllers.
+The L and R buttons (with L2 R2 L3 R3) are based on Playstation controllers.
 
 
 Pass any buttons you don't have by pressing a button for 2 seconds.
