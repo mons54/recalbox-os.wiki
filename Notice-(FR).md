@@ -247,7 +247,7 @@ L → Page Précédente
 
 Lorsque vous sélectionnez un système avec la touche A, l'écran change et vous accédez à votre liste de jeux disponibles. 
 
-Une fois le jeu lancé, reportez-vous à la section *Pendant le jeu* pour connaître les options disponibles.
+Une fois le jeu lancé, reportez-vous à la section [Pendant le jeu] pour connaître les options disponibles.
 
 
 ### <a name='favorites'></a>D - Favoris
