@@ -53,7 +53,7 @@ http://www.recalbox.com
 ## Introduction
 La recalbox est un système permettant de retrouver le plaisir de jouer aux jeux retro old school, de façon simple et conviviale.
 
-Elle tourne sur un micro-ordinateur appelé Raspberry Pi, et utilise un ensemble d’émulateurs optimisés pour ce dernier.
+Elle tourne sur un micro-ordinateur appelé Raspberry Pi (RPi), et utilise un ensemble d’émulateurs optimisés pour ce dernier.
 
 ## <a name='first-use'></a>I - Première utilisation
 Le package de la recalbox contient les éléments suivant :
@@ -76,7 +76,7 @@ Vous pouvez ensuite débrancher l’alimentation dès que l’écran est en veil
 ## <a name='configuration'></a>II - Configuration
 
 ### <a name='controllers'></a>A - Manettes
-Les contrôlers _PS3 Dualshock_ et _Xbox 360_ sont supportés en mode « sans fil ». De nombreux contrôleurs **USB** et **Bluetooth** sont également supportés. Pour plus d'informations, regardez la [liste des périphériques compatibles.](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
+Les contrôleurs _PS3 Dualshock_ et _Xbox 360_ sont supportés en mode « sans fil ». De nombreux contrôleurs **USB** et **Bluetooth** sont également supportés. Pour plus d'informations, regardez la [liste des périphériques compatibles.](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29)
 
 #### <a name='ps3controllers'></a>1 – Manettes PS3
 Vous devez posséder un dongle bluetooth pour utiliser une manette sans fil PS3.
@@ -90,7 +90,7 @@ Rappelez vous que la configuration des manettes dans recalbox est basée sur une
 
 | ps3 pad | snes pad |
 | :--------------: | :--------------: |
-| x | B |
+| X | B |
 | ◯ | A |
 | ⬜ | Y |
 | △ | X |
@@ -131,13 +131,13 @@ Après avoir branché votre manette/stick USB ou votre manette bluetooth appair�
 
 Vous n'avez plus qu'à suivre les instructions.
 
-Le dernier bouton, le **HOTKEY** est un bouton qui va activer les combinaisons de touche, (regardez [Les commandes spéciales](#duringgame-special)). Il est recommandé d'utiliser **L3** (le click du joystick sur une dualshock) ou _**SELECT**_.
+Le dernier bouton, le **HOTKEY** est un bouton qui va activer les combinaisons de touche, (regardez [Les commandes spéciales](#duringgame-special)). Pour une manette xbox 360 ou PS3, c'est le bouton Home qui est configuré par défaut. Il est recommandé d'utiliser **L3** (le click du joystick sur une dualshock) ou _**SELECT**_.
 
 Le nom des touches est basé sur les boutons de la Super Nintendo : 
 
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
 
-Les boutons L et R (avec L2 R2 L3 L3) sont basés sur les manettes Playstation.
+Les boutons L et R (avec L2 R2 L3 R3) sont basés sur les manettes Playstation.
 
 Pour passer les boutons que vous n'avez pas, pressez un bouton pendant 2 secondes. La configuration passera automatiquement au bouton suivant.
 
