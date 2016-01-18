@@ -229,7 +229,7 @@ Ce menu propose d'activer et configurer le **wifi**, le **nom du réseau** et d'
 Saisissez  le SSID et la clé de votre réseau wifi avec un clavier. Une fois les informations validées, le wifi sera activé.
 
 Problème connu : Il est impossible de saisir certains caractères nécessaires à vos informations réseau.
-Si vous rencontrez ce soucis, configurez alors votre accès wifi directement dans le fichier  [[recalbox.conf|recalbox.conf-(FR)]].
+Si vous rencontrez ce souci, configurez alors votre accès wifi directement dans le fichier  [[recalbox.conf|recalbox.conf-(FR)]].
 
 
 ### <a name='controls'></a>C - Contrôles
