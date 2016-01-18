@@ -224,11 +224,11 @@ Ce menu propose de désactiver ou activer les **musiques de fond** dans emulatio
 Afin de forcer la sortie analogique, sélectionnez **jack**.
 
 #### <a name='es-settings-network'></a>6 - OPTIONS RESEAU
-Ce menu propose d'activer et configurer le **wifi**, le **nom du le réseau** et d'obtenir **l'adresse IP** de votre recalbox.
+Ce menu propose d'activer et configurer le **wifi**, le **nom du réseau** et d'obtenir **l'adresse IP** de votre recalbox.
 Saisissez  le SSID et la clé de votre réseau wifi avec un clavier. Une fois les informations validées, le wifi sera activé.
 
 Problème connu : Il est impossible de saisir certains caractères nécessaires à vos informations réseau.
-si vous rencontre ce soucis, configurez alors votre accès wifi directement dans le fichier  [[recalbox.conf|recalbox.conf-(FR)]].
+Si vous rencontrez ce soucis, configurez alors votre accès wifi directement dans le fichier  [[recalbox.conf|recalbox.conf-(FR)]].
 
 
 ### <a name='controls'></a>C - Contrôles
@@ -245,20 +245,20 @@ R → Page Suivante
 L → Page Précédente 
 
 
-Lorsque vous sélectionnez un système avec la A, l'écran change et vous accédez à votre liste de jeux disponibles. 
+Lorsque vous sélectionnez un système avec la touche A, l'écran change et vous accédez à votre liste de jeux disponibles. 
 
 Une fois le jeu lancé, reportez-vous à la section *Pendant le jeu* pour connaître les options disponibles.
 
 
 ### <a name='favorites'></a>D - Favoris
 
-vosu pouvez définir un jeux comme favoris en pressant la touche Y. Le jeu sera alors placé en début de liste avec une ☆ devant son nom.
+Vous pouvez définir un jeu comme favoris en pressant la touche Y. Le jeu sera alors placé en début de liste avec une ☆ devant son nom.
 Le système doit être éteint proprement en utilisant le menu de emulationstation pour que que la liste de jeux en favoris soit sauvegardée et que vous la retrouviez au prochain démarrage.
 
 
 ### <a name='scrapper'></a>E - Scraper
 
-Pour chaque jeu, vous pouvez obtenir des information (pochette, résumé, etc...) qui seront affichées dans le menu de sélection des jeux de emulationstation. Pressez **START** et aller dans **SCRAPER**. Suivez alors les instructions à l'écran.
+Pour chaque jeu, vous pouvez obtenir des informations (pochette, résumé, etc...) qui seront affichées dans le menu de sélection des jeux de emulationstation. Pressez **START** et aller dans **SCRAPER**. Suivez alors les instructions à l'écran.
 
 
 
