@@ -168,7 +168,7 @@ Démarrez le naviguateur web de votre smartphone, puis tapez l'adresse IP de vot
 Pour plus d'informations, regardez [[Virtual Gamepad|Virtual-Gamepad-(FR)]]
 
 ### <a name='system-settings'></a>B - Réglages système
-Vous avez deux possibilités de configurer votre recalbox. L'interface de Emulationstation propose de nombreuses options de configurations. Voir [Options dans Emulationstion](#es-settings)
+Vous avez deux possibilités de configurer votre recalbox. L'interface de Emulationstation propose de nombreuses options de configurations. Voir [Options dans Emulationstation](#es-settings)
 
 Mais si vous désirez un réglagler finement chaque émulateur un par un, vous devez regarder **[[recalbox.conf|recalbox.conf-(FR)]]**
 
