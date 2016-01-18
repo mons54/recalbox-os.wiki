@@ -12,7 +12,7 @@ Si vous rencontrez ce soucis, vous pouvez essayer le logiciel suivant : [minitoo
 
 * Maintenant, décompressez le fichier recalboxOS.zip directement à la racine de votre carte SD.  
 
-* Placez la carte SD dans votre Raspberry Pi, branchez le hmi et l’alimentation micro-sub.  
+* Placez la carte SD dans votre Raspberry Pi, branchez le hdmi et l’alimentation micro-usb.  
 
 * L'installation démarre et **vous aurez une recalbox dans 5 minutes** !   
  
