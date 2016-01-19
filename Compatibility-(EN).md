@@ -117,7 +117,7 @@ This is a project led by several members of the community to share all the Perip
 - Canakit Wifi Adapter (Chipset Ralink 5370) :white_check_mark: 
 - EDUP EP-N8508 USB Nano WiFi 150Mbps : :white_check_mark:
 - Edimax EW-7811UN : :white_check_mark:
-- Edimax EW-7811UTC - AC600 (Chipset 8812au) : v3.2.11 :x:
+- Edimax EW-7811UTC - AC600 (Chipset 8812au) : recalbox v3.2.11 :x:
 - Hercules HWNUm-300 :x:
 - Lindy 52213 Dongle USB 3.0 WiFi Bluetooth :white_check_mark:
 - Netgear WIFI USB N300 Nano WNA3100M :white_check_mark: 
