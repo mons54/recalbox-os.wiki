@@ -63,19 +63,23 @@ This is a project led by several members of the community to share all the Perip
 | Xiaomi Controller | :white_check_mark: | | need to pair after every disconnect
 
 ### Arcade Stick
-- 8BITDO FC30 / NES30 Arcade Joystick (USB only) : :white_check_mark:
-- DATEL ARCADE PRO JOYSTICK inc RAPID FIRE for PS3 Xbox360 PC :white_check_mark:
-- LIONCAST arcade fighting stick for PS2, PS3, PC :white_check_mark: 
-- MAYFLASH XBOX 360 / PS3 / PC Arcade Fighting Stick V2 : :white_check_mark:
-- Mayflash PS2 PS3 PC USB Universal Arcade Fighting Stick : :white_check_mark:
-- Mortal Kombat - Edition Ultimate PS3  : :x:
-- PlayStation 3 HORI Real Arcade Pro. 3 :white_check_mark:
-- PlayStation 4 HORI Real Arcade Pro. V :white_check_mark:
-- Venom - Arcade Stick PS4, PS3 : :white_check_mark:
-- XBOX 360 / PS3 / PC Arcade Stick Tournament Edition (round1&2) :white_check_mark:
-- XBOX 360/ PS3 /PC Arcade QanBa Q4 RAF :white_check_mark:
-- Xbox 360 / PC Street Fighter IV FightStick :white_check_mark:
-- HORI Fighting Stick MINI 4 for PS4 :white_check_mark:
+| Device | Status | Last tested version | Comment
+| :--------------: | :--------------: | :--------------: | :--------------: |
+| 8BITDO FC30 / NES30 Arcade Joystick (USB only) | :white_check_mark: | | 
+| DATEL ARCADE PRO JOYSTICK inc RAPID FIRE for PS3 Xbox360 PC | :white_check_mark: | | 
+| LIONCAST arcade fighting stick for PS2, PS3, PC | :white_check_mark: | | 
+| MAYFLASH XBOX 360 / PS3 / PC Arcade Fighting Stick V2 | :white_check_mark: | | 
+| Mayflash PS2 PS3 PC USB Universal Arcade Fighting Stick | :white_check_mark: | | 
+| Mortal Kombat - Edition Ultimate PS3 | :x: | | 
+| PlayStation 3 HORI Real Arcade Pro. 3 | :white_check_mark: | | 
+| PlayStation 4 HORI Real Arcade Pro. V | :white_check_mark: | | 
+| Venom - Arcade Stick PS4, PS3 | :white_check_mark: | | 
+| XBOX 360 / PS3 / PC Arcade Stick Tournament Edition (round1&2) | :white_check_mark: | | 
+| XBOX 360/ PS3 /PC Arcade QanBa Q4 RAF | :white_check_mark: | | 
+| Xbox 360 / PC Street Fighter IV FightStick | :white_check_mark: | | 
+| HORI Fighting Stick MINI 4 for PS4 | :white_check_mark: | | 
+| Official Nintendo Wiimote | :white_check_mark: | v3.3beta17 & v4.0.0-dev | 
+| Official Nintendo Wiimote Classic Controller | :white_check_mark: | v3.3beta17 & v4.0.0-dev | 
 
 ### Bluetooth Dongle
 - Asus USB-BT400 Bluetooth 4.0 :white_check_mark: 
