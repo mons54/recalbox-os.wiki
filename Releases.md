@@ -9,6 +9,12 @@ When a major release must be done (**4.0.0**), a new branch is created (_rb-4.1.
 For a minor version of a stabilized branch, release and tags will be suffisent.
 
 ## Builds and releases :
-The nightly builds are created each night on the current unstable branch.  
-The tested images are created with the last nightly that have been tested and working.  
-The stable images are created with the image of a tested.  
+The **_nightly_** builds are created each night on the current _unstable_ branch.  
+The **_unstable_** images are created with the last _nightly_ that have been tested and working.  
+The **_stable_** images are created with the image of a _unstable_.  
+
+## Recalbox updates
+The recalboxOS can be configured to make it's updates from one of the three levels : 
+
+The recalbox.conf `system.updates.version` can be set to `stable`, `unstable` or `nightly`. (TODO)
+
