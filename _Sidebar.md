@@ -8,6 +8,7 @@
 - [[Emulators|Emulators-(EN)]]
 - [[recalboxOS detailled|recalboxOS-detailled-(EN)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
+- [[Releases|Releases-(EN)]]
 - [[Bug report|Bug-report-(EN)]]
 - [[Translation|Translation-(EN)]]
 - [[Mini How-To|Mini-How-To-(EN)]]
