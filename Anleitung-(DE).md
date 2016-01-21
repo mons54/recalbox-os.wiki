@@ -176,7 +176,7 @@ Um Systemeinstellungen vorzunehmen, drücke Start.
 
 #### <a name='es-settings-sys'></a>1 - SYSTEM EINSTELLUNGEN
 
-Von hier aus gelangst du nun in folgende Settings: **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.
+Von hier aus gelangst du nun in folgende Einstellungen: **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.
   
 Auch dein RPi1 kannst du hier übertakten. Die Reihenfolge der Geschwindigkeit lautet:
 *NONE* < *HIGH* < *TURBO* < *EXTREM* 
@@ -185,9 +185,10 @@ Im Extremfall führt das übertakten zum Garantieverlust des Raspberrys aber **e
 Wenn du dein N64 System emulieren möchtest, empfiehlt es sich auch das RPi2 zu übertakten.
 
 #### <a name='es-settings-games'></a>2 - GAME SETTINGS
-You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
-The **rewind** option allow you to turn back time in games.  
-:warning: _It may slow down some emulators (snes, psx)_ if you enable it by default. You can enable it by emulator in [[recalbox.conf|recalbox.conf-(EN)]]
+Hier können folgende Spiel Einstellungen vorgenommen werden : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
+Die **rewind** Einstellung erlaubt es dir, die Zeit in Spielen zurück zu drehen.
+:warning: Es kann vorkommen das diese Einstellung manche Emulatoren verlangsamt (SNES, PSX).
+ Aktivieren kann man dies hier: [[recalbox.conf|recalbox.conf-(EN)]]
 
 #### <a name='es-settings-controllers'></a>3 - CONTROLLER SETTINGS
 You can configure your controllers.
