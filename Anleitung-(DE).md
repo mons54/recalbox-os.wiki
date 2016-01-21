@@ -204,8 +204,8 @@ Wähle Klinke für einen Analogen Audioausgang.
 
 #### <a name='es-settings-network'></a>6 - Netzwerkeinstellungen
 
-Hier kannst du WIFI aktivieren und den **Hostnamen** festlegen, deine recalbox **IP** einsehen.
-Trage die SSID deines Routers und des Netzwerkschlüssel mit einer Tastatur ein
+Hier kannst du WIFI aktivieren und den **Hostnamen** festlegen, sowie deine recalbox **IP** einsehen.
+Trage die SSID deines Routers und des Netzwerkschlüssel mit einer Tastatur ein.
 Wenn alle Daten korrekt sind wird dein WIFI aktiviert.  
 Ein vorhandener Fehler verhindert die Eingabe einiger Buchstaben sowie Sonderzeichen. 
 Falls dies der Fall sein sollte, trage die benötigten Daten in deine: [[recalbox.conf|recalbox.conf-(EN)]] Datei ein.
@@ -224,14 +224,11 @@ Select → Optionen
 R → Nächste Seite  
 L → Vorherige Seite  
 
-Wählst du einen Emulator mit A aus, öffnet dieser sich und zeigt alle vorhandnen Spiele an.
+Wählst du einen Emulator mit A aus, öffnet dieser sich und zeigt alle vorhandenen Spiele an.
 
-When the game is running, go to the section *During the game* to see how you can go back to the frontend.
-
-
-### <a name='favorites'></a>D - Favorites
-
-You can set a game as favorite with pressing Y button. The game will be on top of the game list with a ☆ before its name. Toggle the favorite with Y. 
+### <a name='favorites'></a>D - Favoriten
+Kennzeichne ein Spiel als Favorit indem du den Y Button drückst.
+The game will be on top of the game list with a ☆ before its name. Toggle the favorite with Y. 
 You need to turn off properly the system with emulationstation menu for save favorites and find it in the next startup.
 
 
