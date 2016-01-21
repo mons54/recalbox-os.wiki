@@ -1,7 +1,7 @@
 Si vous voulez participer à la traduction de l'interface, vous pouvez:
 
 - Commencer une nouvelle traduction:  
-télécharchez le fichier de traduction français, et changez toutes les entrées `msgstr`, en prenant comme référence le `msgid` correspondant en anglais.
+Téléchargez le fichier de traduction français, et changez toutes les entrées `msgstr`, en prenant comme référence le `msgid` correspondant en anglais.
 https://github.com/digitalLumberjack/recalbox-emulationstation/blob/recalbox-buildroot/locale/lang/fr/LC_MESSAGES/emulationstation2.po
 
 - Mettre à jour une traduction existante:
