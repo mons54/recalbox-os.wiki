@@ -166,20 +166,23 @@ Als erstes öffnet sich der Systembildschirm der Emulationstation:
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
 
-Es zeigt der alle bisher vorhandenen Emulatoren.
+Er zeigt der alle bisher vorhandenen Emulatoren.
 
 ### <a name='es-settings'></a>B - Einstellungen
 
-Um Systemeinstellungen vorzunehmen, drücke Start.  
+Um Systemeinstellungen vorzunehmen, drücke Start. 
+ 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
 #### <a name='es-settings-sys'></a>1 - SYSTEM EINSTELLUNGEN
-You will access **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.  
-You can change the overclock of your RPi1. The overclock speed order is :  
-*NONE* < *HIGH* < *TURBO* < *EXTREM*  
-Extrem may void your warranty but is **the only one** that will give you really good performance for all emulators on RPi1.
 
-It is also recommended to overclock your RPi2, if you want emulate the N64.
+Von hier aus gelangst du nun in folgende Settings: **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.
+  
+Auch dein RPi1 kannst du hier übertakten. Die Reihenfolge der Geschwindigkeit lautet:
+*NONE* < *HIGH* < *TURBO* < *EXTREM* 
+
+Im Extremfall führt das übertakten zum Garantieverlust des Raspberrys aber **es ist der einzige Weg** alle Emulatoren auf deinem RPi1 zum laufen zu bringen.
+Wenn du dein N64 System emulieren möchtest, empfiehlt es sich auch das RPi2 zu übertakten.
 
 #### <a name='es-settings-games'></a>2 - GAME SETTINGS
 You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
