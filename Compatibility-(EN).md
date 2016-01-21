@@ -27,7 +27,7 @@ This is a project led by several members of the community to share all the Perip
 | Akishop PS360+ | :white_check_mark: | | 
 | Bigben Pad Luxe PS3 | :white_check_mark: | | 
 | CSL - Gamepad USB SNES | :white_check_mark: | | 
-| CronusMAX Adapter (Xbox360 Out) | :white_check_mark: | | 
+| CronusMAX Adapter (Xbox360 Out) | :white_check_mark: |3.3.0-beta17| 
 | Freebox controller | :white_check_mark: | | analogique mode
 | iBuffalo SNES Classic USB Gamepad | :white_check_mark: | | The 2 Special Button "Turbo" and "Clear" are not working
 | Logitech Rumblepad 2 USB | :white_check_mark: | | 
