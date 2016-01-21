@@ -187,41 +187,44 @@ Wenn du dein N64 System emulieren möchtest, empfiehlt es sich auch das RPi2 zu 
 #### <a name='es-settings-games'></a>2 - GAME SETTINGS
 Hier können folgende Spiel Einstellungen vorgenommen werden : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
 Die **rewind** Einstellung erlaubt es dir, die Zeit in Spielen zurück zu drehen.
+
 :warning: Es kann vorkommen das diese Einstellung manche Emulatoren verlangsamt (SNES, PSX).
  Aktivieren kann man dies hier: [[recalbox.conf|recalbox.conf-(EN)]]
 
-#### <a name='es-settings-controllers'></a>3 - CONTROLLER SETTINGS
-You can configure your controllers.
+#### <a name='es-settings-controllers'></a>3 - CONTROLLER Einstellungen
+Hier können Controller Konfigurationen vorgenommen werden.
 
-#### <a name='es-settings-ui'></a>4 - UI SETTINGS
-You will have access to the frontend setting. You can set the overscan here if you have black border or a cropped image. See [[Overscan settings|Overscan-settings-(EN)]] for more information.
+#### <a name='es-settings-ui'></a>4 - UI Einstellungen
+Diese Einstellung erlauben es dir die Oberflächeneinstellungen der Emulationstation zu ändern.
+Klicke: [[Overscan settings|Overscan-settings-(EN)]] für mehr Informationen.
 
-#### <a name='es-settings-sound'></a>5 - SOUND SETTINGS
-You can enable or disable **background sounds** in emulationstation, set **system volume** and choose **output device** (*auto*, *jack* or *hdmi*)  
-Select jack to force analog output.  
+#### <a name='es-settings-sound'></a>5 - SOUND Einstellungen
+Aktiviere oder deaktiviere folgende Sounds: **Hintergund Sounds** in der Emulationstation, stelle **System Lautstärke** ein und wähle das **Ausgangsignal** (*auto*, *Klinke* oder *hdmi*)  
+Wähle Klinke für einen Analogen Audioausgang.  
 
-#### <a name='es-settings-network'></a>6 - NETWORK SETTINGS
-You can enable and configure the **wifi** and the **hostname**, get the recalbox **IP**
-Type the SSID of your network and the network key with a keyboard.  
-Once you validate, the wifi is activated.  
-A known bug is you cannot enter all the character you need for the SSID or the Key. 
-You can configure directly your wifi from [[recalbox.conf|recalbox.conf-(EN)]]
+#### <a name='es-settings-network'></a>6 - Netzwerkeinstellungen
+
+Hier kannst du WIFI aktivieren und den **Hostnamen** festlegen, deine recalbox **IP** einsehen.
+Trage die SSID deines Routers und des Netzwerkschlüssel mit einer Tastatur ein
+Wenn alle Daten korrekt sind wird dein WIFI aktiviert.  
+Ein vorhandener Fehler verhindert die Eingabe einiger Buchstaben sowie Sonderzeichen. 
+Falls dies der Fall sein sollte, trage die benötigten Daten in deine: [[recalbox.conf|recalbox.conf-(EN)]] Datei ein.
 
 
-### <a name='controls'></a>C - Controls
+### <a name='controls'></a>C - Steuerung
 
-**Frontend commands :**
+**Grundsteuerung :**
 
-A → Select  
-B → Back  
-Y → Switch Favorite  
-X → Launch Kodi  
-Start → Menu  
-Select → Options  
-R → Next Page   
-L → Previous Page  
+A → Auswählen  
+B → Zurück  
+Y → Favorit  
+X → Kodi öffnen  
+Start → Menü  
+Select → Optionen  
+R → Nächste Seite  
+L → Vorherige Seite  
 
-When you select a system with A, the screen change and show all available games.
+Wählst du einen Emulator mit A aus, öffnet dieser sich und zeigt alle vorhandnen Spiele an.
 
 When the game is running, go to the section *During the game* to see how you can go back to the frontend.
 
