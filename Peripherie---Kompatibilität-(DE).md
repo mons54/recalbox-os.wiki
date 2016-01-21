@@ -50,6 +50,8 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 - MAYFLASH XBOX 360 / PS3 / PC Arcade Fighting Stick V2 : :white_check_mark:
 - Venom - Arcade Stick PS4, PS3 : :white_check_mark:
 - Mortal Kombat - Edition Ultimate PS3  : :x:
+- JLF-TP-8YT (Sanwa) Arcade Joystick :white_check_mark:
+- Verschiedene Arcade Button´s :white_check_mark:
 
 ### Bluetooth Dongle
 - Logilink BT0007A : :white_check_mark:
