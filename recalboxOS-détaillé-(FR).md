@@ -17,10 +17,10 @@ Il crée un système Linux embarqué minimale, correspondant exactement ce que v
 -**recalbox-rescue** : https://github.com/digitalLumberjack/recalbox-rescue (branche recalbox) 
 Basé sur l'impressionnant NOOBS de la team rpi, le projet recal-box permet d'installer facilement **recalboxOS** et d'avoir une partition de secours sur votre carte SD. C'est un autre système d'exploitation minimal, qui téléchargera recalboxOS, formatera votre carte SD et installera le système pour vous. Avant d'installer recalboxOS, il vérifiera sur internet si une nouvelle version est disponible.
 
--**recalbox-emulstation** : https://github.com/digitalLumberjack/recalbox-emulationstation/tree/recalbox-buildroot
-Basé sur le formidable EmulationStation 2, développé par Aloshi, l'interface a été légèrement modifié afin d'intégrer des musiques de fond au format ogg, une sélection de la langue, un support des mises à jours en ligne et la configuration des contrôleurs de jeu.
+-**recalbox-emulationstation** : https://github.com/digitalLumberjack/recalbox-emulationstation/tree/recalbox-buildroot
+Basé sur le formidable EmulationStation 2, développé par Aloshi, l'interface a été légèrement modifiée afin d'intégrer des musiques de fond au format ogg, une sélection de la langue, un support des mises à jours en ligne et la configuration des contrôleurs de jeu.
 
-Si vous voulez aller plus loin, et apprendre comment compiler et modifier **recalboxOS**, sauter à Compilation & Modifications (lien à rajouter)
+Si vous voulez aller plus loin, et apprendre comment compiler et modifier **recalboxOS**, sautez à Compilation & Modifications (lien à rajouter)
 
 ## Partitions
 
@@ -34,7 +34,7 @@ Si vous voulez aller plus loin, et apprendre comment compiler et modifier **reca
 
 ## Émulateurs
 
-Voici la liste des émulateurs **recalboxOS** avec les leurs systèmes:
+Voici la liste des émulateurs **recalboxOS** avec leurs systèmes:
 
 - **FBA** : piFBA porté sur raspberrypi par Squid (https://code.google.com/p/pifba/) et modifié par digitalLumberjack (https://github.com/digitalLumberjack/pifba)
 - retroarch créé par twinaphex (https://github.com/libretro/RetroArch)
