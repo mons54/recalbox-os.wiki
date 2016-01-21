@@ -8,7 +8,7 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 - Samsung Evo MB-MP16D (UHS-I Grade 1 Klasse 10) :  :white_check_mark: 
 - Samsung Evo MB-MP32D (UHS-I Grade 1 Klasse 10) :  :white_check_mark:  
 - Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Klasse 10) :  :x: 
-- Transcend 8GB Klasse 10 :white_check_mark:
+- Transcend 8GB & 32GB Klasse 10 :white_check_mark:
 
 ### Spiele-Controller
 - PlayStation 3 Sixaxis (mit Bluetooth Dongle) : :white_check_mark:
