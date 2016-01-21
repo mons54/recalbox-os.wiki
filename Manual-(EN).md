@@ -136,7 +136,7 @@ After plugging your usb controller or pairing your bluetooth controller, press S
 
 Then follow instructions. 
 
-The last button, the **HOTKEY** is a button that will activate buttons combination (see [Special commands](#duringgame-special)). For xbox 360 and PS3 gamepads, the default hotkey button is **HOME**. It is recommended to use **L3** (the joystick click on dualshock) or _**SELECT**_  
+The last button, the **HOTKEY** is a button that will activate buttons combination (see [Special commands](#duringgame-special)). For xbox 360 and PS3 gamepads, the default hotkey button is **HOME** or **PS**. It is recommended to use **L3** (the joystick click on dualshock) or _**SELECT**_  
 
 Buttons assignment is based on the Super Nintendo controller :  
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
