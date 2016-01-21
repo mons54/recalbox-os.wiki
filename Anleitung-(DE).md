@@ -159,22 +159,21 @@ Aber wenn Du jeden einzelnen Emulator konfigurieren willst, solltest Du einen Bl
 
 ### <a name='es-pres'></a>A - Presentation
 
-When you start the recalbox system, the frontend emulationstation shows up.  
-You can select your systems, launch your games, or acces configuration menu from here.
+Startest du deine Realbox, öffnet sich die Emulationstation.
+Von hier aus kannst du deine vorhandenen Systeme (Emulatoren) auswählen, Spiele öffnen oder weitere Einstellungen im Menü vornehmen.
 
-The first screen is the system screen : 
+Als erstes öffnet sich der Systembildschirm der Emulationstation:
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
 
-It shows all available systems.
+Es zeigt der alle bisher vorhandenen Emulatoren.
 
+### <a name='es-settings'></a>B - Einstellungen
 
-### <a name='es-settings'></a>B - Settings
-
-By pressing start, you will be able to change some system settings.  
+Um Systemeinstellungen vorzunehmen, drücke Start.  
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
-#### <a name='es-settings-sys'></a>1 - SYSTEM SETTINGS
+#### <a name='es-settings-sys'></a>1 - SYSTEM EINSTELLUNGEN
 You will access **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.  
 You can change the overclock of your RPi1. The overclock speed order is :  
 *NONE* < *HIGH* < *TURBO* < *EXTREM*  
