@@ -228,25 +228,23 @@ Wählst du einen Emulator mit A aus, öffnet dieser sich und zeigt alle vorhande
 
 ### <a name='favorites'></a>D - Favoriten
 Kennzeichne ein Spiel als Favorit indem du den Y Button drückst.
-The game will be on top of the game list with a ☆ before its name. Toggle the favorite with Y. 
-You need to turn off properly the system with emulationstation menu for save favorites and find it in the next startup.
-
-
+Dieses erscheint nun an oberster Stelle der Spieleliste und ist mit einem ☆ Gekennzeichnet.
+Um die Favoriten zu speichern, starte das system über die Emulationstation neu.
 ### <a name='scrapper'></a>E - Scraper
-For each game, you can get the cover and many information that will be displayed while browsing games in emulationstation. Press **START** and go to **SCRAPPER**. Then follow instructions. 
+Mit Scraper bekommst du für jedes vorhandene Spiel Zusatzinformationen sowie Covers. Diese werden dir neben deiner Spieleliste aufgezeigt. Um Scraper zu aktivieren, drücke **START** Navigiere zu **SCRAPPER**. Folge danach den Anweisungen.
 
 
 
-## <a name='duringgame'></a>IV - During the game
+## <a name='duringgame'></a>IV - Während des Spieles
 
-### <a name='duringgame-saves'></a>A - Saves 
-Emulators breing a very useful feature : save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
+### <a name='duringgame-saves'></a>A - Speichern
 
-With save states, you will never have to seek for a savepoint again !
+Emulatoren bringen eine nützliche Funktion mit sich: Speicherstände. Diese erlauben es dir an jedem Punkt des Spieles zu speichern und diesen wieder zu laden.
 
-You can save more than one state per game if you change the save slot.
+Mit dieser speicherfunktion verpasst du nie wieder Speicherpunkte!
+Wechselst du den Speicherplatz kannst du mehr als einen Speicherstand sichern.
 
-You can save a state with **Hotkey** + **Y**
+Möchtest du dein Spiel speichern drücke: **Hotkey** + **Y**
 
 
 ### <a name='duringgame-special'></a>B - Special commands
