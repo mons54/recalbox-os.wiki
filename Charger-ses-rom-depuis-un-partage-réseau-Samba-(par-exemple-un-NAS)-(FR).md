@@ -51,7 +51,7 @@ Quittez et sauvegardez :
 * Y
 * ENTER
 
-Il ne reste plus qu' à déplacer S30emulationstation pour qu'il démarre après le réseau : 
+Il ne reste plus qu' à déplacer S31emulationstation pour qu'il démarre après le réseau : 
 
 > mv /etc/init.d/S31emulationstation /etc/init.d/S92emulationstation
 
