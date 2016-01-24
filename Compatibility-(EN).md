@@ -58,7 +58,7 @@ This is a project led by several members of the community to share all the Perip
 | Wii U Pro Controller (With bluetooth dongle) | :white_check_mark: | | 
 | XBox One (USB only) | :white_check_mark: | | 
 | XBox360 USB | :white_check_mark: | | 
-| XBox360 Wireless | :white_check_mark: | | 
+| XBox360 Wireless | :white_check_mark: | 4.0.0 | 
 | Xbox controller from original Xbox with USB modification| :white_check_mark: | | 
 | Xiaomi Controller | :white_check_mark: | | need to pair after every disconnect
 | Official Nintendo Wiimote | :white_check_mark: | v3.3beta17 & v4.0.0-dev | require a bluetooth dongle
@@ -119,23 +119,27 @@ This is a project led by several members of the community to share all the Perip
 | Trust Ultra Small Bluetooth 2 USB Adapter 10m BT-2400p (15542) | :white_check_mark: | | 
 | Trust nano Bluetooth universal 4.0 Adapter | :white_check_mark: | | 
 
+
+
 ### Wifi Dongle
-- Belkin N300 F7D2102 :white_check_mark:
-- CSL 300 Mbit/s WLAN Stick with antenna (Realtek 8191SU chipset) :x:
-- Canakit Wifi Adapter (Chipset Ralink 5370) :white_check_mark: 
-- EDUP EP-N8508 USB Nano WiFi 150Mbps : :white_check_mark:
-- Edimax EW-7811UN : :white_check_mark:
-- Edimax EW-7811UTC - AC600 (Chipset Realtek 8812au) : recalbox v3.2.11 :x:
-- Hercules HWNUm-300 :x:
-- Lindy 52213 Dongle USB 3.0 WiFi Bluetooth :white_check_mark:
-- Netgear WIFI USB N300 Nano WNA3100M :white_check_mark: 
-- [Ourlink (RTl8192cu Chipset)](http://www.adafruit.com/product/1012) :white_check_mark:
-- Ralink RT5370 Wi-fi 802.11n with Antenna :white_check_mark:
-- TP-LINK TL-WN822N 300Mbps High Gain Wireless USB Adapter :white_check_mark:
-- TP-LINK TL-WN823N 300Mbps Wireless Mini USB Adapter :white_check_mark:
-- TP-Link TL-WN722N High Gain Wireless USB Adapter :x: 
-- TP-Link TL-WN725N Nano WiFi N 150 Mbps :x: 
-- Tenda W311Ma Wireless N150 Mini High Gain USB Adapter :white_check_mark:
-- Wi-Pi Wifi Dongle :white_check_mark: 
-- Wi-key 150 :white_check_mark:
-- D-link dwl 123 :x: 
+| Device | Status | Last tested version | Comment
+| :--------------: | :--------------: | :--------------: | :--------------: |
+| Belkin N300 F7D2102 | :white_check_mark: | |
+| CSL 300 Mbit/s WLAN Stick with antenna (Realtek 8191SU chipset) | :x: | |
+| Canakit Wifi Adapter (Chipset Ralink 5370) | :white_check_mark: | |
+| D-link dwl 123 | :x: | |
+| Edimax EW-7811UN | :white_check_mark: | 4.0.0 |
+| Edimax EW-7811UTC - AC600 (Chipset Realtek 8812au) | :x: | |
+| EDUP EP-N8508 USB Nano WiFi 150Mbps | :white_check_mark: | |
+| Hercules HWNUm-300 | :x: | |
+| Lindy 52213 Dongle USB 3.0 WiFi Bluetooth | :white_check_mark: | |
+| Netgear WIFI USB N300 Nano WNA3100M | :white_check_mark: | |
+| Ourlink (RTl8192cu Chipset) | :white_check_mark: | | http://www.adafruit.com/product/1012
+| Ralink RT5370 Wi-fi 802.11n with Antenna | :white_check_mark: | |
+| Tenda W311Ma Wireless N150 Mini High Gain USB Adapter | :white_check_mark: | |
+| TP-LINK TL-WN822N 300Mbps High Gain Wireless USB Adapter | :white_check_mark: | 4.0.0 |
+| TP-LINK TL-WN823N 300Mbps Wireless Mini USB Adapter | :white_check_mark: | |
+| TP-Link TL-WN722N High Gain Wireless USB Adapter | :x: | |
+| TP-Link TL-WN725N Nano WiFi N 150 Mbps | :x: | |
+| Wi-key 150 | :white_check_mark: | |
+| Wi-Pi Wifi Dongle | :white_check_mark: | |
