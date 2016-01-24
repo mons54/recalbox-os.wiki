@@ -46,7 +46,7 @@ This is a project led by several members of the community to share all the Perip
 | PlayStation 3 ShanwWan Clone | :white_check_mark: | | see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 | PlayStation 3 Sixaxis (With bluetooth dongle) | :white_check_mark: | | 
 | PlayStation 3 Rock Candy (With bluetooth dongle) | :white_check_mark: | | 
-| PlayStation 4 DualShock 4 (USB) | :white_check_mark: | | 
+| PlayStation 4 DualShock 4 (USB) | :white_check_mark: | v3.3beta17 | 
 | RetroUSB SNES pad | :white_check_mark: | | 
 | Saitek P380 | :white_check_mark: | | 
 | Saitek P480 | :white_check_mark: | | 
@@ -57,7 +57,7 @@ This is a project led by several members of the community to share all the Perip
 | Thrustmaster T-Wireless | :white_check_mark: | | 
 | Wii U Pro Controller (With bluetooth dongle) | :white_check_mark: | | 
 | XBox One (USB only) | :white_check_mark: | | 
-| XBox360 USB | :white_check_mark: | | 
+| XBox360 USB | :white_check_mark: | v3.3beta17 | 
 | XBox360 Wireless | :white_check_mark: | v3.3beta17 & v4.0.0-dev | 
 | Xbox controller from original Xbox with USB modification| :white_check_mark: | | 
 | Xiaomi Controller | :white_check_mark: | | need to pair after every disconnect
