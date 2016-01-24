@@ -131,6 +131,7 @@ This is a project led by several members of the community to share all the Perip
 - Netgear WIFI USB N300 Nano WNA3100M :white_check_mark: 
 - [Ourlink (RTl8192cu Chipset)](http://www.adafruit.com/product/1012) :white_check_mark:
 - Ralink RT5370 Wi-fi 802.11n with Antenna :white_check_mark:
+- TP-LINK TL-WN822N 300Mbps High Gain Wireless USB Adapter :white_check_mark:
 - TP-LINK TL-WN823N 300Mbps Wireless Mini USB Adapter :white_check_mark:
 - TP-Link TL-WN722N High Gain Wireless USB Adapter :x: 
 - TP-Link TL-WN725N Nano WiFi N 150 Mbps :x: 
