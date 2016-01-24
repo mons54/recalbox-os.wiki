@@ -1,7 +1,7 @@
 First, thanks to [NeB](http://blog.recalbox.com/forums/users/neb/) for this how-to!   
 You'll find his french version on the [forum](http://blog.recalbox.com/forums/topic/tuto-scraper-ses-jeux-depuis-son-pc-plus-efficacement/).   
 <br><br>
-You can scrape your games using your computer. This method check the hashes signature of your roms and not there names. So it is really more efficient and faster.
+You can scrape your games using your computer. This method check the hashes signature of your roms and not their names. So it is really more efficient and faster.
 
 What do you need : 
 - a computer
@@ -11,8 +11,8 @@ This how-to was written for PC and MAC. But you can easily adapt it for linux.
 
 **First step (the same step for PC an MAC):**
 
-If you want to scrape your snes's roms, create a folder called `snes` in your computer and add it your roms (format .smc or zip). Add it the file `scraper.exe`for PC or `scraper`for MAC (UNIX) downloaded previously.
-Now you are ready to scrape your snes's roms.
+If you want to scrape your snes roms, create a folder called `snes` in your computer and add it to your roms (format .smc or zip). Add it the file `scraper.exe` for PC or `scraper`for MAC (UNIX) downloaded previously.
+Now you are ready to scrape your snes roms.
 
 **Second step :**
 
@@ -34,7 +34,7 @@ If you want to scrape arcade roms (**MAME** or **FBA** including **NEOGEO**) use
 <br>  
 (as previously, replaced “mame_or_fba_or_neogeo” by mame or fab or neogeo)
 
-For MAC 2 solutions:
+For MAC, 2 solutions:
 - Open a terminal window (Applications/Utilities) and drag/drop the folder snes you created previously in the terminal.
 
 or
