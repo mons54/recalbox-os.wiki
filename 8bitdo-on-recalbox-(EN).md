@@ -11,3 +11,7 @@ List of supported ![8bitdo](http://www.8bitdo.com/images/logo.png) controllers :
 | [NES Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.41](http://www.8bitdo.com/fc30joystick/support.html) | :white_check_mark: | :white_check_mark: | HOME
 | [FC30 Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.41](http://www.8bitdo.com/fc30joystick/support.html) | :white_check_mark: | :white_check_mark: | HOME
 | [Zero](http://www.8bitdo.com/zero/)      | n/a | :x: | :white_check_mark: | START + R
+
+If you have some problems with 8bitdo game pad, you can remap all the buttons with Xpad tool => http://www.8bitdo.com/xpad.html
+
+Specialement when you want to play with 3 or 4 pads simultaneously.
