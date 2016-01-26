@@ -28,7 +28,10 @@ With :
 * XXX : User name
 * YYY : User Password
 
-```Exemple : _//192.168.0.1/roms /recalbox/share/roms cifs user=recalbox,password=recalbox,uid=0,gid=0,rw 0 0```
+```
+Exemple : 
+//192.168.0.1/roms /recalbox/share/roms cifs user=recalbox,password=recalbox,uid=0,gid=0,rw 0 0
+```
 
 Quit & Save : 
 * CTRL+X
