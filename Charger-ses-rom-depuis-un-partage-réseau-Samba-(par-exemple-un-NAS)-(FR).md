@@ -19,7 +19,9 @@ editez le **fstab**
 
 dans le fichier fstab, ajoutez la ligne suivante : 
 
-> //IP_NAS/REPERTOIRE_PARTAGE  /recalbox/share/roms cifs user=XXX,password=YYY,uid=0,gid=0,rw 0 0
+```
+//IP_NAS/REPERTOIRE_PARTAGE  /recalbox/share/roms cifs user=XXX,password=YYY,uid=0,gid=0,rw 0 0
+```
 
 Avec bien sur : 
 * IP_NAS : l'ip de votre NAS (_exemple : 192.168.0.1_)
@@ -27,7 +29,10 @@ Avec bien sur :
 * XXX : Le nom de l'utilisateur
 * YYY : le mot de passe de l'utilisateur
 
-> Exemple : _//192.168.0.1/roms  /recalbox/share/roms cifs user=recalbox,password=recalbox,uid=0,gid=0,rw 0 0_
+```
+Exemple : 
+//192.168.0.1/roms  /recalbox/share/roms cifs user=recalbox,password=recalbox,uid=0,gid=0,rw 0 0
+```
 
 Quittez et sauvegardez : 
 * CTRL+X
