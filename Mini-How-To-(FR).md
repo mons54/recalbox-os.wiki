@@ -64,6 +64,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Montez le dossier share de recalbox à distance sur votre linux |Montez-le-dossier-share-de-recalbox-à-distance-sur-votre-linux-(FR)]]
 - [[Paramètres IP Manuel | Manuel-IP-Paramètres (FR)]]
 - [[Connaitre l'IP sur son réseau | Know-IP-reseau (FR)]]
+- [[Debugger WIFI | debug-wifi (FR)]]
 
 #### Informations de dépannage
 - [[Dmesg | Dépannage-dmesg-output- (FR)]]
