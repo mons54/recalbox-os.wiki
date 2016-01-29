@@ -13,8 +13,8 @@ Next go to the 'backup_scrape' directory in `system` then copy the contents of t
 <br>
 <br>
 <br>
-**- To restore** this backup on your recalbox's system, add your backup in the directory `system` shared on your network and use this command.
+**- To restore** this backup on your recalbox's system, add your backup in the 'backup_scrape' directory in the `system` folder then use the following command.
 
 `cp -r /recalbox/share/system/backup_scrape/downloaded_images /root/.emulationstation/ && cp -r /recalbox/share/system/backup_scrape/gamelists /root/.emulationstation/`
 
-Once the copy is done, reboot your recalbox and play.
+Once the copy is done, reboot your recalbox, and your scrapes will appear.
