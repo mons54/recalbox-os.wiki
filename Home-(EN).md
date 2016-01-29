@@ -1,7 +1,7 @@
 # Welcome to the recalbox-os wiki!
 
 ## Introduction
-**recalboxOS** is the operating system of the recalbox project, an out-of-the-box emulation console based on the Raspberry Pi. See http://www.recalbox.com for more informations.
+**recalboxOS** is the operating system of the recalbox project, an out-of-the-box emulation console based on the Raspberry Pi. See http://www.recalbox.com for more information.
 
 **recalboxOS** uses many awesome existing components, like [EmulationStation2](https://github.com/Aloshi/EmulationStation) as frontend, [piFBA](https://github.com/digitalLumberjack/pifba) and [Retroarch](https://github.com/libretro/RetroArch) as emulators, [RaspberryPI NOOBS](https://github.com/raspberrypi/noobs) as installation/recovery system.
 
