@@ -1,4 +1,4 @@
-**- To backup** your scrape you must have [root access](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).   
+**- To backup** your scrape you must have [root access](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).  For Windows users, using [WinSCP] (https://winscp.net/eng/download.php) can be a huge help.   
 <br>
 Create this needed directory :
 
@@ -8,7 +8,7 @@ Use the following command to backup your scrape directories to the share partiti
 
 `cp -r /root/.emulationstation/downloaded_images /recalbox/share/system/backup_scrape/downloaded_images && cp -r /root/.emulationstation/gamelists /recalbox/share/system/backup_scrape/`
 
-Next go to the share directory `system` on your network and backup the directory `backup_scrape` To your PC.
+Next go to the 'backup_scrape' directory in `system` then copy the contents of the 'backup_scrape' to your PC or local storage.
 <br>
 <br>
 <br>
