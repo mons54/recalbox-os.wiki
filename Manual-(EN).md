@@ -103,7 +103,7 @@ To enable 360 controllers you need to adjust the recalbox.conf file. To do this 
 First de-select the PS3 controller(default) change `controllers.ps3.enabled=1` to `controllers.ps3.enabled=0`
 Then change the xBox settings from `controllers.xboxdrv.enabled=0` to `controllers.xboxdrv.enabled=1`
 
-Then reboot with your controller or wireless receiver plugged. (recommended to "wake up" the controllers before starting the PI")
+Then reboot with your controller or wireless receiver plugged in. (It is recommended to "wake up" the controllers before starting the PI")
 
 Remember that the configuration of the controllers in recalbox is based on the SNES buttons assignment : 
 
@@ -156,11 +156,11 @@ For 6 buttons controllers (snes, psx, arcade etc) the buttons are mapped to corr
 For 2 buttons controllers (nes, pcengine, gameboy etc) the mapped buttons are B and A.
 
 #### <a name='keyboardmapping'></a>6 - Keyboard mapping
-If you totally failed at the controller configuration or just want to configure a controller, you can wire an usb keyboard to the recalbox.
+If you totally failed at the controller configuration or just want to configure a controller, you can attach a wired USB keyboard to the recalbox.
 Enter is **START**, Space is **SELECT**, Q is **BACK**, S is **OK**
 
 #### <a name='gpiocontrollers'></a>7 - GPIO controllers
-You can connect your arcade joysticks and buttons directly on raspberry GPIOs. See [[GPIO controllers|GPIO-controllers-(EN)]]
+You can connect your arcade joysticks and buttons directly on the raspberry GPIOs. See [[GPIO controllers|GPIO-controllers-(EN)]]
 
 You can connect original controllers from PSOne, Nes, Snes, Megradrive and other. See [[DB9 and Gamecon controllers|DB9-and-Gamecon-controllers-(EN)]]
 
@@ -208,8 +208,8 @@ It is also recommended to overclock your RPi2, if you want emulate the N64 and h
 
 #### <a name='es-settings-games'></a>2 - GAME SETTINGS
 You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
-The **rewind** option allow you to turn back time in games.  
-:warning: _It may slow down some emulators (snes, psx)_ if you enable it by default. You can enable it by emulator in [[recalbox.conf|recalbox.conf-(EN)]]
+The **rewind** option allows you to turn back time in games.  
+:warning: _This feature may slow down some emulators (snes, psx)_ if you enable it by default. You can enable it by emulator in [[recalbox.conf|recalbox.conf-(EN)]]
 
 You can also easily configure *shaders* for your systems. The **shader set** configuration contains the shader sets available for recalbox. The **scanlines** shaders enable scanlines on all systems to look like a CRT television. The **retro** shaders is a set of the best shaders, chosen by the community, that will offer you the closest to original gaming experience !  
 More info on [[Shaders configuration|Shaders-configuration-(EN)]] page.  
@@ -231,8 +231,8 @@ Select jack to force analog output.
 You can enable and configure the **wifi** and the **hostname**, get the recalbox **IP**
 Type the SSID of your network and the network key with a keyboard.  
 Once you validate, the wifi is activated.  
-A known bug is you cannot enter all the character you need for the SSID or the Key. 
-You can configure directly your wifi from [[recalbox.conf|recalbox.conf-(EN)]]
+A known bug bug exists that does not allow you to enter all the characters you need for the SSID or the Key. 
+You can configure this directly from your wifi using [[recalbox.conf|recalbox.conf-(EN)]]
 
 
 ### <a name='controls'></a>C - Controls
@@ -255,12 +255,12 @@ When the game is running, go to the section *During the game* to see how you can
 
 ### <a name='favorites'></a>D - Favorites
 
-You can set a game as favorite with pressing Y button. The game will be on top of the game list with a ☆ before its name. Toggle the favorite with Y. 
-You need to turn off properly the system with emulationstation menu for save favorites and find it in the next startup.
+You can set a game as a favorite by pressing the Y button. The game will be on top of the game list with a ☆ before its name. Toggle the favorite with Y. 
+It is necessary to turn off/reboot the system properly with the emulationstation menu to save your favorites and then find them in the next startup.
 
 
 ### <a name='scrapper'></a>E - Scraper
-For each game, you can get the cover and many information that will be displayed while browsing games in emulationstation. Press **START** and go to **SCRAPPER**. Then follow instructions. 
+For each game, you can get the cover art and information about the games you have stored while browsing your games lists in the emulationstation. Press **START** and go to **SCRAPPER**. Then follow the instructions. 
 
 
 
@@ -269,7 +269,7 @@ For each game, you can get the cover and many information that will be displayed
 ### <a name='duringgame-saves'></a>A - Saves 
 Emulators bring a very useful feature : save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
 
-With save states, you will never have to seek for a savepoint again !
+With save states, you will never have to seek for a saved point again !
 
 You can save more than one state per game if you change the save slot.
 
@@ -277,7 +277,7 @@ You can save a state with **Hotkey** + **Y**
 
 
 ### <a name='duringgame-special'></a>B - Special commands
-When you are in game, special commands are available.  
+When you are in the game, there are special commands available.  
 
 Press **Hotkey** on the controller and one of the following: 
 
@@ -328,14 +328,14 @@ http://blog.recalbox.fr/forums/
 
 ### <a name='network-arcade'></a>B - Arcade games
 If you want to add arcade games on your recalbox, you should read the mini how to [[Easy Arcade on Recalbox|Easy-Arcade-on-Recalbox-(EN)]] and learn how to [[check your roms version|Check-your-roms-version-with-clrmamepro-(EN)]].   
-Then you can also enable the [[Neogeo Unibios|Use-Neogeo-Unibios-(EN)]] to have more options in your games.
+Then you can also enable the [[Neogeo Unibios|Use-Neogeo-Unibios-(EN)]] to have more options with your games.
 
 ### <a name='network-scummvm'></a>C - Scummvm games
-When you add a Scummvm game, it must be an uncompressed folder. In this folder, you will have to add a single file, named [gameshortname].scummvm
+When you add a Scummvm game, it must be in an uncompressed folder. In this folder, you will have to add a single file, named [gameshortname].scummvm
 
 You can find shortnames for all supported games at http://scummvm.org/compatibility/
 
-For example, if you copied the folder "Broken Sword 1" in the scummvm directory. In this folder create a file nammed sword1.scummvm
+For example, if you copied the folder "Broken Sword 1" in the scummvm directory. In this folder create a file named sword1.scummvm
 
 Your game will appear in the frontend, and you will be able to change it's metadata if you want to display a good name. 
 
