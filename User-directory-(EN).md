@@ -84,6 +84,6 @@ system : the feature is not complete. The shader customisation is still not poss
 
 best : use the user directory if it exists or fall back to the system directory.
 
-Merged and best allows the Recalbox developpers to upgrade system files. However, it is not always wanted or possible without a big work.
+Merged and best allows the Recalbox developers to upgrade system files. However, it is not always wanted or possible without great amount of work.
 
 
