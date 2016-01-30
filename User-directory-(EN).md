@@ -9,7 +9,7 @@ This directory is available :
 - Via ssh (/recalbox/share) or directly by plugging the sd card or the external device on a computer
 
 # Structure of the user directory
-All these directories and files are not present by default on your user directory.
+All these directories and files are not present by default in your user directory.
 
 Create them if you want to customize them.
 
