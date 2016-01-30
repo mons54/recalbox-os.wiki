@@ -5,8 +5,8 @@
 
 Buildroot is a simple, efficient and easy-to-use tool to generate embedded Linux systems through cross-compilation. It compiles all recalboxOS system and software from source, and creates the archives that will be copied to your SD file at the installation.
 
-It creates a minimal embedded linux system, corresponding exactly to what is needed you on your system.
-This is why you have no package manager on recalboxOS, no compilator, no headers etc,...
+It creates a minimal embedded linux system, corresponding exactly to what is needed on your system.
+This is why you have no package manager on recalboxOS, no compilator, no headers etc...
 
 ## Projects
 **recalboxOS** is the main project, that aggregates the sub-projects composing of the system :
