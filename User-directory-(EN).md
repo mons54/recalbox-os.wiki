@@ -44,7 +44,7 @@ system
 # Usage
 The system directory is the directory which is used when the file is missing in your user directory or to initialize your user directory if files are missing.
 
-The system directory has the same structure as the user directory allowing you to easyly use it to copy files if required.
+The system directory has the same structure as the user directory allowing you to easily use it to copy files if required.
 
 The system directory is available :
 - Via Samba (Windows share) on smb://recalbox.local/system data (\\\\recalbox.local/system data)
