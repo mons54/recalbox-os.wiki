@@ -3,27 +3,27 @@
 ## Buildroot
 **recalboxOS** is compiled with buildroot.
 
-Buildroot is a simple, efficient and easy-to-use tool to generate embedded Linux systems through cross-compilation. It compile all recalboxOS system and software from source, and create the archives that will be copied to your SD file at the installation.
+Buildroot is a simple, efficient and easy-to-use tool to generate embedded Linux systems through cross-compilation. It compiles all recalboxOS system and software from source, and creates the archives that will be copied to your SD file at the installation.
 
-It creates a minimal embedded linux system, corresponding exactly at what you want on your system.
-This is why you have no package manager on recalboxOS, no compilator, no headers ect...
+It creates a minimal embedded linux system, corresponding exactly to what is needed you on your system.
+This is why you have no package manager on recalboxOS, no compilator, no headers etc,...
 
 ## Projects
-**recalboxOS** is the main project, that aggregate the sub-projects composing the system :
+**recalboxOS** is the main project, that aggregates the sub-projects composing of the system :
 
 - **recalbox-buildroot** :
 https://github.com/digitalLumberjack/recalbox-buildroot (branch unified)
 The recalbox-buildroot project is the buildroot system. It create the whole linux os that will run on the recalbox.
-You could compile this project, then copy output files to a manually formatted SD card to run the system on a raspberryPi. But there is a better way, called recalbox-rescue.
+You can compile this project, then copy output files to a manually formatted SD card to run the system on a raspberryPi. But there is a better way, called recalbox-rescue.
 
 - **recalbox-rescue** :
 https://github.com/digitalLumberjack/recalbox-rescue (branch dual)
-Based on the awesome NOOBS from rpi team, the recalbox rescue allows you to easily install recalboxOS and have a rescue partition on your SD card. It's an other minimal OS, that will download recalboxOS, format your SD card, and install the system for you.
-It will check if a new version is available from the net, before installing SD card version. 
+Based on the awesome NOOBS distro from rpi team, the recalbox rescue allows you to easily install recalboxOS and have a rescue partition on your SD card. It's another minimal OS, that will download recalboxOS, format your SD card, and install the system for you.
+It will check if a new version is available from the net before installing SD card version. 
 
 - **recalbox-emulationstation** :
 https://github.com/digitalLumberjack/recalbox-emulationstation/tree/recalbox-buildroot
-Based on the Aloshi awesome emulationstation 2, the frontend has been a little modified to have ogg bg music, language selection, update support and controller configuration.
+Based on the awesome Aloshi emulationstation 2, the frontend has been a little modified to have ogg bg music, language selection, update support and controller configuration.
 
 - **recalbox-configgen** :
 https://github.com/digitalLumberjack/recalbox-configgen
@@ -38,4 +38,4 @@ The recalboxOS is set up to run on 3 partitions :
 - The third partition of type FAT32, named SHARE, mounted on /recalbox/share on the system, contains all roms, bios, saves and screenshots.
 
 ## User directory
-The user data are explained here : [[User directory|User directory (EN)]]
+User data is explained here : [[User directory|User directory (EN)]]
