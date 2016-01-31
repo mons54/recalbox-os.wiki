@@ -318,7 +318,9 @@ Vous accédez ensuite aux dossiers partagés par la recalbox :
 
 
 ### <a name='network-add'></a>A - Ajouter ses propres jeux
-Il vous suffit de copier vos fichiers dans le répertoire correspondant. Vous pouvez utiliser soit des **.zip** ou des roms décompressées.
+Il vous suffit de copier vos fichiers dans le répertoire correspondant. Vous pouvez utiliser soit des **.zip** ou des roms décompresses.
+
+Pour mettre à jour la liste des jeux, allez dans le **Menu**, puis **Options Des Jeux** puis **Mettre A Jour Les Listes Des Jeux**
 
 N'hésitez pas à venir parler de votre liste de jeux favoris sur le forum de recalbox !
 http://blog.recalbox.fr/forums/
