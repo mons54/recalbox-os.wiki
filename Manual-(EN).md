@@ -322,7 +322,7 @@ You can access all recalbox shared folders :
 
 ### <a name='network-add'></a>A - Add your games
 Just copy the files in the corresponding folder. You can use either *.zip* files or uncompressed roms.
-To refresh the game library, go to the **Menu**, then **Games Settings** then **update games lists**
+To refresh the game library, go to the **Menu**, then **Games Settings** then **Update Games Lists**
 
 Don’t hesitate to talk about your favorite games in the recalbox forum !
 http://blog.recalbox.fr/forums/
