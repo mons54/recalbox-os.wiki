@@ -207,14 +207,18 @@ Extreme may void your warranty but is **the only one** that will give you really
 It is also recommended to overclock your RPi2, if you want emulate the N64 and have the best gaming experience.
 
 #### <a name='es-settings-games'></a>2 - GAME SETTINGS
-You can set game options : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
+You can set game options : **video ratio** (16/9, 4/3), **image smooth**, **rewind** and **auto save/load**.   
 The **rewind** option allows you to turn back time in games.  
-:warning: _This feature may slow down some emulators (snes, psx)_ if you enable it by default. You can enable it by emulator in [[recalbox.conf|recalbox.conf-(EN)]]
+:warning: _This feature may slow down some emulators (snes, psx)_ if you enable it by default. You can enable it by emulator in [[recalbox.conf|recalbox.conf-(EN)]]   
+
+The **auto save/load** option allows you to auto save a savestate when you exit a game, then reload automatically this savestate when you restart this game. Once the game started, and the savestate loaded, if you want to return to the title screen of this game, use the [special command](#duringgame-special) **reset**. You can enable it by emulator in [[recalbox.conf|recalbox.conf-(EN)]]   
 
 You can also easily configure *shaders* for your systems. The **shader set** configuration contains the shader sets available for recalbox. The **scanlines** shaders enable scanlines on all systems to look like a CRT television. The **retro** shaders is a set of the best shaders, chosen by the community, that will offer you the closest to original gaming experience !  
 More info on [[Shaders configuration|Shaders-configuration-(EN)]] page.  
 
 You can also switch *shaders* in-game using your controller. Use the [Special commands](#duringgame-special) Hotkey + R2 or Hotkey + L2 to see the next or previous shader.
+
+You can alose
 
 
 #### <a name='es-settings-controllers'></a>3 - CONTROLLER SETTINGS
@@ -284,6 +288,7 @@ Press **Hotkey** on the controller and one of the following:
 Y → Save State  
 X → Load State  
 Start → Quit  
+A → Reset Game  
 B → Menu  
 Up → Select Save Slot -1  
 Down → Select Save Slot +1  
