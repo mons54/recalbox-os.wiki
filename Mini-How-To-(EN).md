@@ -67,6 +67,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Mount the remote recalbox share directory on your linux|Mount-the-remote-recalbox-share-directory-on-your-linux-(EN)]]
 - [[Manual IP settings|Manual-IP-settings-(EN)]]
 - [[Identify your recalbox's IP on your network|Identify your recalbox's IP on your network (EN)]]
+- [[Network not active before Kodi auto starts|Network not active before Kodi auto starts]]
 
 #### Troubleshooting Information
 - [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
