@@ -5,13 +5,13 @@ The recalbox-buildroot git branches are created this way :
 - for a minor version of a stabilized branch, release and tags will be sufficient.
 
 ## Builds and releases
-- the **_nightly_** builds are created each night on the current _unstable_ branch.  
-- the **_unstable_** images are created with the last _nightly_ that have been tested and working.  
-- the **_stable_** images are created with the image of a _unstable_.  
+- the **_unstable_** builds are created each night on the current _unstable_ branch.  
+- the **_beta_** images are created with the last _unstable_ that have been tested and working.  
+- the **_stable_** images are created with the image of a _beta_ that is candidate for a stable release.  
 
 ## Recalbox updates
 The recalboxOS can be configured to make it's updates from one of the three levels :  
-The recalbox.conf `system.updates.version` can be set to `stable`, `unstable` or `nightly`. (TODO)
+The recalbox.conf `system.updates.version` can be set to `stable`, `beta` or `unstable`. (TODO)
 
 ## Recalbox archive  
 The http://archive.recalbox.com/4/ contains the following files :  
