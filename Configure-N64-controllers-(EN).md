@@ -60,7 +60,7 @@ But, there is a "problem". When you update your recalbox, all these configuratio
 So, they will be reset.   
 If don't want to do that after each update, do a backup of your `InputAutoCfg.ini` file.   
 You can also add your configuration to recalbox. You need to go to [this issue](https://github.com/digitalLumberjack/recalbox-os/issues/437), and post your own configuration as comment.   
-Then we'll add it to the system in a next recalbox's update.
+Then we'll add it to the system in a next recalbox's update. (not needed anymore because a configgen is integrated since recalbox version 4.0.0)
 
 ### B - Add special commands   
 Mupen64plus doesn't support buttons combinations, as retroarch emulators, to start a special commands.   
