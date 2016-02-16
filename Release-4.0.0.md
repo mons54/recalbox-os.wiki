@@ -1,8 +1,6 @@
 Salut à tous!
 
-recalboxOS **v3.3.0** est sorti !
-
-Téléchargez le à l'adresse <a href="https://github.com/digitalLumberjack/recalbox-os/releases">https://github.com/digitalLumberjack/recalbox-os/releases</a> ou effectuez la mise à jour depuis votre bêta 3.3.0 dans le menu d'EmulationStation.
+recalboxOS **v4.0.0** est sur le point de sortir !
 
 
 ## Les nouveaux systèmes : 
@@ -37,7 +35,7 @@ Téléchargez le à l'adresse <a href="https://github.com/digitalLumberjack/reca
 * Virtual Gamepad - jouez avec votre smartphone !
 * Cheats - trichez !
 * Silent Install - installation automatique de recalbox (plus besoin du clavier)
-
+* Retroachievements - debloquez des trophés dans vos jeux retro !
 
 
 ## Nouveaux drivers :
