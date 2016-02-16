@@ -55,6 +55,7 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * support des retrobit controllers
 * support des 4NES4SNES controllers
 * support des sticks XArcade
+* support des encodeurs clavier
 
 
 ## Nouvelles features dans ES : 
