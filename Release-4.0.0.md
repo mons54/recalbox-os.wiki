@@ -29,6 +29,7 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * GLideN64 video plugin pour n64
 * snes9x (fix the bomberman 5 freeze)
 * atari 2600 stella core for 2 players support
+* scummvm - passage sous sdl 2 + ajout du support manette
 
 
 
