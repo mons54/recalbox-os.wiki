@@ -30,22 +30,21 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * snes9x (fix the bomberman 5 freeze)
 * atari 2600 stella core for 2 players support
 * scummvm - passage sous sdl 2 + ajout du support manette
-
+* Kodi - 15.2
 
 
 ## Features : 
-* Shadersets - set de shaders automatiquement optimisé pour chaque systeme
+* Shadersets - set de shaders automatiquement optimisé pour chaque système
 * Favoris - Ajoutez vos jeux en favoris
 * Support des manettes dans kodi
 * Recalbox Manager - configurez votre recalbox depuis son interface web
 * Virtual Gamepad - jouez avec votre smartphone !
 * Cheats - trichez !
 * Silent Install - installation automatique de recalbox (plus besoin du clavier)
-* Retroachievements - debloquez des trophés dans vos jeux retro !
+* Retroachievements - débloquez des trophées dans vos jeux retro !
 * Configuration automatique de la Nintendo 64 + Support des commandes spéciales
-* Support des sticks XArcade
-
-
+* ReadOnly filesystem - le système est maintenant en lecture seule. Plus de corruption du fs !
+* Nouveau thème officiel RECALBOX - + de systèmes, musiques libres de droits !
 
 ## Nouveaux drivers :
 * driver xbox mis à jour
@@ -55,24 +54,29 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * support des wiimotes
 * support des retrobit controllers
 * support des 4NES4SNES controllers
-
+* support des sticks XArcade
 
 
 ## Nouvelles features dans ES : 
 * Ecran d’arrêt pour ES
 * Select pour éteindre/redémarrer
 * Favoris
+* Rechargement dynamique de la liste des jeux - plus besoin de redémarrer pour actualiser vos roms
+* hidden - cacher les jeux ou bios que vous ne voulez pas voir apparaître
+
 
 ## Nouvelles options dans ES : 
 * Hostname
 * Bluetooth
 * Auto save/load des savestates sous retroarch
 * Configuration de retroachievements
+* Configuration des emulateur / core pour chaque système
 
 ## Nouvelles langues supportés :
 * Chinois
 * Basque
 * Turque
+* Suédois
 
 ## Nouveaux switchs dans recalbox.conf :
 * Activation/désactivation de samba
@@ -82,7 +86,7 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * Activation/désactivation de l'API recalbox
 * Activation/désactivation des retroachievements
 * Modification des raccourcis disponibles dans es : system.es.menu 
-* Modification des raccourcis disponibles dans les ému :system.emulators.specialkeys
+* Modification des raccourcis disponibles dans les ému : system.emulators.specialkeys
 
 ## Nouveaux outils : 
 * recalbox api
