@@ -71,6 +71,7 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * Auto save/load des savestates sous retroarch
 * Configuration de retroachievements
 * Configuration des emulateur / core pour chaque système
+* Configuration des emulateur / core pour chaque jeu !
 
 ## Nouvelles langues supportés :
 * Chinois
