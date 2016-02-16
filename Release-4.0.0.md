@@ -18,6 +18,11 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * SuperGrafx
 * Moonlight - Streaming nvidia
 * mame2003 - utilisé par defaut pour mame
+* Atari ST
+* Amstrad CPC
+* Sinclair ZX Spectrum
+* Sinclair ZX 81
+* Odyssey 2/Videopac
 
 ## Les systèmes mis à jour : 
 * libretro-fba 0.2.97.37
@@ -36,6 +41,7 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * Cheats - trichez !
 * Silent Install - installation automatique de recalbox (plus besoin du clavier)
 * Retroachievements - debloquez des trophés dans vos jeux retro !
+* Configuration automatique de la Nintendo 64 + Support des commandes spéciales
 
 
 ## Nouveaux drivers :
@@ -57,6 +63,8 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 ## Nouvelles options dans ES : 
 * Hostname
 * Bluetooth
+* Auto save/load des savestates sous retroarch
+* Configuration de retroachievements
 
 ## Nouvelles langues supportés :
 * Chinois
@@ -67,6 +75,9 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * Activation/désactivation de samba
 * Activation/désactivation de ssh
 * Activation/désactivation des virtual gamepads
+* Activation/désactivation du recalbox manager
+* Activation/désactivation de l'API recalbox
+* Activation/désactivation des retroachievements
 * Modification des raccourcis disponibles dans es : system.es.menu 
 * Modification des raccourcis disponibles dans les ému :system.emulators.specialkeys
 
