@@ -43,6 +43,8 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * Silent Install - installation automatique de recalbox (plus besoin du clavier)
 * Retroachievements - debloquez des trophés dans vos jeux retro !
 * Configuration automatique de la Nintendo 64 + Support des commandes spéciales
+* Support des sticks XArcade
+
 
 
 ## Nouveaux drivers :
