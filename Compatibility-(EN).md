@@ -12,7 +12,7 @@ This is a project led by several members of the community to share all the Perip
 | Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) | :x: | 
 | Adata Premier 32GB microSDHC Card (UHS-I Class 10) | :x: | 
 | Samsung Evo MB-MP32D (UHS-I Grade 1 Class 10) | :white_check_mark: | 
-| Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :x: | 
+| Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :white_check_mark: | v3.3beta17 |
 | SanDisk Ultra Series class 10 | :white_check_mark: | 
 | SanDisk Extreme Plus microSDHC | :white_check_mark: | 
 | Transcend 8GB & 32GB class 10 | :white_check_mark: | 
