@@ -2,6 +2,8 @@ Salut à tous!
 
 recalboxOS **v4.0.0** est sur le point de sortir !
 
+## Nouveau board :
+* RecalboxOS est compatible Raspberry pi Zero !
 
 ## Les nouveaux systèmes : 
 * Wonderswan Color
