@@ -91,7 +91,7 @@ recalboxOS **v4.0.0** is on its way !
 * retroachievements activation/deactivation
 * Change the es menus : system.es.menu 
 * Change the emulator menus  : system.emulators.specialkeys
-* New 3 branchs updates system : updates.type
+* New 3 branchs updates system (stable, beta, unstable) : updates.type
 
 ## New tools : 
 * recalbox api
