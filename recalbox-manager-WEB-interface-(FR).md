@@ -2,8 +2,8 @@ Recalbox Manager est une interface web pour accéder à votre recalbox via un sm
 
 Pour vous connecter il suffit de saisir dans votre navigateur web simplement son nom :     
 
-Sous windows (IE, CHROME, FIREFOX) : `http://recalbox/`    
-Sous Mac et linux, ou utilisateur de safari sous windows : `http://recalbox.local/`  
+Sous windows (IE, CHROME, FIREFOX) : [http://recalbox/](http://recalbox/)    
+Sous Mac et linux, ou utilisateur de safari sous windows : [http://recalbox.local/](http://recalbox.local/) 
 
 Si cela ne fonctionne pas, vous pouvez utiliser l'adresse IP de votre recalbox :    
 
