@@ -96,6 +96,10 @@ and follow screen information.
 reboot your recalbox and play with moonlight.
 
 #**3. ANNEXE**
+# v4.0.0 specific
+Advanced users only : You can stream from a remote computer on internet. You'll need to edit `/recalbox/scripts/moonlight/Moonlight.sh` to specify the remote host IP, set the same IP in the moonlight.conf, and configure port forwarding according to https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#streaming-over-the-internet
+
+## v3.3.0 specific
 you can modify the display configuration on Moonlight
 
 720p in 30fps
