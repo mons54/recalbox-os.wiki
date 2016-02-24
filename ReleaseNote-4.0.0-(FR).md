@@ -66,6 +66,7 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * Favoris
 * Rechargement dynamique de la liste des jeux - plus besoin de redémarrer pour actualiser vos roms
 * hidden - cacher les jeux ou bios que vous ne voulez pas voir apparaître
+* Support des périphériques externes de stockage
 
 
 ## Nouvelles options dans ES : 
@@ -91,6 +92,7 @@ recalboxOS **v4.0.0** est sur le point de sortir !
 * Activation/désactivation des retroachievements
 * Modification des raccourcis disponibles dans es : system.es.menu 
 * Modification des raccourcis disponibles dans les ému : system.emulators.specialkeys
+* Nouveau système d'updates sur branches (stable, beta, unstable) : updates.type
 
 ## Nouveaux outils : 
 * recalbox api
