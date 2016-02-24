@@ -1,16 +1,52 @@
-#**1 - Intro**
-This tutorial allows you to configure Moonlight on the recalbox
+#**1. Intro**
+Moonlight is an open source version of NVidia's Gamestream technonology. If your PC meets the requirements, you can stream most of your games to your Recalbox. On the other side, Recalbox reads the pads configuration from EmulationStation and converts it to Moonlight.
 
-You Need :    
+## Moonlight features on Recalbox :
+- stream games on your local network or through Internet
+- up to 4 players supported
+- up to 1080p/60fps
+- hardware accelereated H264 decoding on any version of the Raspberry Pi
+- supports keyboard and mouse
+- up to GFE 2.10 (GFE 2.11 is not yet supported)
 
-- A Controller
-- The file Moonligth.sh.hide
-- Steam Account
-- A Nvidia supported Graphic Card (http://www.geforce.com/geforce-experience/system-requirements)
+## Requirements
+Recalbox and PC requirements to enjoy Moonlight :
+- A Controller configured in ES
+- Steam Account (optional)
+- A Nvidia supported GPU (see http://www.geforce.com/geforce-experience/system-requirements)
+- An Ethernet connection is strongly recommended, WiFi is not enough reliable
 
-#**2 - Moonlight Configuration**
+**If you are upgrading from 3.3.0 to 4.0.0, _please read carefully_**
+
+#**2. Moonlight Configuration**
 Please check first your recalbox version
-## a.Version >= 3.3.0 beta15
+## a. Version >= 4.0.0 beta1
+Recalbox 4.0.0 introduces new features for Moonlight :
+* gamepads auto configuration for moonlight
+* easy configuration : you may not need to specify a computer IP
+* moonlight parameters can be customised in the `/recalbox/share/sysem/configs/moonlight/moonlight.conf`. Or through the network : \\Recalbox\User Data\system\configs\moonlight\moonlight.conf
+
+**Please note** : the "configuration-less" setup works reliably only if you have juste 1 PC compatible with gamestream. Otherwise, you'll have to specify the IP address of your gamestream Host in the configuration file
+
+Now you're ready to setup your Recalbox for gamestreaming :
+
+1. Quit EmulationStation (through SSH or pressing F4)
+2. login as root
+3. `cd /recalbox/scripts/moonlight`
+4. Make sure only your gamestream-capable PC is available on the network
+5. run `./Moonlight.sh pair`, and enter the given digit on your computer
+6. Once paired, run `./Moonlight.sh init` to create rom links for Emulation Station + scraping data
+7. restart EmulationStation and enjoy Moonlight !
+
+Optional step if you have other compatible moonlight PCs :
+* Edit `/recalbox/share/sysem/configs/moonlight/moonlight.conf`
+* remove the # in front of `#address =`
+* Add your IP. Ex : `address = 192.168.0.12`
+* Save your file
+
+Recalbox can only handle 1 gamestream PC for now. Support for several host PCs may arrive in a later release
+
+## b. Version >= 3.3.0 beta15
 1. Quit EmulationStation (through SSH or pressing F4)
 2. login as root
 3. make sure /recalbox/share/roms/moonlight exists. Otherwise, `mkdir -p /recalbox/share/roms/moonlight`
@@ -22,12 +58,12 @@ or in SSH , `nano /recalbox/scripts/moonlight/Moonlight.sh`
 8. run `./Moonlight.sh map` to configure your controller (single player pad only supported for now, keyboard + mouse work flawlessly)
 9. restart EmulationStation and enjoy Moonlight !
 
-## b.3.3.0 beta7 <= Version < 3.3.0 beta15 **
+## c. 3.3.0 beta7 <= Version < 3.3.0 beta15 **
 
 Go to //recalbox/roms/moonlight or by ssh in /recalbox/share/roms/moonlight in this folder you have :    
 - Moonlight.sh.hide
 - Moonlight.conf    
-## c.Version < 3.3.0 beta7 :
+## d. Version < 3.3.0 beta7 :
 
 Get the Moonlight.sh.hide here =>
 
@@ -59,7 +95,7 @@ and follow screen information.
 
 reboot your recalbox and play with moonlight.
 
-#**3 - ANNEXE**
+#**3. ANNEXE**
 you can modify the display configuration on Moonlight
 
 720p in 30fps
