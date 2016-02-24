@@ -47,6 +47,8 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Xin-mo configuration|Xin-mo-(EN)]]
 - [[Configure N64 controllers|Configure-N64-controllers-(EN)]]
 - [[Custom controller mapping for specific system|Custom-controller-mapping-for-specific-system-(EN)]]
+- [[Using your XArcade device|XArcade-configuration-(EN)]]
+- [[Set recalbox for your USB keyboard encoder|keyboard-encoder-configuration-(EN))]]
 
 #### Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
