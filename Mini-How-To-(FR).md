@@ -44,7 +44,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Configurez des contrôleurs Xin-mo | Xin-mo-(FR)]]
 - [[Comment personnaliser son mapping manette (recalbox 3.3.x) | Comment-personnaliser-mapping-manette-(FR)]]
 - [[3.3.0 - Configurez des contrôleurs sous N64 | Configuration-controleurs-n64-(FR)]]
-- [[Configurez des contrôleurs Juyao| Juyao-(FR)]]   
+- [[Configurer des contrôleurs Juyao| Juyao-(FR)]]   
 
 #### Système
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
