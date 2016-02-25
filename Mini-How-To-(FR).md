@@ -43,7 +43,8 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Jouez avec votre smartphone en utilisant Virtual Gamepad | Virtual-Gamepad-(FR)]]
 - [[Configurez des contrôleurs Xin-mo | Xin-mo-(FR)]]
 - [[Comment personnaliser son mapping manette (recalbox 3.3.x) | Comment-personnaliser-mapping-manette-(FR)]]
-- [[Configurez des contrôleurs sous N64 | Configuration-controleurs-n64-(FR)]]
+- [[3.3.0 - Configurez des contrôleurs sous N64 | Configuration-controleurs-n64-(FR)]]
+- [[Configurez des contrôleurs Juyao| Juyao-(FR)]]   
 
 #### Système
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
