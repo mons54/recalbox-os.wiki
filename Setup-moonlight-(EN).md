@@ -28,6 +28,8 @@ Recalbox 4.0.0 introduces new features for Moonlight :
 
 **Please note** : the "configuration-less" setup works reliably only if you have juste 1 PC compatible with gamestream. Otherwise, you'll have to specify the IP address of your gamestream Host in the configuration file
 
+**Pad configuration** : if your pad doens't respond like expected in moonlight, please remap it in EmulationStation and try again
+
 Now you're ready to setup your Recalbox for gamestreaming :
 
 1. Quit EmulationStation (through SSH or pressing F4)
