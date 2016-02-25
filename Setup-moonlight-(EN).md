@@ -26,7 +26,11 @@ Recalbox 4.0.0 introduces new features for Moonlight :
 * easy configuration : you may not need to specify a computer IP
 * moonlight parameters can be customised in the `/recalbox/share/sysem/configs/moonlight/moonlight.conf`. Or through the network : \\Recalbox\User Data\system\configs\moonlight\moonlight.conf
 
-**Please note** : the "configuration-less" setup works reliably only if you have juste 1 PC compatible with gamestream. Otherwise, you'll have to specify the IP address of your gamestream Host in the configuration file
+**Please note** : 
+* the "configuration-less" setup works reliably only if you have juste 1 PC compatible with gamestream. Otherwise, you'll have to specify the IP address of your gamestream Host in the configuration file
+* It can happen IPv6 is used instead of IPv4. Turn off IPv6 on windows
+* GFE 2.10 + Moonlight 2.1.3 seem not to be doing well together yet. Prefer GFE 2.9 if possible
+* If you're stuck on pairing : delete /recalbox/share/system/configs/moonlight/keydir, unpair all devices in GFE, log in to you NVidia account, and try pairing again
 
 **Pad configuration** : if your pad doens't respond like expected in moonlight, please remap it in EmulationStation and try again
 
