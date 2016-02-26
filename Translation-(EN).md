@@ -98,3 +98,8 @@ To see untranslated messages, just run
 msgattrib --untranslated fr_FR.po
 msgattrib --fuzzy fr_FR.po
 </pre>
+
+## Developpers: add a new language in Recalbox
+* recalbox-buildroot : add the language in BR2_GENERATE_LOCALE and BR2_ENABLE_LOCALE_WHITELIST
+* recalbox-emulationstation: add the new directory in locale/lang, copy the .pot into it, and rerun cmake .
+* recalbox-emulationstation: add the item choice in MainMenu.cpp 
