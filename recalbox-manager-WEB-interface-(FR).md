@@ -24,7 +24,7 @@ Pour connaitre son adresse ip > Menu Emulationstation (bouton start) > Option r�
 **Il permet de par glisser déposer :**   
 
 * Uploader les bios en vérifiant que le Checksum est correcte
-* Uploader les roms au format ZIP ou extension pris en charge par les emulateurs
+* Uploader les roms au format `.zip` ou extension pris en charge par les emulateurs
 
 
 **Gamepad Virtuel :**    
