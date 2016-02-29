@@ -63,6 +63,8 @@ This is a project led by several members of the community to share all the Perip
 | Xiaomi Controller | :white_check_mark: | | need to pair after every disconnect
 | Official Nintendo Wiimote | :white_check_mark: | v3.3beta17 & v4.0.0-dev | require a bluetooth dongle
 | Official Nintendo Wiimote Classic Controller | :white_check_mark: | v3.3beta17 & v4.0.0-dev | require a bluetooth dongle
+| Zero Delay USB Encoder PC/PS3 controller | v 3.3beta17 & v4.0.0-dev 
+| Zero Delay USB Enconder Remix PC/PS3 controller | v 3.3beta 17 & v4.0.0-dev
 
 ### Arcade Stick
 | Device | Status | Last tested version | Comment
