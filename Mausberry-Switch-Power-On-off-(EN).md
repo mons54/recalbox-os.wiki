@@ -91,3 +91,41 @@ serviceStatus() {
       echo -e '33[0mservice mausberry.sh [33[33;31m KO 33[0m]'
    fi
 }
+
+# Carry out specific functions when asked to by the system
+case "$1" in
+   start)
+      echo "Starting script $RUN ..."
+      if [ -z "$BTD_PID" ]; then
+         nice -n 19 $RUN&
+
+         if [ $? -eq 0 ]; then
+            echo -e "33[0mscript $RUN [33[33;32m STARTED 33[0m]"
+         fi
+      else
+         echo "script $RUN already started ['$BTD_PID']!"
+      fi
+      #serviceStatus
+   ;;
+   stop)
+      echo "Stopping script $RUN ..."
+      if [ ! -z "$BTD_PID" ]; then
+         kill $BTD_PID
+
+         if [ $? -eq 0 ]; then
+            echo -e "33[0mscript $RUN [33[33;31m STOPPED 33[0m]"
+         fi
+      fi
+      #serviceStatus
+   ;;
+   status)
+      serviceStatus
+   ;;
+   *)
+      echo "Usage: /etc/init.d/S99maus {start | stop | status}"
+      exit 1
+   ;;
+esac
+
+exit 0
+```
