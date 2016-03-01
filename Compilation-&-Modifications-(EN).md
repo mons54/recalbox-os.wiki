@@ -13,7 +13,7 @@ Then you will have a choice :
 ### A - recalbox-buildroot
 To compile recalbox buildroot, install following dependencies :
 ```
-sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip default-jre
+sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip default-jre imagemagick
 ```
 Then clone the repository and select the unified branch. We will use the arch variable to specify the version of rpi we are on (rpi or rpi2)
 
@@ -32,6 +32,8 @@ And use make to compile the system
 ```
 make
 ```
+
+_Notice_: "make" allocates a lot of disk space. Make sure that you have at least 20 GB of free disk space.
 
 At the end of the compilation, you will have 3 things to remind :  
 - the file output/images/recalbox/root.tar.xz is the archive of your root filesystem.
