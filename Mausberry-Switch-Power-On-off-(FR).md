@@ -2,12 +2,12 @@
 
 Les circuits de Mausberry permettent de gérer l'allumage et l'extinction du raspberry pi grâce à un interrupteur. Ce type de circuit peut être utiliser pour utiliser l'interrupteur on/off d'une NES ainsi que son bouton reset par exemple.
 
-Remarques : 
+**Remarques : **
 Ce wiki est dédié à Recalbox V4 sur un Raspberry Pi 2
 
 # Branchements et câblage
 
-Au niveau branchement sur le Pi, il faut utiliser les ports GPIO 20 et 21. Le Mausberry est opérationnel avec OUT = GPIO20 / IN = GPIO21 (les deux verts en bas à droite). Vous trouverez en Annexe le schéma correspondant.
+Au niveau branchement sur le Pi, il faut utiliser les ports GPIO 20 et 21. Le Mausberry est opérationnel avec OUT = GPIO20 / IN = GPIO21. Vous trouverez en Annexe le schéma correspondant.
 
 # Procédure
 
@@ -29,11 +29,11 @@ Il est également possible de suivre ce lien : [Know IP reseau (FR)](https://git
 7. Copiez le contenu de l'annexe **S99maus**
 8. Sauvegardez > `Ctrl + X` 
 9. Il faut passer temporairement le système qui est en read-only en read/write. Pour se faire exécuter la commande : `mount -o remount, rw /` Le système redeviendra read-only au prochain reboot
-10. Lancez le script setup.sh avec la commande suivante : `bash setup.sh`
-11. Vérifiez la présence du nouveau script `nano /recalbox/scripts/mausberry.sh` 
-12. Copiez le fichier S99maus vers le répertoire /etc/init.d/ `cp /recalbox/share/system/S99maus /etc/init.d/`
-13. Donnez les droits d’exécution au script `chmod 775 /etc/init.d/S99maus`
-14. Lancez le script `/etc/init.d/S99maus start`
+10. Lancez le script setup.sh > `bash setup.sh`
+11. Vérifiez la présence du nouveau script > `nano /recalbox/scripts/mausberry.sh` 
+12. Copiez le fichier S99maus vers le répertoire /etc/init.d/ > `cp /recalbox/share/system/S99maus /etc/init.d/`
+13. Donnez les droits d’exécution au script > `chmod 775 /etc/init.d/S99maus`
+14. Lancez le script > `/etc/init.d/S99maus start`
 15. Vous obtiendrez un message d'erreur comme celui-ci, mais le Mausberry sera fonctionnel :  bad -o argument ‘command'
 
 
