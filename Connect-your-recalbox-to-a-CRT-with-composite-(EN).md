@@ -13,6 +13,8 @@ sdtv_mode=3    Brazilian version of PAL – 525/60 rather than 625/50, different
 
 and finally add ``` hdmi_ignore_hotplug=1``` to force composite
 
+If you are on Recalbox OS 4.0 or higher the filesystem is read only. You will need to use Noobs to edit the configuration file.  Plug an usb keyboard and press Shift (Maj en français) on bootup to access recovery menu. Then press "e" to get the edition menu, and make your changes here. You can switch the language and keyboard mapping by pressing "l" and "k".
+https://github.com/recalbox/recalbox-os/wiki/Edit-the-config.txt-file-%28EN%29
 
 Your [[config.txt|Edit-the-config.txt-file-(EN)]] should looks like : 
 ```
