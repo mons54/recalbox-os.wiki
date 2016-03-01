@@ -13,7 +13,7 @@ Então voce terá que escolher :
 
 Para compilar o recalbox buildroot, instale as seguintes dependências :
 ```
-sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip
+sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip imagemagick
 ```
 
 Então clone o repositório e selecione o braço do recalbox. Será utilizado a variável arch para determinar qual versão do RPi será utilizada (rpi ou rpi2)
