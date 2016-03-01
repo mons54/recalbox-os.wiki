@@ -89,4 +89,4 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Useful linux commands | Useful-linux-commands-(EN)]]
 - [[Configure recalbox for a Bartop/Cab|Configure-recalbox-for-a-Bartop-or-Arcade-Cab-(EN)]]
 - [[Mausberry-Switch-Power-On-off | Mausberry-Switch-Power-On-off-(EN)]]
-- [[Scraping artwork quickly using Fullscrape-(EN)]]
+- [[https://github.com/recalbox/recalbox-os/wiki/Scraping-artwork-quickly-using-Fullscrape]]
