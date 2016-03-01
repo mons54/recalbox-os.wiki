@@ -73,5 +73,5 @@ WARNING : fba_libretro has a little bug, that will be corrected in 4.0.0 : scrap
 
 For Recalbox 4.0 or later please do all the same just simply change the first step with
 
-wget https://raw.githubusercontent.com/substring/fullscrape/4.0.0/fullscrape.sh && chmod u+x ./fullscrape.sh
+> wget https://raw.githubusercontent.com/substring/fullscrape/4.0.0/fullscrape.sh && chmod u+x ./fullscrape.sh
 
