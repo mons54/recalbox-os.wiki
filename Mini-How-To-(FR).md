@@ -83,3 +83,4 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Vérifier le CHECKSUM MD5 - signature des bios |Check-md5-checksum-(FR)]]
 - [[Commandes linux à connaître | Commandes linux (FR)]]
 - [[Configuration de recalbox pour un Bartop/Borne d'Arcade | Configuration-recalbox-pour-Bartop-Born-Arcade-(FR)]]
+- [[Mausberry-Switch-Power-On-off | Mausberry-Switch-Power-On-off]]
