@@ -12,7 +12,7 @@ Ce How-to a été rédigé pour les PC et MAC. Il peut être adapté assez facil
 
 **1ère étape (identique pour PC et MAC):**
 
-Si vous voulez scraper vos roms snes , créer un dossier nommé snes sur ton pc ou ton mac et ajoutez vos romes (format .smc ou zip). Ajoutez lui le fichier `scraper.exe` (pour les PC) ou `scraper` (pour les mac) précédemment téléchargé. 
+Si vous voulez scraper vos roms snes , créez un dossier nommé snes sur votre pc ou votre mac et ajoutez vos romes (format .smc ou zip). Ajoutez lui le fichier `scraper.exe` (pour les PC) ou `scraper` (pour les mac) précédemment téléchargé. 
 Maintenant vous êtes prêt à scrapper vos roms snes.
 
 **2nde étape :**
@@ -41,7 +41,7 @@ Pour les MAC 2 solutions:
 
 ou
 
-Activer l'option « nouveau terminal au dossier ». Vous trouvez cette option dans les préférences du clavier dans l’onglet « Raccourcis clavier «  et dans la colonne de gauche, placez vous sur « Services », naviguez dans la liste pour trouver la ligne « Nouveau terminal au dossier ». Cochez la case qui précède cette ligne. Maintenant, right click sur le dossier snes et choisir « Nouveau terminal au dossier ».
+Activez l'option « nouveau terminal au dossier ». Vous trouvez cette option dans les préférences du clavier dans l’onglet « Raccourcis clavier «  et dans la colonne de gauche, placez vous sur « Services », naviguez dans la liste pour trouver la ligne « Nouveau terminal au dossier ». Cochez la case qui précède cette ligne. Maintenant, right click sur le dossier snes et choisir « Nouveau terminal au dossier ».
 Une fois dans la fenêtre cmd.exe saisir  :
 
 `scraper -image_path="~/.emulationstation/downloaded_images/SYSTEM_NAME" -no_thumb=true -max_width=375`   
@@ -59,7 +59,7 @@ Si vous voulez scraper vos roms arcade (**MAME** or **FBA**) usez cette commande
 
 **3ème étape :**
 
-Bien, maintenant que vous avez vos romset et que les fichiers de scrap correspondre. Vous pouvez les copier sur votre recalbox.
+Bien, maintenant que vous avez vos romset et que les fichiers de scrap correspondent, vous pouvez les copier sur votre recalbox.
 <br><br>
 Il faut au préalable arrêter emulationstation pour vous permettre de remplace le fichier gamelist. Pour cela exécutez en SSH la commande suivante ````/etc/init.d/S31emulationstation stop````
 <br><br>
