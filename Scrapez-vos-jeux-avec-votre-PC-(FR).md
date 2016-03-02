@@ -51,7 +51,7 @@ Valider par l touche enter, et patientez ...
 <br>
 <br>
 <br>
-Si vous voulez scraper vos roms arcade (**MAME** or **FBA**) usez cette commande :
+Si vous voulez scraper vos roms arcade (**MAME** or **FBA**) utilisez cette commande :
 
 `scraper -mame -mame_img "m,t,s" -image_path="~/.emulationstation/downloaded_images/mame_or_fba_or_neogeo" -no_thumb=true -max_width=375` 
 <br>  
@@ -61,9 +61,9 @@ Si vous voulez scraper vos roms arcade (**MAME** or **FBA**) usez cette commande
 
 Bien, maintenant que vous avez vos romset et que les fichiers de scrap correspondent, vous pouvez les copier sur votre recalbox.
 <br><br>
-Il faut au préalable arrêter emulationstation pour vous permettre de remplace le fichier gamelist. Pour cela exécutez en SSH la commande suivante ````/etc/init.d/S31emulationstation stop````
+Il faut au préalable arrêter emulationstation pour vous permettre de remplacer le fichier gamelist. Pour cela exécutez en SSH la commande suivante ````/etc/init.d/S31emulationstation stop````
 <br><br>
-Donc, allez votre recalbox, et rendez vous dans le dossier partagé  `system` sur le réseau , créer une dossier nommé  `backup_scrape` et coller les dossiers `downloaded_images` et `gamelists`
+Donc, allez sur votre recalbox, et rendez vous dans le dossier partagé  `system` sur le réseau , créer une dossier nommé  `backup_scrape` et coller les dossiers `downloaded_images` et `gamelists`
 Maintenant vous pouvez suivre les instructions de ce [mini-how-to - section "sauvegarde "](https://github.com/digitalLumberjack/recalbox-os/wiki/Sauvegardez-vos-donn%C3%A9es-de-scrape-%28FR%29).
 <br><br>
 Une fois terminé, veuillez relancer emulationstation toujours en SSH avec : ````/etc/init.d/S31emulationstation start````
