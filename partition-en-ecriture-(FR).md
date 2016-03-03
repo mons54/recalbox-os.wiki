@@ -2,8 +2,8 @@ Depuis la version 4.0.0, le système de partition a été modifié pour limiter 
 De ce fait, les partitions suivantes sont accessible uniquement en lecture : 
 
 
-**extrait du fstab : **
-
+**extrait du fstab : **   
+   
 ```
 # /etc/fstab: static file system information.
 #
