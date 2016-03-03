@@ -2,7 +2,7 @@ Depuis la version 4.0.0, le système de partition a été modifié pour limiter 
 De ce fait, les partitions suivantes sont accessible uniquement en lecture : 
 
 
-extrait du fstab : 
+**extrait du fstab : **
 
 ```
 # /etc/fstab: static file system information.
@@ -21,12 +21,15 @@ sysfs		/sys	       sysfs    defaults	  0	 0
 ```
 
 Les 2 partitions sont :    
-`/dev/mmcblk0p6 /boot		vfat	defaults,ro	  0	 0`
-contient config.txt et cmdline.txt
+`/dev/mmcblk0p6 /boot		vfat	defaults,ro	  0	 0`   
+contient config.txt et cmdline.txt   
+   
 `
 /dev/mmcblk0p7  /              ext4	ro,noauto         0      1
-`
-contient le système.  
+`   
+contient le système.     
+   
+
 
 Pour passer temporairement votre partition en écriture vous devez via putty tape la ligne suivante  :    
 
