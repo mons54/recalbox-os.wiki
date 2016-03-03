@@ -1,8 +1,8 @@
 Depuis la version 4.0.0, le système de partition a été modifié pour limiter la corruption de votre microsd.   
-De ce fait, les partitions suivantes sont accessible uniquement en lecture : 
+De ce fait, les partitions suivantes sont accessible uniquement en lecture :    
 
 
-**extrait du fstab : **   
+**extrait du fstab : **      
    
 ```
 # /etc/fstab: static file system information.
