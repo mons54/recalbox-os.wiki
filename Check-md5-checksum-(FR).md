@@ -1,16 +1,17 @@
 Pour vérifier la signature d'un fichier autrement dit son MD5 checksum.
 
-Téléchargez <a href="http://ec.ccm2.net/www.commentcamarche.net/download/files/mstMD520e.exe">MST MD5</a>
-Installez-le puis glisser déposer le bios à vérifier dans la fenêtre
-
-EXEMPLE :  **gba_bios.bin**
-
-<a title="Visionner l'image" href="http://www.zimagez.com/zimage/gba2.php" target="_blank"><img src="http://www.zimagez.com/miniature/gba2.png" alt="Visionner l'image" /></a>
-
-Comparez le résultat avec le checksum avec celui recommandé sur cette page :
+Téléchargez <a href="http://www.winmd5.com/download/winmd5free.zip">winmd5free</a>
+Installez-le puis   
+cliquer sur le bouton browse pour sélectionner votre fichier   
+Entrer le checksum recommandé sur cette page (<a href="https://github.com/digitalLumberjack/recalbox-os/wiki/Ajoutez-des-bios-%28FR%29">Voir ajouter des bios</a>) en le mettant dans la zone Original file MD5 puis cliquer sur Verify   
 
 
-<a href="https://github.com/digitalLumberjack/recalbox-os/wiki/Ajoutez-des-bios-%28FR%29">Voir ajouter des bios</a>
+EXEMPLE :  **gba_bios.bin**   
+   
+<a href="http://www.zimagez.com/zimage/winmd5freev1200.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winmd5freev1200.png" alt="Visionner l'image" /></a>   
+
+
+
 
 
 ### Linux / MacOSX : 
