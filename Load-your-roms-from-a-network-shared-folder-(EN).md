@@ -14,7 +14,9 @@ _You can do the same thing on a PC, the problem is you need to turn on your PC t
 
 With a terminal or via SSH ([See the Tuto](https://github.com/recalbox/recalbox-os/wiki/Network-access-with-WinSCP-%28EN%29))
 
-For V4.0.0 only: Before editing fstab write this: > mount -o remount,rw /
+For V4.0.0 only: Before editing fstab write this: 
+
+> mount -o remount,rw /
 
 edit **fstab**
 
