@@ -31,7 +31,7 @@ contient le système.
    
 
 
-Pour passer temporairement votre partition en écriture vous devez via putty tape la ligne suivante  :    
+Pour passer temporairement votre partition en écriture vous devez via [putty ou winscp](https://github.com/recalbox/recalbox-os/wiki/acces-via-WinSCP-%28FR%29) tape la ligne suivante  :    
 
 `mount -o remount,rw /boot`   
 ou   
