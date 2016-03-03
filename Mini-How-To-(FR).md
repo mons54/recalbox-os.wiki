@@ -60,8 +60,8 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows| Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows (FR)]]
 - [[Installation auto de recalbox sans clavier (old 3.2.11)| Installation auto de recalbox sans clavier (FR)]]
 - [[ RPI2 - Augmenter le courant disponible sur les ports usb| RPi2-:-Augmenter-le-courant-disponible-sur-les-ports-USB]]
-- [[Recalbox-Manager - interface web | recalbox-manager-WEB interface-(FR)]]
--[[[4.0.0] Passer en une partition en écriture | partition-en-ecriture (FR)]]
+- [[Recalbox-Manager - interface web | recalbox-manager-WEB interface-(FR)]]   
+-[[[4.0.0] Passer en une partition en écriture | partition-en-ecriture (FR)]]   
 
 #### Réseau
 - [[Stockez vos Roms sur un NAS ou un partage réseau Samba | Charger-ses-rom-depuis-un-partage-réseau-Samba-(par-exemple-un-NAS)-(FR)]]
