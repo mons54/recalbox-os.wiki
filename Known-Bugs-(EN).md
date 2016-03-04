@@ -3,6 +3,7 @@
 * The keyboard may not work in ES [#717](https://github.com/recalbox/recalbox-os/issues/717)
 * Moonlight is broken
 * PS3 pads work, but the player number leds keep blinking [#702](https://github.com/recalbox/recalbox-os/issues/702)
+* BIN/CUE CD images may not work
 
 **Keep in mind you can't upgrade from 3.X.X to 4.0.0, you need a fresh install**
 
