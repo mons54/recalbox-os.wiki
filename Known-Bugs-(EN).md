@@ -1,6 +1,6 @@
 # As of Recalbox 4.0.0-beta1, here are the known bugs :
 * Kodi won't start [#726](https://github.com/recalbox/recalbox-os/issues/726) [#761](https://github.com/recalbox/recalbox-os/issues/761)
-* The keyboard may not work in ES [#717](https://github.com/recalbox/recalbox-os/issues/717)
+* The keyboard may not work in ES [#717](https://github.com/recalbox/recalbox-os/issues/717) : fixed in nightly (2016/03/07)
 * Moonlight is broken
 * PS3 pads work, but the player number leds keep blinking [#702](https://github.com/recalbox/recalbox-os/issues/702)
 * BIN/CUE CD images may not work
