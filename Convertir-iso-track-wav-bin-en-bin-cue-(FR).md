@@ -6,6 +6,31 @@ Les jeux SegaCD ou PSX peuvent être sous différents formats :
 * ccd+img+sub   
 * bin seul  
 
+Exemple :    
+```   
+Wonder Dog (1993)(Sega)(PAL)(Track 01 of 21)[!].iso
+Wonder Dog (1993)(Sega)(PAL)(Track 02 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 03 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 04 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 05 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 06 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 07 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 08 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 09 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 10 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 11 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 12 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 13 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 14 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 15 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 16 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 17 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 18 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 19 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 20 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)(Track 21 of 21)[!].wav
+Wonder Dog (1993)(Sega)(PAL)[!].cue
+```
 
 Voici une technique pour convertir les iso+cue avec fichiers wav pour ceux qui ne veulent pas créer de dossiers pour contenir tous les fichiers d'un jeu.   
 Cette technique est valable pour PSX, SEGACD.   
