@@ -1,3 +1,12 @@
+Les jeux SegaCD ou PSX peuvent être sous différents formats : 
+
+* iso+cue accompagné par des fichiers tracks au format wav ou bin   
+* iso   
+* bin+cue   
+* ccd+img+sub   
+* bin seul  
+
+
 Voici une technique pour convertir les iso+cue avec fichiers wav pour ceux qui ne veulent pas créer de dossiers pour contenir tous les fichiers d'un jeu.   
 Cette technique est valable pour PSX, SEGACD.   
    
