@@ -1,0 +1,32 @@
+Voici une technique pour convertir les iso+cue avec fichiers wav pour ceux qui ne veulent pas créer de dossiers pour contenir tous les fichiers d'un jeu.   
+Cette technique est valable pour PSX, SEGACD.   
+   
+
+1. Télécharger <a href="http://eu-uk7.disk-tools.com/request?p=a6574b3d8017942f37e77e7611a397e3/DTLiteInstaller.exe">daemons tools Lite (gratuit)</a>   
+Installer le logiciel.   
+Choisir images disques puis cliquer le signe +   
+Selectionner le fichier *.CUE   
+Puis appuyer sur ENTER OU clic droit choisir monter pour créer le lecteur virtuel.   
+   
+<a href="http://www.zimagez.com/zimage/016019fe576eac96b7407f56bb49a612c9.php" target="_blank" title="monter une image"><img src="http://www.zimagez.com/miniature/016019fe576eac96b7407f56bb49a612c9.png" alt="monter une image" /></a>
+
+2. Télécharger <a href="http://www.digital-digest.com/software/download.php?sid=470&amp;ssid=0&amp;did=1">Imgburn </a>
+Técharger le fichier de langue en français en cliquant sur <a href="http://download.imgburn.com/translations/french.zip">le lien</a>   
+Installer le logiciel   
+Dézipper le fichier de langue et le placer dans le dossier Programes Files(x86)/imgburn/languages   
+Exécuter le logiciel il sera en français.   
+Choisir Create image from disc/Créer une image à partir du disque   
+   
+<a href="http://www.zimagez.com/zimage/024d744099a60824eb8efb29c454e97d53.php" target="_blank" title="create image from disque"><img src="http://www.zimagez.com/miniature/024d744099a60824eb8efb29c454e97d53.png" alt="create image from disque" /></a>    
+   
+
+Choisir le lecteur virtuel comme source(1)   
+Choisir un dossier de destination pour la création du BIN et CUE. (2)   
+Cliquer sur le bouton read/lire (3)  
+Patientez.   
+   
+
+<a href="http://www.zimagez.com/zimage/0341d13848c6947322b21e7f6f0da45306.php" target="_blank" title="create"><img src="http://www.zimagez.com/miniature/0341d13848c6947322b21e7f6f0da45306.png" alt="create" /></a>   
+   
+
+Une fois la conversion terminée, tu peux démonter le lecteur virutel (clic droit sur l icone dans daemon tools puis démonter)   
