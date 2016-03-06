@@ -33,6 +33,8 @@ Wonder Dog (1993)(Sega)(PAL)[!].cue
 ```
 
 Voici une technique pour convertir les iso+cue avec fichiers wav pour ceux qui ne veulent pas créer de dossiers pour contenir tous les fichiers d'un jeu.   
+    
+
 Cette technique est valable pour PSX, SEGACD.   
    
 
