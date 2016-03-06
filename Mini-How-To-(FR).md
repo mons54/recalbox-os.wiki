@@ -17,6 +17,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
 - [[Jouer à 2 joueurs sur GameBoy | Jouer-avec-deux-GameBoy-(FR)]]
 - [[Jouer en multi-joueurs sur SNES | Jouer-de-3-à-4-joueurs-sur-SNES-(FR)]]
 - [[Retroachievements | Configuration-Retroachievements-(FR)]]
+- [[Convertir iso+cue+ track wav/bin en bin+cue | Convertir en iso-track-wav-bin-en-bin-cue-(FR)]]
 
 #### Emulateurs
 
