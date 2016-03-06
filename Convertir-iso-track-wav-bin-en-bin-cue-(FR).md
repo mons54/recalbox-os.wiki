@@ -1,6 +1,6 @@
 Les jeux SegaCD ou PSX peuvent être sous différents formats : 
 
-* iso+cue accompagné par des fichiers tracks au format wav ou bin   
+* iso+cue accompagné par des fichiers tracks au format wav, bin ou même ape.
 * iso   
 * bin+cue   
 * ccd+img+sub   
