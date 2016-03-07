@@ -1,6 +1,6 @@
 Pour vérifier la signature d'un fichier autrement dit son MD5 checksum.   
 
-**Sous Windows** :     
+###Sous Windows :     
     
 
 Téléchargez <a href="http://www.winmd5.com/download/winmd5free.zip">winmd5free</a>
