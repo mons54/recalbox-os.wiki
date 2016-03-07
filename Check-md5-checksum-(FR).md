@@ -1,4 +1,7 @@
-Pour vérifier la signature d'un fichier autrement dit son MD5 checksum.
+Pour vérifier la signature d'un fichier autrement dit son MD5 checksum.   
+
+**Sous Windows** :     
+    
 
 Téléchargez <a href="http://www.winmd5.com/download/winmd5free.zip">winmd5free</a>
 Installez-le puis   
@@ -16,3 +19,4 @@ EXEMPLE :  **gba_bios.bin**
 
 ### Linux / MacOSX : 
 Utilisez la commande `md5sum`.
+Dans terminal, pour vérifier le checksum des fichiers bios, utilisez la commande shasum suivie du nom du fichier.
