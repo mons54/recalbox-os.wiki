@@ -13,6 +13,10 @@ _Il est tout à fait possible de faire la même chose depuis le disque dur de vo
 
 depuis un terminal ou depuis une connexion SSH ([Voir le Tuto pour se connecter en SSH](https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29))
 
+Pour V4.0.0 seulement : Avant d'éditer le fstab écrivez ceci :
+
+> mount -o remount,rw /
+
 editez le **fstab**
 
 > nano /etc/fstab
