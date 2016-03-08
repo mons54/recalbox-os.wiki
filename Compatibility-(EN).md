@@ -72,6 +72,7 @@ This is a project led by several members of the community to share all the Perip
 | 8BITDO FC30 / NES30 Arcade Joystick (USB only) | :white_check_mark: | | 
 | DATEL ARCADE PRO JOYSTICK inc RAPID FIRE for PS3 Xbox360 PC | :white_check_mark: | | 
 | LIONCAST arcade fighting stick for PS2, PS3, PC | :white_check_mark: | | 
+| MadCatz Fightstick TE-S for PS3 | :white_check_mark: | 4.0.0-beta1 | All buttons including home and turbo functional.
 | MAYFLASH XBOX 360 / PS3 / PC Arcade Fighting Stick V2 | :white_check_mark: | | 
 | Mayflash PS2 PS3 PC USB Universal Arcade Fighting Stick | :white_check_mark: | | 
 | Mortal Kombat - Edition Ultimate PS3 | :x: | | 
