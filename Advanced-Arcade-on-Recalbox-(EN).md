@@ -15,7 +15,7 @@ In order to verify the roms your have, you can use clrmamepro, and use the [[clr
 
 #### piFBA
 _Recalbox (all versions)_
-* piFBA is the most powerful arcade emulator on recalbox.  
+* piFBA is the most optimized FBA emulator on recalbox.  
 * It uses the FBA romset version : **FBA 0.2.96.71** which is based on MAME 0.114 (April 2007)
  * Size : 3.62GB
  * Romsets emulated : 684 (no clones in this)
