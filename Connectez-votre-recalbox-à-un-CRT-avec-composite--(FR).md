@@ -5,7 +5,7 @@ Attention, sur les câbles de camescopes, la sortie vidéo pourrait être sur la
 
 De plus, le type de câble nécessaire n'étant  pas vraiment  répandu, il est préférable de tester au Multimétre que le câble utilisé correspond bien au schéma proposé ci-dessus ( Une inversion du Ground et de la vidéo sur le jack entraine une image noir & Blanc sautillante, signe d'un câble inadapté).
 
-Modifiez le fichier config.txt en **commentant toutes les lignes commençant par `hdmi_`**, et ajoutant le sdtv_mode supporté:
+Modifiez le fichier /boot/config.txt en **commentant toutes les lignes commençant par `hdmi_`**, et ajoutant le sdtv_mode supporté:
 ```
 sdtv_mode=0    Normal NTSC   
 sdtv_mode=1    Japanese version of NTSC – no pedestal  
