@@ -5,6 +5,8 @@ Attention, sur les câbles de camescopes, la sortie vidéo pourrait être sur la
 
 De plus, le type de câble nécessaire n'étant  pas vraiment  répandu, il est préférable de tester au Multimétre que le câble utilisé correspond bien au schéma proposé ci-dessus ( Une inversion du Ground et de la vidéo sur le jack entraine une image noir & Blanc sautillante, signe d'un câble inadapté).
 
+Attention pour recalbox 4.0.0 vous [devez passer la partition en écriture](https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-%28FR%29)
+
 Modifiez le fichier /boot/config.txt en **commentant toutes les lignes commençant par `hdmi_`**, et ajoutant le sdtv_mode supporté:
 ```
 sdtv_mode=0    Normal NTSC   
