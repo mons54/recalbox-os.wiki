@@ -15,7 +15,7 @@ Pour vérifier la compatibilité de vos jeux, vous pouvez utiliser clrmamepro et
 
 #### piFBA
 _Recalbox (toutes les versions)_
-* piFBA est le plus puissant des émulateurs arcade sur la RecalBox
+* piFBA est le mieux optimisé des émulateurs FBA sur la RecalBox
 * Il utilise le romset MAME version: **FBA 0.2.96.71** qui est basé sur le set MAME 0.114 (Avril 2007)
  * Poids : 3.62GB
  * Romsets émulées : 684 (Pas de clone dans ce set)
