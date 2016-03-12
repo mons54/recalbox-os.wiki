@@ -6,6 +6,7 @@
 * BIN/CUE CD images may not work (case sensitive problem) [#722](https://github.com/recalbox/recalbox-os/issues/722)
 * Bios files renamed with uppercase extension .ZIP aren't found by the system [#722](https://github.com/recalbox/recalbox-os/issues/722)
 * libretro-mgba core freeze [#744](https://github.com/recalbox/recalbox-os/issues/744)
+* zx-spectrum won't start if global rewind option is enabled [#776](https://github.com/recalbox/recalbox-os/issues/776)
 
 **Keep in mind you can't upgrade from 3.X.X to 4.0.0, you need a fresh install**
 
