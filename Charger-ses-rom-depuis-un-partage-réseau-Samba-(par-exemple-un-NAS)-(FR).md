@@ -69,3 +69,7 @@ Redémarrez enfin la recalbox :
 > reboot
 
 Et vous retrouverez toutes vos Roms depuis le NAS.
+
+Attention:
+
+Si vous mettez à jour Recalbox, un nouveau S31emulationstation sera créé. Ainsi reprennez de : maintenant éditez le fichier **S31emulationstation**
