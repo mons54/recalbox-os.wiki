@@ -22,7 +22,7 @@ Up | KEY_UP or KP_8 | KEY_R
 Down | KEY_DOWN or KP_2 | KEY_F
 Left | KEY_LEFT or KP_4 | KEY_D
 Right | KEY_RIGHT or KP_6 | KEY_G
-A | KEY_Z | KEY_Q
+A | KEY_Z | KEY_E
 B | LEFT_SHIFT | KEY_W
 X | LEFT_ALT | KEY_S
 Y | LEFT_CTRL | KEY_A
