@@ -8,7 +8,7 @@ As for now, only the 1st generation of IPAC has been included. If you have a dif
 * login to your recalbox locally or through SSH
 * find your encoder's device name with `ls /dev/input/by-id`. Usually, there is a trailing kbd in the event name
 * Now remount / as read-write `mount -o remount,rw /`
-* Create an empty file that has the same name of your keyboard device found 2 steps above `touch _devicename_`
+* Create an empty file that has the same name of your keyboard device found 2 steps above `touch /recalbox/share_init/system/configs/xarcade2jstick/_devicename_`
 * Edit recalbox.conf and set `controllers.xarcade.enabled=1`
 * Reboot by typing `reboot`
 
