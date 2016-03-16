@@ -159,7 +159,7 @@ example : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 
-## II - The default recalbox.conf
+## II - The default recalbox.conf for rpi2
 
 ```
 # System Variable
@@ -169,11 +169,17 @@ example : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 # ------------ A - System Options ----------- #
+#    Uncomment the system.power.switch you use
+;system.power.switch=ATX_RASPI_R2_6      # http://lowpowerlab.com/atxraspi/#installation
+;system.power.switch=MAUSBERRY           # http://mausberry-circuits.myshopify.com/pages/setup
+;system.power.switch=REMOTEPIBOARD_2003  # http://www.msldigital.com/pages/support-for-remotepi-board-2013
+;system.power.switch=REMOTEPIBOARD_2005  # http://www.msldigital.com/pages/support-for-remotepi-board-plus-2015
+
 ## Recalbox Manager (http manager)
 system.manager.enabled=1
 
-## Pre-boot splash
-system.splash.enable=0
+## Recalbox API (REST)
+system.api.enabled=0
 
 ## EmulationStation menu style 
 ## default -> default all options menu
@@ -194,7 +200,15 @@ kodi.atstartup=0
 ## set x button shortcut (0,1)
 kodi.xbutton=1
 
-
+## Kodi can wait for a network component before starting
+## waithost is the ip or hostname that must answer to a ping to validate the availability
+## waittime is the maximum time waited when kodi boots
+## if waitmode is required, kodi will not start if the component is not available
+## if waitmode is wish, kodi will start if the component is not available
+## if waitmode is not set or has an other value, kodi will start immediatly
+;kodi.network.waitmode=required
+;kodi.network.waittime=10
+;kodi.network.waithost=192.168.0.50
 
 # ------------ B - Network ------------ #
 ## Set system hostname
@@ -205,8 +219,12 @@ wifi.enabled=0
 ;wifi.ssid=new ssid
 ## Wifi KEY (string)
 ;wifi.key=new key
-
-
+## Samba share
+system.samba.enabled=1
+### Virtual Gamepads
+system.virtual-gamepads.enabled=1
+### SSH
+system.ssh.enabled=1
 
 # ------------ C - Audio ------------ #
 ## Set the audio device (auto, hdmi, jack)
@@ -259,10 +277,13 @@ controllers.gamecon.enabled=0
 ## gamecon_args
 controllers.gamecon.args=map=1
 
+## XGaming's XArcade Tankstik and other compatible devices
+controllers.xarcade.enabled=0
+
 
 
 # ------------ F - Language and keyboard ------------ #
-## Set the language of the system (fr_FR,en_US,en_GB,de_DE,pt_BR,es_ES)
+## Set the language of the system (fr_FR,en_US,en_GB,de_DE,pt_BR,es_ES,it_IT,eu_ES,tr_TR,zh_CN)
 system.language=en_US
 ## set the keyboard layout (fr,en,de,us,es)
 ;system.kblayout=us
@@ -275,7 +296,8 @@ system.language=en_US
 # ------------ G - UPDATES ------------ #
 ## Automatically check for updates at start (0,1)
 updates.enabled=1
-
+# default : stable ; set to beta to get the next version currently beeing tested. set to unstable at your own risk to get the developpment version.
+updates.type=stable
 
 
 # ------------ H - HERE IT IS - GLOBAL EMULATOR CONFIGURATION ------------ #
@@ -305,7 +327,16 @@ global.ratio=auto
 global.smooth=1
 
 ## Set rewind for all emulators (0,1)
-global.rewind=0
+global.rewind=1
+
+## Set autosave/load savestate for all emulators (0,1)
+global.autosave=0
+
+## Enable retroarchievements (0,1)
+## Set your www.retroachievements.org username/password
+global.retroachievements=0
+global.retroachievements.username=
+global.retroachievements.password=
 
 ## Set retroarch input driver (auto, udev, sdl2)
 ## If you don't have issues with your controllers, let auto
@@ -323,9 +354,16 @@ global.inputdriver=auto
 ;snes.ratio=16/9
 ;snes.smooth=0
 ;snes.rewind=1
+;snes.autosave=0
 ;snes.emulator=libretro
 ## If you do not want recalboxOS to generate the configuration for the emulator : 
 ;snes.configfile=/path/to/my/configfile.cfg
+
+## Default cores for RPi2
+snes.core=snes9x_next
+gba.core=mgba
+mame.core=mame078
+nes.core=fceunext
 
 ## The rewind option is deactivated by default on these unsupported cores (don't edit please)
 virtualboy.rewind=0
@@ -337,16 +375,16 @@ vectrex.rewind=0
 
 ## NeoGeo emulator 
 ## You can use pifba or a libretro core (fba2x,libretro)
-neogeo.emulator=fba2x
-## If you set libretro as neogeo.emulator, uncomment the line below and set the retroarch core (fba,imame4all)
-;neogeo.core=fba
+neogeo.emulator=libretro
+## If you set libretro as neogeo.emulator, the line below sets the retroarch core (fba,imame4all)
+neogeo.core=fba
 
-## N64 core (gliden64,n64,rice)
-## The recommanded plugin is gliden64, but if your game is not compatible, you can try n64 or rice plugins.
-n64.core=gliden64
-n64.videomode=DMT 9 HDMI
+## N64 emulator is configured to display a screen with a 640x480 resolution (native n64 resolution)
+## So you must use one of these video modes (DMT 4 HDMI,CEA 1 HDMI).
+## If your screen is not compatible with one of these video modes, please check the recalbox's wiki.
+n64.videomode=DMT 4 HDMI
 ## If you are using a CRT screen, please change the setting above with this one : 
-;n64.videomode=default
+# n64.videomode=default
 
 
 ```
