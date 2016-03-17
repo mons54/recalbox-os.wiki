@@ -1,8 +1,10 @@
 Depuis la version 4.0.0, le système de partition a été modifié pour limiter la corruption de votre microsd.   
 De ce fait, les partitions suivantes sont accessible uniquement en lecture :    
 
+Le fichier fstab (file systems table) est la table des différents systèmes de fichiers sur un ordinateur sous Unix/Linux :       il contient une liste des disques utilisés au démarrage et des partitions de ces disques. Pour chaque partition, il indique comment elle sera utilisée et intégrée à l’arborescence du système de fichiers global (c'est-à-dire le point de montage). Il se trouve généralement à /etc/fstab.
 
-**extrait du fstab : **      
+
+**extrait du fstab de recalboxOS : **      
    
 ```
 # /etc/fstab: static file system information.
@@ -20,14 +22,18 @@ sysfs		/sys	       sysfs    defaults	  0	 0
 
 ```
 
-Les 2 partitions sont :    
+Vous pouvez être amené à modifier des fichiers dans 2 partitions de recalboxOS   
+Partition de boot  /boot 
+Partition du système  / 
+
+Dans le fichier fstab les 2 partitions sont :    
 `/dev/mmcblk0p6 /boot		vfat	defaults,ro	  0	 0`   
-contient config.txt et cmdline.txt   
+Elle contient config.txt et cmdline.txt   
    
 `
 /dev/mmcblk0p7  /              ext4	ro,noauto         0      1
 `   
-contient le système.     
+Elle contient le système.     
    
 
 
@@ -38,6 +44,8 @@ ou
 `mount -o remount,rw /`   
 suivant les modifications que vous souhaitez apporter.  
    
-Une fois les modifications réalisées, la partition sera remise en lecture au prochaine redémarrage du système.
+Une fois les modifications réalisées, la partition sera remise en lecture au prochaine redémarrage du système.   
+
+Lien utile : https://fr.wikipedia.org/wiki/Fstab
 
 
