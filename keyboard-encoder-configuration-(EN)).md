@@ -6,9 +6,9 @@ Xarcade2jstick has been patched to support keyboard encoders. You may have to re
 # Adding your own keyboard encoder
 As for now, only the 1st generation of IPAC has been included. If you have a different keyboard encoder, follow these steps :
 * login to your recalbox locally or through SSH
-* find your encoder's device name with `ls /dev/input/by-id`. Usually, there is a trailing kbd in the event name
+* find your encoder's device name with `ls /dev/input/by-id`. Usually, there is a trailing kbd in the event name. For example : _usb-Ultimarc_IPAC_2_Ultimarc_IPAC_2_9-if01-event-kbd_
 * Now remount / as read-write `mount -o remount,rw /`
-* Create an empty file that has the same name of your keyboard device found 2 steps above `touch /recalbox/share_init/system/configs/xarcade2jstick/_devicename_`
+* Create an empty file that has the same name of your keyboard device found 2 steps above `touch /recalbox/share_init/system/configs/xarcade2jstick/devicename`. With the previous example : `touch /recalbox/share_init/system/configs/xarcade2jstick/usb-Ultimarc_IPAC_2_Ultimarc_IPAC_2_9-if01-event-kbd`
 * Edit recalbox.conf and set `controllers.xarcade.enabled=1`
 * Reboot by typing `reboot`
 
