@@ -4,8 +4,14 @@ Mettez votre carte SD dans votre ordinateur personnel. Ouvrez la partition `RECO
 
 Editez le fichier et ajoutez la ligne suivante : 
 
+- Avec une recalbox en version 3.3.0
 ```
 boot_partition=5
+```
+
+- Avec une recalbox en version 4.0.0
+```
+boot_partition=6
 ```
 
 Cela évitera l'écran de démarrage noobs et vous booterez directement sur recalboxOS.   
