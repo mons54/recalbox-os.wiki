@@ -48,4 +48,11 @@ Une fois les modifications réalisées, la partition sera remise en lecture au p
 
 Lien utile : https://fr.wikipedia.org/wiki/Fstab
 
+###Winscp en utilisant la console
+
+Cliquer sur l'icone Console puis saisir la commande pour mettre la partition en écriture.   
+<a href="http://www.zimagez.com/zimage/winscp01.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winscp01.png" alt="Visionner l'image" /></a>   
+   
+<a href="http://www.zimagez.com/zimage/winscp02.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winscp02.png" alt="Visionner l'image" /></a>   
+
 
