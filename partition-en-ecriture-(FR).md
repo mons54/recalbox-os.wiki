@@ -23,8 +23,8 @@ sysfs		/sys	       sysfs    defaults	  0	 0
 ```
 
 Vous pouvez être amené à modifier des fichiers dans 2 partitions de recalboxOS   
-Partition de boot  /boot 
-Partition du système  / 
+Partition de boot  /boot    
+Partition du système  /    
 
 Dans le fichier fstab les 2 partitions sont :    
 `/dev/mmcblk0p6 /boot		vfat	defaults,ro	  0	 0`   
