@@ -78,6 +78,7 @@ Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés 
   - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
   - Generateconfig.log
   - Controllers.log
+- [[recalbox support | Recalbox-support- (FR)]]   
 
 #### Autres
 - [[Créer un dualboot raspbian/recalbox-OS | Créer un dualboot raspbian-recalbox]]
