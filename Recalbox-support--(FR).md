@@ -19,3 +19,5 @@ Récupérer l'archive sur votre PC puis l'uploader vers un hébergeur de fichier
 
 * [dl.free.fr](http://dl.free.fr/)
 * [zippyshare](http://www.zippyshare.com/)   
+
+Poste le lien dans votre sujet en cours sur le forum ou dans l'issue que vous avez ouverte.   
