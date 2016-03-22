@@ -2,10 +2,10 @@ Dans la version 4.0.0 de recalboxOS, un script nommé recalbox-support.sh a ét�
 
 recalbox-support.sh donne les informations suivantes sur  : 
 
-*joytstick   
-*kodi   
-*lirc   
-*system (lsmod, lsusb, tv service, es_settings, recalbox.conf, recalbox.log,config, df, etc...)  
+* joytstick   
+* kodi   
+* lirc   
+* system (lsmod, lsusb, tv service, es_settings, recalbox.conf, recalbox.log,config, df, etc...)  
 
 Connectez-vous en ssh via putty ou winscp (en utilisant la console par exemple) , executer cette commande :   
 
