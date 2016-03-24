@@ -66,7 +66,12 @@ il suffit de placer l executable de putty dans le dossier %programfiles%\WinSCP\
 Puis de le configurer dans winscp &gt; outils &gt; Préférences &gt; Intégration &gt; Applications
 comme indiqué sur la capture d écran suivante 
 
-<a href="http://www.zimagez.com/zimage/winscpputty.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winscpputty.png" alt="Visionner l'image" /></a>
+<a href="http://www.zimagez.com/zimage/winscpputty.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winscpputty.png" alt="Visionner l'image" /></a>   
+
+Une astuce et aussi de cocher la case suivante : se souvenir du mot de passe de la session et le passer à Putty (SSH)   
+   
+<a href="http://www.zimagez.com/zimage/puttyviawinscp02.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/puttyviawinscp02.png" alt="Visionner l'image" /></a>    
+   
 
 
 ### Ajouter notepad++ 
