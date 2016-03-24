@@ -12,7 +12,7 @@ Moonlight is an open source version of NVidia's Gamestream technonology. If your
 ## Requirements
 Recalbox and PC requirements to enjoy Moonlight :
 - A Controller configured in ES
-- Steam Account (optional)
+- Steam Account (optional) or standalone suported games (see https://shield.nvidia.com/game-stream)
 - A Nvidia supported GPU (see http://www.geforce.com/geforce-experience/system-requirements)
 - An Ethernet connection is strongly recommended, WiFi is not enough reliable
 
