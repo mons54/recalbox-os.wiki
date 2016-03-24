@@ -29,7 +29,15 @@ Wonder Dog (1993)(Sega)(PAL)(Track 18 of 21)[!].wav
 Wonder Dog (1993)(Sega)(PAL)(Track 19 of 21)[!].wav
 Wonder Dog (1993)(Sega)(PAL)(Track 20 of 21)[!].wav
 Wonder Dog (1993)(Sega)(PAL)(Track 21 of 21)[!].wav
-Wonder Dog (1993)(Sega)(PAL)[!].cue
+Wonder Dog (1993)(Sega)(PAL)[!].cue   
+    
+Rockman 8 - Metal Heroes (Japan) (Track 1).bin   
+Rockman 8 - Metal Heroes (Japan) (Track 2).bin   
+Rockman 8 - Metal Heroes (Japan) (Track 3).bin   
+Rockman 8 - Metal Heroes (Japan) (Track 4).bin   
+Rockman 8 - Metal Heroes (Japan).cue  
+     
+
 ```
 
 Voici une technique pour convertir les iso+cue avec fichiers wav pour ceux qui ne veulent pas créer de dossiers pour contenir tous les fichiers d'un jeu.   
