@@ -1,7 +1,7 @@
 Recalbox is not available for you language ? Translate it is easy and require no technical skill.
 
 # Status
-check the status of your language in recalbox : [link to be added].
+check the status of your language in recalbox : http://archive.recalbox.com/4/rpi2/unstable/last/potstats.html.
 
 # Translate
 ## Introduction
