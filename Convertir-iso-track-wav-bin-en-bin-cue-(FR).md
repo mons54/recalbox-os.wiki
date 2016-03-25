@@ -82,13 +82,16 @@ Créer une fichier cue manquant pour votre unique fichier bin
 Exemple : r-type.bin   
     
 Ouvrir notepad++   
-La 1ère ligne doit contenir le BINARY
+La 1ère ligne doit contenir le BINARY   
+     
 `FILE "nom.bin" BINARY`   
    
-La 2nde les pistes toujours en MODE2/2352   
+La 2nde les pistes toujours en MODE2/2352 
+      
 `TRACK 01 MODE2/2352`   
 
 La 3ème l index  01   
+    
 `INDEX 01 00:00:00`   
    
 Vous obtenez quelques choses comme ceci qui devrait fonctionner.   
@@ -99,4 +102,5 @@ FILE "r-type.bin" BINARY
     INDEX 01 00:00:00
 ```
   
-Enregistrer avec l'extension cue : r-type.cue
+Enregistrer avec l'extension cue : `r-type.cue`   
+Il reste plus qu'à transférer votre bin et votre cue.
