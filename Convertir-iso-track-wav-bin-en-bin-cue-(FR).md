@@ -74,3 +74,29 @@ Patientez.
    
 
 Une fois la conversion terminée, tu peux démonter le lecteur virutel (clic droit sur l icone dans daemon tools puis démonter)   
+
+### Astuce   
+
+Créer une fichier cue manquant pour votre unique fichier bin
+
+Exemple : r-type.bin   
+    
+Ouvrir notepad++   
+La 1ère ligne doit contenir le BINARY
+`FILE "nom.bin" BINARY`   
+   
+La 2nde les pistes toujours en MODE2/2352   
+`TRACK 01 MODE2/2352`   
+
+La 3ème l index  01   
+`INDEX 01 00:00:00`   
+   
+Vous obtenez quelques choses comme ceci qui devrait fonctionner.   
+  
+```
+FILE "r-type.bin" BINARY
+  TRACK 01 MODE2/2352
+    INDEX 01 00:00:00
+```
+  
+Enregistrer avec l'extension cue : r-type.cue
