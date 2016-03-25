@@ -64,7 +64,7 @@ sélectionne le puis clic sur ok.
 
 il suffit de placer l executable de putty dans le dossier %programfiles%\WinSCP\Putty
 Puis de le configurer dans winscp &gt; outils &gt; Préférences &gt; Intégration &gt; Applications
-comme indiqué sur la capture d écran suivante 
+comme indiqué sur la capture d écran suivante [télécharger ici](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)   
 
 <a href="http://www.zimagez.com/zimage/winscpputty.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winscpputty.png" alt="Visionner l'image" /></a>   
 
