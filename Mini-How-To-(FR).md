@@ -73,7 +73,8 @@ Ces contenus n'apparaissent pas dans le [manuel](https://github.com/recalbox/rec
 - [[Montez le dossier share de recalbox à distance sur votre linux |Montez-le-dossier-share-de-recalbox-à-distance-sur-votre-linux-(FR)]]
 - [[Paramètres IP Manuel | Manuel-IP-Paramètres (FR)]]
 - [[Connaitre l'IP sur son réseau | Know-IP-reseau (FR)]]
-- [[Debugger WIFI | debug-wifi (FR)]]
+- [[Debugger WIFI | debug-wifi (FR)]]    
+- [[Blacklist wifi intégré du RPI 3| blacklist-wifi-rpi3 (FR)]]
 
 #### Informations de dépannage
 - [[Dmesg | Dépannage-dmesg-output- (FR)]]
