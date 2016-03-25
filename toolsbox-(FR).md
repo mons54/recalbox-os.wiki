@@ -26,12 +26,13 @@ liste la compatibilité des romsets arcade pour recalboxOS
     
 ### Utilitaires pour gérer vos roms :   
 
-* [Universal XML Scraper – Scrappez vos roms en FR](http://blog.recalbox.com/forums/topic/soft-universal-xml-scraper-scrappez-vos-roms-en-fr/) : Universal XML Scraper vous permet de Scraper vos répertoires de roms simplement en se basant sur le site http://www.screenscraper.fr qui est une base de données FR   
+* [Universal XML Scraper – Scrappez vos roms en FR](http://blog.recalbox.com/forums/topic/soft-universal-xml-scraper-scrappez-vos-roms-en-fr/) : Universal XML Scraper vous permet de Scraper vos répertoires de roms simplement en se basant sur le site screenscraper.fr qui est une base de données FR   
 * [Universal XML Editor – Éditez simplement vos fichiers xml](http://blog.recalbox.com/forums/topic/soft-universal-xml-editor-editez-simplement-vos-fichiers-xml/)   
 * [Universal ROM Cleaner – Nettoyez vos romset d'un clic](http://blog.recalbox.com/forums/topic/soft-universal-rom-cleaner-nettoyez-vos-romset-dune-main/)   
 * [Filtrer vos jeux d'arcade par genre](http://blog.recalbox.com/forums/topic/soft-filtrer-par-genre-vos-jeux-darcade/)    
     
-### Utilitaires pour gérer les romsets au format CD (iso, img, bin) pour SegaCD, PCengineCD, PSX   
+### Utilitaires pour gérer les romsets au format CD (iso, img, bin)    
+pour SegaCD, PCengineCD, PSX   
    
 * [Daemon Tools Lite](https://github.com/recalbox/recalbox-os/wiki/Convertir-iso-track-wav-bin-en-bin-cue-%28FR%29): monter les images CD sur votre PC.
 * [IMGBurn](https://github.com/recalbox/recalbox-os/wiki/Convertir-iso-track-wav-bin-en-bin-cue-%28FR%29): permet de créer une image au format bin+cue   
