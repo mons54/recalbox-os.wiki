@@ -17,8 +17,7 @@ Consulter le tutoriel de configuration de ces utilitaires [ici](https://github.c
    
 * [winmd5free](http://www.winmd5.com/download/winmd5free.zip)   
     
-
- ### Utilitaires pour gestion arcade  : 
+### Utilitaires pour gestion arcade  : 
 
 * Liste [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit)
 liste la compatibilité des romsets arcade pour recalboxOS    
