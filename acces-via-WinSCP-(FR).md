@@ -74,7 +74,9 @@ Une astuce et aussi de cocher la case suivante : se souvenir du mot de passe de 
    
 
 
-### Ajouter notepad++ 
+### Ajouter notepad++     
+   
+[Télécharger notepad++](https://notepad-plus-plus.org/download/v6.9.html)   
 il suffit de l ajouter à winscp en l'ajoutant comme éditeur externe : 
 &gt; outils &gt; Préférences &gt;  Editeurs &gt; Ajouter
 indiquer le chemin vers l application notepad++ , coche les cases comme indiqué sur la capture d'écran
