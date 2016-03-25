@@ -1,4 +1,6 @@
-Avant de débuter dans l'aventure Recalbox, voici une liste d'utilitaires que vous devez posséder sur votre PC qui pourront vous aider.
+Avant de débuter dans l'aventure Recalbox, voici une liste d'utilitaires que vous devez posséder sur votre PC sous windows qui pourront vous aider.   
+
+Utilisateurs de MacOS, linux si vous avez des équivalents, éditer cette page pour les ajouter    
 
 ### Utilitaires de formatage microSD : 
 
