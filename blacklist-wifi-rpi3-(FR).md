@@ -2,7 +2,7 @@ Déçu par le débit du wifi intégré du raspberry pi 3, tu souhaites le désac
     
 Voici comment faire : 
 
-Connecte toi en [[ssh via putty ou winscp]](https://github.com/recalbox/recalbox-os/wiki/acces-via-WinSCP-%28FR%29)
+Connecte toi en [ssh via putty ou winscp](https://github.com/recalbox/recalbox-os/wiki/acces-via-WinSCP-%28FR%29)
 
 Monter la partition en écriture :   
 `mount -o remount,rw /`   
