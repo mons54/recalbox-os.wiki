@@ -15,20 +15,20 @@ Consulter le tutoriel de configuration de ces utilitaires [ici](https://github.c
 
 ### Utilitaire pour contrôler les signatures numériques des bios    
    
-* [winmd5free](http://www.winmd5.com/download/winmd5free.zip)   
+* [winmd5free](http://www.winmd5.com/download/winmd5free.zip)   [wiki](https://github.com/recalbox/recalbox-os/wiki/Check-md5-checksum-%28FR%29)
     
 ### Utilitaires pour gestion arcade  : 
 
 * Liste [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit)
 liste la compatibilité des romsets arcade pour recalboxOS    
-* [ClrmamePro](http://mamedev.emulab.it/clrmamepro/) : permet de vérifier la version de vos romsets    
+* [ClrmamePro](http://mamedev.emulab.it/clrmamepro/) : permet de vérifier la version de vos romsets  [wiki](https://github.com/recalbox/recalbox-os/wiki/V%C3%A9rifier-la-version-de-vos-roms-avec-clrmamepro-%28FR%29)  
     
-### Utilitaires pour gérer vos roms :   
+### Utilitaires pour gérer vos roms en local sur votre PC :   
 
-* [Universal XML Scraper – Scrappez vos roms en FR](http://blog.recalbox.com/forums/topic/soft-universal-xml-scraper-scrappez-vos-roms-en-fr/) : Universal XML Scraper vous permet de Scraper vos répertoires de roms simplement en se basant sur le site screenscraper.fr qui est une base de données FR   
-* [Universal XML Editor – Éditez simplement vos fichiers xml](http://blog.recalbox.com/forums/topic/soft-universal-xml-editor-editez-simplement-vos-fichiers-xml/)   
-* [Universal ROM Cleaner – Nettoyez vos romset d'un clic](http://blog.recalbox.com/forums/topic/soft-universal-rom-cleaner-nettoyez-vos-romset-dune-main/)   
-* [Filtrer vos jeux d'arcade par genre](http://blog.recalbox.com/forums/topic/soft-filtrer-par-genre-vos-jeux-darcade/)    
+* [Universal XML Scraper – Scrappez vos roms en FR](http://blog.recalbox.com/forums/topic/soft-universal-xml-scraper-scrappez-vos-roms-en-fr/) : Universal XML Scraper vous permet de Scraper vos répertoires de roms simplement en se basant sur le site screenscraper.fr qui est une base de données FR  (local) 
+* [Universal XML Editor – Éditez simplement vos fichiers xml](http://blog.recalbox.com/forums/topic/soft-universal-xml-editor-editez-simplement-vos-fichiers-xml/)   (local)
+* [Universal ROM Cleaner – Nettoyez vos romset d'un clic](http://blog.recalbox.com/forums/topic/soft-universal-rom-cleaner-nettoyez-vos-romset-dune-main/)   (local)
+* [Filtrer vos jeux d'arcade par genre](http://blog.recalbox.com/forums/topic/soft-filtrer-par-genre-vos-jeux-darcade/) (local)   
     
 ### Utilitaires pour gérer les romsets au format CD (iso, img, bin)    
 pour SegaCD, PCengineCD, PSX   
