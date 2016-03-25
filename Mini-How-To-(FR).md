@@ -1,5 +1,9 @@
 Voici la liste de mini tutoriels.
-Ces contenus n'apparaissent pas dans le manuel, car ils ne seront pas utilisés par la plupart d'entre nous.
+Ces contenus n'apparaissent pas dans le [manuel](https://github.com/recalbox/recalbox-os/wiki/Notice-%28FR%29), car ils ne seront pas utilisés par la plupart d'entre nous.
+
+### Avant de débuter
+
+- [[Liste des utilitaires nécessaires | toolsbox (FR)]]
 
 #### Jeux
 - [[Configuration des shaders | Shaders-configuration-(FR)]]
