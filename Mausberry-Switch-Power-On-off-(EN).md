@@ -3,7 +3,7 @@
 Mausberry circuits manage Raspberry Pi on/off switching with a switch. This type of circuit can be used to use the on/off switch of a NES and its reset button for example.
 
 **Note**
-This wiki is dedicated to Recalbox V4 on a Raspberry Pi 2
+This wiki is dedicated to Recalbox V4 on a Raspberry Pi 2 and 3
 
 # Connections and wiring
 
