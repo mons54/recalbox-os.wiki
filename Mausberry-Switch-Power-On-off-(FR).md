@@ -3,7 +3,7 @@
 Les circuits de Mausberry permettent de gérer l'allumage et l'extinction du raspberry pi grâce à un interrupteur. Ce type de circuit peut être utiliser pour utiliser l'interrupteur on/off d'une NES ainsi que son bouton reset par exemple.
 
 **Remarques : **
-Ce wiki est dédié à Recalbox V4 sur un Raspberry Pi 2
+Ce wiki est dédié à Recalbox V4 sur un Raspberry Pi 2 et 3
 
 # Branchements et câblage
 
