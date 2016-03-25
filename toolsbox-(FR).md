@@ -1,0 +1,40 @@
+Avant de débuter dans l'aventure Recalbox, voici une liste d'utilitaires que vous devez posséder sur votre PC qui pourront vous aider.
+
+### Utilitaires de formatage microSD : 
+
+* [SDFormatter] (https://www.sdcard.org/downloads/formatter_4/): logiciel pour formater SD/SDHC/SDXC   
+* [Minitool Partition wizard free](http://www.partitionwizard.com/free-partition-manager.html): logiciel permettant de formater dans différents formats   
+* [WIN32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) : permet de créer une image de votre microSD      
+    
+### Utilitaires pour gérer à distrance votre recalbox sous windows
+
+* [WINSCP](http://winscp.net/)| [traduction](http://winscp.net/eng/translations.php)   
+* [Putty](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)  
+* [Notepad++](https://notepad-plus-plus.org/download/v6.9.html)    
+Consulter le tutoriel de configuration de ces utilitaires [ici](https://github.com/recalbox/recalbox-os/wiki/acces-via-WinSCP-%28FR%29)
+
+### Utilitaire pour contrôler les signatures numériques des bios    
+   
+* [winmd5free](http://www.winmd5.com/download/winmd5free.zip)   
+    
+
+ ### Utilitaires pour gestion arcade  : 
+
+* Liste [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit)
+liste la compatibilité des romsets arcade pour recalboxOS    
+* [ClrmamePro](http://mamedev.emulab.it/clrmamepro/) : permet de vérifier la version de vos romsets    
+    
+### Utilitaires pour gérer vos roms :   
+
+* [Universal XML Scraper – Scrappez vos roms en FR](http://blog.recalbox.com/forums/topic/soft-universal-xml-scraper-scrappez-vos-roms-en-fr/) : Universal XML Scraper vous permet de Scraper vos répertoires de roms simplement en se basant sur le site http://www.screenscraper.fr qui est une base de données FR   
+* [Universal XML Editor – Éditez simplement vos fichiers xml](http://blog.recalbox.com/forums/topic/soft-universal-xml-editor-editez-simplement-vos-fichiers-xml/)   
+* [Universal ROM Cleaner – Nettoyez vos romset d'un clic](http://blog.recalbox.com/forums/topic/soft-universal-rom-cleaner-nettoyez-vos-romset-dune-main/)   
+* [Filtrer vos jeux d'arcade par genre](http://blog.recalbox.com/forums/topic/soft-filtrer-par-genre-vos-jeux-darcade/)    
+    
+### Utilitaires pour gérer les romsets au format CD (iso, img, bin) pour SegaCD, PCengineCD, PSX   
+   
+* [Daemon Tools Lite](https://github.com/recalbox/recalbox-os/wiki/Convertir-iso-track-wav-bin-en-bin-cue-%28FR%29): monter les images CD sur votre PC.
+* [IMGBurn](https://github.com/recalbox/recalbox-os/wiki/Convertir-iso-track-wav-bin-en-bin-cue-%28FR%29): permet de créer une image au format bin+cue   
+* [psx2psp](https://github.com/recalbox/recalbox-os/wiki/Gestion-multidisc-PSX) : permet de fusionner plusieurs CD   
+* [emctools] (https://app.box.com/s/l8x54nof3k53myk6yueaz2d1p02x8d5t) : permet de décompresser le format bin.ecm
+* [SegaCD Cue Maker](http://www.racketboy.com/downloads/SegaCueMaker.zip) : permet de créer les cue manquants pour vos fichiers bin  Sega CD uniquement.
