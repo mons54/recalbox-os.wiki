@@ -22,6 +22,7 @@ Ces contenus n'apparaissent pas dans le [manuel](https://github.com/recalbox/rec
 - [[Jouer en multi-joueurs sur SNES | Jouer-de-3-à-4-joueurs-sur-SNES-(FR)]]
 - [[Retroachievements | Configuration-Retroachievements-(FR)]]
 - [[Convertir iso+cue+ track wav/bin en bin+cue | Convertir iso-track-wav-bin-en-bin-cue-(FR)]]
+- [[Configuration boutons ATARI ST | ATARI-ST (FR)]]
 
 #### Emulateurs
 
