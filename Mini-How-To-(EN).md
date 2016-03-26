@@ -90,5 +90,5 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Configure recalbox for a Bartop/Cab|Configure-recalbox-for-a-Bartop-or-Arcade-Cab-(EN)]]
 - [[Add a start/stop button to your recalbox|Add-a-start-stop-button-to-your-recalbox-(EN)]]
 - [[Mausberry-Switch-Power-On-off|Mausberry-Switch-Power-On-off-(EN)]]
-- [[https://github.com/recalbox/recalbox-os/wiki/Scraping-artwork-quickly-using-Fullscrape]]
+- [[Scraping Artwok quickly using Fullscrape|Scraping-artwork-quickly-using-Fullscrape]]
 - [[How to mount ext4 share partition on mac | Mount-ext4-share-partition-on-mac-(EN)]]
