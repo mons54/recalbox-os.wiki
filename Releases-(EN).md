@@ -11,7 +11,7 @@ The recalbox-buildroot git branches are created this way :
 
 ## Recalbox updates
 The recalboxOS can be configured to make it's updates from one of the three levels :  
-The recalbox.conf `system.updates.version` can be set to `stable`, `beta` or `unstable`.
+The recalbox.conf `updates.type` can be set to `stable`, `beta` or `unstable`.
 
 ## Recalbox archive  
 The http://archive.recalbox.com/4/ contains the following files :  
