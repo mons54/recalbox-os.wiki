@@ -25,7 +25,8 @@ v 3.0.0
 
 Exemple SNES GAMELIST.XML
 
-``` <game id="1046" source="theGamesDB.net">    
+```
+<game id="1046" source="theGamesDB.net">    
           <path>./ActRaiser (USA).zip</path>   
           <name>ActRaiser (USA)</name>    
           <desc>During game play the player fills the role of the 'Master', a powerful being awakened from a long sleep to find the civilizations of his former world in shambles. Through a combination of side-scrolling action stages and overhead-view &#034;god&#034; simulation mode the Master slowly rebuilds his world and regains his followers and powers. He is not referred to as a deity of any kind, and it is stated in the manual that he is mortal, and this is the reason he hid away from the demons he was fighting when he had just enough power to seal himself away and wait them out.</desc>    
@@ -35,7 +36,8 @@ Exemple SNES GAMELIST.XML
           <developer>Quintet</developer>   
           <publisher>Enix</publisher> 
           <genre>Action</genre>   
-          <players>1</players>```   
+          <players>1</players>
+```   
 
 
 
@@ -52,7 +54,8 @@ comme vous voulez.
    
    
 
-``` <game id="1046" source="theGamesDB.net">    
+``` 
+<game id="1046" source="theGamesDB.net">    
           <path>./ActRaiser (USA).zip</path>   
           <name>ActRaiser (USA)</name>   
           <desc>During game play the player fills the role of the 'Master', a powerful being awakened from a long sleep to find the civilizations of his former world in shambles. Through a combination of side-scrolling action stages and overhead-view &#034;god&#034; simulation mode the Master slowly rebuilds his world and regains his followers and powers. He is not referred to as a deity of any kind, and it is stated in the manual that he is mortal, and this is the reason he hid away from the demons he was fighting when he had just enough power to seal himself away and wait them out.</desc>
@@ -62,11 +65,14 @@ comme vous voulez.
           <developer>Quintet</developer>   
           <publisher>Enix</publisher>   
           <genre>Action</genre>  
-          <players>1</players>```
+          <players>1</players>
+```
 
 
-```/recalbox/share_int/roms/snes/gamelist.xml   
-/recalbox/share_int/roms/snes/images```   
+```
+/recalbox/share_int/roms/snes/gamelist.xml   
+/recalbox/share_int/roms/snes/images
+```   
 ou
 `/recalbox/share_int/roms/snes/downloaded_images`   
    
