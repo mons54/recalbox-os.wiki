@@ -12,12 +12,12 @@ En version 3.3.0, les données de scrap étaient placés dans ses différents do
     
 Dans la version 4.0.0 les dossiers de scrap ont été placés dans le dossier de chaques emulateurs  
       
-`/recalbox/share_int/roms/dossier_emulateur`   
+`/recalbox/share/roms/dossier_emulateur`   
    
 ainsi on retrouvera cette structure :     
    
-`/recalbox/share_int/roms/dossier_emulateur/gamelist.xml`     
-`/recalbox/share_int/roms/dossier_emulateur/images`     
+`/recalbox/share/roms/dossier_emulateur/gamelist.xml`     
+`/recalbox/share/roms/dossier_emulateur/images`     
     
 
 
@@ -68,14 +68,9 @@ comme vous voulez.
 
 
 ```
-/recalbox/share_int/roms/snes/gamelist.xml   
-/recalbox/share_int/roms/snes/images
+/recalbox/share/roms/snes/gamelist.xml   
+/recalbox/share/roms/snes/images
 ```   
 ou
 `/recalbox/share_int/roms/snes/downloaded_images`   
-
-***Note***  
-    
-Attention si vous utilisez un support amovible le dossier est `/recalbox/share/roms/dossier_emulateur`   
-   
 
