@@ -3,7 +3,7 @@ Vous pouvez facilement configurer les *shaders* pour vos systèmes.
 ### I - Sets de shaders
 Avec *shader sets*, vous pouvez configurer les shaders sur tous vos systèmes avec une seule option.  
 
-Les *sets* sont créés par la communautée, et seront optimisés lors de chaque nouvelle version de recalbox.  
+Les *sets* sont créés par la communauté, et seront optimisés lors de chaque nouvelle version de recalbox.  
 
 Les *sets* disponibles : 
 - **scanlines** : active les scanlines sur tous les emulateurs.
