@@ -72,5 +72,5 @@ comme vous voulez.
 /recalbox/share/roms/snes/images
 ```   
 ou
-`/recalbox/share_int/roms/snes/downloaded_images`   
+`/recalbox/share/roms/snes/downloaded_images`   
 
