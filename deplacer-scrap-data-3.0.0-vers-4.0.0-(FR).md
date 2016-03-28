@@ -19,11 +19,9 @@ ainsi on retrouvera cette structure :
 `/recalbox/share_int/roms/dossier_emulateur/gamelist.xml`     
 `/recalbox/share_int/roms/dossier_emulateur/images`     
     
-Exemple : 
 
-v 3.0.0
 
-Exemple SNES GAMELIST.XML
+**Exemple SNES GAMELIST.XML de recalbox 3.0.0***
 
 ```
 <game id="1046" source="theGamesDB.net">    
@@ -76,7 +74,7 @@ comme vous voulez.
 ou
 `/recalbox/share_int/roms/snes/downloaded_images`   
 
-===Note===   
+***Note***  
     
 Attention si vous utilisez un support amovible le dossier est `/recalbox/share/roms/dossier_emulateur`   
    
