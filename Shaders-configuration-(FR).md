@@ -13,7 +13,7 @@ Les *sets* disponibles :
 Vous pouvez définir le **set de shaders** que vous souhaitez activer dans le menu "OPTIONS JEUX" de EmulationStation, ou directement dans [[recalbox.conf|recalbox.conf-(FR)]] avec l'option `global.shaderset`.   
 
 ### II - Shaders personnalisés
-Vous pouvez combiner la force des **sets de shaders** avec la fléxibilité de recalbox.conf
+Vous pouvez combiner la force des **sets de shaders** avec la flexibilité de recalbox.conf
 L'option `global.shaderset` peut définir un shader de base pour chaque émulateur. Puis vous pouvez modifier le shader d'un système précis avec l'option `systemname.shader`.   
 
 Par exemple, si je veux les meilleurs shaders sur tous les systèmes, mais aucun shader pour ma gameboy, et un shader spécifique pour ma snes : 
