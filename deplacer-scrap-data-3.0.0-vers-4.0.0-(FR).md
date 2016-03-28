@@ -75,5 +75,9 @@ comme vous voulez.
 ```   
 ou
 `/recalbox/share_int/roms/snes/downloaded_images`   
+
+===Note===   
+    
+Attention si vous utilisez un support amovible le dossier est `/recalbox/share/roms/dossier_emulateur`   
    
 
