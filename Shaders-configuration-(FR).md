@@ -7,7 +7,7 @@ Les *sets* sont créés par la communauté, et seront optimisés lors de chaque 
 
 Les *sets* disponibles : 
 - **scanlines** : active les scanlines sur tous les emulateurs.
-- **retro** : sélectionne le "meilleur" shader pour chaque système, choisi par la communautée. Il vous apportera l'expérience dce jeu la plus proche de l'expérience originale.
+- **retro** : sélectionne le "meilleur" shader pour chaque système, choisi par la communauté. Il vous apportera l'expérience dce jeu la plus proche de l'expérience originale.
 - **none** : aucun shaders   
 
 Vous pouvez définir le **set de shaders** que vous souhaitez activer dans le menu "OPTIONS JEUX" de EmulationStation, ou directement dans [[recalbox.conf|recalbox.conf-(FR)]] avec l'option `global.shaderset`.   
