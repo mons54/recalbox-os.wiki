@@ -35,6 +35,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Set image size with overscan|Overscan-settings-(EN)]]
 - [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
 - [[Plug any infrared remote control|Infra-red-remote-control-on-the-Recalbox-(EN)]]
+- [[A full guide about video configuration|all-about-video-vonfiguration-(EN)]]
 
 #### Controllers
 - [[PS3 controllers|PS3-controllers-drivers-(EN)]]
