@@ -69,3 +69,28 @@ Now EmulationStation runs in fullscreen, your hand is thrilling to test a game .
 Last but not least, the video mode can be set especially for whichever emulator you want. For example, if you read through `recalbox.conf`, you will botice `n64.videomode=DMT 9 HDMI` which means we override the global.videomode for N46 emulation.
 
 I hope this guide helped you to understand how screen resolution is managed on the Pi and Recalbox. Feel free to ask your questions on the forum or IRC
+
+# Useful tips
+## tvservice
+tvservice is a great shell tool to diagnose your output
+```
+# tvservice --help
+Usage: tvservice [OPTION]...
+  -p, --preferred                   Power on HDMI with preferred settings
+  -e, --explicit="GROUP MODE DRIVE" Power on HDMI with explicit GROUP (CEA, DMT, CEA_3D_SBS, CEA_3D_TB, CEA_3D_FP, CEA_3D_FS)
+                                      MODE (see --modes) and DRIVE (HDMI, DVI)
+  -t, --ntsc                        Use NTSC frequency for HDMI mode (e.g. 59.94Hz rather than 60Hz)
+  -c, --sdtvon="MODE ASPECT"        Power on SDTV with MODE (PAL or NTSC) and ASPECT (4:3 14:9 or 16:9)
+  -o, --off                         Power off the display
+  -m, --modes=GROUP                 Get supported modes for GROUP (CEA, DMT)
+  -M, --monitor                     Monitor HDMI events
+  -s, --status                      Get HDMI status
+  -a, --audio                       Get supported audio information
+  -d, --dumpedid <filename>         Dump EDID information to file
+  -j, --json                        Use JSON format for --modes output
+  -n, --name                        Print the device ID from EDID
+  -h, --help                        Print this information
+```
+Most commonly used switchs :
+- `tvservice -s` get the current display information
+- `tvservice -m CEA` or `tvservice -m DMT` : lists supported CEA or DMT modes
