@@ -1,6 +1,9 @@
 Here is the list of mini how-tos.   
 The tricks beside do not appear in the Manual because they are not to be used by the most of us.
 
+### Avant de débuter
+- [[Recalbox toolbox |toolbox (EN)]]
+
 #### Games
 - [[Shaders configuration|Shaders-configuration-(EN)]]
 - [[Easy Arcade on Recalbox|Easy Arcade on Recalbox (EN)]]
@@ -13,11 +16,14 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[How to use save .mcr (from ePsxe) with retroarch PSX | How-to-use-save-mcr-(from-ePsxe)-with-retroarch-PSX-(EN)]]
 - [[Install Cave Story|Cave-Story-(EN)]]
 - [[Play Doom with PRBOOM|PRBOOM-(EN)]]
-- [[Activate 6 buttons On retroarch emulator megadrive (old 3.2.11)|6 buttons for megadrive-(EN)]]
+- [[OBSOLETE Activate 6 buttons On retroarch emulator megadrive (old 3.2.11)|6 buttons for megadrive-(EN)]]
 - [[Setup Moonlight (4.0.0, 3.3.x)|Setup-moonlight-(EN)]]
 - [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
 - [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
-- [[Retroachievements | Configure-Retroachievements-(EN)]]    
+- [[Retroachievements |Configure-Retroachievements-(EN)]]    
+- [[Convert _iso+cue+track wav/bin_ to _bin+cue_ |Convert-iso-track-wav-bin-to-bin-cue-(EN)]]
+- [[ATARI ST buttons configuration|ATARI-ST-(EN)]]
+- [[Migrate your scraps from v3 to v4 |Migrate-your-scraps-from-v3-to-v4-(EN)]]
 
 #### Emulators
 
