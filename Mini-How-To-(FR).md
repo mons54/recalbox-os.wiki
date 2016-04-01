@@ -85,7 +85,8 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Paramètres IP Manuel | Manuel-IP-Paramètres (FR)]]
 - [[Connaitre l'IP sur son réseau | Know-IP-reseau (FR)]]
 - [[Debugger WIFI | debug-wifi (FR)]]    
-- [[Blacklist wifi intégré du RPI 3| blacklist-wifi-rpi3 (FR)]]
+- [[Attendre le réseau pour demarrer Kodi|Attendre-le-reseau-pour-demarrer-Kodi-(FR)]]
+- [[Blacklist wifi intégré du RPI 3|blacklist-wifi-rpi3-(FR)]]
 
 #### Informations de dépannage
 - [[Dmesg | Dépannage-dmesg-output- (FR)]]
