@@ -76,12 +76,12 @@ The **Default Recalbox Directory** is available :
 
 (1) When new systems are available, the new directory is created. If you want to reset the roms for a system, delete the directory and reboot.
 
-_copied _: at boot time, if the directory doesn't exist, it is created from the **Default Recalbox Directory**. You can delete it to reinitialiaze it. Note that almost all copied directories are empty or just contain a readme file.
+_copied_ : at boot time, if the directory doesn't exist, it is created from the **Default Recalbox Directory**. You can delete it to reinitialiaze it. Note that almost all copied directories are empty or just contain a readme file.
 
-_merged _: both directories, **System directory** and **Default Recalbox Directory** are visible.
+_merged_ : both directories, **System directory** and **Default Recalbox Directory** are visible.
 
-_default _: the feature is not complete. The shader customisation is still not possible. Only the system directory is considered.
+_default_ : the feature is not complete. For example the shader customisation is still not possible. Only the **System directory** is considered.
 
-_best _: use the **System directory** if it exists or fall back to the **Default Recalbox Directory**.
+_best_ : use the **System directory** if it exists or fall back to the **Default Recalbox Directory**.
 
 Merged and best allows the Recalbox developers to upgrade system files. However, it is not always wanted or possible without great amount of work.
