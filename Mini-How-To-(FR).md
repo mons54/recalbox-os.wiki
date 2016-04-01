@@ -1,7 +1,7 @@
 Voici la liste de mini tutoriels.
 Ces contenus n'apparaissent pas dans le [manuel](https://github.com/recalbox/recalbox-os/wiki/Notice-%28FR%29), car ils ne seront pas utilisés par la plupart d'entre nous.
 
-/!\ IMPORTANT : si vous participez, pensez à traduire vos articles dans le wiki anglais, qui est le wiki de reference.  
+/!\ **IMPORTANT** : si vous participez, pensez à traduire vos articles dans le wiki anglais, qui est le wiki de reference.  
 Si vous ne pouvez pas traduire l'article, mettez au moins un lien vers une page inexistante dans la page des Mini How To du wiki anglais pour que nous puissions le traduire pour vous. Merci :)  
 N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre page : (FR) ou (EN) etc...
 
@@ -72,10 +72,12 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Clonez votre carte SD | Clonez votre carte SD (FR)]]
 - [[Scrapez vos jeux avec votre PC | Scrapez vos jeux avec votre PC (FR)]]
 - [[Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows| Accéder en lecture aux partitons de la carte SD de la Recalbox sous Windows (FR)]]
+- [[RPI2 - Augmenter le courant disponible sur les ports usb| RPi2-:-Augmenter-le-courant-disponible-sur-les-ports-USB]]
+- [[Recalbox-Manager - interface web | recalbox-manager-WEB interface-(FR)]]
+- [[[4.0.0] Passer en une partition en écriture | partition-en-ecriture (FR)]]
+- [[Modifier Recalbox en éditant le dossier système|Customizer-le-dossier-systeme-(FR)]]
 - [[Installation auto de recalbox sans clavier (old 3.2.11)| Installation auto de recalbox sans clavier (FR)]]
-- [[ RPI2 - Augmenter le courant disponible sur les ports usb| RPi2-:-Augmenter-le-courant-disponible-sur-les-ports-USB]]
-- [[Recalbox-Manager - interface web | recalbox-manager-WEB interface-(FR)]]   
-- [[[4.0.0] Passer en une partition en écriture | partition-en-ecriture (FR)]]   
+
 
 #### Réseau
 - [[Stockez vos Roms sur un NAS ou un partage réseau Samba | Charger-ses-rom-depuis-un-partage-réseau-Samba-(par-exemple-un-NAS)-(FR)]]
