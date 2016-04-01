@@ -70,10 +70,11 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Clone your SD card|Clone your SD card (EN)]]
 - [[Scrape your games with your PC|Scrape your games with your PC (EN)]]
 - [[Access in Read-Only to the recalbox's partitions using Windows|Acces-in-RO-recalbox-partitions-Windows-(EN)]]
-- [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
 - [[RPI2 more power to usb ports| RPI2-more power to usb ports (EN)]]
 - [[Recalbox-Manager web interface | recalbox-manager-web-interface (EN)]]
-- [[Customizing System directory | Customizing-System-directory-(EN)]]
+- [[[4.0.0] Make a partition writable|Make-a-partition-writable-(EN)]]
+- [[Customizing Recalbox with the System directory | Customizing-System-directory-(EN)]]
+- [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
 
 #### Network 
 - [[Load your roms from a network shared folder|Load-your-roms-from-a-network-shared-folder-(EN)]]
