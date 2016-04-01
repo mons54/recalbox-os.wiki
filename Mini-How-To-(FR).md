@@ -38,6 +38,9 @@ Ces contenus n'apparaissent pas dans le [manuel](https://github.com/recalbox/rec
 - [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
 - [[Connectez votre recalbox à un écran DVI |Connectez-votre-recalbox-à un écran DVI-(FR)]]
 - [[Réglage de la taille de l'image en utilisant l'overscan|Overscan-settings-(FR)]]
+- [[Kodi sur recalbox|Kodi-sur-recalbox-(FR)]]
+- [[Utiliser une télécommande infrarouge|Utiliser-une-telecommande-infrarouge-(FR)]]
+- [[Guide complet sur la configuration video|Guide-complet-sur-la-configuration-video-(FR)]]
 
 #### Contrôleurs
 - [[Les pilotes des manettes PS3 | PS3-controllers-drivers-(FR)]]
