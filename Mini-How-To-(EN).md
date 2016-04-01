@@ -31,7 +31,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[N64 : sound ok but black screen (old 3.2.11)|N64 : sound ok but black screen-(EN)]]
 - [[N64 : no sound on jack outpout|N64 : no-sound-jack-output-(EN)]]
 - [[N64 : return to Emulationstation (3.3.x)|N64 : return-to-ES-(EN)]]
-- [[Create custom config for emulators|How-to-use-custom-config-for-emulators-(EN)]]
+- [[Create custom config and inputs for emulators|How-to-use-custom-config-for-emulators-(EN)]]
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
@@ -46,14 +46,17 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Connect bluetooth controller with hcitool and hidd manually|Connect-bluetooth-controller-with-hcitool-and-hidd-manually-(EN)]]
 - [[Test your joysticks with jstest|Test-your-joystick-with-jstest-(EN)]]
 - [[GPIO Controllers|GPIO-controllers-(EN)]]
+- [[Keyboard inputs via GPIO|Keyboard-inputs-via-GPIO-(EN)]]
 - [[Play with your original controllers with DB9|DB9-controllers-(EN)]]
 - [[Play with your original controllers with Gamecon|Gamecon-controllers-(EN)]]
 - [[Play with your smartphone with Virtual Gamepads|Virtual-Gamepad-(EN)]]
 - [[Xin-mo configuration|Xin-mo-(EN)]]
 - [[Configure N64 controllers|Configure-N64-controllers-(EN)]]
-- [[Custom controller mapping for specific system|Custom-controller-mapping-for-specific-system-(EN)]]
+- [[Create custom config and inputs for emulators|How-to-use-custom-config-for-emulators-(EN)]]
 - [[Using your XArcade device|XArcade-configuration-(EN)]]
 - [[Set recalbox for your USB keyboard encoder|keyboard-encoder-configuration-(EN))]]
+- [[Juyao contrllers configuration|Juyao-(EN)]]
+
 
 #### Filesystem
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
