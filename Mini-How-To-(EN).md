@@ -81,7 +81,9 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Mount the remote recalbox share directory on your linux|Mount-the-remote-recalbox-share-directory-on-your-linux-(EN)]]
 - [[Manual IP settings|Manual-IP-settings-(EN)]]
 - [[Identify your recalbox's IP on your network|Identify your recalbox's IP on your network (EN)]]
+- [[Debug WIFI|debug-wifi-(EN)]]    
 - [[Network not active before Kodi auto starts|Network not active before Kodi auto starts]]
+- [[Blacklist RPI 3 wifi module|Blacklist-rpi3-wifi-module-(EN)]]
 
 #### Troubleshooting Information
 - [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
