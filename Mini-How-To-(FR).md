@@ -102,5 +102,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Vérifier le CHECKSUM MD5 - signature des bios |Check-md5-checksum-(FR)]]
 - [[Commandes linux à connaître | Commandes linux (FR)]]
 - [[Configuration de recalbox pour un Bartop/Borne d'Arcade | Configuration-recalbox-pour-Bartop-Born-Arcade-(FR)]]
+- [[Ajouter un bouton on/off a votre recalbox|Ajouter-un-bouton-on-off-a-votre-recalbox-(FR)]]
 - [[Mausberry-Switch-Power-On-off | Mausberry-Switch-Power-On-off-(FR)]]
+- [[Scraper les artworks avec Fullscrape|Scraper-les-artworks-avec-Fullscrape-(FR)]]
 - [[Monter la partition share au format ext4 sur un mac | Mount-ext4-share-partition-on-mac-(FR)]]
