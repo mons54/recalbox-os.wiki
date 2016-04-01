@@ -91,11 +91,10 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 #### Informations de dépannage
 - [[Dmesg | Dépannage-dmesg-output- (FR)]]
 - [[Lister les modules chargés |Lister-les-modules-chargés-(FR)]]
+- [[Récupérer les informations sur les manettes|Récupérer-les-informations-sur-les-manettes(FR)]]
 - Logfiles
   - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
-  - Generateconfig.log
-  - Controllers.log
-- [[[4.0.0] Recalbox Support | Recalbox-support- (FR)]]   
+- [[[4.0.0] Recalbox Support|Recalbox-support- (FR)]]   
 
 #### Autres
 - [[Créer un dualboot raspbian/recalbox-OS | Créer un dualboot raspbian-recalbox]]
