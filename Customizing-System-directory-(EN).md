@@ -42,9 +42,10 @@ system
 </pre>
 
 # Usage
-When a file is not found in the System directory, the **Default Recalbox Directory** will be used.
+File contained in **System directory** have always the priority over *Default Recalbox Directory**.  
+When a file is not found in the **System directory**, the **Default Recalbox Directory** will be used.
 
-The **Default Recalbox Directory** has the same structure as the system directory allowing you to easily use it to copy files if required.
+The **Default Recalbox Directory** has the same structure as the **System directory** allowing you to easily use it to copy files if required.
 
 The **Default Recalbox Directory** is available :
 - Via ssh (`/recalbox/share_init`)
@@ -75,12 +76,12 @@ The **Default Recalbox Directory** is available :
 
 (1) When new systems are available, the new directory is created. If you want to reset the roms for a system, delete the directory and reboot.
 
-copied : at boot time, if the directory doesn't exist, it is created from the **Default Recalbox Directory**. You can delete it to reinitialiaze it. Note that almost all copied directories are empty or just contain a readme file.
+_copied _: at boot time, if the directory doesn't exist, it is created from the **Default Recalbox Directory**. You can delete it to reinitialiaze it. Note that almost all copied directories are empty or just contain a readme file.
 
-merged : both directories, **System directory** and **Default Recalbox Directory** are visible.
+_merged _: both directories, **System directory** and **Default Recalbox Directory** are visible.
 
-default : the feature is not complete. The shader customisation is still not possible. Only the system directory is considered.
+_default _: the feature is not complete. The shader customisation is still not possible. Only the system directory is considered.
 
-best : use the **System directory** if it exists or fall back to the **Default Recalbox Directory**.
+_best _: use the **System directory** if it exists or fall back to the **Default Recalbox Directory**.
 
 Merged and best allows the Recalbox developers to upgrade system files. However, it is not always wanted or possible without great amount of work.
