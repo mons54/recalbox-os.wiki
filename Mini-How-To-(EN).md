@@ -91,8 +91,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Getting system information on plugged controllers|Troubleshooting-controllers-(EN)]]
 - Logfiles
   - [[recalbox.log|Troubleshooting-recalbox.log-(EN)]]
-  - generateconfig.log
-  - controllers.log
+- [[[4.0.0] Recalbox Support|Recalbox-support-(EN)]]   
 
 #### Others
 - [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
