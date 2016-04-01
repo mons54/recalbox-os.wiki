@@ -21,7 +21,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
 - [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
 - [[Retroachievements |Configure-Retroachievements-(EN)]]    
-- [[Convert _iso+cue+track wav/bin_ to _bin+cue_ |Convert-iso-track-wav-bin-to-bin-cue-(EN)]]
+- [[Convert "iso+cue+track wav/bin" to "bin+cue" |Convert-iso-track-wav-bin-to-bin-cue-(EN)]]
 - [[ATARI ST buttons configuration|ATARI-ST-(EN)]]
 - [[Migrate your scraps from v3 to v4 |Migrate-your-scraps-from-v3-to-v4-(EN)]]
 
