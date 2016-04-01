@@ -43,7 +43,7 @@ Ces contenus n'apparaissent pas dans le [manuel](https://github.com/recalbox/rec
 - [[Guide complet sur la configuration video|Guide-complet-sur-la-configuration-video-(FR)]]
 
 #### Contrôleurs
-- [[Les pilotes des manettes PS3 | PS3-controllers-drivers-(FR)]]
+- [[Les pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
 - [[Connectez manuellement votre contrôleur de bluetooth avec hcitool et hidd | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
 - [[Testez votre joystick avec jstest | Testez-votre-joystick-avec-jstest-(FR)]]
 - [[Les contrôleurs GPIO | GPIO-controllers-(FR)]]
@@ -52,9 +52,10 @@ Ces contenus n'apparaissent pas dans le [manuel](https://github.com/recalbox/rec
 - [[Jouez avec votre manette originale en utilisant Gamecon | Contrôleur-Gamecon-(FR)]]
 - [[Jouez avec votre smartphone en utilisant Virtual Gamepad | Virtual-Gamepad-(FR)]]
 - [[Configurez des contrôleurs Xin-mo | Xin-mo-(FR)]]
-- [[Comment personnaliser son mapping manette (recalbox 3.3.x) | Comment-personnaliser-mapping-manette-(FR)]]
+- [[Créer une configuration custom par emulateur|Créer-une-configuration-custom-par-emulateur-(FR)]]
+- [[Configurer des contrôleurs Juyao| Juyao-(FR)]]
 - [[3.3.0 - Configurez des contrôleurs sous N64 | Configuration-controleurs-n64-(FR)]]
-- [[Configurer des contrôleurs Juyao| Juyao-(FR)]]   
+
 
 #### Système
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
