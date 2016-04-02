@@ -19,7 +19,8 @@ As a reminder, most common modes are :
 We'll go through this tutorial with 3 cases :
 - A regular 1080p TV. Let's call it 1080pTV
 - a VGA 720p monitor connected with a HDMI2VGA. Nickname : 720pVGA
-- a good old 17" DVI capable of 1280x1024@60. Name it errr ... DVIboy. Don't forget to check the wiki for DVI screens
+- a good old 17" DVI capable of 1280x1024@60. Name it errr ... DVIboy. Don't forget to check the wiki for DVI screens 
+https://github.com/recalbox/recalbox-os/wiki/Connect-your-recalbox-to-a-DVI-screen-%28EN%29
 
 With what you already know on screen modes, this is what you can already say :
 - 1080pTV is CEA 16
