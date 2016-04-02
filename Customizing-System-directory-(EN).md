@@ -5,7 +5,7 @@ The recalbox.conf file allow you to configure and customize your recalbox, but y
 This directory can be internal (on the sd card) in `/recalbox/share/system` or on an external device (usb key) in the `/recalbox/system` directory.
 
 This directory is available :
-- Via Samba (Windows share) on `smb://recalbox.local/system` (`\\\\recalbox.local/system` in Windows Explorer)
+- Via Samba (Windows share) on `smb://recalbox.local/system` (`\\recalbox.local/system` in Windows Explorer)
 - Via ssh (`/recalbox/share`) or directly by plugging the sd card or the external device on a ext4 compatible OS
 
 # Structure of the System directory
