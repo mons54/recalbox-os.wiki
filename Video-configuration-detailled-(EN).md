@@ -12,7 +12,7 @@ As a reminder, most common modes are :
 - DMT 9 : 800x600@60
 - DMT 16 : 1024x768@60
 - DMT 35 : 1280x1024@60
-- DMT 58 : 1680x1050@60
+- DMT 57 : 1680x1050@60
 - 720p : CEA 4
 - 1080p : CEA 16
 
