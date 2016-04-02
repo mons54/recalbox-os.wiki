@@ -37,8 +37,10 @@ Brancher un clavier
 Il faut sortir d emulationstation avec les touches suivantes: 
 
 F4 suivi de alt+F2   
-```user : root   
-mdp : recalboxroot   
+   
+```
+user : root      
+mdp : recalboxroot     
 ```
    
 puis éditer recalbox.conf avec la commande nano :
