@@ -48,7 +48,7 @@ This is a project led by several members of the community to share all the Perip
 | PlayStation 3 Rock Candy (With bluetooth dongle) | :white_check_mark: | | 
 | PlayStation 4 DualShock 4 (USB) | :white_check_mark: | v3.3beta17 | 
 | RetroUSB SNES pad | :white_check_mark: | | 
-| Razer Sabertooth | :white_check_mark: | v4.0.0beta2 | 
+| Razer Sabertooth | :white_check_mark: | v4.0.0-beta2 | 
 | Saitek P380 | :white_check_mark: | | 
 | Saitek P480 | :white_check_mark: | | 
 | Saitek P880 | :white_check_mark: | | 
