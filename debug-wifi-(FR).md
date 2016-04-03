@@ -3,7 +3,7 @@ comment se connecter en wifi ?
 ###Pré-requis 
 
 * Vérifier que votre dongle wifi fait parti de la [liste de compatibilité](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
-* Vérifier que votre clé wifi soit en WPA, ne contienne pas de caractères spéciaux
+* Vérifier que votre clé wifi soit en WPA2, ne contienne pas de caractères spéciaux de préférence sinon voir plus bas   
 * Vérifier que votre wifi est en mode découverte
 
 ###Configuration via emulationstation   
