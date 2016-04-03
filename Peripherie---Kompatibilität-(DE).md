@@ -24,6 +24,7 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 - Logitech Wireless Gamepad F710 :  :white_check_mark: 
 - Buffalo Classic USB Gamepad : :white_check_mark:
 - RetroUSB SNES pad : :white_check_mark:
+- Razer Sabertooth : :white_check_mark:
 - XBox One (nur USB) : :white_check_mark:
 - XBox360 USB : :white_check_mark:
 - XBox360 Wireless : :white_check_mark:
