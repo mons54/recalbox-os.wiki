@@ -8,10 +8,10 @@ comment se connecter en wifi ?
 
 ###Configuration via emulationstation   
 
-Brancher un clavier
-Se rendre dans le menu d emulationstation (Start)  
-Options Réseau > Wifi sur On et entrer les informations SSID, Clé  
-Redemarrer recalbox.
+Brancher un clavier   
+Se rendre dans le menu d emulationstation (Start)     
+Options Réseau > Wifi sur On et entrer les informations SSID, Clé    
+Redemarrer recalbox.   
 
 
 ###[Via recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29)
