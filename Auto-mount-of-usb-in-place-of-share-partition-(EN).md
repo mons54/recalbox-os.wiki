@@ -32,7 +32,7 @@ It could take a long time depending of the size of your rom collection.
 
 You need to switch the filesystem to RW to edit file /etc/fstab. Write the line:
 
-mount -o remount,rw /
+`mount -o remount,rw /`
 
 Now edit the mount point in the file /etc/fstab :
 
