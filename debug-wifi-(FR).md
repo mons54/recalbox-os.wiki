@@ -22,7 +22,17 @@ Redemarrer recalbox.
 * Supprimer les points virgules devant les deux lignes
 * Enregistrer , fermer la session et redémarrer recalbox.
 
-Si caractères spéciaux dans la clé wifi, prenons par exemple 1a4a&9f5g8!41d   
+```
+## Activate wifi (0,1)   
+wifi.enabled=1   
+## Wifi SSID (string)  
+wifi.ssid=new ssid   
+## Wifi KEY (string)   
+wifi.key=new key   
+```  
+    
+Si caractères spéciaux dans la clé wifi :   
+Prenons par exemple 1a4a&9f5g8!41d   
 il faut rajouter des anti-slash devant ces caractères dans le fichier recalbox.conf :
    
 ```
