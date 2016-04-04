@@ -4,7 +4,7 @@
 
 **recalboxOS** est compilé avec buildroot.
 
-Buildroot est un outil simple, efficace et facile à utiliser pour générer des systèmes Linux embarqués par cross-compilation. Il compile tout les logiciels et le système de recalboxOS, et créé des archives qui seront copiés sur votre carte SD lors de l'installation.
+Buildroot est un outil simple, efficace et facile à utiliser pour générer des systèmes Linux embarqués par cross-compilation. Il compile tous les logiciels et le système de recalboxOS, et créé des archives qui seront copiées sur votre carte SD lors de l'installation.
 
 Il crée un système Linux embarqué minimal, correspondant exactement ce que vous voulez sur votre système. C'est pourquoi vous n'avez pas de gestionnaire de paquets sur recalboxOS, aucun compilateur, aucun en-tête etc ...
 
