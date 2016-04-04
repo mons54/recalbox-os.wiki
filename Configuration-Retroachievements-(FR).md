@@ -59,7 +59,7 @@ Options jeux > advanced >
 * SNES > EMULATEUR LIBRETRO > CORE SNES9X_NEXT  
 * GB/GBC/GBA > DEFAULT 
 * MEGADRIVE > DEFAULT (picodrive) 
-* PCENGINE >DEFAULT
+* PCENGINE >DEFAULT (pour le moment ce n'est pas supporté par le core libretro)
 
 Voici à quoi peut ressembler votre page sur retroachievements, ou vous trouvez les challenges à obtenir.
 
