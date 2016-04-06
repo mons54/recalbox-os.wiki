@@ -2,7 +2,7 @@ Afin de sélectionner une adresse ip fixe pour votre recalbox, vous devrez modif
 
 - [[Obtenez un accès root via Terminal | accès root sur-Terminal- (FR)]] et éditez le fichier avec : `nano /etc/network/interfaces`
 
-- [Partition en écriture](https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-%28FR%29)   
+- [Partition en écriture pour Recalbox 4.0.0](https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-%28FR%29)   
     
 
 Recherchez la ligne contenant l'interface que vous souhaitez modifier (ethX pour l'éthernet, wlanX pour le wifi) :
