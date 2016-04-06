@@ -14,7 +14,7 @@ Para compilar el buildroot de recalbox debes instalar las siguientes dependencia
 ```
 sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip imagemagick
 ```
-Una vez hecho esto clona el repositorio y elige la rama unified. Suaremos la variable arch para especificar la versión de RPi que tenemos (rpi o rpi2)
+Una vez hecho esto clona el repositorio y elige la rama unified. Usaremos la variable arch para especificar la versión de RPi que tenemos (rpi1 o rpi2)
 
 ```
 arch=rpi2
