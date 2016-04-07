@@ -4,11 +4,14 @@ It's located on the filesystem at `/boot/config.txt`
 
 There are two ways to edit the config.txt file : 
 - **SSH**  
-[Connect with ssh](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) 
+[Connect with ssh](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)
+
 Remount partition on read-write 
 ```mount -o remount, rw /boot```
+
 use nano to edit the file located at /boot/config.txt  
 ```nano /boot/config.txt```
+
 reboot your Pi
 
 - **Noobs**  
