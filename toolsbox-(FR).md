@@ -10,7 +10,7 @@ Utilisateurs de MacOS, linux si vous avez des équivalents, éditer cette page p
     
 ### Utilitaires pour décompresser vos archives :   
    
-* [7zip](http://www.7-zip.org/download.html): idéal pour décompresser vos romset au format 7zip.      
+* [7zip](http://www.7-zip.org/download.html): idéal pour décompresser vos romset au format 7zip.001 7zip.002.      
     
 ### Utilitaires pour gérer à distance votre recalbox sous windows
 
