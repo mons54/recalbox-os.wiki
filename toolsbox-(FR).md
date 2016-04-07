@@ -6,9 +6,13 @@ Utilisateurs de MacOS, linux si vous avez des équivalents, éditer cette page p
 
 * [SDFormatter] (https://www.sdcard.org/downloads/formatter_4/): logiciel pour formater SD/SDHC/SDXC   
 * [Minitool Partition wizard free](http://www.partitionwizard.com/free-partition-manager.html): logiciel permettant de formater dans différents formats   
-* [WIN32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) : permet de créer une image de votre microSD      
+* [WIN32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) : permet de créer une image de votre microSD    
     
-### Utilitaires pour gérer à distrance votre recalbox sous windows
+### Utilitaires pour décompresser vos archives :   
+   
+* [7zip](http://www.7-zip.org/download.html): idéal pour décompresser vos romset au format 7zip.      
+    
+### Utilitaires pour gérer à distance votre recalbox sous windows
 
 * [WINSCP](http://winscp.net/)| [traduction](http://winscp.net/eng/translations.php)   
 * [Putty](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)  
