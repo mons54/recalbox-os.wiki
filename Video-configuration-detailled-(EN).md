@@ -1,9 +1,9 @@
-To play in the best conditions, you need to configure your screen the right way, and learn about the 3 levels of configuration : system, default emulator video mode, emulator specific video mode. Please keep in mind that the screen resolution can have quite an impact on the framerate, especialy with CPU intensive emulators (N64, PSX ...)
+These are the best recommendations to configure the video to fit your screen the right way.  There are three levels of configuration : system, default emulator video mode, emulator specific video mode. Keep in mind that the screen resolution can have quite an impact on the frame rate, especially with CPU intensive emulators (N64, PSX ...)
 
-Most of this guide will concentrate on the HDMI output, and trying to mention as often as possible the 3 cases of pure HDMI, HDMI2DVI, HDMI2VGA.
+Most of this guide will concentrate on the HDMI output, and outlining as often as possible the 3 cases of pure HDMI, HDMI2DVI, HDMI2VGA.
 
 # What video modes are possible ?
-First of all, understand the basics of a screen resolution : a number of poxels in width X a number of pixels in height @ a given refresh rate in Hertz. For example : 1280x1024@60 which is a common screen resolution of 4/3 19" monitors. Nowdays TVs all display full HD aka 1080p, which is 1920x1080@60. We won't go through interleave or progressive modes, that's off topic. Please refer to your screen manual to know it's native resolution.
+First, understand the basics of screen resolution : a number of pixels in width by the number of pixels in height at (@) a given refresh rate in Hertz. For example : 1280x1024@60 which is a common screen resolution of 4x3 19" monitors. Nowadays TVs all display full HD at 1080p as an example, like 1920x1080@60. We won't go through interleave or progressive modes, that's off topic. Please refer to your screen manufacturers manual to know it's native resolution.
 
 There are 2 groups of video modes : CEA and DMT. All those modes are listed [here](http://elinux.org/RPiconfig) or [here](https://www.raspberrypi.org/documentation/configuration/config-txt.md). It's a good thing to check which mode is compatible with your native screen resolution. A simple rule of thumb : CEA are TV modes, DMT are all other modes
 
