@@ -1,13 +1,13 @@
-These are the best recommendations to configure the video to fit your screen the right way.  There are three levels of configuration : system, default emulator video mode, emulator specific video mode. Keep in mind that the screen resolution can have quite an impact on the frame rate, especially with CPU intensive emulators (N64, PSX ...)
+These are the best recommendations to configure the video to fit your screen the right way.  There are three levels of configuration : system, default emulator video mode, emulator specific video mode. Keep in mind that the screen resolution can have quite an impact on the frame rate, especially with CPU intensive emulators i.e. (N64, PSX & others)
 
 Most of this guide will concentrate on the HDMI output, and outlining as often as possible the 3 cases of pure HDMI, HDMI2DVI, HDMI2VGA.
 
 # What video modes are possible ?
 First, understand the basics of screen resolution : a number of pixels in width by the number of pixels in height at (@) a given refresh rate in Hertz. For example : 1280x1024@60 which is a common screen resolution of 4x3 19" monitors. Nowadays TVs all display full HD at 1080p as an example, like 1920x1080@60. We won't go through interleave or progressive modes, that's off topic. Please refer to your screen manufacturers manual to know it's native resolution.
 
-There are 2 groups of video modes : CEA and DMT. All those modes are listed [here](http://elinux.org/RPiconfig) or [here](https://www.raspberrypi.org/documentation/configuration/config-txt.md). It's a good thing to check which mode is compatible with your native screen resolution. A simple rule of thumb : CEA are TV modes, DMT are all other modes
+There are 2 groups of video modes : CEA and DMT. All those modes are listed [here](http://elinux.org/RPiconfig) or [here](https://www.raspberrypi.org/documentation/configuration/config-txt.md). Make sure to check the mode is compatible with your native screen resolution. A simple rule of thumb : CEA are TV modes, DMT are all other modes.
 
-As a reminder, most common modes are :
+Most common modes are :
 - DMT 4 : 640x480@60
 - DMT 9 : 800x600@60
 - DMT 16 : 1024x768@60
@@ -16,24 +16,24 @@ As a reminder, most common modes are :
 - 720p : CEA 4
 - 1080p : CEA 16
 
-We'll go through this tutorial with 3 cases :
+In this tutorial we will cover 3 cases :
 - A regular 1080p TV. Let's call it 1080pTV
 - a VGA 720p monitor connected with a HDMI2VGA. Nickname : 720pVGA
 - a good old 17" DVI capable of 1280x1024@60. Name it errr ... DVIboy. Don't forget to check the wiki for DVI screens 
 https://github.com/recalbox/recalbox-os/wiki/Connect-your-recalbox-to-a-DVI-screen-%28EN%29
 
-With what you already know on screen modes, this is what you can already say :
+With what you already know about screen modes, these settings are most common :
 - 1080pTV is CEA 16
 - 720pVGA is CEA 4
 - DVIboy is DMT 35
 
 # Your system boots
-Upon boot, the Pi will ask you monitor it's preferred screen resolution. Your monitor send its _EDID_ and the raspberry will select the screen resolution noted as "preferred". Here is the very first problem :
+Upon boot, the Pi will ask your monitor it's preferred screen resolution. Your monitor send its _EDID_ and the raspberry will select the screen resolution noted as "preferred". Here is where the very first problem occurs :
 * most -if not all- native HDMI screens (TV, monitors) should send the right EDID
 * HDMI2DVI should work almost as good
-* HDMI2VGA adapters can be a bit tricky and provide a not so accurate EDID ...
+* HDMI2VGA adapters can be a bit tricky and provide an inaccurate EDID ...
 
-Now you know a bit more of what can happen right now :
+Now that you know a bit more of what can happen, here are some examples :
 - 1080pTV is a good boy and will have straight away its native 1080p
 - 720pVGA has a crappy HDMI2VGA that answers "DMT 16" as preferred mode
 - DVIboy sets its DMT 35 flawlessly.
