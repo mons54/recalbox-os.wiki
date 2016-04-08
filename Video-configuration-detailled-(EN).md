@@ -64,7 +64,7 @@ Now EmulationStation runs in fullscreen, your hand is thrilling to test a game .
 - 720pVGA can display 720p without a scratch
 - DVIboy is ... MIA ... it can't display 720p. So just edit `recalbox.conf` and set global.videomode to its native video mode : `global.videomode=DMT 35 HDMI`
 
-**Pro tip** : feel lucky ? or wanna spare your monitor from one screen resolution change ? set `global.videmode=default`, recalbox won't change the screen resolution before launching an emulator. But beware : it can have a massive impact on performance. Stretching a picture from the native emulator resolution to 7080p can be quite CPU intensive and slow down emulation. I don't recommend setting to default if your monitor can display higher than CEA 4
+**Pro tip** : feel lucky ? or wanna spare your monitor from one screen resolution change ? set `global.videmode=default`, recalbox won't change the screen resolution before launching an emulator. But beware : it can have a massive impact on performance. Stretching a picture from the native emulator resolution to 1080p can be quite CPU intensive and slow down emulation. I don't recommend setting to default if your monitor can display higher than CEA 4
 
 # Per emulator video mode
 Last but not least, the video mode can be set especially for whichever emulator you want. For example, if you read through `recalbox.conf`, you will botice `n64.videomode=DMT 9 HDMI` which means we override the global.videomode for N46 emulation.
