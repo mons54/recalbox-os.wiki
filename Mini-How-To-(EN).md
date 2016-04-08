@@ -75,6 +75,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[[4.0.0] Make a partition writable|Make-a-partition-writable-(EN)]]
 - [[Customizing Recalbox with the System directory | Customizing-System-directory-(EN)]]
 - [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
+- [[Use an external usb storage device on recalbox (4.0.0)|Use-external-usb-storage-device-(EN)]]
 
 #### Network 
 - [[Load your roms from a network shared folder|Load-your-roms-from-a-network-shared-folder-(EN)]]
@@ -91,7 +92,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Getting system information on plugged controllers|Troubleshooting-controllers-(EN)]]
 - Logfiles
   - [[recalbox.log|Troubleshooting-recalbox.log-(EN)]]
-- [[[4.0.0] Recalbox Support|Recalbox-support-(EN)]]   
+- [[Recalbox Support (4.0.0)|Recalbox-support-(EN)]]   
 
 #### Others
 - [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
