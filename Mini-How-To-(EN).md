@@ -91,7 +91,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Loaded Kernel modules|Troubleshooting-loaded-kernel-modules-(EN)]]
 - [[Getting system information on plugged controllers|Troubleshooting-controllers-(EN)]]
 - Logfiles
-- [[recalbox.log|Troubleshooting-recalbox.log-(EN)]]
+  - [[recalbox.log|Troubleshooting-recalbox.log-(EN)]]
 - [[Recalbox Support (4.0.0)|Recalbox-support-(EN)]]   
 
 #### Others
