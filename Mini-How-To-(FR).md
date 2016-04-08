@@ -77,6 +77,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[[4.0.0] Passer en une partition en écriture | partition-en-ecriture (FR)]]
 - [[Modifier Recalbox en éditant le dossier système|Customizer-le-dossier-systeme-(FR)]]
 - [[Installation auto de recalbox sans clavier (old 3.2.11)| Installation auto de recalbox sans clavier (FR)]]
+- [[Utiliser un périphérique USB de stockage sur recalbox| Utiliser-un-périphérique-USB-de-stockage-sur-recalbox-(FR)]]
 
 
 #### Réseau
