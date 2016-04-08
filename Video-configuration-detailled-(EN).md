@@ -38,7 +38,7 @@ Now that you know a bit more of what can happen, here are some examples :
 - 720pVGA has a crappy HDMI2VGA that answers "DMT 16" as preferred mode
 - DVIboy sets its DMT 35 flawlessly.
 
-As the screen detected on boot is the one displaying EmulationStation with its preferred resolution, 720pVGA will get an awful display. Hopefullythis can be tweaked by editing `/boot/config.txt`. Here are the lines you want to edit :
+As the screen detected on boot is the one displaying EmulationStation with its preferred resolution, 720pVGA will get an awful display. Hopefully this can be tweaked by editing the `/boot/config.txt`. Here are the lines you want to edit :
 ```ini
 #hdmi_group=1
 #hdmi_mode=1
@@ -51,23 +51,23 @@ So, for our 720pVGA, this is how we edit `/boot/config.txt` :
 hdmi_group=1
 hdmi_mode=16
 ```
-Please notice :
-- # got removed. The technical term for this is "uncommented", as a line starting with a # is a comment, and not a command
+Take NOTE :
+- # gets removed, the technical term for this is "uncommented".  A line starting with a # is a comment, and not a command
 - hdmi_group=1 means CEA
 - hdmi_mode=4 means 720p
 
-Now we're done, our 3 screens are set, let's move forward !
+Now we're done, our 3 screens are set, continuing onward!
 
 # Global video mode for emulators
-Now EmulationStation runs in fullscreen, your hand is thrilling to test a game ...The main thing you need to know here, is that the screen resolution is changed before launching an emulator. But to what resolution ? Check your `recalbox.conf` and read the `global.videomode` parameter. It's default value is `CEA 4 HDMI`. That means that the screen resolution will be changed to 720p right before starting the emulator. Time to check our examples :
+Now EmulationStation runs in fullscreen, your hand is thrilling to test a game ...The main thing you need to know here, is that the screen resolution is changed before launching an emulator. But to what resolution ? Check your `recalbox.conf` and read the `global.videomode` parameter. It's default value is `CEA 4 HDMI`. That means that the screen resolution will be changed to 720p right before starting the emulator. Time to check some examples :
 - 1080pTV can display 720p without a hitch
 - 720pVGA can display 720p without a scratch
 - DVIboy is ... MIA ... it can't display 720p. So just edit `recalbox.conf` and set global.videomode to its native video mode : `global.videomode=DMT 35 HDMI`
 
-**Pro tip** : feel lucky ? or wanna spare your monitor from one screen resolution change ? set `global.videmode=default`, recalbox won't change the screen resolution before launching an emulator. But beware : it can have a massive impact on performance. Stretching a picture from the native emulator resolution to 1080p can be quite CPU intensive and slow down emulation. I don't recommend setting to default if your monitor can display higher than CEA 4
+**Pro tip** : Feeling lucky, do you want to spare your monitor from one screen resolution change? Then set `global.videmode=default`, recalbox won't change the screen resolution before launching an emulator. But beware : it can have a massive impact on performance. Stretching a picture from the native emulator resolution to 1080p can be quite CPU intensive and slow down emulation. I don't recommend setting to default if your monitor can display higher than CEA 4
 
 # Per emulator video mode
-Last but not least, the video mode can be set especially for whichever emulator you want. For example, if you read through `recalbox.conf`, you will botice `n64.videomode=DMT 9 HDMI` which means we override the global.videomode for N46 emulation.
+Last but not least, the video mode can be set especially for whichever emulator you want. For example, if you read through `recalbox.conf`, you will notice `n64.videomode=DMT 9 HDMI` which means we override the global.videomode for N46 emulation.
 
 I hope this guide helped you to understand how screen resolution is managed on the Pi and Recalbox. Feel free to ask your questions on the forum or IRC
 
