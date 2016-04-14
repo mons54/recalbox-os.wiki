@@ -89,16 +89,16 @@ This is a project led by several members of the community to share all the Perip
 | Pushbutton SL-CV | :white_check_mark: | |
 | Halo Button | :white_check_mark: | |
 
-### USB ENCODER
+### ENCODER USB
 | Device | Status | Last tested version | Comment
 | :--------------: | :--------------: | :--------------: | :--------------: |
-|XIN-MO | :white_check_mark: | 4.0.0 | Out of box |
+|XIN-MO | :white_check_mark: | 4.0.0 | Out of box | see [config](https://github.com/recalbox/recalbox-os/wiki/Xin-mo-%28EN%29)
 |JUYAO | :white_check_mark: | 4.0.0 | Need usbhid|
 
-### USB KEYBOARD ENCODER
+### KEYBOARD ENCODER USB
 | Device | Status | Last tested version | Comment
 | :--------------: | :--------------: | :--------------: | :--------------: |
-|iPAC2 | :white_check_mark: | 4.0.0 | |
+|iPAC2 | :white_check_mark: | 4.0.0 | | see [keyboard tutorial](https://github.com/recalbox/recalbox-os/wiki/keyboard-encoder-configuration-%28EN%29%29)
 
 ### Bluetooth Dongle
 | Device | Status | Last tested version | Comment
@@ -160,4 +160,3 @@ This is a project led by several members of the community to share all the Perip
 | TP-Link TL-WN725N Nano WiFi N 150 Mbps | :x: | |
 | Wi-key 150 | :white_check_mark: | |
 | Wi-Pi Wifi Dongle | :white_check_mark: | |
-
