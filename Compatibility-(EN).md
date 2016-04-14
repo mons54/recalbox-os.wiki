@@ -92,8 +92,8 @@ This is a project led by several members of the community to share all the Perip
 ### ENCODER USB
 | Device | Status | Last tested version | Comment
 | :--------------: | :--------------: | :--------------: | :--------------: |
-|XIN-MO | :white_check_mark: | 4.0.0 | Out of box | see [config](https://github.com/recalbox/recalbox-os/wiki/Xin-mo-%28EN%29)
-|JUYAO | :white_check_mark: | 4.0.0 | Need usbhid|
+|[Xin-mo](http://www.xin-mo.com/) | :white_check_mark: | 4.0.0 | Out of box | see [config](https://github.com/recalbox/recalbox-os/wiki/Xin-mo-%28EN%29)
+|[Juyao](http://www.juyao999.com/h-pd-65-0_304_12_-1.html)| :white_check_mark: | 4.0.0 | Need usbhid (need test for 4.0.1)|
 
 ### KEYBOARD ENCODER USB
 | Device | Status | Last tested version | Comment
