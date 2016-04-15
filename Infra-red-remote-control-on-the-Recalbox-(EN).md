@@ -197,6 +197,10 @@ You can customize the remote mapping by editing this file :
 
 /recalbox/share/system/.kodi/userdata/Lircmap.xml
 
+**Warning:** if you have removed manually the ~/.kodi directory and restart kodi without restarting the recalbox, you will not get the recalbox kodi customizations including the Lircmap.xml.
+
+Consider copying /recalbox/share_init/system/.kodi/userdata/Lircmap.xml to /recalbox/share/system/.kodi/userdata/Lircmap.xml.
+
 ## B - remote.xml
 You can edit the mapping between buttons and kodi action in this file :
 
