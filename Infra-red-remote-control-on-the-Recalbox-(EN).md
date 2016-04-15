@@ -207,7 +207,25 @@ You can edit the mapping between buttons and kodi action in this file :
 /recalbox/share/system/.kodi/userdata/keymaps/remote.xml
 
 ## C - EXIT / STOP
-## D - PAUSE on OK
+About the fact that "Back" doesn't stop a film in Kodi :
+
+If you don't like the default Kodi behavior or have only 1 button on your remote,
+
+you can replace in the file remote.xml and in the section "&lt;FullscreenVideo&gt;", "&lt;back&gt;Back&lt;/back&gt;" by "&lt;back&gt;Stop&lt;/back&gt;"
+
+## D - VOLUME UP/DOWN
+This point is more for cec remote.
+
+If your cec remote doesn't transfer the volume up/down, you can use some other key by replacing for example in the remote.xml in the global section :
+
+      <skipplus>SkipNext</skipplus>
+      <skipminus>SkipPrevious</skipminus>
+by
+
+      <skipplus>VolumeUp</skipplus>
+      <skipminus>VolumeDown</skipminus>
+
+## E - PAUSE on OK
 I personnaly use the Refocus skin.
 To make pause easier, mainly when using an Apple remote, you can :
 modify the following file
@@ -216,8 +234,8 @@ modify the following file
 
 by replacing
 
-&lt;defaultcontrol always="true"&gt;700&lt;/defaultcontrol&gt;
+      <defaultcontrol always="true">700</defaultcontrol>
 
 by
 
-&lt;defaultcontrol always="true"&gt;705&lt;/defaultcontrol&gt;
+      <defaultcontrol always="true">705</defaultcontrol>
