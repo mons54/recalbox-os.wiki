@@ -204,3 +204,16 @@ You can edit the mapping between buttons and kodi action in this file :
 
 ## C - EXIT / STOP
 ## D - PAUSE on OK
+I personnaly use the Refocus skin.
+To make pause easier, mainly when using an Apple remote, you can :
+modify the following file
+
+~/.kodi/addons/skin.refocus/720p/VideoOSD.xml
+
+by replacing
+
+&lt;defaultcontrol always="true"&gt;700&lt;/defaultcontrol&gt;
+
+by
+
+&lt;defaultcontrol always="true"&gt;705&lt;/defaultcontrol&gt;
