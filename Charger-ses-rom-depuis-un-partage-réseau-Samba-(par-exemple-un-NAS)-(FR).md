@@ -30,8 +30,8 @@ dans le fichier fstab, ajoutez la ligne suivante :
 Avec bien sur : 
 * IP_NAS : l'ip de votre NAS (_exemple : 192.168.0.1_)
 * REPERTOIRE_PARTAGE : le repertoire que vous venez de créer (_exemple roms_)
-* XXX : Le nom de l'utilisateur
-* YYY : le mot de passe de l'utilisateur
+* Remplacer XXX : par le nom de l'utilisateur de votre NAS
+* Remplacer YYY : par le mot de passe de l'utilisateur de votre NAS
 
 ```
 Exemple : 
