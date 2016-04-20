@@ -1,6 +1,6 @@
-List of supported ![8bitdo](http://www.8bitdo.com/images/logo.png) controllers :
+Liste der unterstützten ![8bitdo](http://www.8bitdo.com/images/logo.png) Controller :
 
-| Controller  | Minimum firmware  | USB | Bluetooth | Start Mode | 
+| Controller  | Minimale firmware  | USB | Bluetooth | Start Mode | 
 | :------------ | :--------------- | :-----: | :----: | :----: |
 | [NES30](http://www.nes30.com/)      | [2.62](http://www.nes30.com/firmware.html) | :white_check_mark: | :white_check_mark: | START + R
 | [FC30](http://www.fc30.com/)      | [2.62](http://www.fc30.com/support.html) | :white_check_mark: | :white_check_mark: | START + R
