@@ -82,6 +82,7 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 - EMTEC USB Bluetooth Dongle 100m : :white_check_mark: 
 - Energy Sistem 1550T : :white_check_mark: 
 - Inateck USB Bluetooth 4.0 (B00N2E3ZHG) : :white_check_mark: 
+- Digitus Adapter tiny USB Bluetooth V 4.0 : :white_check_mark: 
 
 ### Wifi Dongle
 - Edimax EW-7811UN : :white_check_mark:
