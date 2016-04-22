@@ -15,6 +15,7 @@ You can set the **shader set** you want to enable in the EmulationStation menu "
 ### II - Custom Shaders
 You can combine the power of the **shader sets** with the heavily customisation of recalbox.conf
 The `global.shaderset` can set a base shader for each emulators. Then you can change the shader of a system with the `systemname.shader` option.
+The default shaders are based in `/recalbox/share_init/shaders/`
 
 For example, if I want the best shaders on all emulators, but no shaders for my gameboy, and a special shader for my snes : 
 ```
