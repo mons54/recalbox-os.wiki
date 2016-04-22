@@ -1,14 +1,12 @@
-You can easily configure *shaders* for your systems. 
-
-### II - Introduction
+### I - Introduction
 Shaders are filters that can change the image you get while running your emulators. It's often used to get "retro" image apparence, close to the crt we played on.
 
 The different files you have in recalbox are :
-- glsl : the shader itself
-- glslp : the shader preset. Can combine several shaders.
-- /recalbox/share_init/system/configs/shadersets/*.cfg : the configuration files for the shadersets
+- **glsl** : the shader itself
+- **glslp** : the shader preset. Can combine several shaders.
+- /recalbox/share_init/system/configs/shadersets/**xxx.cfg** : the configuration files for the shadersets
 
-The shaderset configuration file references a shader preset (glslp) for each system on the recalbox. Each glslp references one or several shaders (glsl)
+The shaderset configuration file (**.cfg**) references a shader preset (**glslp**) for each system on the recalbox. Each **glslp** references one or several shaders (**glsl**)
 
 ### II - Shader sets
 With shader sets, you can configure shaders for all your systems with one option. 
@@ -24,8 +22,8 @@ You can set the **shader set** you want to enable in the EmulationStation menu "
 
 ### III - Custom Shaders
 You can combine the power of the **shader sets** with the heavily customisation of recalbox.conf
-The `global.shaderset` can set a base shader for each emulators. Then you can change the shader of a system with the `systemname.shader` option.
-The default shaders are based in `/recalbox/share_init/shaders/`
+The `global.shaderset` can set a base shader for each emulators. Then you can change the shader preset of a system with the `systemname.shader` option.
+The default shaders presets are based in `/recalbox/share_init/shaders/`
 
 For example, if I want the best shaders on all emulators, but no shaders for my gameboy, an already existing shader preset for megadrive, and a custom shader preset for my snes : 
 ```
