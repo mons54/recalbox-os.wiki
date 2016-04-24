@@ -107,3 +107,4 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Mausberry-Switch-Power-On-off | Mausberry-Switch-Power-On-off-(FR)]]
 - [[Scraper les artworks avec Fullscrape|Scraper-les-artworks-avec-Fullscrape-(FR)]]
 - [[Monter la partition share au format ext4 sur un mac | Mount-ext4-share-partition-on-mac-(FR)]]
+- [[Dépanner un crash de sa clé usb | corruption-usb-(FR)]]
