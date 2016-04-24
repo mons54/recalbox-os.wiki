@@ -103,6 +103,7 @@ This is a project led by several members of the community to share all the Perip
 | :--------------: | :--------------: | :--------------: | :--------------: |
 |[Xin-mo](http://www.xin-mo.com/) | :white_check_mark: | 4.0.0 | Out of box | see [config](https://github.com/recalbox/recalbox-os/wiki/Xin-mo-%28EN%29)
 |[Juyao](http://www.juyao999.com/h-pd-65-0_304_12_-1.html)| :white_check_mark: | 4.0.0 | Need usbhid (need test for 4.0.1)|
+| [ZERO-DELAY-PCBA](https://www.focusattack.com/ps3-pc-zero-delay-usb-encoder-pcb-japan-style-controls/) | :white_check_mark: | 4.0.2 | :--------------: |
 
 ### KEYBOARD ENCODER USB
 | Device | Status | Last tested version | Comment
