@@ -1,7 +1,7 @@
 
-Une astuce qui peut vous aider en cas
+Une astuce qui peut vous aider en cas de corruption de votre support amovible.   
 
-la commande `dmesg` a retourné une belle liste de message d'erreur sur le support amovible en fat32 suite à un débranchement sauvage.    
+La commande `dmesg` a retourné une belle liste de message d'erreur sur le support amovible en fat32 suite à un débranchement sauvage.    
     
 `[  270.403604] FAT-fs (sda5): error, fat_get_cluster: invalid cluster chain (i_pos 1592299) `    
    
@@ -11,7 +11,7 @@ La clé usb est vu en sda5.
 
 `fsck /dev/sda5`   
    
-CHoisir 1, et répondre y à la question.   
+Choisir 1, et répondre y à la question.   
 
 ```   
 fsck 1.42.13 (17-May-2015) 
@@ -26,4 +26,4 @@ fsck.fat 3.0.28 (2015-05-16)
 Reclaimed 4 unused clusters (65536 bytes). 
 Perform changes ? (y/n) y 
 ```
-reboot ensuite votre raspberry.
+rebooter ensuite votre raspberry.
