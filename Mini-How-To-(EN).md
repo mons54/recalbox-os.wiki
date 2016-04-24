@@ -104,3 +104,4 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Mausberry-Switch-Power-On-off|Mausberry-Switch-Power-On-off-(EN)]]
 - [[Scraping Artwork quickly using Fullscrape|Scraping-artwork-quickly-using-Fullscrape]]
 - [[How to mount ext4 share partition on mac | Mount-ext4-share-partition-on-mac-(EN)]]
+- [[Debug corruption partition | Debug-corruption-partition-(EN)]]
