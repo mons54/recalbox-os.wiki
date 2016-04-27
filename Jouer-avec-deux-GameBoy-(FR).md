@@ -4,9 +4,9 @@ Editez le fichier [[recalbox.conf|recalbox.conf-(FR)]] pour remplacer l'émulate
 ```
 # ------------ I - EMULATORS CHOICES ----------- #
 ## You can override the global configuration here
-gb.core = tgbdual ;GameBoy
+gb.core=tgbdual ;GameBoy
 gb.ratio=custom
-gbc.core = tgbdual ;GameBoyColor
+gbc.core=tgbdual ;GameBoyColor
 gbc.ratio=custom
 ```
 
