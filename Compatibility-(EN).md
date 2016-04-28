@@ -174,5 +174,5 @@ This is a project led by several members of the community to share all the Perip
 ### Self-powered USB Hub
 | Device | Status | Comment|
 | :--------------: | :--------------: | :--------------: | 
-| Hub USB 2.0 Plugable | :white_check_mark: | https://www.amazon.fr/gp/product/B00BMGP0RE/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1|
-| AmazonBasics Hub USB 3.0 4 ports | :x: | https://www.amazon.fr/gp/product/B00E0NHKEM/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1|
+| Hub USB 2.0 Plugable | :white_check_mark: | [amazon.fr](https://www.amazon.fr/gp/product/B00BMGP0RE/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1)|
+| AmazonBasics Hub USB 3.0 4 ports | :x: | [amazon.fr](https://www.amazon.fr/gp/product/B00E0NHKEM/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)|
