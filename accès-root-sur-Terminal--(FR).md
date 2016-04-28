@@ -5,7 +5,7 @@ Se connecter via ssh à la recalbox, avec les informations d'identification suiv
 Tapez : `ssh root@the_recalbox_ip`   
    
 Sous Mac si vous obtenez cette erreur :  `Error opening terminal: xterm-256color `   
-Solution : dans les préférences Terminal, changer “x-term 256 colprs” en “x-term”, et tout fonctionne.   
+Solution : dans les préférences Terminal, changer “x-term 256 colors” en “x-term”, et tout fonctionne.   
    
 
 - **Accès direct**
