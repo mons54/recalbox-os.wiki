@@ -94,6 +94,9 @@ The tricks beside do not appear in the Manual because they are not to be used by
   - [[recalbox.log|Troubleshooting-recalbox.log-(EN)]]
 - [[Recalbox Support (4.0.0)|Recalbox-support-(EN)]]   
 
+#### EmulationStation customization
+- [[Change Console entries order in EmulationStation (EN)]]
+
 #### Others
 - [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
 - [[Setup a dual boot archlinux/recalboxOS with noobs lite|Setup a dual boot archlinux/recalboxOS-(EN)]]
