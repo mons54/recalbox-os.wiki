@@ -97,6 +97,9 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
   - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
 - [[[4.0.0] Recalbox Support|Recalbox-support- (FR)]]   
 
+#### Personnalisation d'EmulationStation
+- [[Changer l'ordre des consoles dans EmulationStation (FR)]]
+
 #### Autres
 - [[Créer un dualboot raspbian/recalbox-OS | Créer un dualboot raspbian-recalbox]]
 - [[Créer un dualboot archlinux/recalbox-OS 3.3 avec noobs lite | Creer un dualboot archlinux recalbox 3.3 avec noobs lite]]
