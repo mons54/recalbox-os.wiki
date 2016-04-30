@@ -67,8 +67,7 @@ _Recalbox (v3.2.11)_
  * ·Others 508/508
  * ·BIOS 5/5
 * _répertoire des roms :_ fba_libretro
-* Vous pouvez trouver la liste des jeux compatibles sur la RecalBox à l'emplacement suivant [/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/fba_libretro_gamelist.txt)
-* Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/share/roms/fba_libretro/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/clrmamepro/fbalibretro.dat)
+
 
 _Recalbox (depuis la v3.3.0-b7)_
 * Il utilise le set de rom FBA version : *FBA 0.2.97.36* qui est basé sur le set MAME 0.161(April 2015)
