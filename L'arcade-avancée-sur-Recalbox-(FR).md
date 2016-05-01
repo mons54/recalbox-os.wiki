@@ -86,5 +86,9 @@ _Recalbox (depuis la v3.3.0-b15)_
 
 
 ##### Neogeo (simulé)    
-Le système Neogeo n'est pas un émulateur en soit. Vous devez configurer le core que vous utiliserez dans [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29). 
-Ceci vous permettra d'isoler séparemment les jeux neogeo des autres jeux d'arcade, ils apparaitront alors comme un système dédié dans EmulationStation
+Le système Neogeo n'est pas un émulateur en soit.    
+_RECALBOX 3.3.X Vous devez configurer le core que vous utiliserez dans [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29). 
+Ceci vous permet d'isoler séparément les jeux neogeo des autres jeux d'arcade, ils apparaîtront alors comme un système dédié dans EmulationStation.
+
+_Recalbox 4.x.x vous pouvez configurer le core directement dans Emulationstation.
+Bouton start > Options jeux > emulateurs 
