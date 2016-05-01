@@ -41,7 +41,7 @@ _Recalbox (toutes les versions)_
 
 ####lr-mame2003
 _Recalbox ( depuis la v3.3.0-beta-11)_
-* lr-mame2003 est un emulateur plus récent que imame4all. Beaucoup plus de jeux sont fonctionnels mais cet émulateur n'est disponible que sur RPI2
+* lr-mame2003 est un emulateur plus récent que imame4all. Beaucoup plus de jeux sont fonctionnels mais cet émulateur n'est disponible que sur RPI2 et RPI3.
 * mame romset version : **0.78** (December 2003)
  * Taille : 1.86GB
  * Romsets emulés : 4 705 (includes clones etc...)
