@@ -42,7 +42,7 @@ or
 - Enable the option « new terminal to the folder » (I used a Macintosh in french, so the text is maybe not exactly the same). You find this option in the Keyboard preferences in " Keyboard shortcuts " and in the left column, stand on "Services" , scroll down to find the line " new terminal to the folder. » Check the box above this line. Now, right click in your snes folder and choose « new terminal to the folder ».
 
 Once in the terminal window type : 
-`scraper -image_path="~/.emulationstation/downloaded_images/SYSTEM_NAME" -no_thumb=true -max_width=375` 
+`./scraper -image_path="~/.emulationstation/downloaded_images/SYSTEM_NAME" -no_thumb=true -max_width=375` 
 <br>
 (replaced “SYSTEM_NAME” by the system's name than you are scrapping, snes, nes, mastersystem, etc...)   
 Now press enter, and wait...
