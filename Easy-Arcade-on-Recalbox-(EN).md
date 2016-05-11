@@ -62,11 +62,19 @@ If you need help, you can ask on Recalbox IRC.
 You may rather download each game one by one because full romsets are quite large, but it's usually not easy to find individual roms and to be sure that they are in the right version.
 Full romsets are the only way to avoid headaches !
 
-You're now just a few steps away from playing some awesome arcade games on your recalbox :
-* Copy the BIOS/Drivers files for MAME into the mame roms folder, here is the complete list :
-_acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.ZIP, megatech.ZIP, neogeo.ZIP, nss.ZIP, pgm.ZIP, playch10.ZIP, skns.ZIP, stvbios.ZIP, taitofx1.ZIP, tps.ZIP_
+You're now just a few steps away from playing some awesome arcade games on your recalbox.
 
-* Copy the BIOS/Drivers files for FBA_libretro into the fba_libretro roms folder, I only needed two of them : _neogeo.ZIP_ and _pgm.ZIP_
+### Copy of Bios/drivers
+
+First we aref going to copy BIOS/drivers files from our romsets. Contraty to other systems, these files must not be copied into the bios folder but to the roms folder.
+ 
+* Get these BIOS/Drivers files from your MAME 0.78 romset and copy them into the mame roms folder :
+_acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.zip, megatech.zip, neogeo.zip, nss.zip, pgm.zip, playch10.zip, skns.zip, stvbios.zip, taitofx1.zip, tps.zip_
+
+* Copy these BIOS/Drivers files from your FBA_libretro 0.167 or 0.161 romset and copy them into the fba_libretro roms folder, I only needed two of them : _neogeo.zip_ and _pgm.zip_
+
+
+###Copy games
 
 * Now check the [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) document and locate which system is the best for the game you want to play :
   * if it's in the mame tab, copy the game rom file from your complete 0.78 romset to the mame roms folders
@@ -78,7 +86,8 @@ _acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.
 
 ## Further Tricks
 
-* If you want to hide your BIOS  files in Emulation Station, just rename them with a .ZIP extension (putting the zip extension in caps) and remove .ZIP use for the related arcade system in es_system.cfg
+* If you want to hide your BIOS  files in Emulation Station, edit their metadata with the select menu 
+(not working anymore in 4.0.0 for the moment : just rename them with a .ZIP extension (putting the zip extension in caps) and remove .ZIP use for the related arcade system in es_system.cfg)
 
 * Remember, if you want to use subfolders in your roms folders, just make a copy of BIOS/drivers files into every subfolder and then move your game into the subfolder
 
