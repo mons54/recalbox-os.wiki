@@ -74,9 +74,9 @@ Vous n'êtes plus qu'à quelques minutes avant de jouer à des jeux d'arcade exc
 Tout d'abord nous allons copier les fichiers BIOS/drivers de nos romsets, contrairement aux BIOS des autres consoles ceux ci ne se copient pas dans le répertoire bios mais dans le répertoire des roms :
 
 - Récupérez les fichiers suivants du romset 0.78 pour MAME et copiez les dans le répertoire  des roms mame, la liste complète de ces fichiers est la suivante :
-_acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.ZIP, megatech.ZIP, neogeo.ZIP, nss.ZIP, pgm.ZIP, playch10.ZIP, skns.ZIP, stvbios.ZIP, taitofx1.ZIP, tps.ZIP_
+_acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.zip, megatech.zip, neogeo.zip, nss.zip, pgm.zip, playch10.zip, skns.zip, stvbios.zip, taitofx1.zip, tps.zip_
 
-- Récupérez les fichiers suivants du romset 0.167 ou 0.161 pour fba_libretro et copiez les dans le répertoire  des roms fba_libretro, je n'ai eu besoin que de deux d'entre eux : _neogeo.ZIP_ et _pgm.ZIP_
+- Récupérez les fichiers suivants du romset 0.167 ou 0.161 pour fba_libretro et copiez les dans le répertoire  des roms fba_libretro, je n'ai eu besoin que de deux d'entre eux : _neogeo.zip_ et _pgm.zip_
 
 ###Copie des jeux
 
@@ -89,7 +89,8 @@ _acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.
 
 ## Trucs supplémentaires
 
-* Si vous voulez cacher vos fichiers de BIOS dans EmulationStation, renommez-les avec une extension .ZIP (extension .zip passée en majuscules) et enlevez l'usage des .ZIP pour le système arcade correspondant dans votre fichier /root/.emulationstation/es_system.cfg
+* Si vous voulez cacher vos fichiers de BIOS dans EmulationStation, cachez les en utilisant le menu select
+(ne fonctionne plus en 4.0.0 pour le moment :renommez-les avec une extension .ZIP (extension .zip passée en majuscules) et enlevez l'usage des .ZIP pour le système arcade correspondant dans votre fichier /root/.emulationstation/es_system.cfg))
 
 * Rappelez vous, si vous voulez utiliser des sous répertoires dans vos répertoires de roms, faites une copie des fichiers de BIOS/drivers dans chacun des sous-répertoires et déplacez ensuite vos jeux dans les sous-répertoires
 
