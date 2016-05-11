@@ -67,14 +67,14 @@ Si vous avez besoin d'aide, demandez sur l'IRC Recalbox.
 Vous préféreriez surement télécharger chaque jeu un par un car les full romsets ont une taille plutôt énorme, mais il est rarement facile de trouver des roms individuelles et d'être sûr qu'elles sont dans la bonne version.  
 Les full romsets sont le seul moyen sûr d'éviter les prises de tête !
 
-Vous n'êtes plus qu'à quelques minutes avant de jouer à des jeux d'arcade excellents sur votre Recalbox :
+Vous n'êtes plus qu'à quelques minutes avant de jouer à des jeux d'arcade excellents sur votre Recalbox.
 
-Tout d'abord nous allons copier les fichiers BIOS/drivers de nos romsets, contrairement aux BIOS des autres consoles ceux ci ne se copient pas dans le répertoire des bios mais dans le répertoire des roms :
+Tout d'abord nous allons copier les fichiers BIOS/drivers de nos romsets, contrairement aux BIOS des autres consoles ceux ci ne se copient pas dans le répertoire bios mais dans le répertoire des roms :
 
-- Récupérez les fichiers suivants du romset 0.78 pour MAME et copiez les dans le répertoire  /recalbox/share/roms/mame, la liste complète de ces fichiers est la suivante :
+- Récupérez les fichiers suivants du romset 0.78 pour MAME et copiez les dans le répertoire  des roms mame, la liste complète de ces fichiers est la suivante :
 _acpsx.ZIP, cpzn1.ZIP, cpzn2.ZIP, cvs.ZIP, decocass.ZIP, konamigx.ZIP, megaplay.ZIP, megatech.ZIP, neogeo.ZIP, nss.ZIP, pgm.ZIP, playch10.ZIP, skns.ZIP, stvbios.ZIP, taitofx1.ZIP, tps.ZIP_
 
-- Récupérez les fichiers suivants du romset 0.167 ou 0.161 pour fba_libretro et copiez les dans le répertoire /recalbox/share/roms/fba_libretro, je n'ai eu besoin que de deux d'entre eux : _neogeo.ZIP_ et _pgm.ZIP_
+- Récupérez les fichiers suivants du romset 0.167 ou 0.161 pour fba_libretro et copiez les dans le répertoire  des roms fba_libretro, je n'ai eu besoin que de deux d'entre eux : _neogeo.ZIP_ et _pgm.ZIP_
 
 - Vérifiez dans le document [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) quel est le bon émulateur à utiliser pour le jeu que vous souhaitez émuler :
   * si le jeu est dans l'onglet mame, copiez la rom du jeu depuis votre romset 0.78 vers votre répertoire de roms mame
