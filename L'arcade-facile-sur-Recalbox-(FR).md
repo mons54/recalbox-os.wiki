@@ -81,8 +81,8 @@ _acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.
 ###Copie des jeux
 
 - Vérifiez dans le document [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) quel est le bon émulateur à utiliser pour le jeu que vous souhaitez émuler :
-  * si le jeu est dans l'onglet mame, copiez la rom du jeu depuis votre romset 0.78 vers votre répertoire de roms mame
-  * si le jeu est dans l'onglet fba_libretro, copiez la rom du jeu depuis votre romset 0.167 ou 0.161 vers votre répertoire de roms fba_libretro
+  * si le jeu est dans l'onglet mame, copiez la rom du jeu (fichier zip non décompressé) depuis votre romset 0.78 vers votre répertoire de roms mame
+  * si le jeu est dans l'onglet fba_libretro, copiez la rom du jeu (fichier zip non décompressé) depuis votre romset 0.167 ou 0.161 vers votre répertoire de roms fba_libretro
   * si le jeu est dans l'onglet not found or not working tab, devinez quoi ?
 * JOUEZ ! (ou pas)
 
