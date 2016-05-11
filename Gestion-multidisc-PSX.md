@@ -17,10 +17,11 @@ Editez-le vérifier que les extensions .pbp .PBP sont présentes
 
 Trouver sur le net, la version psx2psp v1.42, la télécharger et l’exécuter.
    
-<a href="http://www.zimagez.com/zimage/psx2psp.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/psx2psp.png" alt="Visionner l'image" /></a>
+<a href="http://www.zimagez.com/zimage/psx2psp0.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/psx2psp0.png" alt="Visionner l'image" /></a>   
 
-1. Choisir le mode classic puis sur la partie de gauche charger un à un vos isos.
-Cliquer sur le bouton Convert, patienter.
+1. Choisir le mode classic puis sur la partie de gauche charger un à un vos isos.   
+2. Choisir votre répertoire d'enregistrement.   
+3. Cliquer sur le bouton Convert, patienter.   
 
 Uploader votre dossier ou renommer le fichier eboot créé vers votre recalbox dans le dossier /recalbox/share/roms/psx
 
