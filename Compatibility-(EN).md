@@ -56,7 +56,7 @@ This is a project led by several members of the community to share all the Perip
 | Snakebyte idroid:con (with bluetooth dongle) | :white_check_mark: | v3.3beta17 | 
 | Subsonic Bluetooth Controller PS3 | :white_check_mark: | | (gasia driver) see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 | Thrustmaster T-Wireless | :white_check_mark: | | 
-| VZTEC USB Double Shock Controller Game Pad Joystick VZ-GA6002 | :white_check_mark: | | 
+| VZTEC USB Double Shock Controller Game Pad Joystick VZ-GA6002 | :white_check_mark: | v4.0.0-beta3 | 
 | Wii U Pro Controller (With bluetooth dongle) | :white_check_mark: | | 
 | XBox One (USB only) | :white_check_mark: | | 
 | XBox360 USB | :white_check_mark: | v3.3beta17 | 
