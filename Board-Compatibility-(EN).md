@@ -10,7 +10,6 @@
 | Atari 7800 |  |  | :white_check_mark: |  |  |  
 | Atari ST |  |  |  |  |  | 
 | CaveStory |  |  | :white_check_mark: |  |  |
-| Favorites |  |  | :white_check_mark: |  |  |
 | Commodore 64 |  |  |  |  |  |
 | Dreamcast | :x: | :x: | :x: | :white_check_mark: | :x: |
 | FDS (Family Computer Disk) |  |  |  |  |  |
@@ -21,8 +20,6 @@
 | Game Gear |  |  | :white_check_mark: |  |  |
 | Gameboy |  |  | :white_check_mark: |  |  |
 | Gameboy  Advance |  |  | :white_check_mark: |  |  |
-| Image Viewer |  |  |  |  |  |
-| Kodi | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Lutro |  |  |  |  |  |
 | Lynx |  |  | :white_check_mark: |  |  |
 | Mame |  |  | :white_check_mark: |  |  |
@@ -55,6 +52,7 @@
 | Wonderswan Color |  |  | :white_check_mark: |  |  |
 | ZX Spectrum |  |  |  |  |  |
 | ZX81 |  |  |  |  |  |
+| Kodi | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
 | Others not fully working | RPI 0 | RPI 1 | RPI 2 | RPI 3 | Odroid XU4 |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
