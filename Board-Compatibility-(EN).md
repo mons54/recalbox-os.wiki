@@ -59,4 +59,8 @@
 | Others not fully working | RPI 0 | RPI 1 | RPI 2 | RPI 3 | Odroid XU4 |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
 | Wiimote Controller | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| 4NES4SNES | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| atari-retrobit | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| xinmo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| xboxone | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Boot animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
