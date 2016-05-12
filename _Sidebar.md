@@ -13,6 +13,7 @@
 - [[Translation|Translation-(EN)]]
 - [[Mini How-To|Mini-How-To-(EN)]]
 - [[Peripheral Compatibility|Compatibility-(EN)]]
+- [[Board Compatibility|Board-Compatibility-(EN)]]
 - [[Credits|Credits-(EN)]]
 
 **Français** (En traduction pour la 3.3.0)
