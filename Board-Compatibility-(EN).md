@@ -38,7 +38,7 @@
 | PC Engine | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
 | PC Engine CD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
 | Playstation | :snail: | :snail: | :white_check_mark: | :white_check_mark: | :white_check_mark:
-| Playstation portable | :question: | :question: | :question: | :white_check_mark: | :question:
+| Playstation portable | :x: | :x: | :x: | :white_check_mark: | :question:
 | PR Boom | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
 | Scumm VM | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
 | Sega 32 X | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
