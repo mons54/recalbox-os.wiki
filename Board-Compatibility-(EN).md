@@ -33,11 +33,11 @@
 | Neo Geo Pocket B&W | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
 | Neo Geo Pocket Color | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
 | Nintendo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
-| Nintendo 64 | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
+| Nintendo 64 | :x: | :x: | :white_check_mark: :up: | :white_check_mark: | :x: |
 | Odyssey 2 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
 | PC Engine | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
 | PC Engine CD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
-| Playstation | :snail: | :snail: | :white_check_mark: | :white_check_mark: | :white_check_mark:
+| Playstation | :snail: :up: | :snail: :up: | :white_check_mark: | :white_check_mark: | :white_check_mark:
 | Playstation portable | :x: | :x: | :x: | :white_check_mark: | :question:
 | PR Boom | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
 | Scumm VM | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
@@ -63,4 +63,7 @@
 | xboxone | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Boot animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
-:white_check_mark: Working  :x: Not working or unplayable :snail: Low performances but playable
+:white_check_mark: Working
+:x: Not working or unplayable
+:snail: Low performances but playable
+:up: require overclocking
