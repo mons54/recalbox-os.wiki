@@ -62,3 +62,7 @@
 | xinmo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | xboxone | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Boot animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+
+:white_check_mark: Working
+:x: Not working
+:snail: low performances
