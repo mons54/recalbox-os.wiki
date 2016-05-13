@@ -63,4 +63,4 @@
 | xboxone | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Boot animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 
-:white_check_mark: Working  :x: Not working  :snail: Low performances
+:white_check_mark: Working  :x: Not working or unplayable :snail: Low performances but playable
