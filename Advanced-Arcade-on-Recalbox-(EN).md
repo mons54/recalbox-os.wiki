@@ -27,7 +27,7 @@ _Recalbox (all versions)_
 _Recalbox (all versions)_
 * imame4all is recommended for older games that does not run in piFBA
 * It uses the mame romset version : **0.37b5** (July 2000)
- * Size : 8.09GB
+ * Size : 1.86GB
  * Romsets emulated : 2 270 (includes clones etc...)
  * Active Sets 2241/2241
  * ·Parents 560/560
@@ -43,7 +43,7 @@ _Recalbox (all versions)_
 _Recalbox (since v3.3.0-beta-11)_
 * lr-mame2003 is more recent mame emulator than imame4all. It brings new games compatibility and is only available on RPI2
 * It uses the mame romset version : **0.78** (December 2003)
- * Size : 1.86GB
+ * Size : 8.09GB
  * Romsets emulated : 4 705 (includes clones etc...)
  * Active Sets 4705/4705
  * ·Parents 1042/1042
