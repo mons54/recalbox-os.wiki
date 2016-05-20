@@ -8,7 +8,7 @@ Check the es_system_cfg file
 
 Via the terminal, go to ``nano /root/.emulationstation/es_systems.cfg``
 
-Edit it, check if .php .PBP are present.
+Edit it, check if .pbp .PBP are present.
 
 ``<extension>.img .IMG .pbp .PBP .bin .BIN .cue .CUE .iso .ISO</extension>``
 
