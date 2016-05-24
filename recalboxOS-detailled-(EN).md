@@ -38,4 +38,4 @@ The recalboxOS is set up to run on 3 partitions :
 - The third partition of type FAT32, named SHARE, mounted on /recalbox/share on the system, contains all roms, bios, saves and screenshots.
 
 ## User directory
-User data is explained here : [[User directory|User directory (EN)]]
+User data is explained here : [[Customizing-System-directory-(EN)]]
