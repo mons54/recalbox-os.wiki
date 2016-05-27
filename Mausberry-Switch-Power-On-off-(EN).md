@@ -5,13 +5,46 @@ Mausberry circuits manage Raspberry Pi on/off switching with a switch. This type
 **Note**
 This wiki is dedicated to Recalbox V4 on a Raspberry Pi 2 and 3
 
-# Connections and wiring
+**WARNING ! **
+
+* If you use a newer version than v4.0.0 beta 3 follow tuto V4B3.
+* If you use an older version than v4.0.0 beta 3 follow tuto V4B2.
+
+# Tuto V4B3
+
+## Connections and wiring
+
+For connections on the Pi, use the GPIO ports 20 and 21. The Mausberry is operational with GPIO23 = OUT / IN = GPIO24 . You will find in Annex the figure.
+
+## Procedure
+
+### Prerequisites
+
+1. Your Raspberry Pi needs to be connected to the network
+2. You must know the IP address of your Raspberry Pi. This one is accessible from Recalbox menu. The IP address should look like: `192.168.0.49`
+You can also follow this link: [Know IP network (EN)] (https://github.com/recalbox/recalbox-os/wiki/Identify-your-recalbox%27s-IP-on-your-network-%28EN%29)
+
+### Steps
+
+1. Go on Recalbox web interface from your internet browser > ex : `http://192.168.0.49` 
+2. click on `Read and edit the Recalbox Configuration file`
+3. In section : `A - System Options` uncomment to obtain : 
+
+`# ------------ A - System Options ----------- #`
+`#    Uncomment the system.power.switch you use`
+`system.power.switch=MAUSBERRY           # http://mausberry-circuits.myshopify.com/pages/setup`
+
+4. sauve
+
+# Tuto V4B2
+
+## Connections and wiring
 
 For connections on the Pi, use the GPIO ports 20 and 21. The Mausberry is operational with GPIO20 = OUT / IN = GPIO21 . You will find in Annex the figure.
 
-# Procedure
+## Procedure
 
-## Prerequisites
+### Prerequisites
 
 1. Your Raspberry Pi needs to be connected to the network
 2. You must know the IP address of your Raspberry Pi. This one is accessible from Recalbox menu. The IP address should look like: `192.168.0.49`
