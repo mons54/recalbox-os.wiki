@@ -31,24 +31,24 @@ Il est également possible de suivre ce lien : [Know IP reseau (FR)](https://git
 `#    Uncomment the system.power.switch you use`
 `system.power.switch=MAUSBERRY           # http://mausberry-circuits.myshopify.com/pages/setup`
 
-4. sauvergardez
+4. sauvegardez
 
 # Tuto V4B2
 
-# Branchements et câblage
+## Branchements et câblage
 
 Au niveau branchement sur le Pi, il faut utiliser les ports GPIO 20 et 21. Le Mausberry est opérationnel avec OUT = GPIO20 / IN = GPIO21. Vous trouverez en Annexe le schéma correspondant.
 
-# Procédure
+## Procédure
 
-## Prérequis
+### Prérequis
 
 1. Votre Raspberry Pi doit être connecté au réseau
 2. Vous devez connaitre l'adresse IP de votre Raspberry Pi. Celle-ci est accessible depuis le menu de Recalbox. L'adresse IP doit ressembler à : `192.168.0.49`
 Il est également possible de suivre ce lien : [Know IP reseau (FR)](https://github.com/recalbox/recalbox-os/wiki/Know-IP-reseau-%28FR%29)
 3. Vous devez pouvoir vous connecter en SSH à votre Recalbox. Sous windows vous pouvez utiliser des logiciels comme [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) ou [Kitty](http://www.9bis.net/kitty/?page=Download)
 
-## Etapes
+### Etapes
 
 1. Connectez-vous en SSH sur votre Recalbox
 2. Positionnez vous dans le répertoire **system** > `cd /recalbox/share/system/`
