@@ -14,7 +14,7 @@ Ce wiki est dédié à Recalbox V4 sur un Raspberry Pi 2 et 3
 
 ## Branchements et câblage
 
-Au niveau branchement sur le Pi, il faut utiliser les ports GPIO 20 et 21. Le Mausberry est opérationnel avec OUT = GPIO23 / IN = GPIO24. Vous trouverez en Annexe le schéma correspondant.
+Au niveau branchement sur le Pi, il faut utiliser les ports GPIO 23 et 24 (pin16 et 18). Le Mausberry est opérationnel avec OUT = GPIO23 / IN = GPIO24. Vous trouverez en Annexe le schéma correspondant.
 
 ## Procédure
 
