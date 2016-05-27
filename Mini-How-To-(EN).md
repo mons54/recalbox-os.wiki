@@ -94,7 +94,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
   - [[recalbox.log|Troubleshooting-recalbox.log-(EN)]]
 - [[Recalbox Support (4.0.0)|Recalbox-support-(EN)]]   
 
-#### EmulationStation customization
+#### FrontEnd (EmulationStation/RetroArch) customization
 - [[Change Console entries order in EmulationStation (EN)]]
 
 #### Others
