@@ -4,6 +4,36 @@ Les circuits de Mausberry permettent de gérer l'allumage et l'extinction du ras
 
 **Remarques : **
 Ce wiki est dédié à Recalbox V4 sur un Raspberry Pi 2 et 3
+ATTENTION ! 
+* Si vous utiliser une version plus récente que le v4.0.0 beta 3 suivre le tuto V4B3.
+* Si vous utiliser une version plus récente que le v4.0.0 beta 3 suivre le tuto V4B2.
+
+# Tuto V4B3
+
+## Branchements et câblage
+
+Au niveau branchement sur le Pi, il faut utiliser les ports GPIO 20 et 21. Le Mausberry est opérationnel avec OUT = GPIO23 / IN = GPIO24. Vous trouverez en Annexe le schéma correspondant.
+
+## Procédure
+
+### Prérequis
+
+1. Votre Raspberry Pi doit être connecté au réseau
+2. Vous devez connaitre l'adresse IP de votre Raspberry Pi. Celle-ci est accessible depuis le menu de Recalbox. L'adresse IP doit ressembler à : `192.168.0.49`
+Il est également possible de suivre ce lien : [Know IP reseau (FR)](https://github.com/recalbox/recalbox-os/wiki/Know-IP-reseau-%28FR%29)
+
+### Etapes
+1. Connectez-vous à 'linterface web de Recalbox depuis votre navigateur > ex : `http://192.168.0.49` 
+2. Dirigez-vous vers `Read and edit the Recalbox Configuration file`
+3. Dans la section : `A - System Options` décommentez pour obtenir : 
+
+`# ------------ A - System Options ----------- #`
+`#    Uncomment the system.power.switch you use`
+`system.power.switch=MAUSBERRY           # http://mausberry-circuits.myshopify.com/pages/setup`
+
+4. sauvergardez
+
+# Tuto V4B2
 
 # Branchements et câblage
 
