@@ -96,6 +96,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 
 #### FrontEnd (EmulationStation/RetroArch) customization
 - [[Change Console entries order in EmulationStation (EN)]]
+- [[Change RetroArch Menu to use XMB Driver Menu (EN)]]
 
 #### Others
 - [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
