@@ -4,7 +4,9 @@ Les circuits de Mausberry permettent de gérer l'allumage et l'extinction du ras
 
 **Remarques : **
 Ce wiki est dédié à Recalbox V4 sur un Raspberry Pi 2 et 3
-ATTENTION ! 
+
+**ATTENTION ! **
+
 * Si vous utiliser une version plus récente que le v4.0.0 beta 3 suivre le tuto V4B3.
 * Si vous utiliser une version plus récente que le v4.0.0 beta 3 suivre le tuto V4B2.
 
