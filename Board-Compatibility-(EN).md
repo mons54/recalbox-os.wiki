@@ -33,13 +33,13 @@
 | Neo Geo Pocket B&W | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Neo Geo Pocket Color | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Nintendo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Nintendo 64 | :x: | :x: | :white_check_mark: :up: | :white_check_mark: | :x: |
+| Nintendo 64 | :x: | :x: | :white_check_mark: :up: | :white_check_mark: | :white_check_mark: |
 | Odyssey 2 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | PC (DosBox) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | PC Engine | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | PC Engine CD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Playstation | :snail: :up: | :snail: :up: | :white_check_mark: | :white_check_mark: | :white_check_mark:
-| Playstation portable | :x: | :x: | :x: | :white_check_mark: | :x: |
+| Playstation portable | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: |
 | PR Boom | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Scumm VM | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Sega 32 X | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -57,12 +57,10 @@
 
 | Others not fully working | RPI 0 | RPI 1 | RPI 2 | RPI 3 | Odroid XU4 |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
-| Wiimote Controller | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| 4NES4SNES | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| atari-retrobit | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| Wiimote Classical Controller Extension | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | xinmo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| xboxone | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Boot animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| Linux Kernel (Hardware support) | 4.4 | 4.4 | 4.4 | 4.4 | 3.10 |
 
 :white_check_mark: Working
 :x: Not working or unplayable
