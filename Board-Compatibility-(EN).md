@@ -10,11 +10,10 @@
 | Atari 7800 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Atari ST | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | CaveStory | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Commodore 64 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Commodore 64 | :x: | :x: | :x: | :x: | :x: |
 | Dreamcast | :x: | :x: | :x: | :snail: :up: | :white_check_mark: |
 | FDS (Family Disk System) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Final Burn Alpha | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| Final Burn Alpha Libretro | :snail: :up: | :snail: :up: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Final Burn Alpha | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Game & Watch | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Game Boy Color | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Game Gear | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
