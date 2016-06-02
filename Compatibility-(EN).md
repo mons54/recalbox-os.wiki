@@ -18,7 +18,9 @@ This is a project led by several members of the community to share all the Perip
 | Transcend 8GB & 32GB class 10 | :white_check_mark: | 
 | Transcend Premium 300x class 10 | :x: | 
 | Verbatim Micro SDHC Card 32GB Class 10 | :x: | 
-| Lexar 633x UHC-i 16 GB | :x: | 
+| Lexar 633x UHC-i 16 GB | :x: |
+| Strontium 32GB MicroSDHC UHS-1 NITRO 466X Class 10 | :white_check_mark: |
+| Strontium 16GB MicroSDHC UHS-1 NITRO 433X Class 10 | :white_check_mark: |
 
 ### Pad Controller
 | Device | Status | Last tested version | Comment
