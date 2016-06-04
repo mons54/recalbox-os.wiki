@@ -24,7 +24,7 @@
 | Mame | :white_check_mark: :up: *1 | :white_check_mark: :up: *1 | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Master System | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Megadrive | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Moonlight | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| Moonlight | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
 | MSX 1-2-2+ | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | MSX1 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | MSX2+ | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -56,8 +56,8 @@
 
 | Others not fully working | RPI 0 | RPI 1 | RPI 2 | RPI 3 | Odroid XU4 |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
-| Wiimote Classical Controller Extension | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| xinmo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| Gamepad : Wiimote Classical Controller Extension | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| Gamepad : xinmo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Boot animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Linux Kernel (Hardware support) | 4.4 | 4.4 | 4.4 | 4.4 | 3.10 |
 
