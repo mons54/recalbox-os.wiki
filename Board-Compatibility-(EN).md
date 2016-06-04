@@ -60,6 +60,8 @@
 | Gamepad : xinmo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Boot animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Linux Kernel (Hardware support) | 4.4 | 4.4 | 4.4 | 4.4 | 3.10 |
+| Internal bluetooth | N/A | N/A | N/A | :x: | N/A |
+| High temperatures issues | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 
 :white_check_mark: Working
 :x: Not working or unplayable
