@@ -43,11 +43,11 @@ Quand vous serez à l’écran d’un jeu vous demandant de changer de CD, il vo
 sujet sur le forum en cas de problème :    
 http://blog.recalbox.com/forums/topic/roms-playstation-et-nombre-de-jeux/   
 
-** Pour changer de cd sur PCSX-reARMed (r22)**
+**Pour changer de cd sur PCSX-reARMed (r22)**   
  
-Méthode pour des fichiers .bin
+Méthode pour des fichiers .bin    
  
-Rentrer dans le menu Retroarch (Hotkey + B)
-Choisir Quick menu, puis core disk option.
-Ejecter le cd virtuel en choisissant disk cycle tray status.
-Puis chercher le repertoire où se trouve le cd que vous voulez charger (logiquement recalbox/roms/psx) avec disk image append.
+Rentrer dans le menu Retroarch (Hotkey + B)   
+Choisir Quick menu, puis core disk option.   
+Ejecter le cd virtuel en choisissant disk cycle tray status.   
+Puis chercher le repertoire où se trouve le cd que vous voulez charger (logiquement recalbox/roms/psx) avec disk image append.   
