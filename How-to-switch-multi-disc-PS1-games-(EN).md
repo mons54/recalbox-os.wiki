@@ -35,3 +35,13 @@ When you will be at a screen of a game asking you to swap CD, you only have to e
 Your game will boot to the next CD.
 
 Thread in the forum in case of problems :  [http://blog.recalbox.com/forums/topic/roms-playstation-et-nombre-de-jeux/](http://blog.recalbox.com/forums/topic/roms-playstation-et-nombre-de-jeux/)
+
+
+**CD swap for PCSX-reARMed (r22)**   
+ 
+Method with .bin files   
+    
+Enter the Retroarch menu (hotkey + B)    
+Choose Quick Menu, then core disk option   
+Eject the virtual cd by choosing disk cycle tray status   
+Look for the file you want (should be in recalbox/roms/psx) by choosing disk image append.   
