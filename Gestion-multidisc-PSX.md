@@ -41,4 +41,13 @@ Pour changer de CD en cours de jeu il faut activer 2-3 options dans le menu retr
 Quand vous serez à l’écran d’un jeu vous demandant de changer de CD, il vous suffira alors d’éjecter virtuellement le CD (en faisant hotkey + le raccourci attribué à l’option disk eject toggle), de changer de cd, et de refermer virtuellement le lecteur cd. Votre jeu bootera alors automatiquement sur le CD suivant.
 
 sujet sur le forum en cas de problème :    
-http://blog.recalbox.com/forums/topic/roms-playstation-et-nombre-de-jeux/
+http://blog.recalbox.com/forums/topic/roms-playstation-et-nombre-de-jeux/   
+
+** Pour changer de cd sur PCSX-reARMed (r22)**
+ 
+Méthode pour des fichiers .bin
+ 
+Rentrer dans le menu Retroarch (Hotkey + B)
+Choisir Quick menu, puis core disk option.
+Ejecter le cd virtuel en choisissant disk cycle tray status.
+Puis chercher le repertoire où se trouve le cd que vous voulez charger (logiquement recalbox/roms/psx) avec disk image append.
