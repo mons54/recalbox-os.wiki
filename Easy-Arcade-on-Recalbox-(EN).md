@@ -57,7 +57,7 @@ As a guideline, please use the [BestArcade4Recalbox](https://docs.google.com/spr
 ## Let's configure your recalbox !
 
 First download the full romsets for both emulators : romset 0.78 for mame and romset 0.167 for fba_libretro (alternativelly 0.161 should work fine).  
-If you need help, you can ask on Recalbox IRC.
+If you can't find the required versions of the romsets, you can download a higher version then clean it by following the instructions on https://github.com/recalbox/recalbox-os/wiki/Check-your-roms-version-with-clrmamepro-%28EN%29
 
 You may rather download each game one by one because full romsets are quite large, but it's usually not easy to find individual roms and to be sure that they are in the right version.
 Full romsets are the only way to avoid headaches !
