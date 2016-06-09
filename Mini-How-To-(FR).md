@@ -97,8 +97,9 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
   - [[Recalbox.log | Dépannage-recalbox.log- (FR)]]
 - [[[4.0.0] Recalbox Support|Recalbox-support- (FR)]]   
 
-#### Personnalisation d'EmulationStation
+#### Personnalisation du FrontEnd (EmulationStation/RetroArch)
 - [[Changer l'ordre des consoles dans EmulationStation (FR)]]
+- [[Changer le menu de RetroArch pour utiliser le menu XMB Driver Menu (FR)]]
 
 #### Autres
 - [[Créer un dualboot raspbian/recalbox-OS | Créer un dualboot raspbian-recalbox]]
