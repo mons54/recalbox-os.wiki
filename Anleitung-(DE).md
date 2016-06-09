@@ -248,7 +248,7 @@ Möchtest du dein Spiel speichern drücke: **Hotkey** + **Y**
 
 
 ### <a name='duringgame-special'></a>B - Spezialbefehle
-Während des Spielens sind spezielle Befehle möglich.  
+Während dem Spielen sind spezielle Befehle möglich.  
 
 Drücke den **Hotkey** auf dem Controller und einer der folgenen Knöpfe:
 
