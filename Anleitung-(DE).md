@@ -252,16 +252,15 @@ Während des Spielens sind spezielle Befehle möglich.
 
 Drücke den **Hotkey** auf dem Controller und einer der folgenen Knöpfe:
 
-Y → Spielzustand speichern
-X → Spielzustand laden
-Start → Beenden
-B → Menü
-Up → Speicherplatz wählen -1
-Down → Speicherplatz wählen +1 
-L1 → Screenshot (Bildschirmfoto)
-Right → Spielgeschwindigkeit erhöhen
-Left → Zurückspulen (falls aktiviert in den Optionen) 
-
+Y → Spielzustand speichern  
+X → Spielzustand laden  
+Start → Beenden  
+B → Menü  
+Up → Speicherplatz wählen -1  
+Down → Speicherplatz wählen +1  
+L1 → Screenshot (Bildschirmfoto)  
+Right → Spielgeschwindigkeit erhöhen  
+Left → Zurückspulen (falls aktiviert in den Optionen)  
 
 Drücke Select um einen Kredit in FBA und Mame hinzuzufügen.
 Falls dein Hotkey in Mame Select ist, musst du R1 + Start drücken um das Spiel zu beenden (da Select bereits belegt ist um Münzen zu erhalten). 
