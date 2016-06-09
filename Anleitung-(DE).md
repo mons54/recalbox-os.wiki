@@ -247,28 +247,27 @@ Wechselst du den Speicherplatz kannst du mehr als einen Speicherstand sichern.
 Möchtest du dein Spiel speichern drücke: **Hotkey** + **Y**
 
 
-### <a name='duringgame-special'></a>B - Special commands
-When you are in game, special commands are available.  
+### <a name='duringgame-special'></a>B - Spezialbefehle
+Während des Spielens sind spezielle Befehle möglich.  
 
-Press **Hotkey** on the controller and one of the following: 
+Drücke den **Hotkey** auf dem Controller und einer der folgenen Knöpfe:
 
-Y → Save State  
-X → Load State  
-Start → Quit  
-B → Menu  
-Up → Select Save Slot -1  
-Down → Select Save Slot +1  
-L1 → Screenshot  
-Right → Speedup game  
-Left → Rewind (if activated in options)  
-
-
-In FBA and Mame, press Select to add a credit.
-In Mame, if your Hotkey is Select, you will have to quit with R1 + Start (in order to have select as coin)
+Y → Spielzustand speichern
+X → Spielzustand laden
+Start → Beenden
+B → Menü
+Up → Speicherplatz wählen -1
+Down → Speicherplatz wählen +1 
+L1 → Screenshot (Bildschirmfoto)
+Right → Spielgeschwindigkeit erhöhen
+Left → Zurückspulen (falls aktiviert in den Optionen) 
 
 
-You can access retroarch configuration menu with *Hotkey* + *B*
-If you want to configure retroarch and save the config, you can select the "Save Settings on Exit" in the retroarch menu. After that, all configuration you make in rgui will be saved.
+Drücke Select um einen Kredit in FBA und Mame hinzuzufügen.
+Falls dein Hotkey in Mame Select ist, musst du R1 + Start drücken um das Spiel zu beenden (da Select bereits belegt ist um Münzen zu erhalten). 
+
+Du kannst das Retroarch Konfigurationsmenü öffnen indem du den *Hotkey* + *B* drückst. Wenn du Retroarch konfigurieren und speichern willst, kannst du „Einstellungen speichern beim Beenden“ (Save Settings on Exit) wählen im Retroarch Menü. Dies führt dazu, dass deine gesamte Konfiguration die zu im rgui vorgenommen hast gespeichert wird.
+
 
 ### <a name='updates'></a>V - Updates
 The recalbox update can be done in the frontend menu. Configure the wifi or plug an ethernet cable on the recalbox, press Start and select "SYSTEM SETTINGS" with A, then "UPDATES" and "START UPDATE".
