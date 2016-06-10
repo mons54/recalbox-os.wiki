@@ -316,21 +316,21 @@ Um Kodi zu beenden, gehe im Programm auf **Quit** (Exit). Kodi wird nun herunter
 
 ### <a name='trouble-controllers'></a>A - Controller
 
-- PS3 Controller blinkt, verbindet sich aber nicht:
+- PS3 Controller blinkt, verbindet sich aber nicht:  
 Verbinde den Controller per Kabel mit der recalbox und warte ca. 10 Sekunden. Du kannst das Kabel nun entfernen und den Home Knopf auf dem Controller betätigen. Der Controller sollte sich nun verbinden.
 
-- PS3 Controller scheint defekt zu sein:
+- PS3 Controller scheint defekt zu sein:  
 Setze den Controller zurück indem du ein kleiner Knopf auf der Rückseite des Geräts betätigst. Am besten zu benutzt eine Nadel oder Büroklammer um den Knopf zu erreichen (Er befindet sich in einem kleinen Loch).
 
 
 ### <a name='trouble-other'></a>B - Sonstiges
 
-- Schwarze Ränder, Bild ist zu gross:
+- Schwarze Ränder, Bild ist zu gross:  
 Öffne das TV Bildmenü (mit der TV Fernbedienung) und setze die Bildgrösse auf *1:1 Pixel* oder *Full*. Falls das nicht zum gewünschten Resultat führt, aktiviere die Option *Overscan* im recalbox Menü unter **SYSTEM EINSTELLUNGEN**.
 
  Siehe [[Overscan settings|Overscan-settings-(EN)]] für mehr Informationen (Nur auf Englisch bis jetzt).
 
-- Schwarzer Bildschirm am PC Monitor:
+- Schwarzer Bildschirm am PC Monitor:  
 Wenn du einen schwarzen Bildschirm am PC Monitor hast (Verbindung per HDMI oder DVI) bearbeite die *config.txt* – Datei (MAJ am Anfang) und entferne die Zeile *hdmi_drive=2* (Auskommentieren funktioniert auch mit #).
 
  Für mehr Informationen siehe [[Mini HowTo - Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]] (Nur auf Englisch bis jetzt).
