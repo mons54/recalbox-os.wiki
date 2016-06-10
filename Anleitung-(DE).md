@@ -31,19 +31,19 @@ http://www.recalbox.com
  - E - [Scraper](#scrapper)
 - IV - [Während des Spiels](#duringgame)
  - A - [Speichern](#duringgame-saves)
- - B - [Spezial-Funktionen](#duringgame-special)
-- V - [Aktualisierungen](#updates)
-- VI - [Network features](#network)
- - A - [Dein Spiel hinzufügen](#network-add)
+ - B - [Spezialfunktionen](#duringgame-special)
+- V - [Updates](#updates)
+- VI - [Netzwerkeigenschaften](#network)
+ - A - [Eigene Spiele hinzufügen](#network-add)
  - B - [ScummVM Spiele](#network-scummvm)
- - C - [Screenshots](#network-screenshots)
- - D - [Sicher Deine Saves](#saves)
+ - C - [Screenshots (Bildschirmfotos)](#network-screenshots)
+ - D - [Sichere deine gespeicherten Spielstände](#saves)
 - VII - [Kodi Media Center](#kodi)
 - VIII - [Problemlösungen](#trouble)
  - A - [Controller](#trouble-controllers)
  - B - [Sonstiges](#trouble-other)
- - C - [Hard Reset](#hard-reset)
- - D - [Root Zugang](#root-access)
+ - C - [Hard-Reset](#hard-reset)
+ - D - [Root-Zugang](#root-access)
 - IX - [recalbox.conf](#recalbox.conf)
 
 
@@ -54,11 +54,11 @@ Es läuft auf einem Einplatinencomputer namens Raspberry Pi und benutzt eine Rei
 
 ## <a name='first-use'></a>I - Erstmalige Benutzung
 Benötigte Komponenten :
-- Ein Raspberry Pi 1 oder 2
+- Ein Raspberry Pi 1, 2 oder 3
 - Eine SD/microSD-Karte mit 16GB oder mehr
 - HDMI-Kabel
 - Ein micro USB Stromkabel **> 1.5A**
-- Einen USB- oder einen Bluetooth-Controller
+- Einen USB- oder Bluetooth-Controller
 
 Siehe **[recalbox.com/diy](http://www.recalbox.com/diy)** für mehr Information über die Installation.
 
@@ -68,7 +68,7 @@ Um die recalbox einzuschalten, stecke einfach das USB Power Kabel ein.
 
 Viele Controller sind gleich einsatzbereit, aber wenn Du direkt einen USB Controller konfigurieren willst, stecke eine USB Tastatur ein und siehe [USB-Controller hinzufügen](#configurecontrollers)
 
-Um das System herunterzufahren : drücke den Start Knopf und wähle "BEENDEN" und "SYSTEM HERUNTERFAHREN" aus.  
+Um das System herunterzufahren: Drücke den Start Knopf und wähle "BEENDEN" und "SYSTEM HERUNTERFAHREN" aus.  
 Danach kannst Du das Stromkabel abstecken.
 
 ## <a name='configuration'></a>II - Konfiguration
@@ -231,8 +231,7 @@ Kennzeichne ein Spiel als Favorit indem du den Y Button drückst.
 Dieses erscheint nun an oberster Stelle der Spieleliste und ist mit einem ☆ Gekennzeichnet.
 Um die Favoriten zu speichern, starte das system über die Emulationstation neu.
 ### <a name='scrapper'></a>E - Scraper
-Mit Scraper bekommst du für jedes vorhandene Spiel Zusatzinformationen sowie Covers. Diese werden dir neben deiner Spieleliste aufgezeigt. Um Scraper zu aktivieren, drücke **START** Navigiere zu **SCRAPPER**. Folge danach den Anweisungen.
-
+Mit Scraper bekommst du für jedes vorhandene Spiel Zusatzinformationen sowie Covers. Diese werden dir neben deiner Spieleliste aufgezeigt. Um Scraper zu aktivieren, drücke **START** Navigiere zu **SCRAPER**. Folge danach den Anweisungen.
 
 
 ## <a name='duringgame'></a>IV - Während des Spieles
@@ -244,10 +243,10 @@ Emulatoren bringen eine nützliche Funktion mit sich: Speicherstände. Diese erl
 Mit dieser speicherfunktion verpasst du nie wieder Speicherpunkte!
 Wechselst du den Speicherplatz kannst du mehr als einen Speicherstand sichern.
 
-Möchtest du dein Spiel speichern drücke: **Hotkey** + **Y**
+Möchtest du dein Spiel speichern, drücke: **Hotkey** + **Y**
 
 
-### <a name='duringgame-special'></a>B - Spezialbefehle
+### <a name='duringgame-special'></a>B - Spezialfunktionen
 Während dem Spielen sind spezielle Befehle möglich.  
 
 Drücke den **Hotkey** auf dem Controller und einer der folgenen Knöpfe:
@@ -256,97 +255,103 @@ Y → Spielzustand speichern
 X → Spielzustand laden  
 Start → Beenden  
 B → Menü  
-Up → Speicherplatz wählen -1  
-Down → Speicherplatz wählen +1  
+Oben → Speicherplatz wählen -1  
+Unten → Speicherplatz wählen +1  
 L1 → Screenshot (Bildschirmfoto)  
-Right → Spielgeschwindigkeit erhöhen  
-Left → Zurückspulen (falls aktiviert in den Optionen)  
+Rechts → Spielgeschwindigkeit erhöhen  
+Links → Zurückspulen (falls aktiviert in den Optionen)  
 
 Drücke Select um einen Kredit in FBA und Mame hinzuzufügen.
-Falls dein Hotkey in Mame Select ist, musst du R1 + Start drücken um das Spiel zu beenden (da Select bereits belegt ist um Münzen zu erhalten). 
+Falls dein Hotkey in Mame Select ist, musst du *R1* + *Start* drücken um das Spiel zu beenden (da Select bereits belegt ist um Münzen zu erhalten). 
 
-Du kannst das Retroarch Konfigurationsmenü öffnen indem du den *Hotkey* + *B* drückst. Wenn du Retroarch konfigurieren und speichern willst, kannst du „Einstellungen speichern beim Beenden“ (Save Settings on Exit) wählen im Retroarch Menü. Dies führt dazu, dass deine gesamte Konfiguration die zu im rgui vorgenommen hast gespeichert wird.
-
-
-### <a name='updates'></a>V - Updates
-The recalbox update can be done in the frontend menu. Configure the wifi or plug an ethernet cable on the recalbox, press Start and select "SYSTEM SETTINGS" with A, then "UPDATES" and "START UPDATE".
-
-After the update, the system will reboot.
+Du kannst das Retroarch Konfigurationsmenü öffnen indem du den **Hotkey** + **B** drückst. Wenn du Retroarch konfigurieren und speichern willst, kannst du „Einstellungen speichern beim Beenden“ (Save Settings on Exit) wählen im Retroarch Menü. Dies führt dazu, dass deine gesamte Konfiguration die zu im rgui vorgenommen hast gespeichert wird.
 
 
-## <a name='network'></a>VI - Network features
-If you configured the wifi or plugged an Ethernet cable on the recalbox, it shares files on your local network. On your computer, got to Network on Windows explorer, and select the recalbox :
+## <a name='updates'></a>V - Updates
+Ein (vorhandenes) recalbox Update kann über das recalbox (Frontend) Menü installiert werden. Stelle sicher, dass du über Wifi oder Ethernet mit dem Internet verbunden bist. Drücke Start und wähle **SYSTEM EINSTELLUNGEN** mit *A*, dann navigiere zu **UPDATES** und **START UPDATE**. Ist ein Update vorhanden, wird dieses nun installiert.
+
+Nach einem erfolgreichen Update wird das System neugestartet.
+
+
+## <a name='network'></a>VI - Netzwerkfunktionen
+Wenn du Wifi konfiguriert oder ein Ethernetkabel mit deiner recalbox verbunden hast, werden gewisse Daten mit deinem lokalen Netzwerk geteilt. Um Zugriff auf die Daten zu erhalten navigiere an deinem Computer zu „Netzwerk“ im Windows Explorer und wähle die recalbox aus.
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1.jpg)
 
-If you don't see the recalbox in your network, try to type **\\\\RECALBOX** in the explorer address bar. If it doesn't work, go in the recalbox menu, __NETWORK SETTINGS__ and note the ip.
-Then type your ip in the explorer address bar, for example **\\\\192.168.1.30**
+Wenn die recalbox nicht sichtbar ist in deinem Netzwerk, versuche es indem du **\\\\RECALBOX** in die Windows Explorer Adressleiste eintippst und mit Enter bestätigst. Falls das nicht funktioniert, öffne das recalbox Menü, navigiere zu __NETZWERK EINSTELLUNGEN__ und notiere die IP Adresse deiner recalbox. Danach kannst du anstelle von **\\\\RECALBOX** die IP Adresse in die Windows Explorer Adressleiste eingeben, z.B. **\\\\192.168.1.30**.
 
-You can access all recalbox shared folders :
+Du hast nun Zugriff auf alle freigegebenen recalbox Ordner:
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2.jpg)
 
 
-### <a name='network-add'></a>A - Add your games
-Just copy the files in the corresponding folder. You can use either *.zip* files or uncompressed roms.
+### <a name='network-add'></a>A - Eigene Spiele hinzufügen
+Kopiere deine Spiel-Dateien in den jeweiligen Emulator - Ordner. Die Ordner sind folgendermassen benannt (gb = GameBoy, n64 = Nintendo 64, gbc = GameBoy Color usw.). Achte darauf, dass die Endungen der Spiel-Dateien dem jeweiligen Emulator entsprechen. Ein Emulator wird im Frontend sichtbar sobald ein Spiel dem Ordner hinzugefügt wurde. Du kannst entweder .zip – Dateien oder unkomprimierte Roms verwenden.
 
-Don’t hesitate to talk about your favorite games in the recalbox forum !
-http://blog.recalbox.fr/forums/
+Diskutiere im recalbox Forum über deine Spielfavoriten: http://blog.recalbox.fr/forums/
 
-### <a name='network-scummvm'></a>B - Scummvm games
-When you add a Scummvm game, it must be an uncompressed folder. In this folder, you will have to add a single file, named [gameshortname].scummvm
+### <a name='network-scummvm'></a>B - ScummVM Spiele
+Wenn du ein ScummVM Spiel hinzufügst musst du zwingend darauf achten, dass es ein unkomprimierter Ordner ist. In diesen Ordner fügst du eine einzelne Datei ein, die [SpielKurzname].scummvm genannt wird.
 
-You can find shortnames for all supported games at http://scummvm.org/compatibility/
+Du kannst die Kurznamen für alle unterstützten Spiele finden auf http://scummvm.org/compatibility/
 
-For example, if you copied the folder "Broken Sword 1" in the scummvm directory. In this folder create a file nammed sword1.scummvm
+Beispiel: Wenn du den Ordner “Broken Sword 1” im ScummVM Verzeichnis anlegst, füge dort eine Datei namens sword1.scummvm ein. 
 
-Your game will appear in the frontend, and you will be able to change it's metadata if you want to display a good name. 
+Dein Spiel erscheint nun im Frontend (ES) und du kannst die zugehörigen Metadaten anpassen um z.B. einen gut lesbaren Namen einzufügen. 
 
-### <a name='network-screenshots'></a>C - Screenshots
-Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in the "screenshots" directory, you can access on the network.  
-Share your best screenshots with us on http://blog.recalbox.com/forums/
+### <a name='network-screenshots'></a>C - Screenshots (Bildschirmfotos)
+Drücke den **Hotkey** + **L1** im jeweiligen Emulator um einen Screenshot aufzunehmen. Die .png – Datei wird im *screenshots* Verzeichnis abgelegt, welches über das Netzwerk erreichbar ist.
+  
+Teile deine besten Screenshots mit uns auf http://blog.recalbox.com/forums/
 
-### <a name='saves'></a>D - Save your saves
-The *sauvegardes* folder share contains all saves and saved states. You can copy all the files if you want to secure them.
+### <a name='saves'></a>D - Sichere deine gespeicherten Spielstände
+Der *sauvegardes* Ordner enthält die gespeicherten Spielstände aller von dir benutzen Emulatoren. Du kannst diese Daten an einen sicheren Ort (z.B. dein Computer) kopieren damit du ein Backup deiner Spielstände hast.
 
 ## <a name='kodi'></a>VII - Kodi Media Center
-By pressing X button on your controller, you can launch Kodi Media Center, aka XBMC. You can also access Kodi by pressing start and launching it from the menu.
+Das Kodi Media Center (früher: XBMC) wird über die Taste *X* auf deinem Controller geöffnet. Du kannst Kodi auch über das recalbox Menü öffnen (Taste Start um in das Menü zu gelangen).
 
-To quit Kodi, select "QUIT" in the program, and you will come back to recalboxOS.
+Um Kodi zu beenden, gehe im Programm auf **Quit** (Exit). Kodi wird nun heruntergefahren und recalboxOS erscheint.
 
-## <a name='trouble'></a>VIII - Troubleshooting
+## <a name='trouble'></a>VIII - Problemlösungen
 
-### <a name='trouble-controllers'></a>A - Controllers :
+### <a name='trouble-controllers'></a>A - Controller
 
-- The PS3 controller is blinking but does not associate   
-Plug a controller on the recalbox and wait 10 seconds. You can now unplug the controller and press the Home button.
+- PS3 Controller blinkt, verbindet sich aber nicht:
+Verbinde den Controller per Kabel mit der recalbox und warte ca. 10 Sekunden. Du kannst das Kabel nun entfernen und den Home Knopf auf dem Controller betätigen. Der Controller sollte sich nun verbinden.
 
-- The PS3 controller seems dead  
-You must reset the controller by pressing a little button behind the controller in a little hole, with a paperclip.
-
-### <a name='trouble-other'></a>B - Other
-
-- Black border, image too big  
-Use your tv remote to find the image menu, and set the image size to *1:1 pixel* or *full*.  
-If it doesn't work, try to activate the overscan in the recalbox menu **System Settings**.  
-See [[Overscan settings|Overscan-settings-(EN)]] for more information.
+- PS3 Controller scheint defekt zu sein:
+Setze den Controller zurück indem du ein kleiner Knopf auf der Rückseite des Geräts betätigst. Am besten zu benutzt eine Nadel oder Büroklammer um den Knopf zu erreichen (Er befindet sich in einem kleinen Loch).
 
 
-- Black screen on PC monitor
-If you have a black screen on PC monitor (hdmi or dvi) edit the config.txt file (MAJ at start) and remove the line hdmi_drive=2  
-More info in [[Mini HowTo - Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]  
+### <a name='trouble-other'></a>B - Sonstiges
+
+- Schwarze Ränder, Bild ist zu gross:
+Öffne das TV Bildmenü (mit der TV Fernbedienung) und setze die Bildgrösse auf *1:1 Pixel* oder *Full*. Falls das nicht zum gewünschten Resultat führt, aktiviere die Option *Overscan* im recalbox Menü unter **SYSTEM EINSTELLUNGEN**.
+
+ Siehe [[Overscan settings|Overscan-settings-(EN)]] für mehr Informationen (Nur auf Englisch bis jetzt).
+
+- Schwarzer Bildschirm am PC Monitor:
+Wenn du einen schwarzen Bildschirm am PC Monitor hast (Verbindung per HDMI oder DVI) bearbeite die *config.txt* – Datei (MAJ am Anfang) und entferne die Zeile *hdmi_drive=2* (Auskommentieren funktioniert auch mit #).
+
+ Für mehr Informationen siehe [[Mini HowTo - Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]] (Nur auf Englisch bis jetzt).
 
 
-### <a name='hard-reset'></a>C - Hard reset
-- If you want to reset the system, plug an usb keyboard and press Shift at startup. You can reinstall recalboxOS from here. All your data will be erased.
+### <a name='hard-reset'></a>C - Hard-Reset
+- Wenn du das System (recalboxOS) zurücksetzen willst, verbinde eine USB Tastatur mit deiner recalbox und drücke die Umschalttaste beim Startvorgang. In dem folgenden Menü kannst du recalboxOS neu installieren.
 
-### <a name='root-access'></a>D - Root Access
-- Use the username `root` and the password `recalboxroot` 
-- You can connect through ssh to the recalbox. 
-- You can access a terminal by quitting emulationstation with F4 and then press ALT+F2.
+ **Achtung:** Alle deine Daten werden bei diesem Vorgang gelöscht (Werkszustand).
 
-More info in [[Mini HowTo - Root access on terminal|Root-access-on-terminal-(EN)]]  
+### <a name='root-access'></a>D - Root-Zugriff
+Um Root-Zugriff zu bekommen, logge dich mit folgenden Daten über ein Terminal ein:
+
+- Benutzername: *root*
+- Passwort: *recalboxroot*
+
+Du kannst dich über SSH mit deiner recalbox verbinden (z.B. mit dem Terminal Putty und der IP-Adresse der recalbox). Du kannst auch auf ein anderes Terminal zugreifen indem du EmulationStation mit F4 beendest und danach ALT + F2 drückst.
+
+Mehr Informationen gibt es hier: [[Mini HowTo - Root access on terminal|Root-access-on-terminal-(EN)]] (Nur auf Englisch bis jetzt).
 
 ## <a name='recalbox.conf'></a>IX - recalbox.conf
-The file `recalbox.conf` shared in the samba `system` directory is used to modify other settings that will not appear in the frontend.
-See [[recalbox.conf|recalbox.conf-(EN)]]
+Die Datei `recalbox.conf` welche im samba `system` Verzeichnis liegt wird benutzt um diverse andere Einstellungen vorzunehmen und ist nicht sichtbar im Frontend.
+
+Siehe [[recalbox.conf|recalbox.conf-(EN)]]
