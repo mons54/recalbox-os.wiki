@@ -1,5 +1,5 @@
 #**1. Intro**
-Moonlight is an open source version of NVidia's Gamestream technonology. If your PC meets the requirements, you can stream most of your games to your Recalbox. On the other side, Recalbox reads the pads configuration from EmulationStation and converts it to Moonlight.
+Moonlight is an open source version of NVidia's Gamestream technology. If your PC meets the requirements, you can stream most of your games to your Recalbox. On the other side, Recalbox reads the pads configuration from EmulationStation and converts it to Moonlight.
 
 ## Moonlight features on Recalbox :
 - stream games on your local network or through Internet
