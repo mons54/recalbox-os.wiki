@@ -99,7 +99,7 @@ Wähle **Einen Bluetooth Controller verbinden**:
 
 Es erscheint eine Liste mit erkannten Controllern, einfach Deinen auswählen und schon ist er verbunden ! Jetzt kannst Du ihn konfigurieren, wenn es nicht eh schon ein untertützter Controller ist !
 
-Für **8bitdo** Benutzer, siehe [[8bitdo auf der recalbox|8bitdo-on-recalbox-(DE)]]. 
+Für **8bitdo** Benutzer, siehe [[8bitdo auf der recalbox|8bitdo-on-recalbox-(EN)]]. 
 
 
 #### <a name='configurecontrollers'></a>4 - Controller konfigurieren
