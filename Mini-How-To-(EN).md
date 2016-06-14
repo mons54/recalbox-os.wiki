@@ -23,7 +23,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Retroachievements |Configure-Retroachievements-(EN)]]    
 - [[Convert "iso+cue+track wav/bin" to "bin+cue" |Convert-iso-track-wav-bin-to-bin-cue-(EN)]]
 - [[ATARI ST buttons configuration|ATARI-ST-(EN)]]
-- [[Migrate your scraps from v3 to v4 |Migrate-your-scraps-from-v3-to-v4-(EN)]]
+- [[Migrate your scrapes from v3 to v4 |Migrate-your-scraps-from-v3-to-v4-(EN)]]
 
 #### Emulators
 - [[Change controler mapping in FBA|Change controler mapping in FBA-(EN)]]
