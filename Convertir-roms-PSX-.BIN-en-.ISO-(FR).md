@@ -38,7 +38,7 @@ Si votre rom est en 1 fichier BIN et que vous avez supprimé le .CUE, pas de sou
 ![](http://img15.hostingpics.net/pics/98664320160613030000IsoBuster3.png)
 
 5. Dans la colonne de gauche, clic droit sur la racine [CD], puis Extraire CD <image>    >    Données brutes (*.bin, *.iso)
-http://img15.hostingpics.net/pics/88278920160612205101IsoBuster37.png
+![](http://img15.hostingpics.net/pics/88278920160612205101IsoBuster37.png)
 
 6. Vous donnez un nom à votre fichier d'export, le nom du jeu désiré. Habituellement à cette étape dans les programmes, si vous ne mettez pas d'extension de fichier (*.iso) mais que c'est sélectionné .iso en dessous, votre fichier arrive bien en .iso
 
