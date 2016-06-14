@@ -25,8 +25,10 @@ Nous allons maintenant aborder la conversion des fichiers BIN en ISO. Pour cela 
 2. Fichier > Ouvrir un fichier image
 ![](http://img15.hostingpics.net/pics/85390120160612204825IsoBuster37.png)
 
+
 3. Aller chercher où se trouve le jeu au format BIN/CUE. Moi je les ai classés par jeux parce que c'était le bordel, vous n'êtes pas obligés de les classer ainsi.
 ![](http://img15.hostingpics.net/pics/41683420160612205002Ouvrirunfichierimage.png)
+
 
 4. Comme on ne peut pas sélectionner plusieurs fichiers BIN à incorporer dans IsoBuster, l'astuce est de se servir du fichier CUE, qui lui indexe tous les BIN qui forment le jeu. Mon exemple n'est pas intéressant parce qu'il n'y a qu'1 fichier BIN, mais le principe serait le même avec 3 ou 30 fichiers BIN : on se sert du .CUE
 
@@ -37,8 +39,10 @@ Si votre rom est en 1 fichier BIN et que vous avez supprimé le .CUE, pas de sou
 **4b. Sauf que je viens d'avoir un autre cas avec Rayman, composé de Rayman.bin et Rayman.cue : comme vous pouvez le voir dans la capture ci-dessous, le fichier .cue est beaucoup plus complet et indexe en plus les pistes audio du jeu. Les fichiers *.cue ne sont pas tous aussi complets, mais c'est une bonne habitude de toujours travailler avec le .cue
 ![](http://img15.hostingpics.net/pics/98664320160613030000IsoBuster3.png)
 
+
 5. Dans la colonne de gauche, clic droit sur la racine [CD], puis Extraire CD <image>    >    Données brutes (*.bin, *.iso)
 ![](http://img15.hostingpics.net/pics/88278920160612205101IsoBuster37.png)
+
 
 6. Vous donnez un nom à votre fichier d'export, le nom du jeu désiré. Habituellement à cette étape dans les programmes, si vous ne mettez pas d'extension de fichier (*.iso) mais que c'est sélectionné .iso en dessous, votre fichier arrive bien en .iso
 
