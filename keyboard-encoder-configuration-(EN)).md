@@ -15,7 +15,24 @@ As for now, only the 1st generation of IPAC has been included. If you have a dif
 Recalbox is already configured for the devices
 
 # Key mapping
+## v4.0.0-beta3:
+Key | Player 1 | Player 2
+----|----------|---------
+Up | KEY_UP or KP_8 | KEY_R
+Down | KEY_DOWN or KP_2 | KEY_F
+Left | KEY_LEFT or KP_4 | KEY_D
+Right | KEY_RIGHT or KP_6 | KEY_G
+A | KEY_Z | KEY_E
+B | LEFT_SHIFT | KEY_W
+X | LEFT_ALT | KEY_S
+Y | LEFT_CTRL | KEY_A
+START | KEY_1 | KEY_2
+SELECT | KEY_5 | KEY_6
+L1 | KEY_SPACE | KEY_Q
+R1 | KEY_X | [ or KEY_K
+HOTKEY | KEY_3 or KEY_V | KEY_4 or KEY_L
 
+## v4.0.0-beta2:
 Key | Player 1 | Player 2
 ----|----------|---------
 Up | KEY_UP or KP_8 | KEY_R
