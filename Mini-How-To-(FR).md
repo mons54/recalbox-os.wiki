@@ -25,6 +25,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Jouer en multi-joueurs sur SNES | Jouer-de-3-à-4-joueurs-sur-SNES-(FR)]]
 - [[Retroachievements | Configuration-Retroachievements-(FR)]]
 - [[Convertir iso+cue+ track wav/bin en bin+cue | Convertir iso-track-wav-bin-en-bin-cue-(FR)]]
+- [[Convertir roms PSX .BIN en .ISO | Convertir-roms-PSX-.BIN-en-.ISO-(FR)]]
 - [[Configuration boutons ATARI ST | ATARI-ST (FR)]]
 - [[Migration des données scrap v3.0.0 vers 4.0.0| deplacer-scrap data-3.0.0-vers-4.0.0-(FR)]]
 
