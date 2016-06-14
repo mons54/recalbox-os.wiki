@@ -42,12 +42,11 @@ Si votre rom est en 1 fichier BIN et que vous avez supprimé le .CUE, pas de sou
 Voici une archive contenant les fichiers CUE pour toutes les roms PSX : [cue_and_sbis](http://www.emuparadise.me/Sony_Playstation_ISOs/cues_and_sbis/51948-download)
 
 
-5. Dans la colonne de gauche, clic droit sur la racine [CD], puis Extraire CD <image>    >    Données brutes (*.bin, *.iso)
+5. Dans la colonne de gauche, clic droit sur la racine [CD], puis Extraire CD <image>    >    Données brutes (.BIN, .ISO)
 ![](http://img15.hostingpics.net/pics/88278920160612205101IsoBuster37.png)
 
 
-6. Vous donnez un nom à votre fichier d'export, le nom du jeu désiré. Habituellement à cette étape dans les programmes, si vous ne mettez pas d'extension de fichier (*.iso) mais que c'est sélectionné .iso en dessous, votre fichier arrive bien en .iso
-
+6. Vous donnez un nom à votre fichier d'export, le nom du jeu désiré. Habituellement à cette étape dans les programmes, si vous ne mettez pas d'extension de fichier (.ISO) mais que c'est sélectionné .ISO en dessous, votre fichier arrive bien en .iso
 Avez IsoBuster ce n'est pas le cas, votre fichier n'aura aucune extension de fichier si vous ne l'écrivez pas. Vous pourrez l'ajouter plus tard mais vous pourriez aussi vous y perdre, il est plus simple de bien mettre l'extension .iso dans le nom du fichier :
 ![](http://img15.hostingpics.net/pics/96101020160612205124Extrairelefichier.png)
 
