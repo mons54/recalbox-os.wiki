@@ -62,7 +62,7 @@
 | Linux Kernel (Hardware support) | 4.4 | 4.4 | 4.4 | 4.4 | 3.10 |
 | Internal bluetooth | N/A | N/A | N/A | :x: | N/A |
 | High temperatures issues | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| CEC (kodi remote) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: *2 |
+| HDMI CEC (kodi remote control) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: *2 |
 
 :white_check_mark: Working
 :x: Not working or unplayable
