@@ -1,10 +1,10 @@
 Bonjour à tous,
 
-Un problème récurrent avec les roms pour la PSX est que les fichiers sont plus souvent aux formats .bin et .cue qu'en .iso, et parfois encore des roms au format .BIN.ECM
+Un problème récurrent avec les roms pour la PSX est que les fichiers sont plus souvent aux formats .BIN et .CUE qu'en .ISO, et parfois encore des roms au format .BIN.ECM
 
-L'un des inconvénients de ces fichiers, c'est qu'ils sont souvent plusieurs, 2 ou3 fichiers voire parfois des dizaines, et cela fausse la qualité de la présentation dans l'interface d'EmulationStation : on peut se retrouver avec plusieurs fichiers par jeu, et du coup le nombre total de jeux pour ce système est aussi faussé.
+L'un des inconvénients de ces fichiers, c'est qu'ils sont souvent plusieurs, 2 ou 3 fichiers voire parfois des dizaines, et cela fausse la qualité de la présentation dans l'interface d'EmulationStation : on peut se retrouver avec plusieurs fichiers par jeu, et du coup le nombre total de jeux pour ce système est aussi faussé.
 
-Nous allons développer ici une solution qui fonctionne pour tous ces désagréments et obtenir un seul fichier au format .iso par jeu. Tous les jeux fonctionnent sur ce modèle à condition que les fichiers .bin téléchargés fonctionnent également.
+Nous allons développer ici une solution qui fonctionne pour tous ces désagréments et obtenir un seul fichier au format .ISO par jeu. Tous les jeux fonctionnent sur ce modèle à condition que les fichiers .BIN téléchargés fonctionnent également.
 
 Tout d'abord le fichier ISO est une 'image de disque' en binaire, c'est le format qui nous intéresse car l'intégralité du jeu tient en un seul fichier.
 
@@ -36,7 +36,7 @@ Si votre rom est en 1 fichier BIN et que vous avez supprimé le .CUE, pas de sou
 ![](http://img15.hostingpics.net/pics/69789820160612205039Ouvrirunfichierimage.png)
 
 
-**4b. Sauf que je viens d'avoir un autre cas avec Rayman, composé de Rayman.bin et Rayman.cue : comme vous pouvez le voir dans la capture ci-dessous, le fichier .cue est beaucoup plus complet et indexe en plus les pistes audio du jeu. Les fichiers *.cue ne sont pas tous aussi complets, mais c'est une bonne habitude de toujours travailler avec le .cue
+4b. Sauf que je viens d'avoir un autre cas avec Rayman, composé de Rayman.bin et Rayman.cue : comme vous pouvez le voir dans la capture ci-dessous, le fichier .cue est beaucoup plus complet et indexe en plus les pistes audio du jeu. Les fichiers *.cue ne sont pas tous aussi complets, mais c'est une bonne habitude de toujours travailler avec le .cue
 ![](http://img15.hostingpics.net/pics/98664320160613030000IsoBuster3.png)
 
 Voici une archive contenant les fichiers CUE pour toutes les roms PSX : [cue_and_sbis](http://www.emuparadise.me/Sony_Playstation_ISOs/cues_and_sbis/51948-download)
