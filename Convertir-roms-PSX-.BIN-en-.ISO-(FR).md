@@ -39,6 +39,8 @@ Si votre rom est en 1 fichier BIN et que vous avez supprimé le .CUE, pas de sou
 **4b. Sauf que je viens d'avoir un autre cas avec Rayman, composé de Rayman.bin et Rayman.cue : comme vous pouvez le voir dans la capture ci-dessous, le fichier .cue est beaucoup plus complet et indexe en plus les pistes audio du jeu. Les fichiers *.cue ne sont pas tous aussi complets, mais c'est une bonne habitude de toujours travailler avec le .cue
 ![](http://img15.hostingpics.net/pics/98664320160613030000IsoBuster3.png)
 
+Voici une archive contenant les fichiers CUE pour toutes les roms PSX : [cue_and_sbis](http://www.emuparadise.me/Sony_Playstation_ISOs/cues_and_sbis/51948-download)
+
 
 5. Dans la colonne de gauche, clic droit sur la racine [CD], puis Extraire CD <image>    >    Données brutes (*.bin, *.iso)
 ![](http://img15.hostingpics.net/pics/88278920160612205101IsoBuster37.png)
