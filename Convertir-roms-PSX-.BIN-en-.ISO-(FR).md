@@ -32,11 +32,11 @@ Nous allons maintenant aborder la conversion des fichiers BIN en ISO. Pour cela 
 
 4. Comme on ne peut pas sélectionner plusieurs fichiers BIN à incorporer dans IsoBuster, l'astuce est de se servir du fichier CUE, qui lui indexe tous les BIN qui forment le jeu. Mon exemple n'est pas intéressant parce qu'il n'y a qu'1 fichier BIN, mais le principe serait le même avec 3 ou 30 fichiers BIN : on se sert du .CUE
 
-Si votre rom est en 1 fichier BIN et que vous avez supprimé le .CUE, pas de souci, ça fonctionne en sélectionnant directement le .BIN **
+Si votre rom est en 1 fichier BIN et que vous avez supprimé le .CUE, pas de souci, ça fonctionne en sélectionnant directement le .BIN
 ![](http://img15.hostingpics.net/pics/69789820160612205039Ouvrirunfichierimage.png)
 
 
-4b. Sauf que je viens d'avoir un autre cas avec Rayman, composé de Rayman.bin et Rayman.cue : comme vous pouvez le voir dans la capture ci-dessous, le fichier .cue est beaucoup plus complet et indexe en plus les pistes audio du jeu. Les fichiers *.cue ne sont pas tous aussi complets, mais c'est une bonne habitude de toujours travailler avec le .cue
+4b. Sauf que je viens d'avoir un autre cas avec Rayman, composé de Rayman.bin et Rayman.cue : comme vous pouvez le voir dans la capture ci-dessous, le fichier .cue est beaucoup plus complet et indexe en plus les pistes audio du jeu. Les fichiers .CUE ne sont pas tous aussi complets, mais c'est une bonne habitude de toujours travailler avec le .cue
 ![](http://img15.hostingpics.net/pics/98664320160613030000IsoBuster3.png)
 
 Voici une archive contenant les fichiers CUE pour toutes les roms PSX : [cue_and_sbis](http://www.emuparadise.me/Sony_Playstation_ISOs/cues_and_sbis/51948-download)
