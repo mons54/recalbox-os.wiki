@@ -70,6 +70,9 @@ This is a project led by several members of the community to share all the Perip
 | Zero Delay USB Encoder PC/PS3 controller | :white_check_mark: | v 3.3beta 17 & v4.0.0-dev
 | Zero Delay USB Enconder Remix PC/PS3 controller | :white_check_mark: | v 3.3beta 17 & v4.0.0-dev
 | Trenro Dual PlayStation/PlayStation 2 to PC USB Controller Adapter | :white_check_mark: | v 3.3beta 17 & v4.1.0-dev | Generic USB adapter for 2 PS1/PS2 PAD controllers
+| Sony PlayStation official PAD controller | :white_check_mark: | v 3.3beta 17 & v4.1.0-dev | with Generic USB adapter for 2 PS1/PS2 PAD controllers
+| Sony PlayStation official Dualshock PAD controller | :white_check_mark: | v 3.3beta 17 & v4.1.0-dev | with Generic USB adapter for 2 PS1/PS2 PAD controllers
+| Sony PlayStation Brandery compatible Dualshock PAD controller | :white_check_mark: | v 3.3beta 17 & v4.1.0-dev | with Generic USB adapter for 2 PS1/PS2 PAD controllers
 
 ### Arcade Stick
 | Device | Status | Last tested version | Comment
