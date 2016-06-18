@@ -8,7 +8,7 @@
 | Apple II | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Atari 2600 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Atari 7800 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Atari ST | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Atari ST | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: |
 | CaveStory | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Commodore 64 | :x: | :x: | :x: | :x: | :x: |
 | Dreamcast | :x: | :x: | :x: | :snail: :up: | :white_check_mark: |
