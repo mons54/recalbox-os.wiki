@@ -69,6 +69,7 @@ This is a project led by several members of the community to share all the Perip
 | Official Nintendo Wiimote Classic Controller | :white_check_mark: | v3.3beta17 & v4.0.0-dev | require a bluetooth dongle
 | Zero Delay USB Encoder PC/PS3 controller | :white_check_mark: | v 3.3beta 17 & v4.0.0-dev
 | Zero Delay USB Enconder Remix PC/PS3 controller | :white_check_mark: | v 3.3beta 17 & v4.0.0-dev
+| Trenro Dual PlayStation/PlayStation 2 to PC USB Controller Adapter | :white_check_mark: | v 3.3beta 17 & v4.1.0-dev
 
 ### Arcade Stick
 | Device | Status | Last tested version | Comment
