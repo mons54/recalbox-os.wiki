@@ -17,7 +17,7 @@ Pour compiler recalbox buildroot, installez les dépendances suivantes:
 ```
 sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip default-jre imagemagick
 ```
-Puis clonez le dépôt et sélectionnez la branche unified. Nous utiliserons la variable arch pour spécifier sur quelle version de rpi nous sommes (rpi1 ou rpi2)
+Puis clonez le dépôt et sélectionnez la branche unified. Nous utiliserons la variable arch pour spécifier sur quelle version de rpi nous sommes (rpi1, rpi2 ou rpi3)
 ```
 arch=rpi2
 git clone https://github.com/digitalLumberjack/recalbox-buildroot.git recalbox-buildroot-${arch}
