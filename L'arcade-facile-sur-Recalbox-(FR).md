@@ -16,25 +16,25 @@ Il n'y a que deux principes généraux à comprendre pour utiliser facilement MA
 
 ### Les romsets
 
-Un romset est l'ensemble des différentes roms de jeux émulés par une version donné de MAME.  
-Un romset contient des roms parents qui sont des roms contenant la version 'principale' d'un jeu et des roms clones qui sont des versions 'alternatives' des roms parents. Comme vous vous en doutez, dans la plupart des cas on peut se débarrasser des roms clones pour n'utiliser que les roms principales (appelé parent en arcade)
+Un romset est l'ensemble des différentes roms de jeux émulées par une version donnée de MAME.  
+Un romset contient des roms parents qui sont des roms contenant la version 'principale' d'un jeu et des roms clones qui sont des versions 'alternatives' des roms parents. Comme vous vous en doutez, dans la plupart des cas on peut se débarrasser des roms clones pour n'utiliser que les roms principales (appelées parents en arcade)
 
 La majorité du code utilisé pour faire fonctionner ces roms de jeux est inclus dans l'exécutable de MAME.  Malheureusement, cela veut dire qu'il y a une relation forte et interdépendante entre une version de MAME et les versions des roms de jeux : quand une nouvelle version de MAME sort, il est parfois nécessaire pour les développeurs de mettre à jour les roms de jeux pour qu'elles fonctionnent parfaitement avec la nouvelle version de l'émulateur.
 
 Pour dire les choses simplement : si vous utilisez une version précise de l'émulateur MAME, par exemple la version 0.78, vous devez récupérer et utiliser la version 0.78 du romset. Certains jeux d'un autre romset peuvent marcher avec votre version 0.78 de MAME mais **le seul moyen d'être absolument sûr que la grande majorité des jeux fonctionnent, est de toujours utiliser une version de MAME avec le romset de même version**.
 
-Pour des version récentes de MAME (comme celle utilisée par fba_libretro) il y a de moins en moins de roms de jeux mises à jour et il est parfois possible  d'utiliser un romset plus ancien et d'avoir tout de même la plupart de jeux jouables.
+Pour des version récentes de MAME (comme celle utilisée par fba_libretro) il y a de moins en moins de roms de jeux mises à jour et il est parfois possible d'utiliser un romset plus ancien et d'avoir tout de même la plupart des jeux jouables.
 
 ### BIOS / Drivers
 
-Certains roms de jeux d'un romset peuvent nécessiter des fichiers de BIOS, le cas le plus connu étant les jeux neogeo. Utilisons ceux ci comme exemple :  
+Certaines roms de jeux d'un romset peuvent nécessiter des fichiers de BIOS, le cas le plus connu étant les jeux neogeo. Utilisons ceux ci comme exemple :  
 Si vous voulez utiliser des jeux neogeo, vous allez devoir copier le fichier de BIOS/driver (dans ce cas neogeo.zip) dans le même répertoire que la rom du jeu. C'est tout !
 
-Bien sûr si vous utilisez des sous répertoires pour vos jeux (genre ou hardware par exemple), vous devrez copier les fichiers de BIOS dans chaque répertoire contenant des jeux qui les nécessitent. **Etant donné que ces fichiers de BIOS sont plutôt petits en taille, il est plus simple de les copier tous dans chacun de vos sous-répertoire.**
+Bien sûr si vous utilisez des sous répertoires pour vos jeux (genre ou hardware par exemple), vous devrez copier les fichiers de BIOS dans chaque répertoire contenant des jeux qui les nécessitent. **Etant donné que ces fichiers de BIOS sont plutôt petits en taille, il est plus simple de les copier tous dans chacun de vos sous-répertoires.**
 
 Où trouver ces fichiers de BIOS me dites vous ? Eh bien c'est plutôt simple : dans votre romset !
 
-Si un jeu ne se lance pas et revient directement à l'écran d'Emulationstation, essayez de trouver le BIOS correspondant et copier le dans le répertoire de votre rom de jeu.
+Si un jeu ne se lance pas et revient directement à l'écran d'Emulationstation, essayez de trouver le BIOS correspondant et copiez-le dans le répertoire de votre rom de jeu.
 
 
 ## L’émulation arcade sur Recalbox
@@ -62,7 +62,7 @@ Suivez le document [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/
 ## Configurons votre recalbox !
 
 Tout d'abord téléchargez les full romsets pour les deux émulateurs : romset 0.78 pour mame et romset 0.167 pour fba_libretro (éventuellement le romset 0.161 devrait fonctionner sans problème).  
-Si vous ne trouvez par le romset dans la version, une version supérieure peut être téléchargée, mais elle devra être "compatibilisée" en suivant les étapes de https://github.com/recalbox/recalbox-os/wiki/V%C3%A9rifier-la-version-de-vos-roms-avec-clrmamepro-%28FR%29
+Si vous ne trouvez par le romset dans la version, une version supérieure peut être téléchargée, mais elle devra être rendue compatible en suivant les étapes de https://github.com/recalbox/recalbox-os/wiki/V%C3%A9rifier-la-version-de-vos-roms-avec-clrmamepro-%28FR%29
 
 Vous préféreriez surement télécharger chaque jeu un par un car les full romsets ont une taille plutôt énorme, mais il est rarement facile de trouver des roms individuelles et d'être sûr qu'elles sont dans la bonne version.  
 Les full romsets sont le seul moyen sûr d'éviter les prises de tête !
