@@ -3,6 +3,11 @@ In order to select a fixed ip for your recalbox, you will have to edit the file 
 [Get a root access](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) and edit the file with : 
 `nano /etc/network/interfaces`
 
+For a permanently solution you must edit the interfaces.base file. And before you can edit this file you must remount the file system as rw. So try this commands:
+`mount -o remount,rw /`
+`nano /etc/network/interfaces`
+
+
 Search the line containing the interface you want to modify (ethX for ethernet, wlanX for wifi) : 
 ```
 auto eth0
