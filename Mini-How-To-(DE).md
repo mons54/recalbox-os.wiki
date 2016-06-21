@@ -67,7 +67,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[NOOBS Bildschirm überspringen|NOOBS-Bildschirm-überspringen-(DE)]]
 - [[Sicherungskopie deiner Scrapes|Sicherungskopie-deiner-Scrapes-(DE)]]
 - [[SD-Karte klonen|SD-Karte-klonen-(DE)]]
-- [[Scrape deine Spiel emit deinem PC|Scrape-deine-Spiele-mit-deinem-PC-(DE)]]
+- [[Scrape deine Spiele mit deinem PC|Scrape-deine-Spiele-mit-deinem-PC-(DE)]]
 - [[Read-Only-Zugriff auf die recalbox-Partitionen unter Windows|Read-Only-Zugriff-auf-die-recalbox-Partitionen-unter-Windows-(DE)]]
 - [[RPi2: Mehr Leistung an den USB-Ports|RPi2:-Mehr-Leistung-an-den-USB-Ports-(DE)]]
 - [[Recalbox-Manager Web-Oberfläche|Recalbox-Manager-Web-Oberfläche (DE)]]
