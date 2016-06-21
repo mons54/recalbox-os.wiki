@@ -10,9 +10,9 @@ Die recalbox-buildroot git Verzweigungen sind folgendermassen aufgebaut:
 
 ## Recalbox-Updates
 Die Updates für das recalboxOS können über eine von drei Ebenen vorgenommen werden. Dazu muss der Parameter `updates.type` der `recalbox.conf` – Datei folgendermassen konfiguriert werden:
-•	`stable`, 
-•	`beta` oder
-•	`unstable`
+- `stable`, 
+- `beta` oder
+- `unstable`
 
 ## Recalbox-Archiv
 Das Archiv http://archive.recalbox.com/4/ enthält die folgenden Dateien:
@@ -42,4 +42,4 @@ Das Archiv http://archive.recalbox.com/4/ enthält die folgenden Dateien:
         - last -> Link zur aktuellen Instabil-Veröffentlichung
         - recalbox-unstable-build-XXX/ -> Link zu den täglichen Instabil-Versionen (Siehe Datum).
 
-Der Parameter `system.updates.version` definiert den Verzeichnispfad in dem das Update gesucht wird. Danach wird die `recalbox.version` – Datei in jedem Verzeichnis verglichen mit der lokalen (Auf deiner recalbox) `recalbox.version` Datei.
+Der Parameter `system.updates.version` definiert den Verzeichnispfad in dem das Update gesucht wird. Danach wird die `recalbox.version` – Datei in jedem Verzeichnis verglichen mit der lokalen (Auf deiner recalbox) `recalbox.version` - Datei.
