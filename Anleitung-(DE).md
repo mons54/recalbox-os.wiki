@@ -35,9 +35,10 @@ http://www.recalbox.com
 - V - [Updates](#updates)
 - VI - [Netzwerkeigenschaften](#network)
  - A - [Eigene Spiele hinzufügen](#network-add)
- - B - [ScummVM Spiele](#network-scummvm)
- - C - [Screenshots (Bildschirmfotos)](#network-screenshots)
- - D - [Sichere deine gespeicherten Spielstände](#saves)
+ - B - [Arcade Spiele] (#network-arcade)
+ - C - [ScummVM Spiele](#network-scummvm)
+ - D - [Screenshots (Bildschirmfotos)](#network-screenshots)
+ - E - [Sichere deine gespeicherten Spielstände](#saves)
 - VII - [Kodi Media Center](#kodi)
 - VIII - [Problemlösungen](#trouble)
  - A - [Controller](#trouble-controllers)
@@ -290,7 +291,11 @@ Kopiere deine Spiel-Dateien in den jeweiligen Emulator - Ordner. Die Ordner sind
 
 Diskutiere im recalbox Forum über deine Spielfavoriten: http://blog.recalbox.fr/forums/
 
-### <a name='network-scummvm'></a>B - ScummVM Spiele
+### <a name='network-arcade'></a>B - Arcade Spiele
+Wenn du ein Arcade Spiel zu deiner recalbox hinzufügen möchtest, solltest du die Kurzanleitung [[Einfache Arcade auf der Recalbox|Einfache-Arcade-auf-der-Recalbox-(DE)]] lesen und lernen wie das [[Prüfen von ROM-Versionen mit clrmamepro|Prüfen-von-ROM-Versionen-mit-clrmamepro-(DE)]] funktioniert.
+Danach kannst du das [[Neogeo UniBIOS|Neogeo-UniBIOS-(DE)]] aktivieren um mehr Optionen für deine Spiele zu erhalten.
+
+### <a name='network-scummvm'></a>C - ScummVM Spiele
 Wenn du ein ScummVM Spiel hinzufügst musst du zwingend darauf achten, dass es ein unkomprimierter Ordner ist. In diesen Ordner fügst du eine einzelne Datei ein, die [SpielKurzname].scummvm genannt wird.
 
 Du kannst die Kurznamen für alle unterstützten Spiele finden auf http://scummvm.org/compatibility/
@@ -299,12 +304,12 @@ Beispiel: Wenn du den Ordner “Broken Sword 1” im ScummVM Verzeichnis anlegst
 
 Dein Spiel erscheint nun im Frontend (ES) und du kannst die zugehörigen Metadaten anpassen um z.B. einen gut lesbaren Namen einzufügen. 
 
-### <a name='network-screenshots'></a>C - Screenshots (Bildschirmfotos)
+### <a name='network-screenshots'></a>D - Screenshots (Bildschirmfotos)
 Drücke den **Hotkey** + **L1** im jeweiligen Emulator um einen Screenshot aufzunehmen. Die .png – Datei wird im *screenshots* Verzeichnis abgelegt, welches über das Netzwerk erreichbar ist.
   
 Teile deine besten Screenshots mit uns auf http://blog.recalbox.com/forums/
 
-### <a name='saves'></a>D - Sichere deine gespeicherten Spielstände
+### <a name='saves'></a>E - Sichere deine gespeicherten Spielstände
 Der *sauvegardes* Ordner enthält die gespeicherten Spielstände aller von dir benutzen Emulatoren. Du kannst diese Daten an einen sicheren Ort (z.B. dein Computer) kopieren damit du ein Backup deiner Spielstände hast.
 
 ## <a name='kodi'></a>VII - Kodi Media Center
