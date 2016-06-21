@@ -12,7 +12,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Füge ein System BIOS hinzu|Füge-ein-System-BIOS-hinzu-(DE)]]
 - [[Multi-Disc-Management in PS1 Spielen|Multi-Disc-Management-in-PS1-Spielen-(DE)]]
 - [[Bezeichnungen in ROM Namen|Bezeichnungen-in-ROM-Namen-(DE)]]
-- [[Neogeo UniBIOS|Neogeo-UniBIOS-(DE)]]
+- [[NeoGeo UniBIOS|NeoGeo-UniBIOS-(DE)]]
 - [[Wie benutzt man die .mcr Speicherdatei (von ePsxe) mit Retroarch PSX|Wie-benutzt-man-die-.mcr-Speicherdatei-(von-ePsxe)-mit-Retroarch-PSX-(DE)]]
 - [[Installieren von Cave Story|Cave-Story-(DE)]]
 - [[Spielen von Doom mit PRBOOM|PRBOOM-(DE)]]
