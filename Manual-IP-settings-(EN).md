@@ -4,8 +4,8 @@ In order to select a fixed ip for your recalbox, you will have to edit the file 
 `nano /etc/network/interfaces`
 
 For a permanently solution you must edit the interfaces.base file. And before you can edit this file you must remount the file system as rw. So try this commands:
-`mount -o remount,rw /
-nano /etc/network/interfaces.base`
+`mount -o remount,rw /`
+`nano /etc/network/interfaces.base`
 
 
 Search the line containing the interface you want to modify (ethX for ethernet, wlanX for wifi) : 
