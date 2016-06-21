@@ -56,7 +56,7 @@
 - [[recalboxOS im Detail|recalboxOS-im-detail-(DE)]]
 - [[Veröffentlichungen|Veröffentlichungen-(DE)]]
 - [[Fehler melden|Fehler melden-(DE)]]
-- [[Mini How-To|Mini-How---To-(DE)]]
+- [[Mini How-To|Mini-How-To-(DE)]]
 - [[Peripherie - Kompatibilität|Peripherie - Kompatibilität-(DE)]]
 - [[Credits|Credits-(DE)]]
 
