@@ -56,7 +56,7 @@
 
 | Others not fully working | RPI 0 | RPI 1 | RPI 2 | RPI 3 | Odroid XU4 |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
-| Gamepad : Wiimote Classical Controller Extension | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| Gamepad : Wiimote and Wiimote Classical Controller Extension | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Gamepad : xinmo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Boot animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Linux Kernel (Hardware support) | 4.4 | 4.4 | 4.4 | 4.4 | 3.10 |
