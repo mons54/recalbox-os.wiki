@@ -1,4 +1,4 @@
-piFBA, libretro_fba et iMame4all acceptent tous des versions de roms différentes.
+iFBA, libretro_fba et iMame4all acceptent tous des versions de roms différentes.
 Pour savoir si vos roms sont compatibles, vous pouvez utiliser clrmamepro.
 
 Ce logiciel va utiliser un fichier .dat qui contient les informations des roms pour une version donnée, et va vérifier si vos roms correspondent. Il utilise crc sur tous les fichiers dans des archives .zip, et vous dira quels sont les fichiers manquants ou ne correspondants pas.
@@ -6,9 +6,14 @@ Ce logiciel va utiliser un fichier .dat qui contient les informations des roms p
 Premièrement récupérez le fichier .dat correspondant à l'émulateur que vous souhaitez utiliser :
 
 - piFBA : https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/fba_029671_od_release_10_working_roms.dat
-- iMame4All : https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/imame4all.dat
+- iMame4All : https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/imame4all.dat    
+- Fba 0.2.97.37 : https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat   
 
-Puis téléchargez et installez clrmamepro  http://mamedev.emulab.it/clrmamepro/ (fonctionne dans wine) et chargez votre fichier .dat dans la section « **Profiler** ».
+Télcharger ClrmamePro : 
+Utilisateur windows : http://mamedev.emulab.it/clrmamepro/ (fonctionne dans wine pour les utilisateurs linux)   
+Utilisateur MacOS X : http://www.emulab.it/, une version en beta est disponible.   
+    
+Chargez votre fichier .dat dans la section « **Profiler** ».
 
 Allez dans **Settings** et définissez le « rom path » vers votre répertoire contenant vos roms.
 
