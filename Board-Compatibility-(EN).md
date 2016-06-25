@@ -1,5 +1,7 @@
 ### Version 4.1 (still in development)
 
+see the legend below
+
 | Software | RPI 0 | RPI 1 | RPI 2 | RPI 3 | Odroid XU4 |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
 | Amiga 1200 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -32,7 +34,7 @@
 | Neo Geo Pocket B&W | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Neo Geo Pocket Color | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Nintendo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Nintendo 64 | :x: | :x: | :white_check_mark: :up: | :white_check_mark: | :white_check_mark: |
+| Nintendo 64 | :x: | :x: | :white_check_mark: :up: :last_quarter_moon: | :white_check_mark: :last_quarter_moon: | :white_check_mark: |
 | Odyssey 2 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | PC (DosBox) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | PC Engine | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -64,10 +66,12 @@
 | High temperatures issues | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | HDMI CEC (kodi remote control) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: *2 |
 
-:white_check_mark: Working
-:x: Not working or unplayable
-:snail: Low performances but playable
-:up: require overclocking
+* :white_check_mark: Working
+* :last_quarter_moon: lower performances for some games on this board
+* :snail: Low performances but playable
+* :x: Not working or unplayable
+* :up: require overclocking
+* :white_check_mark: > :last_quarter_moon: > :snail: > :x:
 
 *1 : imame4all - romset 0.37b5
 
