@@ -10,8 +10,8 @@ To do this, follow this steps:
 ![USB Stick not plugged in](http://s32.postimg.org/g8ye7b1f9/df_h_without_usb_plugged_in.png)  
 5. Plug in your USB Stick into your Raspberry Pi and execute `df -h` again to find the newly mounted partition
 ![USB Stick plugged in](http://s32.postimg.org/ubpvqb6k5/df_h_with_usb_plugged_in.png)  
-6. In this case, the USB Stick was mounted on `/media/usb0`.  
-7. To copy your roms execute the following command:  `cp -r /media/usb0/share /recalbox/` and wait until is finished.
-![cp command](http://s32.postimg.org/cyhw0bnxx/cp_command.png)  
+In this case, the USB Stick was mounted on `/media/usb0`.  
+6. To copy your roms execute the following command:  `cp -rv /media/usb0/share /recalbox/` and wait until is finished.
+![cp command](https://s31.postimg.org/kr5z69r4r/copy_command.png)  
 Depending on the amount of roms you are copying, it may take a while. You will see the `#` symbol when it's done.  
 8. Finally, type `reboot`
