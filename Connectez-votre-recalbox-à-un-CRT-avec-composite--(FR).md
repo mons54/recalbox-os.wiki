@@ -7,7 +7,7 @@ De plus, le type de câble nécessaire n'étant  pas vraiment  répandu, il est 
 
 Attention pour recalbox 4.0.0 vous [devez passer la partition en écriture](https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-%28FR%29)
 
-Modifiez le fichier /boot/config.txt en **commentant toutes les lignes commençant par `hdmi_`**, et ajoutant le sdtv_mode supporté:
+Modifiez le fichier /boot/config.txt en **commentant toutes les lignes commençant par `hdmi_`** avec le symbole `#`, et ajoutant le sdtv_mode supporté:
 ```
 sdtv_mode=0    Normal NTSC   
 sdtv_mode=1    Japanese version of NTSC – no pedestal  
