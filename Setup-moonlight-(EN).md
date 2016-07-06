@@ -7,7 +7,7 @@ Moonlight is an open source version of NVidia's Gamestream technology. If your P
 - up to 1080p/60fps
 - hardware accelereated H264 decoding on any version of the Raspberry Pi
 - supports keyboard and mouse
-- up to GFE 2.10 (GFE 2.11 is not yet supported)
+- up to GFE 2.11
 
 ## Requirements
 Recalbox and PC requirements to enjoy Moonlight :
@@ -30,7 +30,7 @@ Recalbox 4.0.0 introduces new features for Moonlight :
 * Recalbox 4.0.0-beta2 support of moonlight is really much improved compared to 4.0.0-beta1. Make sure your upgraded
 * the "configuration-less" setup works reliably only if you have juste 1 PC compatible with gamestream. Otherwise, you'll have to specify the IP address of your gamestream Host in the configuration file
 * It can happen IPv6 is used instead of IPv4. Turn off IPv6 on windows
-* GFE 2.10 + Recalbox 4.0.0-beta1 seem not to be doing well together yet. Prefer GFE 2.9 if possible
+* Always use the latest recalbox version. 4.0.0-beta4 brought GFE 2.11 support
 * If you're stuck on pairing : delete /recalbox/share/system/configs/moonlight/keydir, unpair all devices in GFE, log in to you NVidia account, and try pairing again
 
 **Pad configuration** : if your pad doens't respond like expected in moonlight, please remap it in EmulationStation and try again
