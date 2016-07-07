@@ -6,14 +6,14 @@ Activer le mode Pixel Perfect qui consiste à obtenir le rendu exact des jeux su
 ## Etapes
 1. Aller dans le menu principal d'Emulation Station : Bouton "Start" sur l'écran d'accueil
 2. Se rendre dans la section "Game Settings"
-3. Au niveau de l'entrée "Shader set", selectionner "Scanlines" ou "Retro" en valeur
+3. Au niveau de l'entrée "Shader set", sélectionner "Scanlines" ou "Retro" en valeur
 4. Activer l'option "Integer Scale (Pixel Perfect)" à On
 Done !
 
 **Attention !**
-Dans ce mode, l'image ne peux plus être en plein écran
+Dans ce mode, l'image ne peut plus être en plein écran.
 
-configuration dans le menu principal d'Emulation Station
+Configuration dans le menu principal d'Emulation Station
 
 <a href="http://en.zimagez.com/zimage/pixelperfectesmenu.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/avatar/pixelperfectesmenu.png" alt="Photo hosted by zimagez.com" /></a>
 
