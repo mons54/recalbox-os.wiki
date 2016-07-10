@@ -56,3 +56,5 @@ Appuyez maintenant sur **Echap**, sur **:**,sur **wq**, et finalement sur **Entr
 
 Vous pouvez maintenant **redémarrer**.
 
+Depuis recalbox 4.0.0 le système de stockage sur support amovible est géré directement dans emulationstation.
+Consulter ce tutoriel : https://github.com/recalbox/recalbox-os/wiki/Utiliser-un-p%C3%A9riph%C3%A9rique-USB-de-stockage-sur-recalbox-(FR)
