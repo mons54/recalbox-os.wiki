@@ -2,7 +2,7 @@ If your OS doesn't allow you to directly copy your roms to your SD Card, you can
 
 To do this, follow this steps:
 
-1. Format your USB Stick to FAT32, NTFS or EXT4.  
+1. Format your USB Stick to FAT32, NTFS or EXT4. exFAT compatible since Recalbox 4.1.
 2. Create a folder on your USB Stick called `share`, one inside the share-folder called `roms` and copy your rom folders (full of roms) from your Computer to the rom folder you just created on the USB Stick.
 ![folder structure](http://s32.postimg.org/ut0q6mhv9/directory_structure.png)  
 3. [Get root access on your Recalbox](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-(EN))  
