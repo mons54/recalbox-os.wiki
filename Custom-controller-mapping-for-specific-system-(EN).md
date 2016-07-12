@@ -6,7 +6,11 @@ This method may only work since Recalbox 4 (to be verified).
 
 This method is the easiest one. It will allow you to re-use the buttons you already configured in EmulationStation but just change their assignment.
 
-First start by loading any game for the system. Then open the libretro menu by using *Hotkey + B*. Go in *Quick Menu > Controls*. Here you can assign different buttons for the system's controls. When you have finished don't forget to select *Save Core Remap File* or your configuration will be lost when you quit this game. You can also choose to save a game-specific remap file if you want to.
+* Start by loading any game for the system.
+* Open the libretro menu by using *Hotkey + B*.
+* Go in *Quick Menu > Controls*.
+* Here you can assign different buttons for the system's controls.
+* When you have finished don't forget to select *Save Core Remap File* or your configuration will be lost when you quit this game. You can also choose to save a game-specific remap file if you want to.
 
 ## Changing the complete libretro controller configuration
 
