@@ -2,7 +2,7 @@ There are two ways to customize the controller configuration for specific system
 
 ## Changing the assignment of RetroPad buttons to the system's controller buttons
 
-This method may only work since Recalbox 4.
+This method may only work since Recalbox 4 (to be verified).
 
 This method is the easiest one. It will allow you to re-use the buttons you already configured in EmulationStation but just change their assignment.
 
