@@ -9,9 +9,13 @@ As a general rule:
 
 The Recalbox comes with a default root password. Up to version 4.0.0 it is possible to change the root password by doing the following, from a command prompt:
 * Remount the / partition in read-write mode
+
     mount -o remount,rw /
+
 * Change the root password
+
     passwd
+
 Please note that you will have to redo this operation after an update, as updating the Recalbox overwrites files and reset the root password to its default value.
 Version 4.1 and above should get rid of the default password.
 
