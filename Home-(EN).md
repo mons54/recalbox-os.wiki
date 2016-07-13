@@ -6,8 +6,7 @@
 **recalboxOS** uses many awesome existing components, like [EmulationStation2](https://github.com/Aloshi/EmulationStation) as frontend, [piFBA](https://github.com/digitalLumberjack/pifba) and [Retroarch](https://github.com/libretro/RetroArch) as emulators, [RaspberryPI NOOBS](https://github.com/raspberrypi/noobs) as installation/recovery system.
 
 **recalboxOS** can be resumed to a single word : EASY. We want to provide a very user friendly system. No file configuration, no ssh terminal. Install and play.  
-But we also provide an all in one configuration file, named recalbox.conf, that provide fine configuration of all emulators !
-
+But we also provide an all in one configuration file, named [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29) , that provides fine configuration of all emulators !
 
 ### FEATURES ###
 
