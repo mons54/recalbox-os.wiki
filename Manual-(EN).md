@@ -76,7 +76,9 @@ You can then unplug the power cable. _(Best Practice: wait for green/orange ligh
 ## <a name='configuration'></a>II - Configuration
 
 ### <a name='controllers'></a>A - Controllers
-_PS3 Dualshock_ and _Xbox 360_ controllers are supported wireless. Many **USB** and **Bluetooth** controllers are supported too. For more information see the [peripheral compatibility list](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29) Note: By default the PS3 controller is selected in the config. If you are using other controller it may be necessary to de-select the PS3 and Select the controller you are using, save the config & reboot. Find your controller below for more specifics. 
+Wired and wireless _PS3 Dualshock_ and _Xbox 360_ controllers are supported. Many **USB** and **Bluetooth** controllers are supported too. For more information see the [peripheral compatibility list](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-%28EN%29) 
+
+**Note:** By default the PS3 controller is selected in the config. If you are using other controllers it may be necessary to de-select the PS3 controller, select the controller you are using, save the config & reboot. Find your controller below for more specifics. 
 
 #### <a name='ps3controllers'></a>1 - PS3 controllers
 You must have a bluetooth dongle to use a PS3 wireless controller.
@@ -96,12 +98,15 @@ Remember that the configuration of the controllers in recalbox is based on the S
 | △ | X |
 
 #### <a name='xboxcontrollers'></a>2 - XBox 360 controllers
-XBox 360 Wireless controllers need a specific wireless receiver.  
-If you have a XBox 360 wired or wireless, activate the [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) to have the best support possible.
 
-To enable 360 controllers you need to adjust the recalbox.conf file. To do this easily visit the configuration tab by pulling up your recalbox IP address in a browser. 
-First de-select the PS3 controller(default) change `controllers.ps3.enabled=1` to `controllers.ps3.enabled=0`
-Then change the xBox settings from `controllers.xboxdrv.enabled=0` to `controllers.xboxdrv.enabled=1`
+**Note:** XBox 360 Wireless controllers need specific wireless receiver hardware.  
+
+If you have a XBox 360 wired or wireless controller, please activate the `xboxdrv` option in [recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) to have the best out-of-box-support for your controller. 
+
+The easiest way to adjust the recalbox.conf file is to navigate to the recalbox web frontend via a webbrowser (f.e. http://192.168.1.100) and make the following changes in the configuration tab:
+
+* First de-select the PS3 controller(default) change `controllers.ps3.enabled=1` to `controllers.ps3.enabled=0`
+* Then change the xBox settings from `controllers.xboxdrv.enabled=0` to `controllers.xboxdrv.enabled=1`
 
 Then reboot with your controller or wireless receiver plugged in. (It is recommended to "wake up" the controllers before starting the PI")
 
