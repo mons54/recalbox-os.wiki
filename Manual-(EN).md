@@ -97,7 +97,9 @@ Remember that the configuration of the controllers in recalbox is based on the S
 | ⬜ | Y |
 | △ | X |
 
-**Note:** The default **HOTKEY** button is the **PS** button. The one in the middle of your controller.
+**Note:** The default **HOTKEY** button is the **PS** button. The one in the middle of your controller. 
+
+For more info about HOTKEY actions like saving/loading see the [Special commands](https://github.com/recalbox/recalbox-os/wiki/Manual-%28EN%29#b---special-commands) section.
 
 #### <a name='xboxcontrollers'></a>2 - XBox 360 controllers
 
@@ -122,6 +124,8 @@ Remember that the configuration of the controllers in recalbox is based on the S
 | Y | X |
 
 **Note:** The default **HOTKEY** button is the **HOME** button. The big one in the middle of your controller.
+
+For more info about HOTKEY actions like saving/loading see the [Special commands](https://github.com/recalbox/recalbox-os/wiki/Manual-%28EN%29#b---special-commands) section.
 
 #### <a name='btcontrollers'></a>3 - Add a bluetooth controller
 To add a bluetooth controller, set your controller in pairing mode.  
