@@ -10,9 +10,9 @@ So if you have this problem, you can try [minitool partition wizard ](http://www
 
 * Download recalboxOS.zip from the last recalboxOS release at https://github.com/digitalLumberjack/recalbox-os/releases
 
-* Now unzip the _**recalboxOS.zip**_ file directly at the root of your SD card.
+* Now unzip the _**recalboxOS.zip**_ file directly at the root of your SD card. Delete the zip file in case you copied it to the SD card!
 
-* Put the card in your Raspberry Pi, plug the hdmi and the power supply.
+* Put the card in your Raspberry Pi, plug in the hdmi and the power supply.
 
 * The installation starts, **you'll have a recalbox in 5 minutes** ! 
 
