@@ -283,6 +283,8 @@ For each game, you can get the cover art and information about the games you hav
 
 ## <a name='duringgame'></a>IV - During the game
 
+When you are in the game, there are special commands available.
+
 ### <a name='duringgame-saves'></a>A - Saves 
 Emulators bring a very useful feature : save state. A saved state is a quick save of the game, and allows you to reload the game at this point.
 
@@ -291,25 +293,25 @@ With save states, you will never have to seek for a saved point again !
 You can save more than one state per game if you change the save slot.
 
 You can save a state with **Hotkey** + **Y**
+You can load a state with **Hotkey** + **X**
 
 
 ### <a name='duringgame-special'></a>B - Special commands
-When you are in the game, there are special commands available.  
+  
+**Hotkey** + Y → Save State  
+**Hotkey** + X → Load State  
+**Hotkey** + Up → Select Save Slot -1  
+**Hotkey** + Down → Select Save Slot +1  
 
-Press **Hotkey** on the controller and one of the following: 
+**Hotkey** + Start → End Game and Quit To Main Menu
+**Hotkey** + A → Reset Game  
+**Hotkey** + B → Retroarch Menu 
+**Hotkey** + L1 → Screenshot  
+**Hotkey** + Right → Speedup game  
+**Hotkey** + Left → Rewind (if activated in options)  
 
-Y → Save State  
-X → Load State  
-Start → Quit  
-A → Reset Game  
-B → Menu  
-Up → Select Save Slot -1  
-Down → Select Save Slot +1  
-L1 → Screenshot  
-Right → Speedup game  
-Left → Rewind (if activated in options)  
-R2 → Next shader preset  
-L2 → Previous shader preset  
+**Hotkey** + R2 → Next shader preset  
+**Hotkey** + L2 → Previous shader preset  
 
 
 In FBA and Mame, press Select to add a credit.
