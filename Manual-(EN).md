@@ -97,6 +97,8 @@ Remember that the configuration of the controllers in recalbox is based on the S
 | ⬜ | Y |
 | △ | X |
 
+**Note:** The default **HOTKEY** button is the **PS** button. The one in the middle of your controller.
+
 #### <a name='xboxcontrollers'></a>2 - XBox 360 controllers
 
 **Note:** XBox 360 Wireless controllers need specific wireless receiver hardware.  
@@ -118,6 +120,8 @@ Remember that the configuration of the controllers in recalbox is based on the S
 | B | A |
 | X | Y |
 | Y | X |
+
+**Note:** The default **HOTKEY** button is the **HOME** button. The big one in the middle of your controller.
 
 #### <a name='btcontrollers'></a>3 - Add a bluetooth controller
 To add a bluetooth controller, set your controller in pairing mode.  
