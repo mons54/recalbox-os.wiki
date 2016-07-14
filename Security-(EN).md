@@ -46,6 +46,20 @@ Virtual gamepads enables you to use your phone or tablet as a gamepad. If you do
 
     system.virtual-gamepads.enabled=0
 
+# Recalbox Manager
+
+Recalbox comes with a built-in webserver, running on port 80. This server lets you drag and drop files such as roms from your desktop to your recalbox and change the configuration. However, it's also a golden path for an attacker to own your box.
+So if you don't use the Recalbox manager (for example, because you're fine with your config and set of roms, or if you use the samba share for rom upload), you can turn it off in the following way:
+
+    mount -o remount,rw /
+    mv /etc/init.d/S94manager /etc/init.d/ZS94manager
+
+You have to restart to take the change into account. The Recalbox will ignore all /etc/init.d file which are not starting with S&lt;digit&gt;&lt;digit&gt; and will as such not run the manager.
+If you want to turn it back on, simply rename the file to its original name by typing:
+
+    mount -o remount,rw /
+    mv /etc/init.d/ZS94manager /etc/init.d/S94manager
+    shutdown -r now
 
 
 These steps should make your box (and by consequence all devices connected to the same network) a little bit more secure.
