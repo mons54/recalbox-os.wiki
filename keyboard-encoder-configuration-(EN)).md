@@ -15,7 +15,7 @@ As for now, only the 1st generation of IPAC has been included. If you have a dif
 Recalbox is already configured for the devices
 
 # Key mapping
-## v4.0.0-beta3:
+## v4.0.0-beta4:
 Key | Player 1 | Player 2
 ----|----------|---------
 Up | KEY_UP or KP_8 | KEY_R
