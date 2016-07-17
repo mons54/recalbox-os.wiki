@@ -101,7 +101,8 @@ This is a project led by several members of the community to share all the Perip
 | Device | Status | Last tested version | Comment
 | :--------------: | :--------------: | :--------------: | :--------------: |
 |Mayflash SEGA SATURN| :white_check_mark: | 4.0.0 | Need Usbhid |
-|Mayflash NES/SNES   | :white_check_mark: | 4.0.0 | Need Usbhid | 
+|Mayflash NES/SNES  | :white_check_mark: | 4.0.0 | Need Usbhid | 
+|Mayflash N64   | :white_check_mark: | 4.0.0-dev | Analog stick not working | 
 |Retrode | :white_check_mark: | 3.2.11 | Need Usbhid | 
 |[4nes4snes](http://www.raphnet.net/electronique/4nes4snes/index_en.php)| :white_check_mark: | 3.3.0 |  | 
 
