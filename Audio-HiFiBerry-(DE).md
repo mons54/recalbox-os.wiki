@@ -10,7 +10,7 @@ Um dem Raspberry Pi ein hochwertiges Audiosignal zu entnehmen, kann eine HiFiBer
 **Raspberry Pi A und B**
 - DAC Standard version with RCA connectors
 
-Die Eigenschaften der verschiedenen Versionen können unter HiFiBerry.com nachgeschaut werden.
+Die Eigenschaften der verschiedenen Versionen können unter **[hifiberry.com](http://www.hifiberry.com)** nachgeschaut werden.
 Die DAC+ Boards können ohne weiteren Aufwand direkt auf die GPIO Pins gesteckt werden. Diejenigen Pins, die nicht vom DAC+ benötigt werden, können weiterhin für andere Anwendungen benutzt werden. Dazu müssen auf dem DAC+ Board weitere Header angelötet werden. In der Abbildung unten ist ersichtlich welche GPIOs benötigt werden.
  
 Die DAC Version für die Raspberry Modelle A und B hingegen werden auf den P5 Header gesteckt. Dazu muss aber zusätzlich ein 8-Pin Header auf dem Board angelötet werden.
@@ -79,4 +79,4 @@ Diese Skript-Zeile kann nun z.B. in Verbindung mit GPIO Eingängen verwendet wer
 - ```amixer sset 'Master' off``` (An/Aus: on/off)
 - ```amixer sset 'Mic Select' 'Mic1'``` (Gerätenamen (ergeben sich aus den items))
 
-Siehe auch: https://wiki.ubuntuusers.de/amixer/
+Siehe auch: **[wiki.ubuntuusers.de/amixer](https://wiki.ubuntuusers.de/amixer/)**
