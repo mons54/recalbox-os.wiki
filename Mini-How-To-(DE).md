@@ -40,6 +40,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Kodi auf der recalbox|Kodi-auf-der-recalbox-(DE)]]
 - [[Infrarot-Fernbedienung für die recalbox|Infrarot-Fernbedienung-für-die-recalbox-(DE)]]
 - [[Eine komplette Anleitung für die Video Einstellungen|Video-Konfiguration-im-Detail-(DE)]]
+- [[Audio HiFiBerry|Audio-HiFiBerry-(DE)]]
 
 ### Controller
 - [[PS3 Controller|PS3-Controller-Treiber-(DE)]]
