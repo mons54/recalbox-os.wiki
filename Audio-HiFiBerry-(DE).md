@@ -1,13 +1,13 @@
 Um dem Raspberry Pi ein hochwertiges Audiosignal zu entnehmen, kann eine HiFiBerry DAC (Digital-Analog-Converter) Audiocard verwendet werden. Die DACs werden in verschiedenen Versionen angeboten:
 
 *Raspberry Pi A+, B+, 2 und 3*
-DAC+ Light
-DAC+ Standard RCA
-DAC+ Standard Phone
-DAC+ Pro
+- DAC+ Light
+- DAC+ Standard RCA
+- DAC+ Standard Phone
+- DAC+ Pro
 
 *Raspberry Pi A und B*
-DAC Standard version with RCA connectors
+- DAC Standard version with RCA connectors
 
 Die Eigenschaften der verschiedenen Versionen können unter HiFiBerry.com nachgeschaut werden.
 Die DAC+ Boards können ohne weiteren Aufwand direkt auf die GPIO Pins gesteckt werden. Diejenigen Pins, die nicht vom DAC+ benötigt werden, können weiterhin für andere Anwendungen benutzt werden. Dazu müssen auf dem DAC+ Board weitere Header angelötet werden. In der Abbildung unten ist ersichtlich welche GPIOs benötigt werden.
@@ -24,7 +24,6 @@ _dtoverlay=HiFiBerry-dac_
 _dtoverlay=HiFiBerry-dacplus_
 
 Anschließend muss die *_default_* Soundkarte noch ausgewählt werden. Dazu muss die Datei _/etc/asound.conf_ mit folgendem Inhalt erstellt werden:
-
 _pcm.!default {_
 _type hw card 0_
 _}_
