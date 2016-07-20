@@ -67,7 +67,7 @@ First of all, import call from subprocess:
 `from subprocess import call`
 
 Then call the following command (in this example dB is used, the master control is «Digital»):  
-`call(["amixer", "sset", "Digital", "--", str(Deine Gewünschte Lautstärke )+"dB"])`
+`call(["amixer", "sset", "Digital", "--", str(YourDesiredVolume)+"dB"])`
 
 This script line can now, for example, be used in conjunction with GPIO inputs for adjusting the volume by pressing a button.
 
