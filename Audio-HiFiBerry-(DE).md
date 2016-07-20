@@ -12,7 +12,9 @@ Um dem Raspberry Pi ein hochwertiges Audiosignal zu entnehmen, kann eine HiFiBer
 
 Die Eigenschaften der verschiedenen Versionen können unter **[hifiberry.com](http://www.hifiberry.com)** nachgeschaut werden.
 Die DAC+ Boards können ohne weiteren Aufwand direkt auf die GPIO Pins gesteckt werden. Diejenigen Pins, die nicht vom DAC+ benötigt werden, können weiterhin für andere Anwendungen benutzt werden. Dazu müssen auf dem DAC+ Board weitere Header angelötet werden. In der Abbildung unten ist ersichtlich welche GPIOs benötigt werden.
- 
+
+![hifiberry](https://cloud.githubusercontent.com/assets/17233889/16976447/3755fcc8-4e4f-11e6-847b-1233d687ffd7.png)
+
 Die DAC Version für die Raspberry Modelle A und B hingegen werden auf den P5 Header gesteckt. Dazu muss aber zusätzlich ein 8-Pin Header auf dem Board angelötet werden.
 Sobald das DAC Board montiert ist, müssen ein paar wenige Einstellungen in der Software vorgenommen werden, damit alles wie gewünscht funktioniert.
 
