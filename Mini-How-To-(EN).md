@@ -40,7 +40,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Set image size with overscan|Overscan-settings-(EN)]]
 - [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
 - [[Plug any infrared remote control|Infra-red-remote-control-on-the-Recalbox-(EN)]]
-- [[A complete guide about video configuration|Video-configuration-detailed-(EN)]]
+- [[A complete guide about video configuration|Video-configuration-detailled-(EN)]]
 - [[Audio HiFiBerry|Audio-HiFiBerry-(EN)]]
 
 #### Controllers
