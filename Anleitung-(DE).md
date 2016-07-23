@@ -18,7 +18,7 @@ http://www.recalbox.com
     - 8 - [Virtual Gamepads](#virtualgamepads)
  - B - [System-Einstellungen](#system-settings)
 - III - [EmulationStation](#es)
- - A - [Präsentation](#es-pres)
+ - A - [Benutzeroberfläche](#es-pres)
  - B - [Einstellungen](#es-settings)
    - 1 - [System-Einstellungen](#es-settings-sys)
     - 2 - [Spiel-Einstellungen](#es-settings-games)
