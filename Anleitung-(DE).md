@@ -150,7 +150,7 @@ Du brauchst einfach nur den Internet Browser auf Deinem Smartphone starten und d
 
 Für weitere Informationen siehe [[Virtual Gamepad|Virtual-Gamepad-(DE)]]
 
-### <a name='system-settings'></a>B - Systemeinstellungen
+### <a name='system-settings'></a>B - System-Einstellungen
 Es gibt zwei Wege Deine recalbox zu konfigurieren. Das Front-End von EmulationStation bietet viele Möglichkeiten zur Konfiguration. Siehe [EmulationStation Einstellungen](#es-settings)
 
 Aber wenn Du jeden einzelnen Emulator konfigurieren willst, solltest Du einen Blick hierauf werfen **[[recalbox.conf|recalbox.conf-(DE)]]**
