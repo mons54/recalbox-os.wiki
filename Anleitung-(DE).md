@@ -195,7 +195,7 @@ Die **rewind** Einstellung erlaubt es dir, die Zeit in Spielen zurück zu drehen
 #### <a name='es-settings-controllers'></a>3 - CONTROLLER-Einstellungen
 Hier können Controller Konfigurationen vorgenommen werden.
 
-#### <a name='es-settings-ui'></a>4 - BENUTZOBERFLÄCHEN-Einstellungen
+#### <a name='es-settings-ui'></a>4 - BENUTZEROBERFLÄCHEN-Einstellungen
 Diese Einstellung erlauben es dir die Benutzeroberflächen-Einstellungen der EmulationStation zu ändern.
 Klicke: [[Overscan settings|Overscan-settings-(EN)]] für mehr Informationen.
 
