@@ -158,7 +158,7 @@ Aber wenn Du jeden einzelnen Emulator konfigurieren willst, solltest Du einen Bl
 
 ## <a name='es'></a>III - EmulationStation
 
-### <a name='es-pres'></a>A - Presentation
+### <a name='es-pres'></a>A - Benutzeroberfläche
 
 Startest du deine Realbox, öffnet sich die Emulationstation.
 Von hier aus kannst du deine vorhandenen Systeme (Emulatoren) auswählen, Spiele öffnen oder weitere Einstellungen im Menü vornehmen.
