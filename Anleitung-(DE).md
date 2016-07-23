@@ -175,7 +175,7 @@ Um Systemeinstellungen vorzunehmen, drücke Start.
  
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
-#### <a name='es-settings-sys'></a>1 - SYSTEM-EINSTELLUNGEN
+#### <a name='es-settings-sys'></a>1 - SYSTEM-Einstellungen
 
 Von hier aus gelangst du nun in folgende Einstellungen: **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.
   
@@ -203,7 +203,7 @@ Klicke: [[Overscan settings|Overscan-settings-(EN)]] für mehr Informationen.
 Aktiviere oder deaktiviere folgende Sounds: **Hintergund Sounds** in der Emulationstation, stelle **System Lautstärke** ein und wähle das **Ausgangsignal** (*auto*, *Klinke* oder *hdmi*)  
 Wähle Klinke für einen Analogen Audioausgang.  
 
-#### <a name='es-settings-network'></a>6 - Netzwerkeinstellungen
+#### <a name='es-settings-network'></a>6 - Netzwerk-Einstellungen
 
 Hier kannst du WIFI aktivieren und den **Hostnamen** festlegen, sowie deine recalbox **IP** einsehen.
 Trage die SSID deines Routers und des Netzwerkschlüssel mit einer Tastatur ein.
