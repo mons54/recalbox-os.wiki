@@ -185,7 +185,7 @@ Auch dein RPi1 kannst du hier übertakten. Die Reihenfolge der Geschwindigkeit l
 Im Extremfall führt das übertakten zum Garantieverlust des Raspberrys aber **es ist der einzige Weg** alle Emulatoren auf deinem RPi1 zum laufen zu bringen.
 Wenn du dein N64 System emulieren möchtest, empfiehlt es sich auch das RPi2 zu übertakten.
 
-#### <a name='es-settings-games'></a>2 - GAME SETTINGS
+#### <a name='es-settings-games'></a>2 - SPIEL Einstellungen
 Hier können folgende Spiel Einstellungen vorgenommen werden : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
 Die **rewind** Einstellung erlaubt es dir, die Zeit in Spielen zurück zu drehen.
 
@@ -196,7 +196,7 @@ Die **rewind** Einstellung erlaubt es dir, die Zeit in Spielen zurück zu drehen
 Hier können Controller Konfigurationen vorgenommen werden.
 
 #### <a name='es-settings-ui'></a>4 - UI Einstellungen
-Diese Einstellung erlauben es dir die Oberflächeneinstellungen der Emulationstation zu ändern.
+Diese Einstellung erlauben es dir die Benutzeroberflächen Einstellungen der Emulationstation zu ändern.
 Klicke: [[Overscan settings|Overscan-settings-(EN)]] für mehr Informationen.
 
 #### <a name='es-settings-sound'></a>5 - SOUND Einstellungen
