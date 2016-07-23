@@ -203,7 +203,7 @@ Klicke: [[Overscan settings|Overscan-settings-(EN)]] für mehr Informationen.
 Aktiviere oder deaktiviere folgende Sounds: **Hintergund Sounds** in der Emulationstation, stelle **System Lautstärke** ein und wähle das **Ausgangsignal** (*auto*, *Klinke* oder *hdmi*)  
 Wähle Klinke für einen Analogen Audioausgang.  
 
-#### <a name='es-settings-network'></a>6 - Netzwerk-Einstellungen
+#### <a name='es-settings-network'></a>6 - NETZWERK-Einstellungen
 
 Hier kannst du WIFI aktivieren und den **Hostnamen** festlegen, sowie deine recalbox **IP** einsehen.
 Trage die SSID deines Routers und des Netzwerkschlüssel mit einer Tastatur ein.
