@@ -175,7 +175,7 @@ Um Systemeinstellungen vorzunehmen, drücke Start.
  
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
-#### <a name='es-settings-sys'></a>1 - SYSTEM EINSTELLUNGEN
+#### <a name='es-settings-sys'></a>1 - SYSTEM-EINSTELLUNGEN
 
 Von hier aus gelangst du nun in folgende Einstellungen: **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.
   
@@ -185,21 +185,21 @@ Auch dein RPi1 kannst du hier übertakten. Die Reihenfolge der Geschwindigkeit l
 Im Extremfall führt das übertakten zum Garantieverlust des Raspberrys aber **es ist der einzige Weg** alle Emulatoren auf deinem RPi1 zum laufen zu bringen.
 Wenn du dein N64 System emulieren möchtest, empfiehlt es sich auch das RPi2 zu übertakten.
 
-#### <a name='es-settings-games'></a>2 - SPIEL Einstellungen
-Hier können folgende Spiel Einstellungen vorgenommen werden : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
+#### <a name='es-settings-games'></a>2 - SPIEL-Einstellungen
+Hier können folgende Spiel-Einstellungen vorgenommen werden : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
 Die **rewind** Einstellung erlaubt es dir, die Zeit in Spielen zurück zu drehen.
 
 :warning: Es kann vorkommen das diese Einstellung manche Emulatoren verlangsamt (SNES, PSX).
  Aktivieren kann man dies hier: [[recalbox.conf|recalbox.conf-(EN)]]
 
-#### <a name='es-settings-controllers'></a>3 - CONTROLLER Einstellungen
+#### <a name='es-settings-controllers'></a>3 - CONTROLLER-Einstellungen
 Hier können Controller Konfigurationen vorgenommen werden.
 
-#### <a name='es-settings-ui'></a>4 - UI Einstellungen
-Diese Einstellung erlauben es dir die Benutzeroberflächen Einstellungen der Emulationstation zu ändern.
+#### <a name='es-settings-ui'></a>4 - BENUTZOBERFLÄCHEN-Einstellungen
+Diese Einstellung erlauben es dir die Benutzeroberflächen-Einstellungen der Emulationstation zu ändern.
 Klicke: [[Overscan settings|Overscan-settings-(EN)]] für mehr Informationen.
 
-#### <a name='es-settings-sound'></a>5 - SOUND Einstellungen
+#### <a name='es-settings-sound'></a>5 - SOUND-Einstellungen
 Aktiviere oder deaktiviere folgende Sounds: **Hintergund Sounds** in der Emulationstation, stelle **System Lautstärke** ein und wähle das **Ausgangsignal** (*auto*, *Klinke* oder *hdmi*)  
 Wähle Klinke für einen Analogen Audioausgang.  
 
