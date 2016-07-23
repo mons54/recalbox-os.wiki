@@ -160,10 +160,10 @@ Aber wenn Du jeden einzelnen Emulator konfigurieren willst, solltest Du einen Bl
 
 ### <a name='es-pres'></a>A - Benutzeroberfläche
 
-Startest du deine Recalbox, öffnet sich die Emulationstation.
+Startest du deine Recalbox, öffnet sich die EmulationStation.
 Von hier aus kannst du deine vorhandenen Systeme (Emulatoren) auswählen, Spiele öffnen oder weitere Einstellungen im Menü vornehmen.
 
-Als erstes öffnet sich der Systembildschirm der Emulationstation:
+Als erstes öffnet sich der Systembildschirm der EmulationStation:
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
 
@@ -196,11 +196,11 @@ Die **rewind** Einstellung erlaubt es dir, die Zeit in Spielen zurück zu drehen
 Hier können Controller Konfigurationen vorgenommen werden.
 
 #### <a name='es-settings-ui'></a>4 - BENUTZOBERFLÄCHEN-Einstellungen
-Diese Einstellung erlauben es dir die Benutzeroberflächen-Einstellungen der Emulationstation zu ändern.
+Diese Einstellung erlauben es dir die Benutzeroberflächen-Einstellungen der EmulationStation zu ändern.
 Klicke: [[Overscan settings|Overscan-settings-(EN)]] für mehr Informationen.
 
 #### <a name='es-settings-sound'></a>5 - SOUND-Einstellungen
-Aktiviere oder deaktiviere folgende Sounds: **Hintergund Sounds** in der Emulationstation, stelle **System Lautstärke** ein und wähle das **Ausgangsignal** (*auto*, *Klinke* oder *hdmi*)  
+Aktiviere oder deaktiviere folgende Sounds: **Hintergund Sounds** in der EmulationStation, stelle **System Lautstärke** ein und wähle das **Ausgangsignal** (*auto*, *Klinke* oder *hdmi*)  
 Wähle Klinke für einen Analogen Audioausgang.  
 
 #### <a name='es-settings-network'></a>6 - NETZWERK-Einstellungen
@@ -230,7 +230,7 @@ Wählst du einen Emulator mit A aus, öffnet dieser sich und zeigt alle vorhande
 ### <a name='favorites'></a>D - Favoriten
 Kennzeichne ein Spiel als Favorit indem du den Y Button drückst.
 Dieses erscheint nun an oberster Stelle der Spieleliste und ist mit einem ☆ Gekennzeichnet.
-Um die Favoriten zu speichern, starte das system über die Emulationstation neu.
+Um die Favoriten zu speichern, starte das system über die EmulationStation neu.
 ### <a name='scrapper'></a>E - Scraper
 Mit Scraper bekommst du für jedes vorhandene Spiel Zusatzinformationen sowie Covers. Diese werden dir neben deiner Spieleliste aufgezeigt. Um Scraper zu aktivieren, drücke **START** Navigiere zu **SCRAPER**. Folge danach den Anweisungen.
 
