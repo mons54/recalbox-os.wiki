@@ -3,7 +3,7 @@ Puedes instalar recalboxOS en una tarjeta SD formateada como FAT32.
 
 Para el formateado puedes usar el programa [SD Card Formatter](https://www.sdcard.org/downloads/formatter_4/) en Windows y MacOSX, o gparted en Linux.
 
-* Ejecuta el **SDCard formatter** y formatea toda la tarjeta en _**FAT32**_.
+* Ejecuta el **SD Card formatter** y formatea toda la tarjeta en _**FAT32**_.
 
 _Aviso: Si usas una tarjeta de 64GB el programa de formateo puede forzar el uso de exFAT. Si tienes este problema puedes probar con [minitool partition wizard ](http://www.partitionwizard.com/free-partition-manager.html) (solo para Windows)_
 
