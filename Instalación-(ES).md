@@ -7,7 +7,7 @@ Para el formateado puedes usar el programa [SD Card Formatter](https://www.sdcar
 
 _Aviso: Si usas una tarjeta de 64GB el programa de formateo puede forzar el uso de exFAT. Si tienes este problema puedes probar con [Minitool partition wizard ](http://www.partitionwizard.com/free-partition-manager.html) (solo para Windows)_
 
-* Descarga el archivo recalboxOS.zip de la última versión de recalboxOS dhaciendo click [aquí](https://github.com/digitalLumberjack/recalbox-os/releases)
+* Descarga el archivo recalboxOS.zip de la última versión de recalboxOS haciendo click [aquí](https://github.com/digitalLumberjack/recalbox-os/releases)
 
 * Descomprime el archivo _**recalboxOS.zip**_ y copia todos los archivos descomprimidos a tu SD.
 
