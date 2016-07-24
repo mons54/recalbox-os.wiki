@@ -1,7 +1,7 @@
 # ¡Bienvenido al wiki de recalbox-os!
 
 ## Introducción
-**recalboxOS** es un sistema operativo creado para la raspberryPI, un mini ordenador basado en la arquitectura ARM. **recalboxOS** es el sistema operativo de recalbox, una consola de emulación lista para usar. Visita http://www.recalbox.fr para obtener más información.
+**recalboxOS** es un sistema operativo creado para la raspberryPI, un mini ordenador basado en la arquitectura ARM. **recalboxOS** es el sistema operativo de recalbox, una consola de emulación lista para usar. Visita http://www.recalbox.com para obtener más información.
 
 **recalboxOS** utiliza muchos componentes impresionantes y ya existentes: [EmulationStation2](https://github.com/Aloshi/EmulationStation) como interfaz, [piFBA](https://github.com/digitalLumberjack/pifba) y [Retroarch](https://github.com/libretro/RetroArch) como emuladores y [RaspberryPI NOOBS](https://github.com/raspberrypi/noobs) como sistema de instalación/recuperación.
 
