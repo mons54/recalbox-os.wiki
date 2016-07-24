@@ -7,7 +7,7 @@ Para el formateado puedes usar el programa [SD Card Formatter](https://www.sdcar
 
 _Aviso: Si usas una tarjeta de 64GB el programa de formateo puede forzar el uso de exFAT. Si tienes este problema puedes probar con [Minitool partition wizard ](http://www.partitionwizard.com/free-partition-manager.html) (solo para Windows)_
 
-* Descarga el archivo recalboxOS.zip de la última versión de recalboxOS desde https://github.com/digitalLumberjack/recalbox-os/releases
+* Descarga el archivo recalboxOS.zip de la última versión de recalboxOS dhaciendo click [aquí](https://github.com/digitalLumberjack/recalbox-os/releases)
 
 * Descomprime el archivo _**recalboxOS.zip**_ y copia todos los archivos descomprimidos a tu SD.
 
@@ -15,9 +15,9 @@ _Aviso: Si usas una tarjeta de 64GB el programa de formateo puede forzar el uso 
 
 * La instalación comenzará automáticamente y ¡**tendrás una recalbox en 5 minutos**!
 
-Al finalizar la instalación aparecerá la pantalla de Emulationstation y podrás disfrutar del increible tema de Zelda.
+Al finalizar la instalación aparecerá la pantalla de EmulationStation y podrás disfrutar del increíble tema de Zelda.
 
 Si utilizas una RPi 1 modelo B o B+, **deberías** "overclockear" tu RPi para obtener el mejor rendimiento posible. Ve al menú **Configuración del sistema** y cambia la configuración de Overclock.
-Yo uso el overclock más alto, "*EXTREM*", en todas mis RPi1. Esto puede invalidar tu garantía pero mejora muchísimo la fluidez de los juegos respecto al resto de configuraciones.
+Recomiendo usar el nivel mas alto de Overlock, "*EXTREME*", en todas mis RPi1. Esto puede invalidar tu garantía pero mejora muchísimo la fluidez de los juegos respecto al resto de configuraciones.
 
 Siguiente : lee el [[Manual|Manual-(ES)]] y el [[Mini COMO|Mini-COMO-(ES)]] 
