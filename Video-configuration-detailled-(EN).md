@@ -46,10 +46,10 @@ As the screen detected on boot is the one displaying EmulationStation with its p
 **hdmi_group** : 1 for CEA, 2 for DMT
 
 **hdmi_mode** : refer to the links above
-So, for our 720pVGA, this is how we edit `/boot/config.txt` :
+so, for our 720pVGA, this is how we edit `/boot/config.txt` :
 ```ini
 hdmi_group=1
-hdmi_mode=16
+hdmi_mode=4
 ```
 Take NOTE :
 - # gets removed, the technical term for this is "uncommented".  A line starting with a # is a comment, and not a command
