@@ -27,7 +27,7 @@ puedes combinar el asombroso poder de los **shader sets** con la increible capac
 El global.shaderset puede usarse como shader base para cada emulador. Entonces puedes cambiar el shader preset de un sistema con la opción systemname.shader
 
 por ejemplo, si yo quiero los mejores shaders para todos mis emuladores, pero no quiero shaders para gameboy, quiero ademas un preset de shaders existente para megadrive, y un shader custom para snes:
-````
+```
  # Establecer el shaderset retro para todos los emuladores, now ahora se que esta es la mejor opción
 global.shaderset=retro
 # Pero para mi, mi gameboy se ve mejor sin shaders
