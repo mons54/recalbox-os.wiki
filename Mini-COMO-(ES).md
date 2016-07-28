@@ -1,4 +1,4 @@
-Aquí tienes una lista de apaños prácticos. 
+Aquí tienes una lista de consejos prácticos. 
 Estos trucos no aparecen en el [[manual|Manual-(ES)]] ya que no son necesarios para la mayoría de los usuarios.
 
 Mientras los traducimos la lista también enlaza a los artículos en inglés.
