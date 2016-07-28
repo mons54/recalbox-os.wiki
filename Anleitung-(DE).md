@@ -116,7 +116,7 @@ Anschliessend bei angestecktem Controller oder Wireless Empfänger einen Neustar
 
 Denke daran, dass die Controller-Konfiguration in recalbox auf die der SNES-Button Belegung basiert :
 
-| Xbox PAD | SNES Pad |
+| Xbox Pad | SNES Pad |
 | :--------------: | :--------------: |
 | A | B |
 | B | A |
@@ -212,14 +212,12 @@ Um Systemeinstellungen vorzunehmen, drücke Start.
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
 #### <a name='es-settings-sys'></a>1 - SYSTEM-Einstellungen
-
 Von hier aus gelangst du nun in folgende Einstellungen: **system information**, **language selection**, **overclock settings**, **updates settings** and **kodi settings**.
-  
 Auch dein RPi1 kannst du hier übertakten. Die Reihenfolge der Geschwindigkeit lautet:
 *NONE* < *HIGH* < *TURBO* < *EXTREM* 
-
 Im Extremfall führt das übertakten zum Garantieverlust des Raspberrys aber **es ist der einzige Weg** alle Emulatoren auf deinem RPi1 zum laufen zu bringen.
-Wenn du dein N64 System emulieren möchtest, empfiehlt es sich auch das RPi2 zu übertakten.
+
+Wenn Du Dein N64 System emulieren möchtest, empfiehlt es sich auch das RPi2 zu übertakten.
 
 #### <a name='es-settings-games'></a>2 - SPIEL-Einstellungen
 Hier können folgende Spiel-Einstellungen vorgenommen werden : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
