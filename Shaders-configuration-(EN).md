@@ -27,13 +27,13 @@ The default shaders presets are based in `/recalbox/share_init/shaders/`
 
 For example, if I want the best shaders on all emulators, but no shaders for my gameboy, an already existing shader preset for megadrive, and a custom shader preset for my snes : 
 ```
-#Set the retro shader set for all emulators, now i know that i have the best selection
+# Set the retro shader set for all emulators, now i know that i have the best selection
 global.shaderset=retro
-#But my gameboy seem better for me with no shaders
+# But my gameboy seem better for me with no shaders
 gb.shaders=
-#We use the already existing 4xbr_retro.glslp shader for megadrive
+# We use the already existing 4xbr_retro.glslp shader for megadrive
 megadrive.shaders=/recalbox/share_init/shaders/4xbr_retro.glslp
-#And i want to apply my own shader preset on snes
+# And i want to apply my own shader preset on snes
 snes.shaders=/recalbox/share/shaders/custom/snes.glslp
 ```
 
