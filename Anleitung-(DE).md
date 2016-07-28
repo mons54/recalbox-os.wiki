@@ -90,14 +90,14 @@ Für asiatische Versionen des PS3 DualShock 3 Controllers (wie GASIA oder SHANWA
 
 Denke daran, dass die Controller-Konfiguration in recalbox auf die der SNES-Button Belegung basiert :
 
-| ps3 pad | snes pad |
+| PS3 Pad | SNES Pad |
 | :--------------: | :--------------: |
 | x | B |
 | ◯ | A |
 | ⬜ | Y |
 | △ | X |
 
-**Hinweis:** Der Standard **HOTKEY** button ist der **PS** button. Der in der Mitte vom Controller.
+**Hinweis:** Der Standard **HOTKEY** button ist der **PS** button. Der große in der Mitte vom Controller.
 
 Für weitere Informationen über die **HOTKEY** Funktionen wie Speichern/Laden siehe [Spezial Kommandos](https://github.com/recalbox/recalbox-os/wiki/Manual-%28EN%29#duringgame-special) .
 
@@ -112,18 +112,20 @@ Der einfachste Weg um die recalbox.conf einzustellen ist, die recalbox Weboberfl
 * Zuerst den PS3 Controller (Standard) abwählen, dann `controllers.ps3.enabled=1` in `controllers.ps3.enabled=0` ändern
 * Danach Xbox Einstellungen von `controllers.xboxdrv.enabled=0` in `controllers.xboxdrv.enabled=1` ändern
 
-Then reboot with your controller or wireless receiver plugged in. (It is recommended to "wake up" the controllers before starting the PI")
+Anschliessend bei angestecktem Controller oder Wireless Empfänger einen Neustart durchführen. (Es wird empfohlen, vorher die Controller "aufzuwecken" bevor der PI gestartet wird")
 
-Remember that the configuration of the controllers in recalbox is based on the SNES buttons assignment : 
+Denke daran, dass die Controller-Konfiguration in recalbox auf die der SNES-Button Belegung basiert :
 
-| xbox pad | snes pad |
+| Xbox PAD | SNES Pad |
 | :--------------: | :--------------: |
 | A | B |
 | B | A |
 | X | Y |
 | Y | X |
 
-Anschliessend bei angestecktem Controller oder Wireless Empfänger einen Neustart durchführen.
+**Hinweis:** Der Standard **HOTKEY** button ist der **PS** button. Der große in der Mitte vom Controller.
+
+Für weitere Informationen über die **HOTKEY** Funktionen wie Speichern/Laden siehe [Spezial Kommandos](https://github.com/recalbox/recalbox-os/wiki/Manual-%28EN%29#duringgame-special) .
 
 #### <a name='btcontrollers'></a>3 - Bluetooth Controller hinzufügen
 Um einen Bluetooth Controller hinzuzufügen, versetze Deinen Controller in den "Pairing" Modus.  
@@ -132,7 +134,7 @@ Dann gehst Du mit dem Start Button oder der Tastatur in das Menü und wählst **
 Wähle **Einen Bluetooth Controller verbinden**:  
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/bluetooth-pair.jpg)
 
-Es erscheint eine Liste mit erkannten Controllern, einfach Deinen auswählen und schon ist er verbunden ! Jetzt kannst Du ihn konfigurieren, wenn es nicht eh schon ein untertützter Controller ist !
+Es erscheint eine Liste mit erkannten Controllern, einfach Deinen auswählen und schon ist er verbunden! Jetzt kannst Du ihn konfigurieren, wenn es nicht eh schon ein untertützter Controller ist!
 
 Für **8bitdo** Benutzer, siehe [[8bitdo auf der recalbox|8bitdo-on-recalbox-(EN)]]. 
 
@@ -147,7 +149,7 @@ Nachdem Du Deinen USB Controller eingesteckt hast oder Deinen Bluetooth Controll
 
 Dann den Anweisungen folgen. 
 
-Der letzte Button, der **HOTKEY** ist ein Button, der verschiedene Button-Kombinationen aktiviert (siehe [Spezial Eingaben]()). Für Diesen wird empfohlen **L3** (der Analog Stick Klick auf dem DualShock) oder _**SELECT**_ zu benutzen.  
+Der letzte Button, der **HOTKEY** ist ein Button, der verschiedene Button-Kombinationen aktiviert (siehe [Spezial Eingaben](#duringgame-special)). Für Xbox 360 und PS3 Controller, ist der Standard HOTKEY Button **HOME** oder **PS**. Für Diesen wird empfohlen **L3** (der Analog Stick Klick auf dem DualShock) oder _**SELECT**_ zu benutzen.  
 
 Button Namen basieren auf dem Super Nintendo Controller :  
 ![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/snes-controller.jpg)
