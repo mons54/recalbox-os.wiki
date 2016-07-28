@@ -4,7 +4,7 @@ Estos trucos no aparecen en el [[manual|Manual-(ES)]] ya que no son necesarios p
 Mientras los traducimos la lista también enlaza a los artículos en inglés.
 
 #### Juegos
-- [[Shaders configuration|Shaders-configuration-(EN)]]
+- [[Configuración de Shaders|Shaders-configuration-(EN)]]
 - [[Add arcade games on recalbox|Add-arcade-games-(EN)]]
 - [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
 - [[Add system bios|Add-system-bios-(EN)]]
