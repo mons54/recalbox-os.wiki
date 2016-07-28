@@ -1,5 +1,5 @@
 # recalbox 3.3.X
-## Anleitung V1.0.2
+## Anleitung V1.0.8
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
@@ -61,7 +61,7 @@ Benötigte Komponenten :
 - Ein micro USB Stromkabel **> 1.5A**
 - Einen USB- oder Bluetooth-Controller
 
-Siehe **[recalbox.com/diy](http://www.recalbox.com/diy)** für mehr Information über die Installation.
+Siehe **[recalbox.com/diy](http://www.recalbox.com/diyrecalbox)** für weitere Information über die Erstinstallation.
 
 Nach der [[Installation|Installation-(DE)]], ist das erste was Du zu tun hast, Deine recalbox mit dem Fernseher über das HDMI-Kabel zu verbinden.
 
@@ -69,13 +69,16 @@ Um die recalbox einzuschalten, stecke einfach das USB Power Kabel ein.
 
 Viele Controller sind gleich einsatzbereit, aber wenn Du direkt einen USB Controller konfigurieren willst, stecke eine USB Tastatur ein und siehe [USB-Controller hinzufügen](#configurecontrollers)
 
-Um das System herunterzufahren: Drücke den Start Knopf und wähle "BEENDEN" und "SYSTEM HERUNTERFAHREN" aus.  
-Danach kannst Du das Stromkabel abstecken.
+Um das System herunterzufahren: Drücke den Start Knopf und wähle "BEENDEN" und "SYSTEM HERUNTERFAHREN" aus. _(Shortcut: Drücke "Select" um das "Herunterfahren" - Menü aufzurufen)_
+
+Danach kannst Du das Stromkabel abstecken. _(Kleiner Tipp: Warte bis das grün/orange Licht am PI aufhört zu blinken)_
 
 ## <a name='configuration'></a>II - Konfiguration
 
 ### <a name='controllers'></a>A - Controller
-_PS3 DualShock_ und _Xbox 360_ Controller werden kabellos unterstützt. Viele **USB-** und **Bluetooth-** Controller werden ebenso unterstützt. Für mehr Informationen siehe in der [Peripherie Kompatibiliätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie - Kompatibilität-%28DE%29)
+_PS3 DualShock_ und _Xbox 360_ Controller werden kabellos unterstützt. Viele **USB-** und **Bluetooth-** Controller werden ebenso unterstützt. Für mehr Informationen siehe [Peripherie Kompatibiliätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie - Kompatibilität-%28DE%29)
+
+**Hinweis:** In der Konfiguration ist der PS3 Controller als Standard ausgewählt. Wenn Du andere Controller verwendest, kann es notwendig sein, den PS3 Controller abzuwählen, wähle den Controller den Du benutzt aus, speichere die Konfiguration & starte neu. Finde unten Deinen Controller, um weitere Spezifikationen zu erhalten.
 
 #### <a name='ps3controllers'></a>1 - PS3 Controller
 Um einen kabellosen PS3 Controller benutzen zu können, benötigst Du einen Bluetooth Dongle.
@@ -85,9 +88,40 @@ Um einen PS3 Controller zu verbinden, steck ihn an die recalbox und **warte 10 S
 
 Für asiatische Versionen des PS3 DualShock 3 Controllers (wie GASIA oder SHANWAN) siehe [[PS3 Controller Treiber|PS3-controllers-drivers-(DE)]]
 
+Denke daran, dass die Controller-Konfiguration in recalbox auf die der SNES-Button Belegung basiert :
+
+| ps3 pad | snes pad |
+| :--------------: | :--------------: |
+| x | B |
+| ◯ | A |
+| ⬜ | Y |
+| △ | X |
+
+**Hinweis:** Der Standard **HOTKEY** button ist der **PS** button. Der in der Mitte vom Controller.
+
+Für weitere Informationen über die **HOTKEY** Funktionen wie Speichern/Laden siehe [Spezial Kommandos](https://github.com/recalbox/recalbox-os/wiki/Manual-%28EN%29#duringgame-special) .
+
 #### <a name='xboxcontrollers'></a>2 - XBox 360 Controller
-XBox 360 Wireless Controller benötigen einen speziellen Wireless Empfänger.  
+
+**Hinweis:** XBox 360 Wireless Controller benötigen einen speziellen Wireless Empfänger.  
+
 Falls Du einen kabelgebundenen oder kabellosen Xbox 360 Controller hast, aktiviere [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28DE%29) um die bestmögliche Unterstützung zu erhalten.
+
+Der einfachste Weg um die recalbox.conf einzustellen ist, die recalbox Weboberfläche via Webbrowser aufzurufen (z.B. http://192.168.1.100) und die folgenden Änderungen im Konfigurations-Abschnitt zu machen:
+
+* Zuerst den PS3 Controller (Standard) abwählen, dann `controllers.ps3.enabled=1` in `controllers.ps3.enabled=0` ändern
+* Danach Xbox Einstellungen von `controllers.xboxdrv.enabled=0` in `controllers.xboxdrv.enabled=1` ändern
+
+Then reboot with your controller or wireless receiver plugged in. (It is recommended to "wake up" the controllers before starting the PI")
+
+Remember that the configuration of the controllers in recalbox is based on the SNES buttons assignment : 
+
+| xbox pad | snes pad |
+| :--------------: | :--------------: |
+| A | B |
+| B | A |
+| X | Y |
+| Y | X |
 
 Anschliessend bei angestecktem Controller oder Wireless Empfänger einen Neustart durchführen.
 
