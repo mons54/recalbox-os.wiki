@@ -36,6 +36,6 @@ gb.shaders=
 megadrive.shaders=/recalbox/share_init/shaders/4xbr_retro.glslp
 # Y ahora quiero usar mis propios shaders para snes
 snes.shaders=/recalbox/share/shaders/custom/snes.glslp
-´´´
+```
 Puedes cambiar los shaders mientras juegas usando simplemente tu control. Usa los [comandos especiales](https://github.com/digitalLumberjack/recalbox-os/wiki/Manual-%28ES%29#duringgame-special) Hotkey + R2 o Hotkey + L2 para visualizar el proximo o el anterior juego de shaders.
 
