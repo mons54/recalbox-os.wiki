@@ -7,11 +7,11 @@ Los diferentes archivos que encontrarás en Recalbox son:
 
 * **glsl**: El Shader (sombreado) en si mismo.
 * **glsp**: El Shader predefinido. Puede conbinarse con diferentes Shaders.
-* •	/recalbox/share_init/system/configs/shadersets/**xxx.cfg**: Los archivos de configuración para los Shadersets.
+* •	/recalbox/share_init/system/configs/shadersets/**xxx.cfg**: Los archivos de configuración para los Shader sets.
 
 ### II - Shader sets
 
-Gracias a los shadersets, puedes configurar shaders para todos tus sistemas con solo una opción.
+Gracias a los shader sets, puedes configurar shaders para todos tus sistemas con solo una opción.
 Estos sets son creados por la comunidad, y están optimizados para cada nueva versión de Recalbox.
 
 Sets disponibles: 
@@ -28,7 +28,7 @@ El global.shaderset puede usarse como shader base para cada emulador. Entonces p
 
 por ejemplo, si yo quiero los mejores shaders para todos mis emuladores, pero no quiero shaders para gameboy, quiero ademas un preset de shaders existente para megadrive, y un shader custom para snes:
 ```
- # Establecer el shaderset retro para todos los emuladores, now ahora se que esta es la mejor opción
+ # Establecer el shader set retro para todos los emuladores, now ahora se que esta es la mejor opción
 global.shaderset=retro
 # Pero para mi, mi gameboy se ve mejor sin shaders
 gb.shaders=
