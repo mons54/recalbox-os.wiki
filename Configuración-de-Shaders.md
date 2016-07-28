@@ -39,3 +39,10 @@ snes.shaders=/recalbox/share/shaders/custom/snes.glslp
 ```
 Puedes cambiar los shaders mientras juegas usando simplemente tu control. Usa los [comandos especiales](https://github.com/digitalLumberjack/recalbox-os/wiki/Manual-%28ES%29#duringgame-special) Hotkey + R2 o Hotkey + L2 para visualizar el proximo o el anterior juego de shaders.
 
+### IV - Screenshots
+Sin shaders :  
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/shaders/nes-no-filter.png)
+
+Con el retro shader set :  
+![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/shaders/nes-caligari-115.png)
+
