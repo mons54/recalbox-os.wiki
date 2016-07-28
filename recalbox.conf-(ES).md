@@ -1,6 +1,6 @@
 ## Introducción
 
-La recalbox tiene una herramienta de configuración avanzada llamada `recalbox.conf` y que permite modificar algunas opciones no disponibles en emulationstation.
+Recalbox tiene una herramienta de configuración avanzada llamada `recalbox.conf` y que permite modificar algunas opciones no disponibles en emulationstation.
 
 Puedes editar este archivo :
 - Usando las carpetas compartidas de tu recalbox. El archivo destá disponible en el directorio **`system`**
