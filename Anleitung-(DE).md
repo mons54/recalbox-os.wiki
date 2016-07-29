@@ -39,7 +39,7 @@ http://www.recalbox.com
  - C - [ScummVM Spiele](#network-scummvm)
  - D - [Screenshots (Bildschirmfotos)](#network-screenshots)
  - E - [Sichere deine gespeicherten Spielstände](#saves)
-- VII - [Kodi Media Center](#kodi)
+- VII - [Kodi](#kodi)
 - VIII - [Problemlösungen](#trouble)
  - A - [Controller](#trouble-controllers)
  - B - [Sonstiges](#trouble-other)
@@ -368,12 +368,12 @@ Teile deine besten Screenshots mit uns auf https://forum.recalbox.com/
 ### <a name='saves'></a>E - Sichere Deine Speicherstände
 Der *saves* Ordner beinhaltet alle Sicherungen und Speicherstände. Du kannst alle Dateien kopieren, wenn Du sie sichern möchtest.
 
-## <a name='kodi'></a>VII - Kodi Media Center
-Wenn Du den X-Button auf Deinem Controller drückst, kannst Du KODI (früher XBMC) starten. Du kannst ebenso KODI aufrufen, indem Du Start drückst und es dann aus dem Menü startest.
+## <a name='kodi'></a>VII - Kodi
+Wenn Du den X-Button auf Deinem Controller drückst, kannst Du Kodi (früher XBMC) starten. Du kannst ebenso Kodi aufrufen, indem Du Start drückst und es dann aus dem Menü startest.
 
-Um KODI zu Beenden, navigiere zum Power Symbol in der unteren, linken Ecke und wähle "System herunterfahren" im Programm, Du gelangst zum recalboxOS zurück. _Aktuell(3.3.0b17) benutzt den "Exit" Button könnte vielleicht Deinen PI_ sperren.
+Um Kodi zu Beenden, navigiere zum Power Symbol in der unteren, linken Ecke und wähle "System herunterfahren" im Programm, Du gelangst zum recalboxOS zurück. _Aktuell(3.3.0b17) benutzt den "Exit" Button könnte vielleicht Deinen PI_ sperren.
 
-In KODI werden jetzt auch Controller unterstützt, aber wenn Du es bevorzugst, kannst Du HDMI CEC oder eine Smartphone Remote App benutzen. Weitere Informationen im mini how to [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
+In Kodi werden jetzt auch Controller unterstützt, aber wenn Du es bevorzugst, kannst Du HDMI CEC oder eine Smartphone Remote App benutzen. Weitere Informationen im mini how to [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
 
 
 ## <a name='trouble'></a>VIII - Problemlösungen
