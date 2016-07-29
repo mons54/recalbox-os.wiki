@@ -6,7 +6,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 #### Juegos
 - [[Configuración de Shaders|Shaders-configuration-(ES)]]
 - [[Add arcade games on recalbox|Add-arcade-games-(EN)]]
-- [[Check your roms version with clrmamepro|Check-your-roms-version-with-clrmamepro-(EN)]]
+- [[Revisa la versión de tus roms con clrmamepro|Revisa la versión de tus roms con clrmamepro (ES)]]
 - [[Add system bios|Add-system-bios-(EN)]]
 - [[Cómo jugar a juegos multidisco en PSX|Cómo-jugar-a-juegos-multidisco]]
 - [[Tags used in roms's name|Tags used in roms's name-(EN)]]
