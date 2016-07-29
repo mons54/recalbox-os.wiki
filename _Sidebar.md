@@ -59,7 +59,7 @@
 - [[Fehler melden|Fehler melden-(DE)]]
 - [[Mini How-To|Mini-How-To-(DE)]]
 - [[Peripherie - Kompatibilität|Peripherie - Kompatibilität-(DE)]]
-- [[Board - Kompatibilität|Board-Kompatibilität-(DE)]]
+- [[Board - Kompatibilität|Board-Kompatibilität-(DE)]] - V4.1
 - [[Credits|Credits-(DE)]]
 
 **Português**
