@@ -56,7 +56,7 @@ siehe untere Tabelle
 | ZX81 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Kodi | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
-|Verschiedenes nicht voll lauffähig | RPI 0 | RPI 1 | RPI 2 | RPI 3 | Odroid XU4 |
+|Verschiedenes, noch nicht voll lauffähig | RPI 0 | RPI 1 | RPI 2 | RPI 3 | Odroid XU4 |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
 | Gamepad : Wiimote und Wiimote Classic Controller Erweiterung | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Gamepad : xinmo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
