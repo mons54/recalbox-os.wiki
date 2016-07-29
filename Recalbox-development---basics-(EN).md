@@ -55,11 +55,35 @@ Recalbox uses 3 partitions.
 
 # Source organisation
 
-## configs 
+## configs
+This directory contains one file by image to build :
+  - recalbox-odroidxu4_defconfig for the Odroid XU4 build
+  - recalbox-rpi1_defconfig for the Raspberry1 build
+and so on.
+
+To build one target, you do : make recalbox-rpi1 (without_defconfig)
+
+Each file is a text file and contains the specificities of the build.
+For example BR2_PACKAGE_RETROARCH=y if your build include the retroarch package.
 
 ## packages
+The package directory contains one directory by package.
+For example, the package retroarch.
+Each package contains at least 2 files : <package>.mk and Config.in
+and is referenced in packages/Config.in
+
+The file Config.in describes the packages and how to select it in buildroot (description, requirements)
+
+The file <package>.mk describes how to build the package (download, extract, configure, make, make install steps)
 
 ## output/build
+This directory contains the downloaded sources. One by package to build.
+You can run make source to download all the sources without building.
 
-## output/target
+## output/build
+This directory contains one directory by built package.
+It contains extracted sources and compiled files.
+
+Just remove one built package directory and rerun make to rebuild the package.
+
 
