@@ -5,7 +5,7 @@ Find here the basis to know to understand how to compile sources, how sources ar
 Recalbox is based on a tool made to build linux distribution from scratch : Buildroot.
 
 There are about 300 projects composing Recalbox : Linux, Retroarch, Kodi, openssl, nano, nodejs, lirc, ffmpeg, and the list continues.
-The Recalbox project is mainly a way to describe how to download, configure and compile each of these program (most of the job is done by the Buildroot project), and to add an overlay around that to tell what to start at the boot, etc.
+The Recalbox project is mainly a way to describe how to download, configure and compile each of these programs (most of the job is done by the Buildroot project), and to add an overlay around that to tell what to start at the boot, etc.
 
 # Recalbox main projects base
 ## EmulationStation (es)
@@ -40,11 +40,11 @@ make # takes between 3 and 5 hours
 ```
 
 ## Install your sources on an sd card
-If you build for xu4, the result in an image in output/images/recalbox.img that you can copy using :
+The result in an image in output/images/recalbox.img that you can copy using :
 ```
 sudo dd if=output/images/recalbox/recalbox.img of=/dev/mmcblk0 bs=40M
 ```
-If you build for rpi, start gparted, remove all partitions, and create 2 partitions : 1st partition is FAT32, 60M ; 2nd partition is ext4, 1.2G ; let the rest of the sd card empty.
+If you build for rpi, you can build the sd card manually : start gparted, remove all partitions, and create 2 partitions : 1st partition is FAT32, 60M ; 2nd partition is ext4, 1.2G ; let the rest of the sd card empty.
 Then, untar output/images/recalbox/boot.tar.xz on the 1st partition and output/images/recalbox/root.tar.xz on the 2nd one.
 
 ## Recalbox partitions
