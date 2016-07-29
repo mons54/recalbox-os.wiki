@@ -203,12 +203,13 @@ Als erstes öffnet sich der Systembildschirm der EmulationStation:
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/emulationstation.jpg)
 
-Er zeigt der alle bisher vorhandenen Emulatoren.
+Er zeigt der alle bisher vorhandenen Systeme.
+
 
 ### <a name='es-settings'></a>B - Einstellungen
 
-Um Systemeinstellungen vorzunehmen, drücke Start. 
- 
+
+Um Systemeinstellungen vorzunehmen, drücke Start.
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
 #### <a name='es-settings-sys'></a>1 - SYSTEM-Einstellungen
@@ -220,177 +221,194 @@ Im Extremfall führt das übertakten zum Garantieverlust des Raspberrys aber **e
 Wenn Du Dein N64 System emulieren möchtest, empfiehlt es sich auch das RPi2 zu übertakten.
 
 #### <a name='es-settings-games'></a>2 - SPIEL-Einstellungen
-Hier können folgende Spiel-Einstellungen vorgenommen werden : **video ratio** (16/9, 4/3), **image smooth** and **rewind**  
+Du kannst folgende Spiel-Einstellungen vornehmen : **video ratio** (16/9, 4/3), **image smooth**, **rewind** and **auto save/load**.  
 Die **rewind** Einstellung erlaubt es dir, die Zeit in Spielen zurück zu drehen.
+:warning: _Es kann vorkommen das diese Einstellung manche Emulatoren verlangsamt (SNES, PSX)_wenn Du es als Standard aktivierst. Du kannst es im Emulator aktivieren in [[recalbox.conf|recalbox.conf-(EN)]]
 
-:warning: Es kann vorkommen das diese Einstellung manche Emulatoren verlangsamt (SNES, PSX).
- Aktivieren kann man dies hier: [[recalbox.conf|recalbox.conf-(EN)]]
+Die **auto save/load** Option erlaubt es Dir einen Spielstand automatisch zu sichern, sobald Du ein Spiel verlässt und diesen Spielstand automatisch wieder herzustellen, wenn Du dieses Spiel wieder startest. Sobald das Spiel gestartet ist und der Spielstand geladen, benutze die [Spezialfunktionen] [#duringgame-special) **reset**, um zum Hauptbildschirm von diesem Spiel zurückzukehren. Du kannst es im Emulator aktivieren in [[recalbox.conf|recalbox.conf-(EN)]]
+
+Ebenso einfach kannst Du auch *shaders* für Deine Systeme konfigurieren. Die **shader set** Konfiguration beinhaltet die Shader Sets die für recalbox verfügbar sind. Die **scanlines** Shaders aktivieren Abtastlinien auf allen Systemen, damit es das Aussehen von einem CRT-Fernseher bekommt. Die **retro** Shaders sind ein Satz der besten Shaders, ausgewählt von der Community, welche Dir das möglichst authentischste Spielerlebnis bieten !  
+Weitere Informationen auf [[Shaders configuration|Shaders-configuration-(EN)]] .  
+
+Du kannst auch *Shaders* mit Deinem Controller im laufendem Spiel wechseln. Benutze die [Spezialfunktionen](#duringgame-special) Hotkey + R2 oder Hotkey + L2 um den nächsten oder vorherigen Shader zu sehen.
+
+
+
 
 #### <a name='es-settings-controllers'></a>3 - CONTROLLER-Einstellungen
-Hier können Controller Konfigurationen vorgenommen werden.
+Hier kannst Du Deine Controller konfigurieren.
 
 #### <a name='es-settings-ui'></a>4 - BENUTZEROBERFLÄCHEN-Einstellungen
-Diese Einstellung erlauben es dir die Benutzeroberflächen-Einstellungen der EmulationStation zu ändern.
-Klicke: [[Overscan settings|Overscan-settings-(EN)]] für mehr Informationen.
+Hier bekommst Du Zugang zu den Benutzeroberflächen-Einstellungen. Du kannst hier den Overscan festlegen wenn Du schwarze Ränder oder ein abgecshnittenes Bild hast. Siehe [[Overscan settings|Overscan-settings-(EN)]] für weitere Informationen.
 
 #### <a name='es-settings-sound'></a>5 - SOUND-Einstellungen
-Aktiviere oder deaktiviere folgende Sounds: **Hintergund Sounds** in der EmulationStation, stelle **System Lautstärke** ein und wähle das **Ausgangsignal** (*auto*, *Klinke* oder *hdmi*)  
-Wähle Klinke für einen Analogen Audioausgang.  
+Du kannst folgende Sounds aktivieren oder deaktivieren: **Hintergund Sounds** in der EmulationStation, stelle **System Lautstärke** ein und wähle das **Ausgangsignal** (*Auto*, *Klinke* oder *HDMI*)  
+Wähle Klinke für analogen Audioausgang.  
 
 #### <a name='es-settings-network'></a>6 - NETZWERK-Einstellungen
-
-Hier kannst du WIFI aktivieren und den **Hostnamen** festlegen, sowie deine recalbox **IP** einsehen.
+Hier kannst Du WIFI aktivieren und den **Hostnamen** festlegen, sowie Deine recalbox **IP** einsehen.
 Trage die SSID deines Routers und des Netzwerkschlüssel mit einer Tastatur ein.
 Wenn alle Daten korrekt sind wird dein WIFI aktiviert.  
-Ein vorhandener Fehler verhindert die Eingabe einiger Buchstaben sowie Sonderzeichen. 
-Falls dies der Fall sein sollte, trage die benötigten Daten in deine: [[recalbox.conf|recalbox.conf-(EN)]] Datei ein.
+Ein vorhandener Fehler verhindert die Eingabe einiger Buchstaben sowie Sonderzeichen. die Du für Deine SSID oder Schlüssel benötigst.
+Du kanst die benötigten Daten direkt in deine: [[recalbox.conf|recalbox.conf-(EN)]] Datei eintragen.
 
 
 ### <a name='controls'></a>C - Steuerung
 
-**Grundsteuerung :**
+**Oberflächen Funktionen :**
 
 A → Auswählen  
 B → Zurück  
-Y → Favorit  
-X → Kodi öffnen  
+Y → Favoriten wechseln  
+X → Kodi starten  
 Start → Menü  
-Select → Optionen  
-R → Nächste Seite  
+Select → Optionen (Reboot Menü im Systeme Bildschirm)  
+R → Nächste Seite   
 L → Vorherige Seite  
 
-Wählst du einen Emulator mit A aus, öffnet dieser sich und zeigt alle vorhandenen Spiele an.
+Wählst du ein System mit A aus, öffnet es sich und zeigt alle vorhandenen Spiele an.
+
+Wenn das Spiel läuft, gehe zur Sektion *Während des Spieles um zu sehen wie Du zur Benutzeroberfläche zurückkehren kannst.
+
 
 ### <a name='favorites'></a>D - Favoriten
-Kennzeichne ein Spiel als Favorit indem du den Y Button drückst.
-Dieses erscheint nun an oberster Stelle der Spieleliste und ist mit einem ☆ Gekennzeichnet.
-Um die Favoriten zu speichern, starte das system über die EmulationStation neu.
+
+Du kannst ein Spiel als Favoriten markieren indem Du den Y-Button drückst. Das Spiel wird an oberster Stelle in der Spieleliste mit einem ☆ gekennzeichnet. Schalte den Favoriten mit Y um.
+Es ist notwendig das System Aus-/Neuzustarten, vorzugsweise über das EmulationStation Menü um Deine Favoriten zu speichern und Diese beim nächsten Start zu finden.
+
+
 ### <a name='scrapper'></a>E - Scraper
-Mit Scraper bekommst du für jedes vorhandene Spiel Zusatzinformationen sowie Covers. Diese werden dir neben deiner Spieleliste aufgezeigt. Um Scraper zu aktivieren, drücke **START** Navigiere zu **SCRAPER**. Folge danach den Anweisungen.
+Für jedes vorhandene Spiel das Du gespeichert hast, kannst Du Zusatzinformationen sowie Covers angezeigt bekommen, während Du Dich durch Deine Spieleliste bewegst. Drücke **START** und gehe auf **SCRAPER**. Folge danach den Anweisungen.
+
 
 
 ## <a name='duringgame'></a>IV - Während des Spieles
 
-### <a name='duringgame-saves'></a>A - Speichern
+Wenn Du im Spiel bist, sind Spezialfunktionen verfügbar.
 
-Emulatoren bringen eine nützliche Funktion mit sich: Speicherstände. Diese erlauben es dir an jedem Punkt des Spieles zu speichern und diesen wieder zu laden.
+### <a name='duringgame-saves'></a>A - Speicherstände
+Emulatoren bringen eine nützliche Funktion mit sich : Speicherstände. Ein Speicherstand ist ein aktueller Spielstand vom Spiel und erlaubt es Dir diesen Punkt vom Spiel wieder zu laden.
 
-Mit dieser speicherfunktion verpasst du nie wieder Speicherpunkte!
-Wechselst du den Speicherplatz kannst du mehr als einen Speicherstand sichern.
+Mit Speicherständen wirst Du nie wieder nach Speicherpunkten suchen !
 
-Möchtest du dein Spiel speichern, drücke: **Hotkey** + **Y**
+Wechselst du den Speicherplatz kannst du mehr als einen Speicherstand pro Spiel sichern.
+
+Du kannst einen Spielstand speichern mit **Hotkey** + **Y**
+Du kannst einen Spielstand laden mit **Hotkey** + **X**
 
 
 ### <a name='duringgame-special'></a>B - Spezialfunktionen
-Während dem Spielen sind spezielle Befehle möglich.  
 
-Drücke den **Hotkey** auf dem Controller und einer der folgenen Knöpfe:
+**Hotkey** + Y → Spielstand speichern 
+**Hotkey** + X → Spielstand laden  
+**Hotkey** + Oben → Save Slot -1 auswählen 
+**Hotkey** + Unten → Save Slot +1 auswählen
 
-Y → Spielzustand speichern  
-X → Spielzustand laden  
-Start → Beenden  
-B → Menü  
-Oben → Speicherplatz wählen -1  
-Unten → Speicherplatz wählen +1  
-L1 → Screenshot (Bildschirmfoto)  
-Rechts → Spielgeschwindigkeit erhöhen  
-Links → Zurückspulen (falls aktiviert in den Optionen)  
+**Hotkey** + Start → Spiel beenden und zum Hauptmenü zurückkehren
+**Hotkey** + A → Spiel neustarten  
+**Hotkey** + B → Retroarch Menü 
+**Hotkey** + L1 → Screenshot  
+**Hotkey** + Rechts → Spiel beschleunigen  
+**Hotkey** + Links → Zurückspulen (wenn in Optionen aktiviert)  
 
-Drücke Select um einen Kredit in FBA und Mame hinzuzufügen.
+**Hotkey** + R2 → Nächste Shader Vorlage
+**Hotkey** + L2 → Vorherige Shader Vorlage  
+
+
+Drücke Select um einen Credit in FBA und Mame hinzuzufügen.
 Falls dein Hotkey in Mame Select ist, musst du *R1* + *Start* drücken um das Spiel zu beenden (da Select bereits belegt ist um Münzen zu erhalten). 
 
-Du kannst das Retroarch Konfigurationsmenü öffnen indem du den **Hotkey** + **B** drückst. Wenn du Retroarch konfigurieren und speichern willst, kannst du „Einstellungen speichern beim Beenden“ (Save Settings on Exit) wählen im Retroarch Menü. Dies führt dazu, dass deine gesamte Konfiguration die zu im rgui vorgenommen hast gespeichert wird.
 
+Du kannst das Retroarch Konfigurationsmenü öffnen indem du den **Hotkey** + **B** drückst. 
+Wenn du Retroarch konfigurieren und speichern willst, kannst du „Einstellungen speichern beim Beenden“ (Save Settings on Exit) wählen im Retroarch Menü. Dies führt dazu, dass deine gesamte Konfiguration die zu im rgui vorgenommen hast gespeichert wird.
 
 ## <a name='updates'></a>V - Updates
-Ein (vorhandenes) recalbox Update kann über das recalbox (Frontend) Menü installiert werden. Stelle sicher, dass du über Wifi oder Ethernet mit dem Internet verbunden bist. Drücke Start und wähle **SYSTEM EINSTELLUNGEN** mit *A*, dann navigiere zu **UPDATES** und **START UPDATE**. Ist ein Update vorhanden, wird dieses nun installiert.
+Die recalbox Aktualisierung kann im Hauptmenü vorgenommen werden. Konfiguriere das Wifi oder steck ein Netzwerkkabel in die recalbox, drücke Start und wähle "SYSTEMEINSTELLUNGEN" mit A, dann "UPDATES" und "STARTE UPDATE".
 
-Nach einem erfolgreichen Update wird das System neugestartet.
+Nach dem Update wird das System neugestartet.
 
 
-## <a name='network'></a>VI - Netzwerkfunktionen
-Wenn du Wifi konfiguriert oder ein Ethernetkabel mit deiner recalbox verbunden hast, werden gewisse Daten mit deinem lokalen Netzwerk geteilt. Um Zugriff auf die Daten zu erhalten navigiere an deinem Computer zu „Netzwerk“ im Windows Explorer und wähle die recalbox aus.
+## <a name='network'></a>VI - Netzwerkeigenschaften
+Wenn du Wifi konfiguriert oder ein Netzwerkkabel mit deiner recalbox verbunden hast, werden Daten mit deinem lokalen Netzwerk ausgetauscht. An Deinem Computer, gehe auf Netzwerk im Windows Explorer und wähle die recalbox aus :
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1.jpg)
 
-Wenn die recalbox nicht sichtbar ist in deinem Netzwerk, versuche es indem du **\\\\RECALBOX** in die Windows Explorer Adressleiste eintippst und mit Enter bestätigst. Falls das nicht funktioniert, öffne das recalbox Menü, navigiere zu __NETZWERK EINSTELLUNGEN__ und notiere die IP Adresse deiner recalbox. Danach kannst du anstelle von **\\\\RECALBOX** die IP Adresse in die Windows Explorer Adressleiste eingeben, z.B. **\\\\192.168.1.30**.
+Wenn die recalbox nicht sichtbar ist in deinem Netzwerk, versuche es indem du **\\\\RECALBOX** in die Windows Explorer Adressleiste eintippst und mit Enter bestätigst. Falls das nicht funktioniert, öffne das recalbox Menü, navigiere zu __NETZWERK EINSTELLUNGEN__ und notiere die IP Adresse. 
+Danach gibst Du die IP Adresse in die Windows Explorer Adressleiste ein, z.B. **\\\\192.168.1.30**.
 
-Du hast nun Zugriff auf alle freigegebenen recalbox Ordner:
+Du hast Zugriff auf alle freigegebenen recalbox Ordner :
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2.jpg)
 
 
-### <a name='network-add'></a>A - Eigene Spiele hinzufügen
-Kopiere deine Spiel-Dateien in den jeweiligen Emulator - Ordner. Die Ordner sind folgendermassen benannt (gb = GameBoy, n64 = Nintendo 64, gbc = GameBoy Color usw.). Achte darauf, dass die Endungen der Spiel-Dateien dem jeweiligen Emulator entsprechen. Ein Emulator wird im Frontend sichtbar sobald ein Spiel dem Ordner hinzugefügt wurde. Du kannst entweder .zip – Dateien oder unkomprimierte Roms verwenden.
+### <a name='network-add'></a>A - Deine Spiele hinzufügen
+Kopiere einfach die Dateien in den entsprechenden Ordner. Du kannst entweder *.zip* Dateien oder unkomprimierte Roms benutzen.
+Um die Spiele-Bibliothek zu aktualisieren, gehe auf **Menü**, dann **Spiel-Einstellungen** dann **Spieleliste aktualisieren**
 
-Diskutiere im recalbox Forum über deine Spielfavoriten: http://blog.recalbox.fr/forums/
+Zögere nicht und rede über Deine Lieblingsspiele im recalbox Forum !
+https://forum.recalbox.com/category/22/deutsch
 
 ### <a name='network-arcade'></a>B - Arcade Spiele
-Wenn du ein Arcade Spiel zu deiner recalbox hinzufügen möchtest, solltest du die Kurzanleitung [[Einfache Arcade auf der Recalbox|Einfache-Arcade-auf-der-Recalbox-(DE)]] lesen und lernen wie das [[Prüfen von ROM-Versionen mit clrmamepro|Prüfen-von-ROM-Versionen-mit-clrmamepro-(DE)]] funktioniert.
+Wenn du Arcade Spiele zu deiner recalbox hinzufügen möchtest, solltest du die Kurzanleitung [[Einfache Arcade auf der Recalbox|Einfache-Arcade-auf-der-Recalbox-(DE)]] lesen und lernen wie das [[Prüfen von ROM-Versionen mit clrmamepro|Prüfen-von-ROM-Versionen-mit-clrmamepro-(DE)]] funktioniert.
 Danach kannst du das [[Neogeo UniBIOS|Neogeo-UniBIOS-(DE)]] aktivieren um mehr Optionen für deine Spiele zu erhalten.
 
 ### <a name='network-scummvm'></a>C - ScummVM Spiele
-Wenn du ein ScummVM Spiel hinzufügst musst du zwingend darauf achten, dass es ein unkomprimierter Ordner ist. In diesen Ordner fügst du eine einzelne Datei ein, die [SpielKurzname].scummvm genannt wird.
+Wenn du ein ScummVM Spiel hinzufügst, muss es ein unkomprimierter Ordner sein. In diesen Ordner fügst du eine einzelne Datei ein, die [spielkurzname].scummvm genannt wird.
 
-Du kannst die Kurznamen für alle unterstützten Spiele finden auf http://scummvm.org/compatibility/
+Du kannst die Kurznamen für alle unterstützten Spiele auf http://scummvm.org/compatibility/ finden.
 
-Beispiel: Wenn du den Ordner “Broken Sword 1” im ScummVM Verzeichnis anlegst, füge dort eine Datei namens sword1.scummvm ein. 
+Beispiel, wenn du den Ordner “Broken Sword 1” im ScummVM Verzeichnis anlegst, füge dort eine Datei namens sword1.scummvm ein. 
 
 Dein Spiel erscheint nun im Frontend (ES) und du kannst die zugehörigen Metadaten anpassen um z.B. einen gut lesbaren Namen einzufügen. 
 
 ### <a name='network-screenshots'></a>D - Screenshots (Bildschirmfotos)
 Drücke den **Hotkey** + **L1** im jeweiligen Emulator um einen Screenshot aufzunehmen. Die .png – Datei wird im *screenshots* Verzeichnis abgelegt, welches über das Netzwerk erreichbar ist.
-  
-Teile deine besten Screenshots mit uns auf http://blog.recalbox.com/forums/
+Teile deine besten Screenshots mit uns auf https://forum.recalbox.com/
 
-### <a name='saves'></a>E - Sichere deine gespeicherten Spielstände
-Der *sauvegardes* Ordner enthält die gespeicherten Spielstände aller von dir benutzen Emulatoren. Du kannst diese Daten an einen sicheren Ort (z.B. dein Computer) kopieren damit du ein Backup deiner Spielstände hast.
+### <a name='saves'></a>E - Sichere Deine Speicherstände
+Der *saves* Ordner beinhaltet alle Sicherungen und Speicherstände. Du kannst alle Dateien kopieren, wenn Du sie sichern möchtest.
 
 ## <a name='kodi'></a>VII - Kodi Media Center
-Das Kodi Media Center (früher: XBMC) wird über die Taste *X* auf deinem Controller geöffnet. Du kannst Kodi auch über das recalbox Menü öffnen (Taste Start um in das Menü zu gelangen).
+Wenn Du den X-Button auf Deinem Controller drückst, kannst Du KODI (früher XBMC) starten. Du kannst ebenso KODI aufrufen, indem Du Start drückst und es dann aus dem Menü startest.
 
-Um Kodi zu beenden, gehe im Programm auf **Quit** (Exit). Kodi wird nun heruntergefahren und recalboxOS erscheint.
+Um KODI zu Beenden, navigiere zum Power Symbol in der unteren, linken Ecke und wähle "System herunterfahren" im Programm, Du gelangst zum recalboxOS zurück. _Aktuell(3.3.0b17) benutzt den "Exit" Button könnte vielleicht Deinen PI_ sperren.
+
+In KODI werden jetzt auch Controller unterstützt, aber wenn Du es bevorzugst, kannst Du HDMI CEC oder eine Smartphone Remote App benutzen. Weitere Informationen im mini how to [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
+
 
 ## <a name='trouble'></a>VIII - Problemlösungen
 
 ### <a name='trouble-controllers'></a>A - Controller
 
-- PS3 Controller blinkt, verbindet sich aber nicht:  
-Verbinde den Controller per Kabel mit der recalbox und warte ca. 10 Sekunden. Du kannst das Kabel nun entfernen und den Home Knopf auf dem Controller betätigen. Der Controller sollte sich nun verbinden.
+- Der PS3 Controller blinkt, verbindet sich aber nicht 
+Verbinde den Controller per Kabel mit der recalbox und warte 10 Sekunden. Du kannst das Kabel nun entfernen und den Home-Button auf dem Controller betätigen.
 
 - PS3 Controller scheint defekt zu sein:  
-Setze den Controller zurück indem du ein kleiner Knopf auf der Rückseite des Geräts betätigst. Am besten zu benutzt eine Nadel oder Büroklammer um den Knopf zu erreichen (Er befindet sich in einem kleinen Loch).
-
+Setze den Controller zurück, indem du ein kleinen Knopf auf der Rückseite des Controllers betätigst. Am besten zu benutzt eine Nadel oder Büroklammer um den Knopf zu erreichen (Er befindet sich in einem kleinen Loch).
 
 ### <a name='trouble-other'></a>B - Sonstiges
 
-- Schwarze Ränder, Bild ist zu gross:  
-Öffne das TV Bildmenü (mit der TV Fernbedienung) und setze die Bildgrösse auf *1:1 Pixel* oder *Full*. Falls das nicht zum gewünschten Resultat führt, aktiviere die Option *Overscan* im recalbox Menü unter **SYSTEM EINSTELLUNGEN**.
+- Schwarzer Rand, Bild ist zu gross 
+Öffne das TV Bildmenü (mit der TV Fernbedienung) und setze die Bildgrösse auf *1:1 Pixel* oder *Full*. 
+Falls das nicht zum gewünschten Resultat führt, aktiviere die Option *Overscan* im recalbox Menü unter **SYSTEM EINSTELLUNGEN**.
+ Siehe [[Overscan settings|Overscan-settings-(EN)]] für weitere Informationen (Nur auf Englisch bis jetzt).
 
- Siehe [[Overscan settings|Overscan-settings-(EN)]] für mehr Informationen (Nur auf Englisch bis jetzt).
-
+ 
 - Schwarzer Bildschirm am PC Monitor:  
-Wenn du einen schwarzen Bildschirm am PC Monitor hast (Verbindung per HDMI oder DVI) bearbeite die *config.txt* – Datei (MAJ am Anfang) und entferne die Zeile *hdmi_drive=2* (Auskommentieren funktioniert auch mit #).
-
- Für mehr Informationen siehe [[Mini HowTo - Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]] (Nur auf Englisch bis jetzt).
+Wenn du einen schwarzen Bildschirm am PC Monitor hast (Verbindung per HDMI oder DVI) bearbeite die *config.txt* – Datei (MAJ am Anfang) und entferne die Zeile *hdmi_drive=2*
+Weitere Informationen siehe [[Mini HowTo - Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]] (Nur auf Englisch bis jetzt).
 
 
 ### <a name='hard-reset'></a>C - Hard-Reset
-- Wenn du das System (recalboxOS) zurücksetzen willst, verbinde eine USB Tastatur mit deiner recalbox und drücke die Umschalttaste beim Startvorgang. In dem folgenden Menü kannst du recalboxOS neu installieren.
-
- **Achtung:** Alle deine Daten werden bei diesem Vorgang gelöscht (Werkszustand).
+- Wenn du das System (recalboxOS) zurücksetzen willst, verbinde eine USB Tastatur mit deiner recalbox und drücke die Umschalttaste beim Startvorgang. In dem folgenden Menü kannst du recalboxOS neu installieren. **Achtung:** Alle deine Daten werden bei diesem Vorgang gelöscht (Werkszustand).
 
 ### <a name='root-access'></a>D - Root-Zugriff
-Um Root-Zugriff zu bekommen, logge dich mit folgenden Daten über ein Terminal ein:
-
-- Benutzername: *root*
-- Passwort: *recalboxroot*
-
-Du kannst dich über SSH mit deiner recalbox verbinden (z.B. mit dem Terminal Putty und der IP-Adresse der recalbox). Du kannst auch auf ein anderes Terminal zugreifen indem du EmulationStation mit F4 beendest und danach ALT + F2 drückst.
+- Benutzername `root` und das Passwort `recalboxroot` 
+- Du kannst Dich via SSH mit recalbox verbinden. 
+- Du kannst ein Terminal aufrufen, indem Du mit F4 und dann ALT-F2 drücken EmulationStation verlässt.
 
 Mehr Informationen gibt es hier: [[Mini HowTo - Root access on terminal|Root-access-on-terminal-(EN)]] (Nur auf Englisch bis jetzt).
 
 ## <a name='recalbox.conf'></a>IX - recalbox.conf
-Die Datei `recalbox.conf` welche im samba `system` Verzeichnis liegt wird benutzt um diverse andere Einstellungen vorzunehmen und ist nicht sichtbar im Frontend.
-
+Die Datei `recalbox.conf` welche im samba `system` Verzeichnis liegt, wird benutzt um diverse andere Einstellungen vorzunehmen und ist nicht sichtbar im Frontend.
 Siehe [[recalbox.conf|recalbox.conf-(EN)]]
