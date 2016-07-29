@@ -66,13 +66,13 @@ siehe untere Tabelle
 | High temperatures issues | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | HDMI CEC (kodi remote control) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: *2 |
 
-* :white_check_mark: Working
-* :last_quarter_moon: lower performances for some games on this board
-* :snail: Low performances but playable
-* :x: Not working or unplayable
-* :up: require overclocking
+* :white_check_mark: Lauffähig
+* :last_quarter_moon: schlechte Performance für einige Spiele in dieser Tabelle
+* :snail: schlechte Performance aber spielbar
+* :x: Nicht lauffähig oder unspielbar
+* :up: Übertaktung erforderlich
 * :white_check_mark: > :last_quarter_moon: > :snail: > :x:
 
 *1 : imame4all - romset 0.37b5
 
-*2 : on tv hdmi 1 only
+*2 : auf dem Fernseher nur HDMI 1
