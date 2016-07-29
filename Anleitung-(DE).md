@@ -349,7 +349,7 @@ Zögere nicht und rede über Deine Lieblingsspiele im recalbox Forum !
 https://forum.recalbox.com/category/22/deutsch
 
 ### <a name='network-arcade'></a>B - Arcade Spiele
-Wenn du Arcade Spiele zu deiner recalbox hinzufügen möchtest, solltest du die Kurzanleitung [[Einfache Arcade auf der Recalbox|Einfache-Arcade-auf-der-Recalbox-(DE)]] lesen und lernen wie das [[Prüfen von ROM-Versionen mit clrmamepro|Prüfen-von-ROM-Versionen-mit-clrmamepro-(DE)]] funktioniert.
+Wenn du Arcade Spiele zu deiner recalbox hinzufügen möchtest, solltest du die Kurzanleitung [[Einfach Arcade auf der Recalbox|Einfach-Arcade-auf-der-Recalbox-(DE)]] lesen und lernen wie das [[Prüfen von ROM-Versionen mit clrmamepro|Prüfen-von-ROM-Versionen-mit-clrmamepro-(DE)]] funktioniert.
 Danach kannst du das [[Neogeo UniBIOS|Neogeo-UniBIOS-(DE)]] aktivieren um mehr Optionen für deine Spiele zu erhalten.
 
 ### <a name='network-scummvm'></a>C - ScummVM Spiele
