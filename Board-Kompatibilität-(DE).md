@@ -56,15 +56,15 @@ siehe untere Tabelle
 | ZX81 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Kodi | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
-| Others not fully working | RPI 0 | RPI 1 | RPI 2 | RPI 3 | Odroid XU4 |
+|Verschiedenes nicht voll lauffähig | RPI 0 | RPI 1 | RPI 2 | RPI 3 | Odroid XU4 |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
-| Gamepad : Wiimote and Wiimote Classical Controller Extension | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| Gamepad : Wiimote und Wiimote Classic Controller Erweiterung | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Gamepad : xinmo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| Boot animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
-| Linux Kernel (Hardware support) | 4.4 | 4.4 | 4.4 | 4.4 | 3.10 |
-| Internal bluetooth | N/A | N/A | N/A | :x: | N/A |
-| High temperatures issues | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
-| HDMI CEC (kodi remote control) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: *2 |
+| Boot Animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
+| Linux Kernel (Hardware-Unterstützung) | 4.4 | 4.4 | 4.4 | 4.4 | 3.10 |
+| Internes Bluetooth | N/A | N/A | N/A | :x: | N/A |
+| Hohe Temparatur Probleme | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| HDMI CEC (Kodi Remote Kontrolle) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: *2 |
 
 * :white_check_mark: Lauffähig
 * :last_quarter_moon: schlechte Performance für einige Spiele in dieser Tabelle
