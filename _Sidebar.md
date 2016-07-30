@@ -53,7 +53,7 @@
 - [[Installation|Installation-(DE)]]
 - [[Anleitung|Manual-(DE)]] - V1.08
 - [[recalbox.conf|recalbox.conf-(DE)]]
-- [[Emulatoren|Emulatoren-(DE)]]
+- [[Emulatoren|Emulators-(DE)]]
 - [[recalboxOS im Detail|recalboxOS-detailled-(DE)]]
 - [[Veröffentlichungen|Releases-(DE)]]
 - [[Fehler melden|Bug-report-(DE)]]
