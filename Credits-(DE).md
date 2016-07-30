@@ -11,6 +11,6 @@ Emulatoren :
 * piFBA : https://code.google.com/p/pifba/
 * mupen64 : https://github.com/mupen64plus/
 
-Kodi Media Player : http://kodi.tv/
+Kodi : http://kodi.tv/
 
 Qtsixa : http://qtsixa.sourceforge.net/
