@@ -58,8 +58,8 @@
 - [[Veröffentlichungen|Releases-(DE)]]
 - [[Fehler melden|Bug report-(DE)]]
 - [[Mini How-To|Mini-How-To-(DE)]]
-- [[Peripherie - Kompatibilität|Peripherie - Kompatibilität-(DE)]]
-- [[System - Kompatibilität|Board-Compatibility-(DE)]] - V4.1
+- [[Peripherie - Kompatibilität|Compatibility-(DE)]]
+- [[System - Kompatibilität|System-Kompatibilität-(DE)]] - V4.1
 - [[Sicherheit|Security-(DE)]]
 - [[Credits|Credits-(DE)]]
 
