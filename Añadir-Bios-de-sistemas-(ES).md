@@ -5,7 +5,8 @@ Para revisar si el md5sum de tus bios es el correcto revisa [Revisar MD5 checksu
 
 El nombre y el MD5 crc de tus bios debe ser igual a los de la siguiente lista:
 
-`- Sega 32X :
+```
+- Sega 32X :
 
 6a5433f6a132a2b683635819a6dcf085  32X_G_BIOS.BIN
 f88354ec482be09aeccd76a97bb75868  32X_M_BIOS.BIN
@@ -62,4 +63,4 @@ b2a8570de2e850c5acf81cb80512d9f6  tos.img
 
 -ODYSSEY2/VIDEOPAC :
 562d5ebf9e030a40d6fabfc2f33139fd  o2rom.bin   
-`
+```
