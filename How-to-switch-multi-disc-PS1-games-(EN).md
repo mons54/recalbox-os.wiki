@@ -37,7 +37,7 @@ Your game will boot to the next CD.
 Thread in the forum in case of problems :  [http://blog.recalbox.com/forums/topic/roms-playstation-et-nombre-de-jeux/](http://blog.recalbox.com/forums/topic/roms-playstation-et-nombre-de-jeux/)
 
 
-**CD swap for PCSX-reARMed (r22)**   
+## CD swap for PCSX-reARMed (r22)   
  
 Method with .bin files   
     
