@@ -39,7 +39,7 @@ Thread in the forum in case of problems :  [http://blog.recalbox.com/forums/topi
 
 ## CD swap for PCSX-reARMed (r22)   
  
-# Method with .bin files   
+###  Method with .bin files   
     
 Enter the Retroarch menu (hotkey + B)    
 Choose Quick Menu, then core disk option   
