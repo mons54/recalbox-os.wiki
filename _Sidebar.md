@@ -60,6 +60,7 @@
 - [[Mini How-To|Mini-How-To-(DE)]]
 - [[Peripherie - Kompatibilität|Peripherie - Kompatibilität-(DE)]]
 - [[System - Kompatibilität|System-Kompatibilität-(DE)]] - V4.1
+- [[Sicherheit|Sicherheit-(DE)]]
 - [[Credits|Credits-(DE)]]
 
 **Português**
