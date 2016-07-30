@@ -20,7 +20,7 @@ Choose the classic mode then at the left part, load isos one by one. Click on th
 
 Upload your folder or rename the eboot file made to your recalbox in the folder  ``/recalbox/share/roms/psx``
 
-CD swapping
+## CD swapping
 
 To swap a CD during a game, you have to activate 2 or 3 options in the retroarch menu.
 
