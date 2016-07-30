@@ -56,7 +56,7 @@
 - [[Emulatoren|Emulators-(DE)]]
 - [[recalboxOS im Detail|recalboxOS-detailled-(DE)]]
 - [[Veröffentlichungen|Releases-(DE)]]
-- [[Fehler melden|Bug-report-(DE)]]
+- [[Fehler melden|Fehler melden-(DE)]]
 - [[Mini How-To|Mini-How-To-(DE)]]
 - [[Peripherie - Kompatibilität|Peripherie - Kompatibilität-(DE)]]
 - [[System - Kompatibilität|Board-Compatibility-(DE)]] - V4.1
