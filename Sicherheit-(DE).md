@@ -21,7 +21,7 @@ Ab Version 4.1 und höher sollte das Standard Passwort nicht mehr vorhanden sein
 
 # Netzwerkdienste
 
-Die Recalbox aktiviret standardmäßig verschiedene Dienste. Obwohl es praktisch ist, sind dies doch leichte Zugangpunkte für Angreifer. Es erweist sich als eine gute Übung, alle Dienste die Du nicht nutzt zu deaktivieren, indem Du die "Netzwerk" Sektion in der recalbox.conf bearbeitest.
+Die Recalbox aktiviert standardmäßig verschiedene Dienste. Obwohl es praktisch ist, sind dies doch leichte Zugangpunkte für Angreifer. Es erweist sich als eine gute Übung, alle Dienste die Du nicht nutzt zu deaktivieren, indem Du die "Netzwerk" Sektion in der recalbox.conf bearbeitest.
 
 ## Wifi
 
