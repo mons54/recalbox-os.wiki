@@ -9,6 +9,6 @@ EJEMPLO: **gba_bios.bin**
 
 <a title="Display the image" href="http://www.zimagez.com/zimage/gba2.php" target="_blank"><img src="http://www.zimagez.com/miniature/gba2.png" alt="Display the image" /></a>
 
-Compara los resultados aquí 
+Compara los resultados aquí [Añadir Bios de Sistemas](Añadir Bios de sistemas (ES))
 
 
