@@ -64,3 +64,14 @@ b2a8570de2e850c5acf81cb80512d9f6  tos.img
 -ODYSSEY2/VIDEOPAC :
 562d5ebf9e030a40d6fabfc2f33139fd  o2rom.bin   
 ```
+
+* NEO-GEO: Si quieres jugar NEO-GEO, debes añadir las Bios en la misma carpeta asociada al emulador, la misma en la que guardas las Roms de dicho sistema.
+
+El nombre y el Checksum de las bios debe coincidir con los siguientes:
+
+```
+FBA and FBA Libretro
+798e5538be8b6557e7c4529f52d2938c  neogeo.zip
+Mame (Pimame4all)
+12f370a3fc42c3e413c4a0771d6d089f  neogeo.zip
+```
