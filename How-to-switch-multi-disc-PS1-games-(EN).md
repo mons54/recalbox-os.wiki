@@ -41,7 +41,7 @@ Thread in the forum in case of problems :  [http://blog.recalbox.com/forums/topi
  
 ###  Method with .bin files   
     
-Enter the Retroarch menu (hotkey + B)    
-Choose Quick Menu, then core disk option   
-Eject the virtual cd by choosing disk cycle tray status   
-Look for the file you want (should be in recalbox/roms/psx) by choosing disk image append.   
+*Enter the Retroarch menu (hotkey + B)    
+*Choose Quick Menu, then core disk option   
+*Eject the virtual cd by choosing disk cycle tray status   
+*Look for the file you want (should be in recalbox/roms/psx) by choosing disk image append.   
