@@ -51,7 +51,7 @@
 **Deutsch - WIKI**
 - [[Home|Home-(DE)]]
 - [[Installation|Installation-(DE)]]
-- [[Anleitung|Manual-(DE)]] - V1.08
+- [[Anleitung|Anleitung-(DE)]] - V1.08
 - [[recalbox.conf|recalbox.conf-(DE)]]
 - [[Emulatoren|Emulators-(DE)]]
 - [[recalboxOS im Detail|recalboxOS-detailled-(DE)]]
