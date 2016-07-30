@@ -76,7 +76,7 @@ Danach kannst Du das USB Stromkabel abstecken. _(Kleiner Tipp: Warte bis das gr�
 ## <a name='configuration'></a>II - Konfiguration
 
 ### <a name='controllers'></a>A - Controller
-_PS3 DualShock_ und _Xbox 360_ Controller werden kabellos unterstützt. Viele **USB-** und **Bluetooth-** Controller werden ebenso unterstützt. Für mehr Informationen siehe [Peripherie Kompatibiliätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie - Kompatibilität-%28DE%29)
+_PS3 DualShock_ und _Xbox 360_ Controller werden kabellos unterstützt. Viele **USB-** und **Bluetooth-** Controller werden ebenso unterstützt. Für mehr Informationen siehe [Peripherie Kompatibiliätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-(DE)
 
 **Hinweis:** In der Konfiguration ist der PS3 Controller als Standard ausgewählt. Wenn Du andere Controller verwendest, kann es notwendig sein, den PS3 Controller abzuwählen, wähle den Controller den Du benutzt aus, speichere die Konfiguration & starte neu. Finde unten Deinen Controller, um weitere Spezifikationen zu erhalten.
 
