@@ -9,6 +9,6 @@ EJEMPLO: **gba_bios.bin**
 
 <a title="Display the image" href="http://www.zimagez.com/zimage/gba2.php" target="_blank"><img src="http://www.zimagez.com/miniature/gba2.png" alt="Display the image" /></a>
 
-Compara los resultados aquí <a href="https://github.com/digitalLumberjack/recalbox-os/wiki/Añadir-bios-de-sistemas-(ES)-%28EN%29">Add System Bios</a>
+Compara los resultados aquí 
 
 
