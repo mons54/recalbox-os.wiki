@@ -136,11 +136,11 @@ Wähle **Einen Bluetooth Controller verbinden**:
 
 Es erscheint eine Liste mit erkannten Controllern, einfach Deinen auswählen und schon ist er verbunden! Jetzt kannst Du ihn konfigurieren, wenn es nicht eh schon ein untertützter Controller ist!
 
-Für **8bitdo** Benutzer, siehe [[8bitdo auf der recalbox|8bitdo-on-recalbox-(EN)]]. 
+Für **8bitdo** Benutzer, siehe [[8bitdo auf der Recalbox|8bitdo-on-recalbox-(EN)]]. 
 
 
 #### <a name='configurecontrollers'></a>4 - Controller konfigurieren
-Du kannst USB Controller zu recalbox hinzufügen.
+Du kannst USB Controller zu Recalbox hinzufügen.
 
 Die meisten Modelle sind kompatibel, siehe [Peripherie Kompatibilitätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie - Kompatibilität-%28DE%29)
 
@@ -169,7 +169,7 @@ Bei Controllern mit 6 Buttons (SNES, PSX, Arcade, etc.) sind die Buttons schon s
 Bei Controllern mit 2 Buttons (NES, PC Engine, GameBoy, etc.) sind die belegten Buttons B und A.
 
 #### <a name='keyboardmapping'></a>6 - Tastatur-Belegung
-Solltest Du mit der Controller-Konfiguration nicht zurechtkommen oder Du willst einfach keinen Controller einrichten, kannst Du eine USB Tastatur an die recalbox einstecken.
+Solltest Du mit der Controller-Konfiguration nicht zurechtkommen oder Du willst einfach keinen Controller einrichten, kannst Du eine USB Tastatur an die Recalbox einstecken.
 Entertaste ist **START**, Leerstaste (Space) ist **AUSWÄHLEN**, Q ist **ZURÜCK**, S ist **OK**
 
 #### <a name='gpiocontrollers'></a>7 - GPIO Controller
