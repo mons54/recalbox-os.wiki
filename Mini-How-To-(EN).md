@@ -111,3 +111,4 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Scraping Artwork quickly using Fullscrape|Scraping-artwork-quickly-using-Fullscrape]]
 - [[How to mount ext4 share partition on mac | Mount-ext4-share-partition-on-mac-(EN)]]
 - [[Debug corruption partition | Debug-corruption-partition-(EN)]]
+- [[Copy roms from a Computer to the SD Card using an USB Stick (or External Hard Drive) | Copy-roms-from-a-Computer-to-the-SD-Card-using-an-USB-Stick-(or-External-Hard-Drive)-(EN)]
