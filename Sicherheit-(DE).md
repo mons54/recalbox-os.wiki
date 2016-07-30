@@ -19,7 +19,7 @@ Recalbox kommt mit einem Standard Root Passwort. Ab Version 4.0.0 ist es möglic
 Bitte beachte, dass Du nach einem Update diese Prozedur wiederholen musst, da beim Updaten der Recalbox Dateien überschrieben werden und dabei das Root Passwort zurückgesetzt wird.
 Ab Version 4.1 und höher sollte das Standard Passwort nicht mehr vorhanden sein.
 
-# Netzwerk Dienste
+# Netzwerkdienste
 
 Die Recalbox aktiviret standardmäßig verschiedene Dienste. Obwohl es praktisch ist, sind dies doch leichte Zugangpunkte für Angreifer. Es erweist sich als eine gute Übung, alle Dienste die Du nicht nutzt zu deaktivieren, indem Du die "Netzwerk" Sektion in der recalbox.conf bearbeitest.
 
