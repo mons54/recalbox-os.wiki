@@ -9,7 +9,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Revisa la versión de tus roms con clrmamepro|Revisa la versión de tus roms con clrmamepro (ES)]]
 - [[Añadir Bios de sistemas|Añadir-bios-de-sistemas-(ES)]]
 - [[Cómo jugar a juegos multidisco en PSX|Cómo-jugar-a-juegos-multidisco-de-PS1-(ES)]]
-- [[Tags used in roms's name|Tags used in roms's name-(EN)]]
+- [[Etiquetas usadas al nombrar las ROMS|Etiquetas usadas al nombrar las ROMS (ES)]]
 - [[Use Neogeo Unibios|Use-Neogeo-Unibios-(EN)]]
 - [[How to use save .mcr (from ePsxe) with retroarch PSX | How-to-use-save-mcr-(from-ePsxe)-with-retroarch-PSX-(EN)]]
 - [[Install Cave Story|Cave-Story-(EN)]]
