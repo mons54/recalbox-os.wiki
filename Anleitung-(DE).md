@@ -29,7 +29,7 @@ http://www.recalbox.com
  - C - [Steuerungen](#controls)
  - D - [Favoriten](#favorites)
  - E - [Scraper](#scrapper)
-- IV - [Während des Spiels](#duringgame)
+- IV - [Während des Spieles](#duringgame)
  - A - [Speichern](#duringgame-saves)
  - B - [Spezialfunktionen](#duringgame-special)
 - V - [Updates](#updates)
