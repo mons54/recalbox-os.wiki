@@ -10,7 +10,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Añadir Bios de sistemas|Añadir-bios-de-sistemas-(ES)]]
 - [[Cómo jugar a juegos multidisco en PSX|Cómo-jugar-a-juegos-multidisco-de-PS1-(ES)]]
 - [[Etiquetas usadas al nombrar las ROMS|Etiquetas usadas al nombrar las ROMS (ES)]]
-- [[Use Neogeo Unibios|Use-Neogeo-Unibios-(EN)]]
+- [Usar Unibios en Neo-Geo|Usar Unibios en Neo Geo (ES))]]
 - [[How to use save .mcr (from ePsxe) with retroarch PSX | How-to-use-save-mcr-(from-ePsxe)-with-retroarch-PSX-(EN)]]
 - [[Install Cave Story|Cave-Story-(EN)]]
 - [[Play Doom with PRBOOM|PRBOOM-(EN)]]
