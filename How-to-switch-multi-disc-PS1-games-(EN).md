@@ -12,7 +12,7 @@ Edit it, check if .pbp .PBP are present.
 
 ``<extension>.img .IMG .pbp .PBP .bin .BIN .cue .CUE .iso .ISO</extension>``
 
-eboot file creation
+## eboot file creation
 
 Find on Internet the psx2psp v1.42, download it and launch it.
 
