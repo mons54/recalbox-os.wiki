@@ -49,7 +49,7 @@ http://www.recalbox.com
 
 
 ## Einleitung
-Recalbox ist ein System, dass Dir auf einfache Weise ermöglicht Retro-Spiele zu spielen.
+Recalbox ist ein System, das Dir auf einfache Weise ermöglicht Retro-Spiele zu spielen.
 
 Es läuft auf einem Einplatinencomputer namens Raspberry Pi und benutzt eine Reihe optimierter Emulatoren.
 
