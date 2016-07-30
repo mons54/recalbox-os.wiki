@@ -8,7 +8,7 @@ In der Regel gilt:
 # Root Passwort
 
 Recalbox kommt mit einem Standard Root Passwort. Ab Version 4.0.0 ist es möglich das Root Passwort zu ändern, indem Du folgende Kommandozeilen ausführst:
-* Einhängen der / Partition in read-write Modus
+* Einhängen der / Partition im read-write Modus
 
     mount -o remount,rw /
 
