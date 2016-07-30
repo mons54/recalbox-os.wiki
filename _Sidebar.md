@@ -55,7 +55,7 @@
 - [[recalbox.conf|recalbox.conf-(DE)]]
 - [[Emulatoren|Emulators-(DE)]]
 - [[recalboxOS im Detail|recalboxOS-detailled-(DE)]]
-- [[Veröffentlichungen|Releases-(DE)]]
+- [[Veröffentlichungen|Veröffentlichungen-(DE)]]
 - [[Fehler melden|Bug-report-(DE)]]
 - [[Mini How-To|Mini-How-To-(DE)]]
 - [[Peripherie - Kompatibilität|Compatibility-(DE)]]
