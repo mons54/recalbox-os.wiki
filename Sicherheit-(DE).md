@@ -7,51 +7,51 @@ In der Regel gilt:
 
 # Root Passwort
 
-Recalbox kommt mit einem Standard root Passwort. Ab Version 4.0.0 ist es möglich das root Passwort zu ändern, indem Du folgende Kommandozeilen ausführst:
-* Remount the / partition in read-write mode
+Recalbox kommt mit einem Standard Root Passwort. Ab Version 4.0.0 ist es möglich das Root Passwort zu ändern, indem Du folgende Kommandozeilen ausführst:
+* Einhängen der / Partition in read-write Modus
 
     mount -o remount,rw /
 
-* Change the root password
+* Root Passwort ändern
 
     passwd
 
-Please note that you will have to redo this operation after an update, as updating the Recalbox overwrites files and reset the root password to its default value.
-Version 4.1 and above should get rid of the default password.
+Bitte beachte, dass Du nach einem Update diese Prozedur wiederholen musst, da beim Updaten der Recalbox Dateien überschrieben werden und dabei das Root Passwort zurückgesetzt wird.
+Ab Version 4.1 und höher sollte das Standard Passwort nicht mehr vorhanden sein.
 
-# Network services
+# Netzwerk Dienste
 
-The Recalbox enables several services by default. While convenient, these are easy entry points for attackers. It is a good practice to disable any service you are not using by editing the 'Network' section of recalbox.conf
+Die Recalbox aktiviret standardmäßig verschiedene Dienste. Obwohl es praktisch ist, sind dies doch leichte Zugangpunkte für Angreifer. Es erweist sich als eine gute Übung, alle Dienste die Du nicht nutzt zu deaktivieren, indem Du die "Netzwerk" Sektion in der recalbox.conf bearbeitest.
 
 ## Wifi
 
-If you don't need any network connection or if you use a network cable, turn wifi off:
+Wenn Du keine Netzwerk Verbindung benötigst oder ein Netzwerkkabel benutzt, schalte Wifi aus:
 
     wifi.enabled=0
 
-Please note that Recalbox stores your wifi password in clear text in the field wifi.key, so make sure to clear this field when turning wifi off.
-Version 4.1 shall not store the wifi password in clear text anymore.
+Bitte beachte, dass Recalbox Dein Wifi Passwort als unverschlüsselten Text im Feld wifi.key sichert, also stelle sicher, dieses Feld zu löschen wenn Du Wifi ausschaltest.
+Version 4.1 sollte das Wifi Passwort nicht mehr unverschlüsselt sichern.
 
 ## Samba
 
-Samba is useful for file transfer from another computer. If you don't use this service, turn it off by using:
+Samba ist zur Dateiübertragung von einem anderen Computer nützlich. Wenn Du diesen Dienst nicht benutzt, schaltest Du ihn so aus:
 
     system.samba.enabled=0
 
-Version 4.1 should support password-protected Samba shares.
+Version 4.1 sollte passwortgeschützten Samba Austausch unterstützen.
 
 ## Virtual Gamepads
 
-Virtual gamepads enables you to use your phone or tablet as a gamepad. If you don't use these, turn off the service by typing:
+Virtual Gamepads ermöglicht es Dir, Dein Smartphone oder Tablet als Gamepad zu benutzen. Wenn Du dies nicht benutzt, schalte den Dienst aus, indem Du folgendes tippst:
 
     system.virtual-gamepads.enabled=0
 
 # Recalbox Manager
 
-Recalbox comes with a built-in webserver, running on port 80. This server lets you drag and drop files such as roms from your desktop to your recalbox and change the configuration. However, it's also a golden path for an attacker to own your box.
-So if you don't use the Recalbox manager (for example, because you're fine with your config and set of roms, or if you use the samba share for rom upload), you can turn it off in the following way:
+Recalbox ist mit einem eingenem Webserver ausgestattet, der über Port 80 läuft. Dieser Server ermöglicht es Dir, Dateien wie Roms von Deinem Desktop zu Deiner Recalbox via Drag and Drop einzufügen und die Konfiguration zu ändern. Leider ist auch dies eine Goldgrube für einen Angreifer sich Deiner Box zu bemächtigen.
+Solltest Du den Recalbox Manager nicht benutzen (zum Beispiel, weil Du zufrieden mit Deiner Konfiguration und Deinen Roms bist oder Du zum Upload von Roms den Samba Share Dienst benutzt), kannst Du ihn folgendermaßen ausschalten::
 
     system.manager.enabled=0
 
 
-These steps should make your box (and by consequence all devices connected to the same network) a little bit more secure.
+Diese Schritte sollten Deine Box (vorrausgesetzt alle Geräte sind mit dem selben Netzwerk verbunden) ein wenig sicherer machen.
