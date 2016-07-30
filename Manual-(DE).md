@@ -142,7 +142,7 @@ Für **8bitdo** Benutzer, siehe [[8bitdo auf der Recalbox|8bitdo-on-recalbox-(EN
 #### <a name='configurecontrollers'></a>4 - Controller konfigurieren
 Du kannst USB Controller zu Recalbox hinzufügen.
 
-Die meisten Modelle sind kompatibel, siehe [Peripherie Kompatibilitätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Peripherie - Kompatibilität-%28DE%29)
+Die meisten Modelle sind kompatibel, siehe [Peripherie Kompatibilitätsliste](https://github.com/digitalLumberjack/recalbox-os/wiki/Compatibility-(DE)
 
 
 Nachdem Du Deinen USB Controller eingesteckt hast oder Deinen Bluetooth Controller verbunden hast, drücke START mit einem bereits konfiguriertem Controller (oder ENTER auf der Tastatur) und wähle "EINGABEN KONFIGURIEREN" aus.
