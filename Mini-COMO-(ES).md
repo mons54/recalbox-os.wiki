@@ -8,7 +8,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Add arcade games on recalbox|Add-arcade-games-(EN)]]
 - [[Revisa la versión de tus roms con clrmamepro|Revisa la versión de tus roms con clrmamepro (ES)]]
 - [[Añadir Bios de sistemas|Añadir-bios-de-sistemas-(ES)]]
-- [[Cómo jugar a juegos multidisco en PSX|Cómo-jugar-a-juegos-multidisco]]
+- [[Cómo jugar a juegos multidisco en PSX|Cómo-jugar-a-juegos-multidiscode PS1 (ES)]]
 - [[Tags used in roms's name|Tags used in roms's name-(EN)]]
 - [[Use Neogeo Unibios|Use-Neogeo-Unibios-(EN)]]
 - [[How to use save .mcr (from ePsxe) with retroarch PSX | How-to-use-save-mcr-(from-ePsxe)-with-retroarch-PSX-(EN)]]
