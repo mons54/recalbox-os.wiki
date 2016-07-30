@@ -64,7 +64,7 @@ b2a8570de2e850c5acf81cb80512d9f6  tos.img
 562d5ebf9e030a40d6fabfc2f33139fd  o2rom.bin   
 ``` 
 
-- Néo-Géo : 
+- Neo-Geo : 
 If you want play to neogeo's games, you need to add bios inside the rom folder associated to the emulator used.
 
 Bios name and checksum must the same as below : 
