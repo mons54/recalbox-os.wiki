@@ -67,8 +67,8 @@ siehe untere Tabelle
 | HDMI CEC (Kodi Remote Kontrolle) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: *2 |
 
 * :white_check_mark: Lauffähig
-* :last_quarter_moon: schlechte Performance bei einigen Spielen
-* :snail: schlechte Performance aber spielbar
+* :last_quarter_moon: Schlechte Performance bei einigen Spielen
+* :snail: Schlechte Performance aber spielbar
 * :x: Nicht lauffähig oder unspielbar
 * :up: Übertaktung erforderlich
 * :white_check_mark: > :last_quarter_moon: > :snail: > :x:
