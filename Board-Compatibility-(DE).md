@@ -63,7 +63,7 @@ siehe untere Tabelle
 | Boot Animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |
 | Linux Kernel (Hardware-Unterstützung) | 4.4 | 4.4 | 4.4 | 4.4 | 3.10 |
 | Internes Bluetooth | N/A | N/A | N/A | :x: | N/A |
-| Hohe Temparatur Probleme | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
+| Temparatur Probleme | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: |
 | HDMI CEC (Kodi Remote Kontrolle) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: *2 |
 
 * :white_check_mark: Lauffähig
