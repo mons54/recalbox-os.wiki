@@ -11,4 +11,6 @@ EJEMPLO: **gba_bios.bin**
 
 Compara los resultados aquí [Añadir Bios de Sistemas](Añadir Bios de sistemas (ES))
 
+## LINUX/MAC OSX:
 
+Utiliza el comando `md5sum`.
