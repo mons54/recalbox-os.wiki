@@ -54,7 +54,7 @@
 - [[Anleitung|Manual-(DE)]] - V1.08
 - [[recalbox.conf|recalbox.conf-(DE)]]
 - [[Emulatoren|Emulators-(DE)]]
-- [[recalboxOS im Detail|recalboxOS im Detail-(DE)]]
+- [[recalboxOS im Detail|recalboxOS-detailled-(DE)]]
 - [[Veröffentlichungen|Releases-(DE)]]
 - [[Fehler melden|Bug-report-(DE)]]
 - [[Mini How-To|Mini-How-To-(DE)]]
