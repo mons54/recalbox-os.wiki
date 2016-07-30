@@ -51,16 +51,16 @@
 **Deutsch - WIKI**
 - [[Home|Home-(DE)]]
 - [[Installation|Installation-(DE)]]
-- [[Anleitung|Anleitung-(DE)]] - V1.08
+- [[Anleitung|Manual-(DE)]] - V1.08
 - [[recalbox.conf|recalbox.conf-(DE)]]
-- [[Emulatoren|Emulatoren-(DE)]]
-- [[recalboxOS im Detail|recalboxOS-im-detail-(DE)]]
-- [[Veröffentlichungen|Veröffentlichungen-(DE)]]
-- [[Fehler melden|Fehler melden-(DE)]]
+- [[Emulatoren|Emulators-(DE)]]
+- [[recalboxOS im Detail|recalboxOS-detailled-(DE)]]
+- [[Veröffentlichungen|Releases-(DE)]]
+- [[Fehler melden|Bug-report-(DE)]]
 - [[Mini How-To|Mini-How-To-(DE)]]
-- [[Peripherie - Kompatibilität|Peripherie - Kompatibilität-(DE)]]
-- [[System - Kompatibilität|System-Kompatibilität-(DE)]] - V4.1
-- [[Sicherheit|Sicherheit-(DE)]]
+- [[Peripherie - Kompatibilität|Compatibility-(DE)]]
+- [[System - Kompatibilität|Board-Compatibility-(DE)]] - V4.1
+- [[Sicherheit|Security-(DE)]]
 - [[Credits|Credits-(DE)]]
 
 **Português**
