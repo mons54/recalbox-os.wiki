@@ -1,4 +1,4 @@
-Ab Version 4.0.0, ist Recalbox in der Standard-Konfigurationen nicht gegen Angriffe geschüzt.
+Ab Version 4.0.0, ist Recalbox in der Standard-Konfiguration nicht gegen Angriffe geschüzt.
 In der Regel gilt:
 * Verbinde Deine Recalbox nicht direkt mit dem Internet
 * Sichere keine wichtigen Daten auf Deiner Recalbox
