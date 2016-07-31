@@ -14,7 +14,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Cómo utilizar archivos de guardado .mcr (desde ePsxe) en Retroarch PSX |Cómo utilizar archivos de guardado .mcr (desde ePsxe) en Retroarch PSX (ES)]]
 - [[Instalar Cave Story|Cave-Story-(ES)]]
 - [[Jugar Doom con PRBOOM|PRBOOM-(ES)]]
-- [[Actived 6 buttons On retroarch emulator megadrive (old 3.2.11)|6 buttons for megadrive-(EN)]]
+- [[Activar control de 6 botones en emulador de Megadrive|6 botones en Megadrive (ES)]]
 - [[Setup Moonlight (3.3.x)|Setup-moonlight-(EN)]]
 - [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
 - [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
