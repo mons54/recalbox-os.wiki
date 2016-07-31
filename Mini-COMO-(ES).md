@@ -13,7 +13,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Usar Unibios en Neo-Geo|Usar Unibios en Neo Geo (ES)]]
 - [[Cómo utilizar archivos de guardado .mcr (desde ePsxe) en Retroarch PSX |Cómo utilizar archivos de guardado .mcr (desde ePsxe) en Retroarch PSX (ES)]]
 - [[Instalar Cave Story|Cave-Story-(ES)]]
-- [[Play Doom with PRBOOM|PRBOOM-(EN)]]
+- [[Jugar Doom con PRBOOM|PRBOOM-(ES)]]
 - [[Actived 6 buttons On retroarch emulator megadrive (old 3.2.11)|6 buttons for megadrive-(EN)]]
 - [[Setup Moonlight (3.3.x)|Setup-moonlight-(EN)]]
 - [[Play at 2 players on GameBoy|Play-with-two-GameBoy-(EN)]]
