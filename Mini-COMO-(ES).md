@@ -12,7 +12,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Etiquetas usadas al nombrar las ROMS|Etiquetas usadas al nombrar las ROMS (ES)]]
 - [[Usar Unibios en Neo-Geo|Usar Unibios en Neo Geo (ES)]]
 - [[Cómo utilizar archivos de guardado .mcr (desde ePsxe) en Retroarch PSX |Cómo utilizar archivos de guardado .mcr (desde ePsxe) en Retroarch PSX (ES)]]
-- [[Install Cave Story|Cave-Story-(EN)]]
+- [[Instalar Cave Story|Cave-Story-(ES)]]
 - [[Play Doom with PRBOOM|PRBOOM-(EN)]]
 - [[Actived 6 buttons On retroarch emulator megadrive (old 3.2.11)|6 buttons for megadrive-(EN)]]
 - [[Setup Moonlight (3.3.x)|Setup-moonlight-(EN)]]
