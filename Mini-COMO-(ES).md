@@ -43,7 +43,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 - [[Play with your smartphone with Virtual Gamepads|Virtual-Gamepad-(EN)]]
 - [[Xin-mo configuration|Xin-mo-(EN)]]
 - [[Configure N64 controllers|Configure-N64-controllers-(EN)]]
-- [[Custom controller mapping for specific system|Custom-controller-mapping-for-specific-system-(EN)]]
+- [[Asignación específica de botones para cada sistema|Asignación específica de botones para cada sistema (ES)]]
 
 #### Sistema de archivos
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
