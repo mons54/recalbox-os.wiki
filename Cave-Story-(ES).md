@@ -36,10 +36,15 @@ Y añadir justo antes de `</systemList>`
 **Tercero:**
 Añadir los datos del directorio de Cave Story en la carpeta de ports a través de scp o winscp, para hacerlo:
 1. Ve a http://www.cavestory.org/
+
 2. Descarga la versión en inglés para windows (pre-parchada) comprimida en .zip
+
 3. Extrae el archivo .zip a una carpeta llamada cave_story
+
 4. Cambia el nombre del archivo DoConfig.exe a DoConfig.exe.old
+
 5. Carga la carpeta completa a Recalbox en ` /recalbox/share/roms/ports/` tal vez debas crear la carpeta ports primero
+
 6. Reinicia tu Recalbox y listo
 
 ##Para la versión 3.3.0
