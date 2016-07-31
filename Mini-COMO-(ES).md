@@ -47,7 +47,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
 
 #### Sistema de archivos
 - [[Edit the config.txt file|Edit-the-config.txt-file-(EN)]]
-- [[Root access on terminal|Root-access-on-terminal-(EN)]]
+- [[Acceso root en terminal (por traducir)|Acceso root en terminal (ES)]]
 - [[Network acces with WinSCP|Network-access-with-WinSCP-(EN)]]
 - [[Auto mount of usb in place of share partition|Auto-mount-of-usb-in-place-of-share-partition-(EN)]]
 - [[Add your own startup script|Add-your-own-startup-script-(EN)]]
