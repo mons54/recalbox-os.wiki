@@ -49,7 +49,7 @@ http://www.recalbox.com
 
 
 ## Einleitung
-Recalbox ist ein System, das Dir auf einfache Weise ermöglicht Retro-Spiele zu spielen.
+_**recalbox**_ ist ein System, das Dir auf einfache Weise ermöglicht Retro-Spiele zu spielen.
 
 Es läuft auf einem Einplatinencomputer namens Raspberry Pi und benutzt eine Reihe optimierter Emulatoren.
 
@@ -63,9 +63,9 @@ Benötigte Komponenten :
 
 Siehe **[recalbox.com/diy](http://www.recalbox.com/diyrecalbox)** für weitere Information über die Erstinstallation.
 
-Nach der [[Installation|Installation-(DE)]], ist das erste was Du zu tun hast, Deine Recalbox mit dem Fernseher über das HDMI-Kabel zu verbinden.
+Nach der [[Installation|Installation-(DE)]], ist das erste was Du zu tun hast, Deine _**recalbox**_ mit dem Fernseher über das HDMI-Kabel zu verbinden.
 
-Um die Recalbox einzuschalten, stecke einfach das USB Stromkabel ein.
+Um die _**recalbox**_ einzuschalten, stecke einfach das USB Stromkabel ein.
 
 Viele Controller sind gleich einsatzbereit, aber wenn Du direkt einen USB-Controller konfigurieren willst, stecke eine USB-Tastatur ein und siehe [USB-Controller hinzufügen](#configurecontrollers)
 
@@ -83,12 +83,12 @@ _PS3 DualShock_ und _Xbox 360_ Controller werden kabellos unterstützt. Viele **
 #### <a name='ps3controllers'></a>1 - PS3 Controller
 Um einen kabellosen PS3 Controller benutzen zu können, benötigst Du einen Bluetooth Dongle.
 Du kannst den Sixaxis nicht am RPi laden, sondern musst die Controller direkt am USB Strom laden.  
-Stecke den Controller an die Recalbox **nur** um den Controller mit Deiner Recalbox zu verbinden.  
-Um einen PS3 Controller zu verbinden, stecke ihn an die Recalbox und **warte 10 Sekunden**. Jetzt kannst Du den Controller abstecken und den "Home" Button drücken.
+Stecke den Controller an die _**recalbox**_ **nur** um den Controller mit Deiner _**recalbox**_ zu verbinden.  
+Um einen PS3 Controller zu verbinden, stecke ihn an die _**recalbox**_ und **warte 10 Sekunden**. Jetzt kannst Du den Controller abstecken und den "Home" Button drücken.
 
 Für asiatische Versionen des PS3 DualShock 3 Controllers (wie GASIA oder SHANWAN) siehe [[PS3 Controller Treiber|PS3-controllers-drivers-(DE)]]
 
-Denke daran, dass die Controller-Konfiguration in Recalbox auf die der SNES-Button Belegung basiert :
+Denke daran, dass die Controller-Konfiguration in _**recalbox**_ auf die der SNES-Button Belegung basiert :
 
 | PS3 Pad | SNES Pad |
 | :--------------: | :--------------: |
@@ -107,7 +107,7 @@ Für weitere Informationen über die **HOTKEY** Funktionen wie Speichern/Laden s
 
 Falls Du einen kabelgebundenen oder kabellosen Xbox 360 Controller hast, aktiviere [xboxdrv in recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28DE%29) um die bestmögliche Unterstützung zu erhalten.
 
-Der einfachste Weg um die recalbox.conf einzustellen ist, die Recalbox Weboberfläche via Webbrowser aufzurufen (z.B. http://192.168.1.100) und die folgenden Änderungen im Konfigurations-Abschnitt zu machen:
+Der einfachste Weg um die recalbox.conf einzustellen ist, die _**recalbox**_ Weboberfläche via Webbrowser aufzurufen (z.B. http://192.168.1.100) und die folgenden Änderungen im Konfigurations-Abschnitt zu machen:
 
 * Zuerst den PS3 Controller (Standard) abwählen, dann `controllers.ps3.enabled=1` in `controllers.ps3.enabled=0` ändern
 * Danach Xbox Einstellungen von `controllers.xboxdrv.enabled=0` in `controllers.xboxdrv.enabled=1` ändern
@@ -169,7 +169,7 @@ Bei Controllern mit 6 Buttons (SNES, PSX, Arcade, etc.) sind die Buttons schon s
 Bei Controllern mit 2 Buttons (NES, PC Engine, GameBoy, etc.) sind die belegten Buttons B und A.
 
 #### <a name='keyboardmapping'></a>6 - Tastatur-Belegung
-Solltest Du mit der Controller-Konfiguration nicht zurechtkommen oder Du willst einfach keinen Controller einrichten, kannst Du eine USB Tastatur an die Recalbox einstecken.
+Solltest Du mit der Controller-Konfiguration nicht zurechtkommen oder Du willst einfach keinen Controller einrichten, kannst Du eine USB Tastatur an die _**recalbox**_ einstecken.
 Entertaste ist **START**, Leerstaste (Space) ist **AUSWÄHLEN**, Q ist **ZURÜCK**, S ist **OK**
 
 #### <a name='gpiocontrollers'></a>7 - GPIO Controller
@@ -180,14 +180,14 @@ Du kannst Original Controller von PSOne, NES, SNES, Megadrive und Andere verbind
 
 #### <a name='virtualgamepads'></a>8 - Virtual Gamepads
 Mit Miroof's [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) kannst Du bis zu 4 Controller über Dein Smartphone hinzufügen ! 
-Du brauchst einfach nur den Internet Browser auf Deinem Smartphone starten und die Recalbox IP mit Portweiterleitung (Port=8080) eingeben. Die Recalbox IP findest Du im Menü Einstellungen [NETZWERK-EINSTELLUNGEN](#user-content-6---network-settings)
+Du brauchst einfach nur den Internet Browser auf Deinem Smartphone starten und die _**recalbox**_ IP mit Portweiterleitung (Port=8080) eingeben. Die _**recalbox**_ IP findest Du im Menü Einstellungen [NETZWERK-EINSTELLUNGEN](#user-content-6---network-settings)
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones-350px.png)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones.png)
 
 Für weitere Informationen siehe [[Virtual Gamepad|Virtual-Gamepad-(DE)]]
 
 ### <a name='system-settings'></a>B - System-Einstellungen
-Es gibt zwei Wege Deine Recalbox zu konfigurieren. Das Front-End von EmulationStation bietet viele Möglichkeiten zur Konfiguration. Siehe [EmulationStation Einstellungen](#es-settings)
+Es gibt zwei Wege Deine _**recalbox**_ zu konfigurieren. Das Front-End von EmulationStation bietet viele Möglichkeiten zur Konfiguration. Siehe [EmulationStation Einstellungen](#es-settings)
 
 Aber wenn Du jeden einzelnen Emulator konfigurieren willst, solltest Du einen Blick hierauf werfen **[[recalbox.conf|recalbox.conf-(DE)]]**
 
@@ -196,7 +196,7 @@ Aber wenn Du jeden einzelnen Emulator konfigurieren willst, solltest Du einen Bl
 
 ### <a name='es-pres'></a>A - Benutzeroberfläche
 
-Startest Du Deine Recalbox, öffnet sich die EmulationStation.
+Startest Du Deine _**recalbox**_, öffnet sich die EmulationStation.
 Von hier aus kannst Du Deine vorhandenen Systeme (Emulatoren) auswählen, Spiele öffnen oder weitere Einstellungen im Menü vornehmen.
 
 Als erstes öffnet sich der Systembildschirm der EmulationStation:
@@ -227,7 +227,7 @@ Die **rewind** Einstellung erlaubt es Dir, die Zeit in Spielen zurückzuspulen.
 
 Die **auto save/load** Option erlaubt es Dir einen Spielstand automatisch zu sichern, sobald Du ein Spiel verlässt und diesen Spielstand automatisch wieder herzustellen, wenn Du dieses Spiel wieder startest. Sobald das Spiel gestartet ist und der Spielstand geladen, benutze die [Spezialfunktionen] [#duringgame-special) **reset**, um zum Hauptbildschirm von diesem Spiel zurückzukehren. Du kannst es im Emulator aktivieren in [[recalbox.conf|recalbox.conf-(EN)]]
 
-Ebenso einfach kannst Du auch *Shaders* für Deine Systeme konfigurieren. Die **shader set** Konfiguration beinhaltet die Shader Sets die für Recalbox verfügbar sind. Die **scanlines** Shaders aktivieren Abtastlinien auf allen Systemen, damit es das Aussehen von einem CRT-Fernseher bekommt. Die **retro** Shaders sind ein Satz der besten Shaders, ausgewählt von der Community, welche Dir das möglichst authentischste Spielerlebnis bieten !  
+Ebenso einfach kannst Du auch *Shaders* für Deine Systeme konfigurieren. Die **shader set** Konfiguration beinhaltet die Shader Sets die für _**recalbox**_ verfügbar sind. Die **scanlines** Shaders aktivieren Abtastlinien auf allen Systemen, damit es das Aussehen von einem CRT-Fernseher bekommt. Die **retro** Shaders sind ein Satz der besten Shaders, ausgewählt von der Community, welche Dir das möglichst authentischste Spielerlebnis bieten !  
 Weitere Informationen auf [[Shaders configuration|Shaders-configuration-(EN)]] .  
 
 Du kannst auch *Shaders* mit Deinem Controller im laufendem Spiel wechseln. Benutze die [Spezialfunktionen](#duringgame-special) Hotkey + R2 oder Hotkey + L2 um den nächsten oder vorherigen Shader zu sehen.
@@ -246,11 +246,11 @@ Du kannst folgende Sounds aktivieren oder deaktivieren: **Hintergund Sounds** in
 Wähle Klinke für analogen Audioausgang.  
 
 #### <a name='es-settings-network'></a>6 - NETZWERK-Einstellungen
-Hier kannst Du Wifi aktivieren und den **Hostnamen** festlegen, sowie Deine Recalbox **IP** einsehen.
+Hier kannst Du Wifi aktivieren und den **Hostnamen** festlegen, sowie Deine _**recalbox**_ **IP** einsehen.
 Trage die SSID Deines Routers und den Netzwerkschlüssel mit einer Tastatur ein.
 Wenn alle Daten korrekt sind wird Dein Wifi aktiviert.  
 Ein vorhandener Fehler verhindert die Eingabe einiger Buchstaben sowie Sonderzeichen, die Du für Deine SSID oder Schlüssel benötigst.
-Du kannst die benötigten Daten direkt in Deine: [[recalbox.conf|recalbox.conf-(EN)]] Datei eintragen.
+Du kannst die benötigten Daten direkt in Deine: [[recalbox.conf|recalbox.conf-(DE)]] Datei eintragen.
 
 
 ### <a name='controls'></a>C - Steuerung
@@ -323,20 +323,20 @@ Du kannst das Retroarch Konfigurationsmenü öffnen indem Du den **Hotkey** + **
 Wenn Du Retroarch konfigurieren und speichern willst, kannst du „Einstellungen speichern beim Beenden“ (Save Settings on Exit) wählen im Retroarch Menü. Dies führt dazu, dass Deine gesamte Konfiguration die Du im rgui vorgenommen hast gespeichert wird.
 
 ## <a name='updates'></a>V - Updates
-Die Recalbox Aktualisierung kann im Hauptmenü vorgenommen werden. Konfiguriere das Wifi oder stecke ein Netzwerkkabel in die Recalbox, drücke Start und wähle "SYSTEMEINSTELLUNGEN" mit A, dann "UPDATES" und "STARTE UPDATE".
+Die _**recalbox**_ Aktualisierung kann im Hauptmenü vorgenommen werden. Konfiguriere das Wifi oder stecke ein Netzwerkkabel in die _**recalbox**_, drücke Start und wähle "SYSTEMEINSTELLUNGEN" mit A, dann "UPDATES" und "STARTE UPDATE".
 
 Nach dem Update wird das System neugestartet.
 
 
 ## <a name='network'></a>VI - Netzwerk
-Wenn Du Wifi konfiguriert oder ein Netzwerkkabel mit Deiner Recalbox verbunden hast, werden Daten mit Deinem lokalen Netzwerk ausgetauscht. An Deinem Computer, gehe auf Netzwerk im Windows Explorer und wähle die Recalbox aus :
+Wenn Du Wifi konfiguriert oder ein Netzwerkkabel mit Deiner _**recalbox**_ verbunden hast, werden Daten mit Deinem lokalen Netzwerk ausgetauscht. An Deinem Computer, gehe auf Netzwerk im Windows Explorer und wähle die _**recalbox**_ aus :
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network1.jpg)
 
-Wenn die Recalbox in Deinem Netzwerk nicht sichtbar ist, versuche es indem Du **\\\\RECALBOX** in die Windows Explorer Adressleiste eintippst und mit Enter bestätigst. Falls das nicht funktioniert, öffne das Recalbox Menü, navigiere zu __NETZWERK EINSTELLUNGEN__ und notiere die IP Adresse. 
+Wenn die _**recalbox**_ in Deinem Netzwerk nicht sichtbar ist, versuche es indem Du **\\\\RECALBOX** in die Windows Explorer Adressleiste eintippst und mit Enter bestätigst. Falls das nicht funktioniert, öffne das _**recalbox**_ Menü, navigiere zu __NETZWERK EINSTELLUNGEN__ und notiere die IP Adresse. 
 Danach gibst Du die IP Adresse in die Windows Explorer Adressleiste ein, z.B. **\\\\192.168.1.30**.
 
-Du hast Zugriff auf alle freigegebenen Recalbox Ordner :
+Du hast Zugriff auf alle freigegebenen _**recalbox**_ Ordner :
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2.jpg)
 
@@ -345,11 +345,11 @@ Du hast Zugriff auf alle freigegebenen Recalbox Ordner :
 Kopiere einfach die Dateien in den entsprechenden Ordner. Du kannst entweder *.zip* Dateien oder unkomprimierte Roms benutzen.
 Um die Spiele-Bibliothek zu aktualisieren, gehe auf **Menü**, dann **Spiel-Einstellungen** dann **Spieleliste aktualisieren**
 
-Zögere nicht und rede über Deine Lieblingsspiele im Recalbox Forum !
+Zögere nicht und rede über Deine Lieblingsspiele im _**recalbox**_ Forum !
 https://forum.recalbox.com/category/22/deutsch
 
 ### <a name='network-arcade'></a>B - Arcade Spiele
-Wenn Du Arcade Spiele zu Deiner Recalbox hinzufügen möchtest, solltest Du die Kurzanleitung [[Einfach Arcade auf der Recalbox|Einfach-Arcade-auf-der-Recalbox-(DE)]] lesen und lernen wie das [[Prüfen von ROM-Versionen mit clrmamepro|Prüfen-von-ROM-Versionen-mit-clrmamepro-(DE)]] funktioniert.
+Wenn Du Arcade Spiele zu Deiner _**recalbox**_ hinzufügen möchtest, solltest Du die Kurzanleitung [[Einfach Arcade auf der recalbox|Einfach-Arcade-auf-der-recalbox-(DE)]] lesen und lernen wie das [[Prüfen von ROM-Versionen mit clrmamepro|Prüfen-von-ROM-Versionen-mit-clrmamepro-(DE)]] funktioniert.
 Danach kannst Du das [[Neogeo UniBIOS|Neogeo-UniBIOS-(DE)]] aktivieren um mehr Optionen für Deine Spiele zu erhalten.
 
 ### <a name='network-scummvm'></a>C - ScummVM Spiele
@@ -400,11 +400,11 @@ Weitere Informationen siehe [[Mini HowTo - Connect your recalbox to a DVI screen
 
 
 ### <a name='hard-reset'></a>C - Zurücksetzen
-- Wenn Du das System (recalboxOS) zurücksetzen willst, verbinde eine USB Tastatur mit Deiner Recalbox und drücke die Umschalttaste beim Startvorgang. In dem folgenden Menü kannst Du recalboxOS neu installieren. **Achtung:** Alle Deine Daten werden bei diesem Vorgang gelöscht (Werkszustand).
+- Wenn Du das System (_**recalboxOS**_) zurücksetzen willst, verbinde eine USB Tastatur mit Deiner _**recalbox**_ und drücke die Umschalttaste beim Startvorgang. In dem folgenden Menü kannst Du _**recalboxOS**_ neu installieren. **Achtung:** Alle Deine Daten werden bei diesem Vorgang gelöscht (Werkszustand).
 
 ### <a name='root-access'></a>D - Root-Zugriff
 - Benutzername `root` und das Passwort `recalboxroot` 
-- Du kannst Dich via SSH mit Recalbox verbinden. 
+- Du kannst Dich via SSH mit _**recalbox**_ verbinden. 
 - Du kannst ein Terminal aufrufen, indem Du mit F4 und dann ALT-F2 drücken EmulationStation verlässt.
 
 Mehr Informationen gibt es hier: [[Mini HowTo - Root access on terminal|Root-access-on-terminal-(EN)]] (Nur auf Englisch bis jetzt).
