@@ -35,6 +35,7 @@ Y añadir justo antes de `</systemList>`
 
 **Tercero:**
 Añadir los datos del directorio de Cave Story en la carpeta de ports a través de scp o winscp, para hacerlo:
+
 1. Ve a http://www.cavestory.org/
 
 2. Descarga la versión en inglés para windows (pre-parchada) comprimida en .zip
