@@ -1,5 +1,5 @@
 Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird, um eine Liste von Peripheriegeräten aufzustellen, die Plug ’n Play kompatibel sind und Geräte die nicht kompatibel sind.      
-**Fühl Dich eingeladen diese Seite mit zu bearbeiten, um so eine umfangreiche Datenbank für recalboxOS anzulegen !**
+**Fühl Dich eingeladen diese Seite mit zu bearbeiten, um so eine umfangreiche Datenbank für _recalboxOS_ anzulegen !**
 
 ***
 ### SD-KARTEN
