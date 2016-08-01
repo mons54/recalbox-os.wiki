@@ -223,7 +223,7 @@ Wenn Du ein N64 System emulieren möchtest, empfiehlt es sich auch das RPi2 zu �
 #### <a name='es-settings-games'></a>2 - SPIEL-Einstellungen
 Du kannst folgende Spiel-Einstellungen vornehmen : **video ratio** (16/9, 4/3), **image smooth**, **rewind** and **auto save/load**.  
 Die **rewind** Einstellung erlaubt es Dir, die Zeit in Spielen zurückzuspulen.
-:warning: _Es kann vorkommen das diese Einstellung manche Emulatoren verlangsamt (SNES, PSX)_wenn Du es als Standard aktivierst. Du kannst es im Emulator aktivieren in [[recalbox.conf|recalbox.conf-(EN)]]
+:warning: Es kann vorkommen das diese Einstellung manche Emulatoren verlangsamt (SNES, PSX), wenn Du es als Standard aktivierst. Du kannst es im Emulator aktivieren in [[recalbox.conf|recalbox.conf-(EN)]]
 
 Die **auto save/load** Option erlaubt es Dir einen Spielstand automatisch zu sichern, sobald Du ein Spiel verlässt und diesen Spielstand automatisch wieder herzustellen, wenn Du dieses Spiel wieder startest. Sobald das Spiel gestartet ist und der Spielstand geladen, benutze die [Spezialfunktionen] [#duringgame-special) **reset**, um zum Hauptbildschirm von diesem Spiel zurückzukehren. Du kannst es im Emulator aktivieren in [[recalbox.conf|recalbox.conf-(EN)]]
 
