@@ -1,4 +1,4 @@
-Du kannst **recalboxOS** auf einer formatierten FAT32 SD-Karte installieren.  
+Du kannst **_recalboxOS_** auf einer formatierten FAT32 SD-Karte installieren.  
 **Du benötigst mindestens eine 8GB große Micro SD-Karte, wir empfehlen die Sandisk Ultra Serie.**  
 
 Benutze eine spezielle SD-Karten Software zum Formatieren:                                                           
