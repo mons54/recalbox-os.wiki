@@ -114,7 +114,7 @@ Der einfachste Weg um die recalbox.conf einzustellen ist, die _**recalbox**_ Web
 
 Anschliessend bei angestecktem Controller oder Wireless Empfänger einen Neustart durchführen. (Es wird empfohlen, vorher die Controller "aufzuwecken" bevor der PI gestartet wird")
 
-Denke daran, dass die Controller-Konfiguration in Recalbox auf die der SNES-Button Belegung basiert :
+Denke daran, dass die Controller-Konfiguration in _**recalbox**_ auf die der SNES-Button Belegung basiert :
 
 | Xbox Pad | SNES Pad |
 | :--------------: | :--------------: |
@@ -225,7 +225,7 @@ Du kannst folgende Spiel-Einstellungen vornehmen : **video ratio** (16/9, 4/3), 
 Die **rewind** Einstellung erlaubt es Dir, die Zeit in Spielen zurückzuspulen.
 :warning: _Es kann vorkommen das diese Einstellung manche Emulatoren verlangsamt (SNES, PSX)_, wenn Du es als Standard aktivierst. Du kannst es im Emulator aktivieren in [[recalbox.conf|recalbox.conf-(EN)]]
 
-Die **auto save/load** Option erlaubt es Dir einen Spielstand automatisch zu sichern, sobald Du ein Spiel verlässt und diesen Spielstand automatisch wieder herzustellen, wenn Du dieses Spiel wieder startest. Sobald das Spiel gestartet ist und der Spielstand geladen, benutze die [Spezialfunktionen] (#duringgame-special) **Spiel Beenden**, um zum Hauptbildschirm von diesem Spiel zurückzukehren. Du kannst es im Emulator aktivieren in [[recalbox.conf|recalbox.conf-(EN)]]
+Die **auto save/load** Option erlaubt es Dir einen Spielstand automatisch zu sichern, sobald Du ein Spiel verlässt und diesen Spielstand automatisch wieder herzustellen, wenn Du dieses Spiel wieder startest. Sobald das Spiel gestartet ist und der Spielstand geladen, benutze die [Spezialfunktion] (#duringgame-special) **Spiel Beenden**, um zum Hauptbildschirm von diesem Spiel zurückzukehren. Du kannst sie im Emulator aktivieren in [[recalbox.conf|recalbox.conf-(EN)]]
 
 Ebenso einfach kannst Du auch *Shaders* für Deine Systeme konfigurieren. Die **shader set** Konfiguration beinhaltet die Shader Sets die für _**recalbox**_ verfügbar sind. Die **scanlines** Shaders aktivieren Abtastlinien auf allen Systemen, damit es das Aussehen von einem CRT-Fernseher bekommt. Die **retro** Shaders sind ein Satz der besten Shaders, ausgewählt von der Community, welche Dir das möglichst authentischste Spielerlebnis bieten !  
 Weitere Informationen auf [[Shaders configuration|Shaders-configuration-(EN)]] .  
