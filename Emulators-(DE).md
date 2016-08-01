@@ -1,8 +1,8 @@
-Das recalboxOS wäre nichts ohne seine Open Source Emulatoren die es benutzt.  
+Das _**recalboxOS**_ wäre nichts ohne seine Open Source Emulatoren die es benutzt.  
 Wir danken jeden Einzelnen in der Open Source Community, all diese Spiele nochmal erleben zu dürfen :)
 
 ## Emulatoren 
-Hier ist eine Übersicht der verfügbaren Emulatoren für recalboxOS: 
+Hier ist eine Übersicht der verfügbaren Emulatoren für _**recalboxOS**_: 
 - **RetroArch** entwickelt von twinaphex und  (https://github.com/libretro/RetroArch)
  - **Atari 2600** : libretro-stella (https://github.com/libretro/stella-libretro)
  - **NES** :  libretro-fceu-next (https://github.com/libretro/fceu-next)
