@@ -1,13 +1,13 @@
-Ab Version 4.0.0 ist Recalbox in der Standard-Konfiguration nicht gegen Angriffe geschüzt.
+Ab Version 4.0.0 ist _**recalbox**_ in der Standard-Konfiguration nicht gegen Angriffe geschüzt.
 In der Regel gilt:
-* Verbinde Deine Recalbox nicht direkt mit dem Internet
+* Verbinde Deine _**recalbox**_ nicht direkt mit dem Internet
 * Sichere keine wichtigen Daten auf Deiner Recalbox
 * Fertige regelmäßige Backups (Sicherungen) an
-* Schalte Deine Recalbox zwischen Sitzungen auch mal aus
+* Schalte Deine _**recalbox**_ zwischen Sitzungen auch mal aus
 
 # Root Passwort
 
-Recalbox kommt mit einem Standard Root Passwort. Ab Version 4.0.0 ist es möglich das Root Passwort zu ändern, indem Du folgende Kommandozeilen ausführst:
+_**recalbox**_ kommt mit einem Standard Root Passwort. Ab Version 4.0.0 ist es möglich das Root Passwort zu ändern, indem Du folgende Kommandozeilen ausführst:
 * Einhängen der / Partition im read-write Modus
 
     mount -o remount,rw /
@@ -16,12 +16,12 @@ Recalbox kommt mit einem Standard Root Passwort. Ab Version 4.0.0 ist es möglic
 
     passwd
 
-Bitte beachte, dass Du nach einem Update diese Prozedur wiederholen musst, da beim Updaten der Recalbox Dateien überschrieben werden und dabei das Root Passwort zurückgesetzt wird.
+Bitte beachte, dass Du nach einem Update diese Prozedur wiederholen musst, da beim Updaten der _**recalbox**_ Dateien überschrieben werden und dabei das Root Passwort zurückgesetzt wird.
 Ab Version 4.1 und höher sollte das Standard Passwort nicht mehr vorhanden sein.
 
 # Netzwerkdienste
 
-Die Recalbox aktiviert standardmäßig verschiedene Dienste. Obwohl es praktisch ist, sind diese doch leichte Zugangpunkte für Angreifer. Es erweist sich als eine gute Übung, alle Dienste die Du nicht nutzt zu deaktivieren, indem Du die "Netzwerk" Sektion in der recalbox.conf bearbeitest.
+Die _**recalbox**_ aktiviert standardmäßig verschiedene Dienste. Obwohl es praktisch ist, sind diese doch leichte Zugangpunkte für Angreifer. Es erweist sich als eine gute Übung, alle Dienste die Du nicht nutzt zu deaktivieren, indem Du die "Netzwerk" Sektion in der recalbox.conf bearbeitest.
 
 ## Wifi
 
@@ -46,9 +46,9 @@ Virtual Gamepads ermöglicht es Dir, Dein Smartphone oder Tablet als Gamepad zu 
 
     system.virtual-gamepads.enabled=0
 
-# Recalbox Manager
+# _**recalbox**_ Manager
 
-Recalbox ist mit einem eingenem Webserver ausgestattet, der über Port 80 läuft. Dieser Server ermöglicht es Dir, Dateien wie Roms von Deinem Desktop zu Deiner Recalbox via Drag and Drop einzufügen und die Konfiguration zu ändern. Leider ist auch dies eine Goldgrube für einen Angreifer sich Deiner Box zu bemächtigen.
+_**recalbox**_ ist mit einem eingenem Webserver ausgestattet, der über Port 80 läuft. Dieser Server ermöglicht es Dir, Dateien wie Roms von Deinem Desktop zu Deiner Recalbox via Drag and Drop einzufügen und die Konfiguration zu ändern. Leider ist auch dies eine Goldgrube für einen Angreifer sich Deiner Box zu bemächtigen.
 Solltest Du den Recalbox Manager nicht benutzen (zum Beispiel, weil Du zufrieden mit Deiner Konfiguration und Deinen Roms bist oder Du zum Upload von Roms den Samba Share Dienst benutzt), kannst Du ihn folgendermaßen ausschalten::
 
     system.manager.enabled=0
