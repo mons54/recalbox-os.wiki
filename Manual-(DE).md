@@ -82,7 +82,7 @@ _PS3 DualShock_ und _Xbox 360_ Controller werden kabellos unterstützt. Viele **
 
 #### <a name='ps3controllers'></a>1 - PS3 Controller
 Um einen kabellosen PS3 Controller benutzen zu können, benötigst Du einen Bluetooth Dongle.
-Du kannst den Sixaxis nicht am RPi laden, sondern musst die Controller direkt am USB Strom laden.  
+Du kannst die Sixaxis Controller nicht am RPi laden, sondern musst sie direkt am USB Strom laden.  
 Stecke den Controller an die _**recalbox**_ **nur** um den Controller mit Deiner _**recalbox**_ zu verbinden.  
 Um einen PS3 Controller zu verbinden, stecke ihn an die _**recalbox**_ und **warte 10 Sekunden**. Jetzt kannst Du den Controller abstecken und den "Home" Button drücken.
 
