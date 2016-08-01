@@ -99,7 +99,7 @@ Denke daran, dass die Controller-Konfiguration in _**recalbox**_ auf die der SNE
 
 **Hinweis:** Der Standard **HOTKEY** Button ist der **PS** Button. Der große in der Mitte vom Controller.
 
-Für weitere Informationen über die **HOTKEY** Funktionen wie Speichern/Laden siehe [Spezialfunktionen](https://github.com/recalbox/recalbox-os/wiki/Manual-%28EN%29#duringgame-special) .
+Für weitere Informationen über die **HOTKEY** Funktionen wie Speichern/Laden siehe [Spezialfunktionen](https://github.com/recalbox/recalbox-os/wiki/Manual-%28DE%29#duringgame-special) .
 
 #### <a name='xboxcontrollers'></a>2 - XBox 360 Controller
 
