@@ -11,20 +11,20 @@ Aus diesem Grund gibt es keinen Paket-Manager, keinen Kompilierer, keine Headers
 ## Projekte
 **_recalboxOS_** ist das Haupt-Projekt, bestehend aus 3 Unter-Projekten, die das System bilden :
 
-- **recalbox-buildroot** :
+- **_recalbox_-buildroot** :
 https://github.com/digitalLumberjack/recalbox-buildroot (branch unified)
-Das recalbox-buildroot Projekt ist ein "Buildroot" System. Es erstellt ein komplettes Linux Betriebssystem, dass auf _**recalbox**_ lauffähig ist. Du kannst dieses Projekt kompilieren, dann die Ausgabe-Dateien auf eine manuell formartierte SD-Karte kopieren, um das System auf einem Raspberry Pi zu starten. Es gibt aber noch einen besseren Weg, das recalbox-rescue System.
+Das _**recalbox**_-buildroot Projekt ist ein "Buildroot" System. Es erstellt ein komplettes Linux Betriebssystem, dass auf _**recalbox**_ lauffähig ist. Du kannst dieses Projekt kompilieren, dann die Ausgabe-Dateien auf eine manuell formartierte SD-Karte kopieren, um das System auf einem Raspberry Pi zu starten. Es gibt aber noch einen besseren Weg, das recalbox-rescue System.
 
-- **recalbox-rescue** :
+- **_recalbox_-rescue** :
 https://github.com/digitalLumberjack/recalbox-rescue (branch dual)
-Basierend auf dem grandiosen NOOBS vom RPI Team, ermöglicht Dir das recalbox-rescue System eine einfache Installation von _**RecalboxOS**_ und einer Rettungs-Partition auf Deiner SD-Karte. Es ist ein anderes, kleines Betriebssystem, welches retroboxOS runterlädt, Deine SD-Karte formatiert und das System für Dich installiert.
+Basierend auf dem grandiosen NOOBS vom RPI Team, ermöglicht Dir das _**recalbox**_-rescue System eine einfache Installation von _**RecalboxOS**_ und einer Rettungs-Partition auf Deiner SD-Karte. Es ist ein anderes, kleines Betriebssystem, welches retroboxOS runterlädt, Deine SD-Karte formatiert und das System für Dich installiert.
 Bevor die SD-Karten Version installiert wird, wird überprüft, ob eine neue Version im Internet verfügbar ist. 
 
-- **recalbox-emulationstation** :
+- **_recalbox_-emulationstation** :
 https://github.com/digitalLumberjack/recalbox-emulationstation/tree/recalbox-buildroot
 Basierend auf dem grandiosen EmulationStation2 von Aloshi, wurde das Front-End ein wenig modifiziert, um ogg Hintergrundmusik, Sprachauswahl, Update Unterstützung und Controller-Konfiguration zu ermöglichen.
 
-- **recalbox-configgen** :
+- **_recalbox_-configgen** :
 https://github.com/digitalLumberjack/recalbox-configgen
 Das automatische Emulator Konfigurations-Werkzeug.
 
