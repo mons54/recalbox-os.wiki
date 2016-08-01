@@ -1,4 +1,4 @@
-### Version 4.1 (noch in der Entwicklung)
+### Version 4.1 (noch in Bearbeitung)
 
 siehe untere Tabelle
 
