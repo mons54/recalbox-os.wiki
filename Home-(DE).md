@@ -13,11 +13,11 @@ Aber wir stellen auch eine All-In-One Konfigurations-Datei bereit, namens recalb
 
 - Unterstützt Atari 2600, Atari 7800, NES, Game Boy, Game Boy Color, Game Boy Advance, Super Nintendo, Famicom Disk System, Master System, Megadrive (Genesis), Gamegear, Game and Watch, Lynx, NeoGeo, NeoGeo Pocket, FBA (subset), iMame4all (subset), PCEngine, Supergrafx, MSX1/2, PSX, Sega Cd, Sega 32X, Sega SG1000, Playstation, ScummVM, Vectrex, VirtualBoy, Wonderswan
 - Erstellt mit "buildroot", dadurch ist das Haupt-Datei-System auf nur 100MB komprimiert
-- Rettungssystem basierend auf NOOBS : Neuinstallation direkt von Deiner SD-Karte oder hole Dir die letzte Version aus dem Netz
+- Rettungssystem basierend auf NOOBS: Neuinstallation direkt von Deiner SD-Karte oder hole Dir die neueste Version aus dem Netz
 - WiFi Unterstützung
 - Online-Aktualisierung
 - Netzwerk-Zugriff auf ROM-Verzeichnis, Screenshots, Saves, etc.
-- Controller-Konfiguration im Front-End : Einmalige Konfiguration, überall spielen
+- Controller-Konfiguration im Front-End: Einmalige Konfiguration, überall spielen
 - Hintergrundmusik im Front-End
 - PS3, Xbox360, 8BitDo und Bluetooth built-in Unterstützung (Controller anschliessen und spielen)
 - Französisch, Englisch, Portugiesisch (Dank an mgoulart), Spanisch, Deutsch und bei Unterstützung vielleicht noch mehr
@@ -28,4 +28,4 @@ Aber wir stellen auch eine All-In-One Konfigurations-Datei bereit, namens recalb
 - [Miroof's Virtual Gamepad](https://github.com/miroof/node-virtual-gamepads) Unterstützung (Benutze Dein Smartphone als Controller)
 
 
-Nächste : [[Installation|Installation-(DE)]]
+Nächste: [[Installation|Installation-(DE)]]
