@@ -12,7 +12,7 @@ Benutze eine spezielle SD-Karten Software zum Formatieren:
 
 * Setze die SD-Karte in Deinen Raspberry Pi ein, schliesse HDMI und Netzstecker an.
 
-* Die Installation beginnt, **in 5 Minuten hast Du eine _recalbox_** ! 
+* Die Installation beginnt, **in 5 Minuten hast Du eine _recalbox_**! 
 
 Am Ende der Installation erscheint der EmulationStation Startbilschirm und Du hast nun die Ehre, den einzigartigen Klängen des Zelda Themes zu lauschen !
 
