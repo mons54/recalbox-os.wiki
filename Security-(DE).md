@@ -29,7 +29,7 @@ Wenn Du keine Netzwerk Verbindung benötigst oder ein Netzwerkkabel benutzt, sch
 
     wifi.enabled=0
 
-Bitte beachte, dass _**recalbox**_ Dein Wifi Passwort als unverschlüsselten Text im Feld wifi.key sichert, also stelle sicher, dieses Feld zu löschen wenn Du Wifi ausschaltest.
+Bitte beachte, dass _**recalbox**_ Dein Wifi Passwort als unverschlüsselten Text im Feld wifi.key sichert, also stelle sicher, dieses Feld zu löschen wenn Du Wifi ausschaltest. 
 Version 4.1 sollte das Wifi Passwort nicht mehr unverschlüsselt sichern.
 
 ## Samba
