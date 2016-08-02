@@ -14,9 +14,9 @@ Benutze eine spezielle SD-Karten Software zum Formatieren:
 
 * Die Installation beginnt, **in 5 Minuten hast Du eine _recalbox_**! 
 
-Am Ende der Installation erscheint der EmulationStation Startbilschirm und Du hast nun die Ehre, den einzigartigen Klängen des Zelda Themes zu lauschen !
+Am Ende der Installation erscheint der EmulationStation Startbilschirm und Du hast nun die Ehre, den einzigartigen Klängen des Zelda Themes zu lauschen!
 
-Wenn Du noch einen RPi 1 Model B oder B+ benutzt, solltest Du **unbedingt** Deinen RPi übertakten um die beste Leistung wie möglich zu erhalten. Gehe in das **System-Einstellungen** Menü und verändere die Übertaktungs-Einstellungen.    
-Ich empfehle dringend die höchste Übertaktungsrate, "*EXTREM*" Einstellung bei all meinen RPi 1, wobei zwar die Garantie erlischt, aber die Spiele viel flüssiger sind als bei jeder anderen Konfiguration.
+Wenn Du noch einen Raspberry Pi 1 Model B oder B+ benutzt, solltest Du **unbedingt** Deinen Raspberry Pi übertakten, um die beste Leistung wie möglich zu erhalten. Gehe in das **System-Einstellungen** Menü und verändere die Übertaktungs-Einstellungen.    
+Ich empfehle dringend die höchste Übertaktungsrate, "*EXTREM*" Einstellung bei allen Raspberry Pi 1, wobei zwar die Garantie erlischt, aber die Spiele viel flüssiger sind als bei jeder anderen Konfiguration.
 
-Nächste : lese die [[Anleitung|Manual-(DE)]] und das [[Mini How-To|Mini-How-To-(DE)]] 
+Nächste: lese die [[Anleitung|Manual-(DE)]] und das [[Mini How-To|Mini-How-To-(DE)]] 
