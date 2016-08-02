@@ -6,7 +6,7 @@
 - [[recalbox.conf|recalbox.conf-(EN)]]
 - [[recalbox.conf 3.2.x (old)|recalbox.conf-3.2.x-(EN)]]
 - [[Emulators|Emulators-(EN)]]
-- [[recalboxOS detailled|recalboxOS-detailled-(EN)]]
+- [[recalboxOS detailled|recalboxOS-detailed-(EN)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
 - [[Development - basics|Recalbox-development---basics-(EN)]]
 - [[Releases|Releases-(EN)]]
@@ -54,7 +54,7 @@
 - [[Anleitung|Manual-(DE)]] - V1.08
 - [[recalbox.conf|recalbox.conf-(DE)]]
 - [[Emulatoren|Emulators-(DE)]]
-- [[recalboxOS im Detail|recalboxOS-detailled-(DE)]]
+- [[recalboxOS im Detail|recalboxOS-detailed-(DE)]]
 - [[Veröffentlichungen|Releases-(DE)]]
 - [[Fehler melden|Bug report-(DE)]]
 - [[Mini How-To|Mini-How-To-(DE)]]
