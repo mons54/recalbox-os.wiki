@@ -388,7 +388,7 @@ Setze den Controller zurück, indem du ein kleinen Knopf auf der Rückseite des 
 
 ### <a name='trouble-other'></a>B - Sonstiges
 
-- Schwarzer Rand, Bild ist zu gross:
+- Schwarzer Rand, Bild ist zu gross:  
 Öffne das TV Bildmenü (mit der TV Fernbedienung) und setze die Bildgrösse auf *1:1 Pixel* oder *Full*. 
 Falls das nicht zum gewünschten Resultat führt, aktiviere die Option *Overscan* im Recalbox Menü unter **SYSTEM EINSTELLUNGEN**.
  Siehe [[Overscan settings|Overscan-settings-(EN)]] für weitere Informationen (Nur auf Englisch bis jetzt).
