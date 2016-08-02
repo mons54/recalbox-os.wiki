@@ -400,7 +400,7 @@ Weitere Informationen siehe [[Mini HowTo - Connect your recalbox to a DVI screen
 
 
 ### <a name='hard-reset'></a>C - Zurücksetzen
-- Wenn Du das System (_**recalboxOS**_) zurücksetzen willst, verbinde eine USB Tastatur mit Deiner _**recalbox**_ und drücke die Umschalttaste beim Startvorgang. In dem folgenden Menü kannst Du _**recalboxOS**_ neu installieren. **Achtung:** Alle Deine Daten werden bei diesem Vorgang gelöscht (Werkszustand).
+- Wenn Du das System (_**recalboxOS**_) zurücksetzen willst, verbinde eine USB Tastatur mit Deiner _**recalbox**_ und drücke die Umschalttaste beim Startvorgang. Im folgenden Menü kannst Du _**recalboxOS**_ neu installieren. **Achtung:** Alle Deine Daten werden bei diesem Vorgang gelöscht (Werkszustand).
 
 ### <a name='root-access'></a>D - Root-Zugriff
 - Benutzername `root` und das Passwort `recalboxroot` 
