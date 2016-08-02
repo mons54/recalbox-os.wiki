@@ -410,5 +410,5 @@ Weitere Informationen siehe [[Mini HowTo - Connect your recalbox to a DVI screen
 Mehr Informationen gibt es hier: [[Mini HowTo - Root access on terminal|Root-access-on-terminal-(EN)]] (Nur auf Englisch bis jetzt).
 
 ## <a name='recalbox.conf'></a>IX - recalbox.conf
-Die Datei `recalbox.conf` welche im Samba `system` Verzeichnis liegt, wird benutzt um diverse andere Einstellungen vorzunehmen und ist nicht sichtbar im Front-End.
+Die Datei `recalbox.conf` welche im Samba `system` Verzeichnis liegt, wird benutzt um diverse andere Einstellungen vorzunehmen und ist im Front-End nicht sichtbar.
 Siehe [[recalbox.conf|recalbox.conf-(EN)]]
