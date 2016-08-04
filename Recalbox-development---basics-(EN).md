@@ -26,6 +26,9 @@ Kodi is a media center.
 To work on the Recalbox project, you need a linux box, generally, Ubuntu is used.
 
 ## Get sources and compile
+
+### Classic method
+
 At the time of this writting, the Recalbox current development version is 4.1. Use git branch to list branches to work on the most recent branch.
 
 The lines above compile for the rpi2, but you can change it and get the list of available configs in configs/recalbox-*
@@ -38,6 +41,9 @@ git checkout origin/rb-4.1.X
 make recalbox-rpi2_defconfig
 make # takes between 3 and 5 hours
 ```
+
+### With docker
+You can also download and work with the [official docker image](https://github.com/recalbox/recalbox-docker-build)
 
 ## Install your sources on an sd card
 The result in an image in output/images/recalbox.img that you can copy using :
