@@ -298,20 +298,21 @@ You can load a state with **Hotkey** + **X**
 
 ### <a name='duringgame-special'></a>B - Special commands
   
-**Hotkey** + Y → Save State  
-**Hotkey** + X → Load State  
-**Hotkey** + Up → Select Save Slot -1  
-**Hotkey** + Down → Select Save Slot +1  
+**Hotkey** + Y → Save State    
+**Hotkey** + X → Load State      
+**Hotkey** + Up → Select Save Slot -1    
+**Hotkey** + Down → Select Save Slot +1    
 
-**Hotkey** + Start → End Game and Quit To Main Menu
-**Hotkey** + A → Reset Game  
-**Hotkey** + B → Retroarch Menu 
-**Hotkey** + L1 → Screenshot  
-**Hotkey** + Right → Speedup game  
-**Hotkey** + Left → Rewind (if activated in options)  
+**Hotkey** + Start → End Game and Quit To Main Menu    
+**Hotkey** + A → Reset Game    
+**Hotkey** + B → Retroarch Menu     
+**Hotkey** + L1 → Screenshot    
 
-**Hotkey** + R2 → Next shader preset  
-**Hotkey** + L2 → Previous shader preset  
+**Hotkey** + Right → Speedup game    
+**Hotkey** + Left → Rewind (if activated in options)    
+
+**Hotkey** + R2 → Next shader preset    
+**Hotkey** + L2 → Previous shader preset    
 
 
 In FBA and Mame, press Select to add a credit.
