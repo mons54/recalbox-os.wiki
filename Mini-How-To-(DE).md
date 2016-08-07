@@ -2,12 +2,12 @@ Hier ist eine Liste von nützlichen Kurzanleitungen:
 Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für die meisten von uns nicht von Bedeutung sind.
 
 ### Vor dem Start
-- [[Recalbox Toolbox |Toolbox-(DE)]]
+- [[recalbox Toolbox |Toolbox-(DE)]]
 
 ### Spiele
 - [[Shader-Konfiguration|Shader-Konfiguration-(DE)]]
-- [[Einfache Arcade auf der Recalbox|Einfache-Arcade-auf-der-Recalbox-(DE)]]
-- [[Fortgeschrittene Arcade auf der Recalbox|Fortgeschrittene-Arcade-auf-der-Recalbox-(DE)]]
+- [[Einfache Arcade auf der recalbox|Einfache-Arcade-auf-der-recalbox-(DE)]]
+- [[Fortgeschrittene Arcade auf der recalbox|Fortgeschrittene-Arcade-auf-der-recalbox-(DE)]]
 - [[Prüfen von ROM-Versionen mit clrmamepro|Prüfen-von-ROM-Versionen-mit-clrmamepro-(DE)]]
 - [[Füge ein System BIOS hinzu|Füge-ein-System-BIOS-hinzu-(DE)]]
 - [[Multi-Disc-Management in PS1 Spielen|Multi-Disc-Management-in-PS1-Spielen-(DE)]]
@@ -71,15 +71,15 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Scrape deine Spiele mit deinem PC|Scrape-deine-Spiele-mit-deinem-PC-(DE)]]
 - [[Read-Only-Zugriff auf die recalbox-Partitionen unter Windows|Read-Only-Zugriff-auf-die-recalbox-Partitionen-unter-Windows-(DE)]]
 - [[RPi2: Mehr Leistung an den USB-Ports|RPi2:-Mehr-Leistung-an-den-USB-Ports-(DE)]]
-- [[Recalbox-Manager Web-Oberfläche|Recalbox-Manager-Web-Oberfläche (DE)]]
+- [[recalbox-Manager Web-Oberfläche|recalbox-Manager-Web-Oberfläche (DE)]]
 - [[[4.0.0] Eine Partition beschreibbar machen|Eine-Partition-beschreibbar-machen-(DE)]]
 - [[Anpassung von recalbox durch System-Verzeichnis|Anpassung-des-System-Verzeichnisses-(DE)]]
-- [[Recalbox ohne Tastatur installieren (Alt 3.2.11)|Recalbox-ohne-Tastatur-installieren-(DE)]]
+- [[recalbox ohne Tastatur installieren (Alt 3.2.11)|recalbox-ohne-Tastatur-installieren-(DE)]]
 - [[Externer USB-Speicher für recalbox benutzen (4.0.0)|Externer-USB-Speicher-benutzen-(DE)]]
 
 ### Netzwerk
 - [[Lade deine ROMs von einem Netzwerk-Ordner|Lade-deine-ROMs-von-einem-Netzwerk-Ordner-(DE)]]
-- [[Recalbox “share”-Verzeichnis auf Linux installieren|Recalbox-„share“-Verzeichnis-auf-Linux-installieren-(DE)]]
+- [[recalbox “share”-Verzeichnis auf Linux installieren|recalbox-„share“-Verzeichnis-auf-Linux-installieren-(DE)]]
 - [[Manuelle IP-Einstellungen|Manuelle-IP-Einstellungen-(DE)]]
 - [[Erhalte die IP-Adresse deiner recalbox in deinem Netzwerk|Erhalte-die-IP-deiner-recalbox-in-deinem-Netzwerk-(DE)]]
 - [[WIFI debuggen|WIFI-debuggen-(DE)]]
@@ -92,18 +92,18 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Systeminformationen von verbundenen Controllern erhalten|Problemlösung:-Controller-(DE)]]
 - Logdateien
   - [[recalbox.log|Problemlösung:-recalbox.log-(DE)]]
-- [[Recalbox Support (4.0.0)|Recalbox-Support-(DE)]]
+- [[recalbox Support (4.0.0)|recalbox-Support-(DE)]]
 
 ### FrontEnd (EmulationStation/RetroArch) Anpassung
 - [[Konsolenreihenfolge in EmulationStation ändern|Konsolenreihenfolge-in-EmulationStation-ändern-(DE)]]
 - [[RetroArch-Menü ändern um XBM-Menü-Treiber zu benutzen|RetroArch-Menü-ändern-um-XBM-Menü-Treiber-zu-benutzen-(DE)]]
 
 ### Sonstiges
-- [[Dual-Boot einrichten: Raspbian / RecalboxOS|Dual-Boot-einrichten:-Raspbian-/-RecalboxOS-(DE)]]
-- [[Dual-Boot einrichten: Archlinux / RecalboxOS mit NOOBS lite|Dual-Boot-einrichten:-Archlinux-/-RecalboxOS-mit-NOOBS-lite-(DE)]]
+- [[Dual-Boot einrichten: Raspbian / recalboxOS|Dual-Boot-einrichten:-Raspbian-/-recalboxOS-(DE)]]
+- [[Dual-Boot einrichten: Archlinux / recalboxOS mit NOOBS lite|Dual-Boot-einrichten:-Archlinux-/-recalboxOS-mit-NOOBS-lite-(DE)]]
 - [[MD5 Prüfsumme prüfen|MD5-Prüfsumme-prüfen-(DE)]]
 - [[Nützliche Linux-Befehle|Nützliche-Linux-Befehle-(DE)]]
-- [[Recalbox für ein Bartop oder Arcade Cab konfigurieren|Recalbox-für-ein-Bartop-oder-Arcade-Cab-konfigurieren-(DE)]]
+- [[recalbox für ein Bartop oder Arcade Cab konfigurieren|recalbox-für-ein-Bartop-oder-Arcade-Cab-konfigurieren-(DE)]]
 - [[Start / Stop Button zu deiner recalbox hinzufügen|Start-/-Stop-Button-zu-deiner-recalbox-hinzufügen-(DE)]]
 - [[Mausberry-Switch-Power-An-Aus|Mausberry-Switch-Power-An-Aus-(DE)]]
 - [[Kunstwerke schnell scrapen mit Fullscrape|Kunstwerke-schnell-scrapen-mit-Fullscrape-(DE)]]
