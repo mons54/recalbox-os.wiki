@@ -39,7 +39,7 @@ Compatibility list of N64 games on recalbox V3.3.0
 | Kirby 64 - The Crystal Shards (Europe) |   PAL |   ? | ? |  :white_check_mark:  |
 | Mario Kart 64 |   PAL |   :white_check_mark: | :eight_pointed_black_star: |  :white_check_mark:  |
 | Mario Party |   PAL |   ? | ? |  :eight_pointed_black_star: <br>(Game characters not visible on the map)  |
-| Mario Party 2 |   PAL |   ? | :eight_pointed_black_star: <br>(Game characters not visible on the map) |  :white_check_mark:  |
+| Mario Party 2 |   PAL |   ? | :eight_pointed_black_star: <br>(Game characters not visible on the map) |  :eight_pointed_black_star: <br>(Game characters not visible on the map)  |
 | Mario Party 3 |   PAL |   ? | ? |  :eight_pointed_black_star: <br>(Game characters not visible on the map)  |
 | Mario Tennis |   PAL |   ? | ? |  :eight_pointed_black_star: <br>(Replays are laggy + freeze after some use)   |
 | Micro Machines 64 Turbo |   PAL |   ? | ? |   :white_check_mark:    |
