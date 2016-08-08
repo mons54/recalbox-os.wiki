@@ -299,19 +299,19 @@ Du kannst einen Spielstand laden mit **Hotkey** + **X**
 
 ### <a name='duringgame-special'></a>B - Spezialfunktionen
 
-**Hotkey** + Y → Spielstand speichern 
-**Hotkey** + X → Spielstand laden  
-**Hotkey** + Oben → Save Slot -1 auswählen 
-**Hotkey** + Unten → Save Slot +1 auswählen
+**Hotkey** + Y → Spielstand speichern  
+**Hotkey** + X → Spielstand laden   
+**Hotkey** + Oben → Save Slot -1 auswählen  
+**Hotkey** + Unten → Save Slot +1 auswählen  
 
-**Hotkey** + Start → Spiel beenden und zum Hauptmenü zurückkehren
+**Hotkey** + Start → Spiel beenden und zum Hauptmenü zurückkehren  
 **Hotkey** + A → Spiel neustarten  
-**Hotkey** + B → Retroarch Menü 
+**Hotkey** + B → Retroarch Menü  
 **Hotkey** + L1 → Screenshot  
 **Hotkey** + Rechts → Spiel beschleunigen  
 **Hotkey** + Links → Zurückspulen (wenn in Optionen aktiviert)  
 
-**Hotkey** + R2 → Nächste Shader Vorlage
+**Hotkey** + R2 → Nächste Shader Vorlage  
 **Hotkey** + L2 → Vorherige Shader Vorlage  
 
 
