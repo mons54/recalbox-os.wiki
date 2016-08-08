@@ -371,7 +371,7 @@ Der *saves* Ordner beinhaltet alle Sicherungen und Speicherstände. Du kannst al
 ## <a name='kodi'></a>VII - Kodi
 Wenn Du den X-Button auf Deinem Controller drückst, kannst Du Kodi (ehemals XBMC) starten. Du kannst ebenso Kodi aufrufen, indem Du Start drückst und es dann aus dem Menü aus startest.
 
-Um Kodi zu Beenden, navigiere zum Power Symbol in der unteren, linken Ecke und wähle "System herunterfahren" im Programm, Du gelangst zum recalboxOS zurück. _Aktuell(3.3.0b17) benutzt den "Exit" Button könnte vielleicht Deinen PI_ sperren.
+Um Kodi zu Beenden, navigiere zum Power Symbol in der unteren, linken Ecke und wähle "System herunterfahren" im Programm, Du gelangst zum _**recalboxOS**_ zurück. _Aktuell(3.3.0b17) benutzt den "Exit" Button könnte vielleicht Deinen PI_ sperren.
 
 In Kodi werden jetzt auch Controller unterstützt, aber wenn Du es bevorzugst, kannst Du HDMI CEC oder eine Smartphone Remote App benutzen. Weitere Informationen im mini how to [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
 
