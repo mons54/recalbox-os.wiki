@@ -380,8 +380,8 @@ In Kodi werden jetzt auch Controller unterstützt, aber wenn Du es bevorzugst, k
 
 ### <a name='trouble-controllers'></a>A - Controller
 
-- Der PS3 Controller blinkt, verbindet sich aber nicht 
-Verbinde den Controller per Kabel mit der Recalbox und warte 10 Sekunden. Du kannst das Kabel nun entfernen und den Home-Button auf dem Controller betätigen.
+- Der PS3 Controller blinkt, verbindet sich aber nicht:   
+Verbinde den Controller per Kabel mit der _**recalbox**_ und warte 10 Sekunden. Du kannst das Kabel nun entfernen und den Home-Button auf dem Controller betätigen.
 
 - PS3 Controller scheint defekt zu sein:  
 Setze den Controller zurück, indem du ein kleinen Knopf auf der Rückseite des Controllers betätigst. Am besten Du benutzt eine Nadel oder Büroklammer um den Knopf zu erreichen (Er befindet sich in einem kleinen Loch).
