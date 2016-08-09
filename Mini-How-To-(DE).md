@@ -16,7 +16,6 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Wie benutzt man die .mcr Speicherdatei (von ePsxe) mit Retroarch PSX|Wie-benutzt-man-die-.mcr-Speicherdatei-(von-ePsxe)-mit-Retroarch-PSX-(DE)]]
 - [[Installieren von Cave Story|Cave-Story-(DE)]]
 - [[Spielen von Doom mit PRBOOM|PRBOOM-(DE)]]
-- [[[VERALTET] 6 Buttons aktivieren auf dem Retroarch-Emulator Megadrive (Alt 3.2.11)|6-Buttons-für-Megadrive-(DE)]]
 - [[Moonlight-Konfiguration (4.0.0, 3.3.x)|Moonlight-Konfiguration-(DE)]]
 - [[Spiele 2 Spieler Games mit GameBoy|Spiele-mit-zwei-GameBoys-(DE)]]
 - [[Spiele Multiplayer auf dem SNES|Spiele-bis-zu-4-Spieler-auf-dem-SNES-(DE)]]
