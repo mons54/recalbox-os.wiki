@@ -1,10 +1,10 @@
 You can easily use an external USB storage device to stock your roms, user data etc...
 
-* First you must use a storage device (usb key, HDD with its own external power supply etc...) using one of these file system : FAT32 , EXT4 or NTFS (the transfer rates may be low on NTS). 
+* First you must use a storage device (usb key, HDD with its own external power supply etc...) using one of these file system : **FAT32** , EXT4 or NTFS (the transfer rates may be low on NTS). 
 Be sure to use a file system compatible with your PC's OS.
-The system won't format your device, only create new files on it.
+_**The system won't format your device, only create new files on it.**_
 
-* Plug your USB device to your recalbox, then power on your recalbox. Once on the recalbox's frontend, press the start button to open the options menu, go to system settings and storage device list. Now, select your USB device in this list. The system will now reboot after the choice done.
+* Plug your USB device to your recalbox, then power on your recalbox. Once on the recalbox's frontend, press the **start button** to open the options menu, go to **system settings** and **storage device list**. Now, select your USB device in this list. The system will now reboot after the choice done.
 During this reboot, recalboxOS will create on your USB device, a new folder called `recalbox` which will contain the `/share` partition of your recalbox.
 
 * So to add your roms files, user data (save games, scrapes data, bios files etc...), you have to poweroff your recalbox. Then unplug your USB device from it, and plug it on your PC.
