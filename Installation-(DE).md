@@ -9,7 +9,7 @@ Vorgehensweise:
      
 **3.** Die ZIP-Datei direkt in das Hauptverzeichnis (root) der formatierten SD-Karte entpacken.   
    
-**4.** SD-Karte in Raspberry Pi oder Odroid einsetzen, Bildschirm über HMDI anschliessen und den Netzstecker einstecken.   
+**4.** SD-Karte in Raspberry Pi einsetzen, Bildschirm über HMDI anschliessen und den Netzstecker einstecken.   
    
 **5.** Die Installation beginnt und dauert nicht länger als 5 Minuten.   
    
