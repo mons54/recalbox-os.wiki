@@ -8,7 +8,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Shader-Konfiguration|Shader-Konfiguration-(DE)]]
 - [[Einfache Arcade auf der recalbox|Einfache-Arcade-auf-der-recalbox-(DE)]]
 - [[Fortgeschrittene Arcade auf der recalbox|Fortgeschrittene-Arcade-auf-der-recalbox-(DE)]]
-- [[Prüfen von ROM-Versionen mit ClrMamePro|Prüfen-von-ROM-Versionen-mit-clrmamepro-(DE)]]
+- [[Prüfen von ROM-Versionen mit ClrMamePro|Prüfen-von-ROM-Versionen-mit-ClrMamePro-(DE)]]
 - [[Füge ein System BIOS hinzu|Füge-ein-System-BIOS-hinzu-(DE)]]
 - [[Multi-Disc-Management in PS1 Spielen|Multi-Disc-Management-in-PS1-Spielen-(DE)]]
 - [[Bezeichnungen in ROM Namen|Bezeichnungen-in-ROM-Namen-(DE)]]
