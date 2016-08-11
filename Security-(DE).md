@@ -1,7 +1,7 @@
 Ab Version 4.0.0 ist _**recalbox**_ in der Standard-Konfiguration nicht gegen Angriffe geschüzt.
 In der Regel gilt:
 * Verbinde Deine _**recalbox**_ nicht direkt mit dem Internet
-* Sichere keine wichtigen Daten auf Deiner Recalbox
+* Sichere keine wichtigen Daten auf Deiner _**recalbox**_
 * Fertige regelmäßige Backups (Sicherungen) an
 * Schalte Deine _**recalbox**_ zwischen Sitzungen auch mal aus
 
