@@ -5,7 +5,7 @@ Go to https://github.com/recalbox/recalbox-themes and click on the green button 
 Extract the archive, and copy the themes you want to use on your recalbox from 
 `recalbox-themes-master/themes/` to 
 `\\recalbox\share\system\.emulationstation\themes` on your network.  
-(`/recalbox/share/system/.emulationstation/themes` on the sd card)
+(`/recalbox/share/system/.emulationstation/themes` on the sd card)  
 The `.emulationstation` may be hidden on some OS, so tell you system to show you hidden files.
 
 You can now set your new theme in emulationstation settings and then restart your recalbox.
