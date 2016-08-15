@@ -41,3 +41,5 @@ nameserver 208.67.220.220
 Save the file.
 
 Now reload the settings with : `ifdown eth0 && ifup eth0`
+
+THESE EDITS WILL BE OVERWRITTEN WITH EACH NEW UPDATE - You will have to repeat these tasks after each update.
