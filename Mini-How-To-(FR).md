@@ -45,7 +45,8 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Réglage de la taille de l'image en utilisant l'overscan|Overscan-settings-(FR)]]
 - [[Kodi sur recalbox|Kodi-sur-recalbox-(FR)]]
 - [[Utiliser une télécommande infrarouge|Utiliser-une-telecommande-infrarouge-(FR)]]
-- [[Guide complet sur la configuration video|Guide-complet-sur-la-configuration-video-(FR)]]
+- [[Guide complet sur la configuration video|Guide-complet-sur-la-configuration-video-(FR)]]   
+- [[Audio HiFiBerry|Audio-HiFiBerry-(FR)]]
 
 #### Contrôleurs
 - [[Les pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
