@@ -97,6 +97,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Recalbox Support (4.0.0)|Recalbox-support-(EN)]]   
 
 #### FrontEnd (EmulationStation/RetroArch) customization
+- [[Add-emulationstation-themes-(EN)]]
 - [[Change Console entries order in EmulationStation (EN)]]
 - [[Change RetroArch Menu to use XMB Driver Menu (EN)]]
 
