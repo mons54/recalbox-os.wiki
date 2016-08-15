@@ -66,7 +66,6 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Network acces with WinSCP|Network-access-with-WinSCP-(EN)]]
 - [[Auto mount of usb in place of share partition|Auto-mount-of-usb-in-place-of-share-partition-(EN)]]
 - [[Add your own startup script|Add-your-own-startup-script-(EN)]]
-- [[Edit emulationstation themes|Edit-emulationstation-themes-(EN)]]
 - [[Skip noobs screen|Skip-noobs-screen-(EN)]]
 - [[Backup your scrape|Backup your scrape (EN)]]
 - [[Clone your SD card|Clone your SD card (EN)]]
@@ -97,7 +96,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Recalbox Support (4.0.0)|Recalbox-support-(EN)]]   
 
 #### FrontEnd (EmulationStation/RetroArch) customization
-- [[Add-emulationstation-themes-(EN)]]
+- [[Add themes to EmulationStation | Add-emulationstation-themes-(EN)]]
 - [[Change Console entries order in EmulationStation (EN)]]
 - [[Change RetroArch Menu to use XMB Driver Menu (EN)]]
 
