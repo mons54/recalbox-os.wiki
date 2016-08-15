@@ -99,7 +99,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[[4.0.0] Recalbox Support|Recalbox-support- (FR)]]   
 
 #### Personnalisation du FrontEnd (EmulationStation/RetroArch)
-- [[Ajouter-des-thèmes-emulationstation-(FR)]]
+- [[Ajouter des thèmes à EmulationStation | Ajouter-des-thèmes-emulationstation-(FR)]]
 - [[Changer l'ordre des consoles dans EmulationStation (FR)]]
 - [[Changer le menu de RetroArch pour utiliser le menu XMB Driver Menu (FR)]]
 
