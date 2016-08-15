@@ -68,7 +68,6 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Accès réseau via WinSCP | acces-via-WinSCP-(FR)]]
 - [[Montage automatique de l'USB à la place de la partition share | Auto-montage-de-usb-en-place-du-part-partitionnement (FR)]]
 - [[Ajoutez votre propre script de démarrage | Ajouter-votre-propre-script-au-demarrage (FR)]]
-- [[Editer les thèmes emulationstation | Editer les thèmes emulationstation (FR)]]
 - [[Passer l'écran de démarrage noobs | Passer l'écran de démarrage noobs (FR)]]
 - [[Sauvegardez vos données de scrape | Sauvegardez vos données de scrape (FR)]]
 - [[Clonez votre carte SD | Clonez votre carte SD (FR)]]
@@ -100,6 +99,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[[4.0.0] Recalbox Support|Recalbox-support- (FR)]]   
 
 #### Personnalisation du FrontEnd (EmulationStation/RetroArch)
+- [[Ajouter-des-thèmes-emulationstation-(FR)]]
 - [[Changer l'ordre des consoles dans EmulationStation (FR)]]
 - [[Changer le menu de RetroArch pour utiliser le menu XMB Driver Menu (FR)]]
 
