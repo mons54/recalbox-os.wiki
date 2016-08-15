@@ -33,9 +33,10 @@ In order to get name resolution working, you will have to create a file names /e
 `nano /etc/revolv.conf`
 
 Enter the following lines, which corresponds to DNS servers of the OpenDNS project:
-
+```
 nameserver 208.67.222.222
 nameserver 208.67.220.220
+```
 
 Save the file.
 
