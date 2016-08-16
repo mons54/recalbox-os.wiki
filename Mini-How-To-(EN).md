@@ -84,7 +84,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Manual IP settings|Manual-IP-settings-(EN)]]
 - [[Identify your recalbox's IP on your network|Identify your recalbox's IP on your network (EN)]]
 - [[Debug WIFI|debug-wifi-(EN)]]    
-- [[Network not active before Kodi auto starts|Network not active before Kodi auto starts]]
+- [[Network not active before Kodi auto starts|Network not active before Kodi auto starts-(EN)]]
 - [[Blacklist RPI 3 wifi module|Blacklist-rpi3-wifi-module-(EN)]]
 
 #### Troubleshooting Information
