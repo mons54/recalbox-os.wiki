@@ -16,7 +16,7 @@
 Launch a game and enter in the retroarch menu ( **Hotkey + B** )  
 
 Go to  
-> Quick Menu > Core Options  
+> Quick Menu > Options  
  
 and set :  
 >
