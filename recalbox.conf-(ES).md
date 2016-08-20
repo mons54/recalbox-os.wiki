@@ -167,11 +167,20 @@ ejemplo : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 # ------------ A - System Options ----------- #
+#    Uncomment the system.power.switch you use
+;system.power.switch=ATX_RASPI_R2_6      # http://lowpowerlab.com/atxraspi/#installation
+;system.power.switch=MAUSBERRY           # http://mausberry-circuits.myshopify.com/pages/setup
+;system.power.switch=REMOTEPIBOARD_2003  # http://www.msldigital.com/pages/support-for-remotepi-board-2013
+;system.power.switch=REMOTEPIBOARD_2005  # http://www.msldigital.com/pages/support-for-remotepi-board-plus-2015
+;system.power.switch=PIN56ONOFF          # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
+;system.power.switch=PIN56PUSH           # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
+;system.power.switch=PIN356ONOFFRESET    # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
+
 ## Recalbox Manager (http manager)
 system.manager.enabled=1
 
-## Pre-boot splash
-system.splash.enable=0
+## Recalbox API (REST)
+system.api.enabled=0
 
 ## EmulationStation menu style 
 ## default -> default all options menu
@@ -183,7 +192,7 @@ system.es.menu=default
 ## default -> default all special keys
 ## nomenu -> cannot popup the emulator menu
 ## none -> no special keys in emulators
-system.emulators.specialkey=default
+system.emulators.specialkeys=default
 
 ## Show or hide kodi in emulationstation (0,1)
 kodi.enabled=1
@@ -192,7 +201,15 @@ kodi.atstartup=0
 ## set x button shortcut (0,1)
 kodi.xbutton=1
 
-
+## Kodi can wait for a network component before starting
+## waithost is the ip or hostname that must answer to a ping to validate the availability
+## waittime is the maximum time waited when kodi boots
+## if waitmode is required, kodi will not start if the component is not available
+## if waitmode is wish, kodi will start if the component is not available
+## if waitmode is not set or has another value, kodi will start immediately
+;kodi.network.waitmode=required
+;kodi.network.waittime=10
+;kodi.network.waithost=192.168.0.50
 
 # ------------ B - Network ------------ #
 ## Set system hostname
@@ -202,9 +219,14 @@ wifi.enabled=0
 ## Wifi SSID (string)
 ;wifi.ssid=new ssid
 ## Wifi KEY (string)
+## Escape your special chars (# ; $) with a backslash : $ => \$
 ;wifi.key=new key
-
-
+## Samba share
+system.samba.enabled=1
+### Virtual Gamepads
+system.virtual-gamepads.enabled=1
+### SSH
+system.ssh.enabled=1
 
 # ------------ C - Audio ------------ #
 ## Set the audio device (auto, hdmi, jack)
@@ -225,7 +247,7 @@ controllers.bluetooth.enabled=1
 # -------------- D1 - PS3 Controllers ------------ #
 ##Enable PS3 controllers support
 controllers.ps3.enabled=1
-## Choose an driver beetween official, shanwan and gasia if you have dualshock clones (official,shanwan,gasia)
+## Choose an driver between official, shanwan and gasia if you have dualshock clones (official,shanwan,gasia)
 controllers.ps3.driver=official
 
 
@@ -257,10 +279,13 @@ controllers.gamecon.enabled=0
 ## gamecon_args
 controllers.gamecon.args=map=1
 
+## XGaming's XArcade Tankstik and other compatible devices
+controllers.xarcade.enabled=1
+
 
 
 # ------------ F - Language and keyboard ------------ #
-## Set the language of the system (fr_FR,en_US,en_GB,de_DE,pt_BR,es_ES)
+## Set the language of the system (fr_FR,en_US,en_GB,de_DE,pt_BR,es_ES,it_IT,eu_ES,tr_TR,zh_CN)
 system.language=en_US
 ## set the keyboard layout (fr,en,de,us,es)
 ;system.kblayout=us
@@ -273,12 +298,13 @@ system.language=en_US
 # ------------ G - UPDATES ------------ #
 ## Automatically check for updates at start (0,1)
 updates.enabled=1
-
+# default : stable ; set to beta to get the next version currently being tested. set to unstable at your own risk to get the development version.
+updates.type=stable
 
 
 # ------------ H - HERE IT IS - GLOBAL EMULATOR CONFIGURATION ------------ #
-## The global value will be used for all emulators, exept if the value
-## is redifined in the emulator
+## The global value will be used for all emulators, except if the value
+## is redefined in the emulator
 
 ## Set game resolution for emulators
 ## select your mode from the command : tvservice -m [MODE]
@@ -293,6 +319,9 @@ global.videomode=CEA 4 HDMI
 ## (none, retro, scanlines)
 global.shaderset=none
 
+## Once enabled, your screen will be cropped, and you will have a pixel perfect image (0,1)
+global.integerscale=0
+
 ## Set gpslp shader for all emulators (prefer shadersets above). Absolute path (string)
 global.shaders=
 
@@ -303,7 +332,17 @@ global.ratio=auto
 global.smooth=1
 
 ## Set rewind for all emulators (0,1)
-global.rewind=0
+global.rewind=1
+
+## Set autosave/load savestate for all emulators (0,1)
+global.autosave=0
+
+## Enable retroarchievements (0,1)
+## Set your www.retroachievements.org username/password
+## Escape your special chars (# ; $) with a backslash : $ => \$
+global.retroachievements=0
+global.retroachievements.username=
+global.retroachievements.password=
 
 ## Set retroarch input driver (auto, udev, sdl2)
 ## If you don't have issues with your controllers, let auto
@@ -321,30 +360,31 @@ global.inputdriver=auto
 ;snes.ratio=16/9
 ;snes.smooth=0
 ;snes.rewind=1
+;snes.autosave=0
 ;snes.emulator=libretro
+;snes.integerscale=0
 ## If you do not want recalboxOS to generate the configuration for the emulator : 
 ;snes.configfile=/path/to/my/configfile.cfg
 
-## The rewind option is deactivated by default on these unsupported cores (don't edit please)
-virtualboy.rewind=0
-sega32x.rewind=0
-segacd.rewind=0
-psx.rewind=0
-fbalibretro.rewind=0
-vectrex.rewind=0
+## Default cores for RPi2
+snes.core=snes9x_next
+gba.core=mgba
+mame.core=mame078
+nes.core=fceunext
 
 ## NeoGeo emulator 
 ## You can use pifba or a libretro core (fba2x,libretro)
-neogeo.emulator=fba2x
-## If you set libretro as neogeo.emulator, uncomment the line below and set the retroarch core (fba,imame4all)
-;neogeo.core=fba
+neogeo.emulator=libretro
+## If you set libretro as neogeo.emulator, the line below sets the retroarch core (fba,imame4all)
+neogeo.core=fba
 
-## N64 core (gliden64,n64,rice)
-## The recommanded plugin is gliden64, but if your game is not compatible, you can try n64 or rice plugins.
-n64.core=gliden64
-n64.videomode=DMT 9 HDMI
+## N64 emulator is configured to display a screen with a 640x480 resolution (native n64 resolution)
+## So you must use one of these video modes (DMT 4 HDMI,CEA 1 HDMI).
+## If your screen is not compatible with one of these video modes, please check the recalbox's wiki.
+n64.videomode=DMT 4 HDMI
 ## If you are using a CRT screen, please change the setting above with this one : 
-;n64.videomode=default
+# n64.videomode=default
 
+## Configurations generated by Recalbox
 
 ```
