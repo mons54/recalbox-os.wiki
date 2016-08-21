@@ -27,11 +27,11 @@ The Reset button only works with momentary switch and it's wire to the Raspberry
 The Power LED is connected by anode (+,long pin) to **GPIO14** (the **eighth* gpio) and also by cathode (−,short pin) to the ground (the **sixth** gpio). The GPIO14 supply 3.3V so if you have a LED that requires less than 3.3V (most of red, orange, yellow and green LED) you have to add a resistor between anode(+) and GPIO14, to avoid burn out the LED. If you have a LED that requires more than 3.3V, you don't need a resistor but your LED emit less light than it should.
 
 To sum up:
-* one switch Power pin on **GPIO 3** [**PIN 5**]
-* one switch Reset pin on **GPIO 2** [**PIN 3**]
-* Led anode (+,long pin) on a resistor pin (or directly on **GPIO 14** [**PIN 8**] if you don't need a resistor)
-* other resistor pin on **GPIO 14** [**PIN 8**] (if you need a resistor)
-* other switch Power pin, other switch Reset pin and Led cathode (−,short pin), the three pins on **Ground** [**PIN 6**]
+* one switch Power pin on **GPIO 3** (**PIN 5**)
+* one switch Reset pin on **GPIO 2** (**PIN 3**)
+* Led anode (+,long pin) on a resistor pin (or directly on **GPIO 14** (**PIN 8**) if you don't need a resistor)
+* other resistor pin on **GPIO 14** (**PIN 8**) (if you need a resistor)
+* other switch Power pin, other switch Reset pin and Led cathode (−,short pin), the three pins on **Ground** (**PIN 6**)
 
 The resistor that you need for the LED is calculated by<br />
 (Volt.Power − Volt.LED) ÷ Ampere.LED = Ohms.Resistor<br />
