@@ -36,7 +36,8 @@ To sum up:
 The resistor that you need for the LED is calculated by<br />
 (Volt.Power − Volt.LED) ÷ Ampere.LED = Ohms.Resistor<br />
 So for a red LED 2.25V 20mA (warning, there are many different LED, a lot, even with the same color)<br />
-(3.3V - 2.25V) ÷ 0.02A = resistor 52.5Ω<br />
-If you take a resistor with lower Ohms than the result, the Led is brighter but it can burn out or shorten its lifetime.<br />
-If you take a resistor with higher Ohms than the result, the Led is less bright and it's safe.<br />
-If you have a negative result, your LED is too powerfull, you don't need a resistor but your LED emit less light than it should, but it's safe.
+(3.3V - 2.25V) ÷ 0.02A = 52.5Ω (a resistor 52.5Ω don't exist, so, in this case a resistor 56Ω will be fine)<br />
+If you take a resistor with lower Ohms than the result, the LED is brighter but it can burn out or shorten its lifetime.<br />
+If you take a resistor with higher Ohms than the result, the LED is less bright and it's safe.<br />
+If you have a negative result, your LED is too powerfull, you don't need a resistor but your LED emit less light than it should, but it's safe.<br />
+And if you want your LED emit less light, choose an higher resistor or add a resistor if you have not added one. If you want your LED emit more light, don't, choose another LED. 
