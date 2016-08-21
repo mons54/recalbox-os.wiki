@@ -9,5 +9,5 @@ List of supported ![8bitdo](http://www.8bitdo.com/images/logo.png) controllers :
 | [SNES30](http://www.8bitdo.com/snes30/)      | [2.62](http://www.8bitdo.com/snes30/support.html) | :white_check_mark: | :white_check_mark: | START + R
 | [SFC30](http://www.8bitdo.com/sfc30/)      | [2.62](http://www.8bitdo.com/sfc30/support.html) | :white_check_mark: | :white_check_mark: | START + R
 | [NES Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.41](http://www.8bitdo.com/fc30joystick/support.html) | :white_check_mark: | :white_check_mark: | HOME
-| [FC30 Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.41](http://www.8bitdo.com/fc30joystick/support.html) | :white_check_mark: | :white_check_mark: | HOME
+| [FC30 Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.48](http://www.8bitdo.com/fc30joystick/support.html) | :white_check_mark: | :white_check_mark: | HOME
 | [Zero](http://www.8bitdo.com/zero/)      | n/a | :x: | :white_check_mark: | START + R
