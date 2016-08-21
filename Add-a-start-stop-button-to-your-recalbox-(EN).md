@@ -1,4 +1,4 @@
-You can add a Power button to start/stop your **recalbox**.  
+You can add a Power button to start/stop your **recalbox** since 4.0 beta 3.  
 The button can either be a push button, aka _momentary switch_ or a _ON/OFF switch_.  
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/switch/switch-battle.jpg)
 
