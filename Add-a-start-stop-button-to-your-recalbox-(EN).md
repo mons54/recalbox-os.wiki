@@ -24,7 +24,7 @@ The Power button only works with ON/OFF switch in this mode and it's wire like i
 
 The Reset button only works with momentary switch and it's wire to the Raspberry Pi GPIO by one pin to the **GPIO2** (the **third** gpio from top left), and an other to the same ground as ON/OFF switch (the **sixth** gpio).
 
-The Power LED is connected by anode (+,long pin) to **GPIO14** (the **eighth* gpio) and also by cathode (−,short pin) to the ground (the **sixth** gpio). The GPIO14 supply 3.3V so if you have a LED that requires less than 3.3V (most of red, orange, yellow and green LED) you have to add a resistor between anode(+) and GPIO14, to avoid burn out the LED. If you have a LED that requires more than 3.3V, you don't need a resistor but your LED emit less light than it should.
+The Power LED is connected by anode (+,long pin) to **GPIO14** (the **eighth** gpio) and also by cathode (−,short pin) to the ground (the **sixth** gpio). The GPIO14 supply 3.3V so if you have a LED that requires less than 3.3V (most of red, orange, yellow and green LED) you have to add a resistor between anode(+) and GPIO14, to avoid burn out the LED. If you have a LED that requires more than 3.3V, you don't need a resistor but your LED emit less light than it should.
 
 To sum up:
 * one switch Power pin on **GPIO 3** (**PIN 5**)
