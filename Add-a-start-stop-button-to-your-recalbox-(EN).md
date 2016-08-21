@@ -20,7 +20,7 @@ In recalbox.conf, add/uncomment the following line:
 
 - `system.power.switch=PIN356ONOFFRESET`
 
-The Power button only works with ON/OFF switch in this mode and it's wire like in others modes, **GPIO3 ** and ground.
+The Power button only works with ON/OFF switch in this mode and it's wire like in others modes, **GPIO3** and ground.
 
 The Reset button only works with momentary switch and it's wire to the Raspberry Pi GPIO by one pin to the **GPIO2** (the **third** gpio from top left), and an other to the same ground as ON/OFF switch (the **sixth** gpio).
 
