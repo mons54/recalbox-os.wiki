@@ -7,7 +7,7 @@ This script provides info on
 * lirc
 * system (lsmod, lsusb, tv service, es_settings, recalbox.conf, recalbox.log,config, df, etc...)  
 
-If you successfully configured WinSCP a&ccording to [configurer winscp](https://github.com/recalbox/recalbox-os/wiki/acces-via-WinSCP-%28EN%29), Start WinSCP and launch the following command :
+If you successfully configured WinSCP according to [this wiki page](https://github.com/recalbox/recalbox-os/wiki/Network-access-with-WinSCP-%28EN%29), Start WinSCP and launch the following command :
 
 `/recalbox/scripts/recalbox-support.sh`   
 
