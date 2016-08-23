@@ -30,7 +30,7 @@ La Recalbox active plusieurs services réseau par défaut. Bien que très pratiq
 
     nano recalbox.conf
 
-- Ou bien sur ton ordinateur, ouvre une fenêtre web à l'adresse: http://<adress-ip-de-ta-recalbox>/ pour ouvrir le recalbox-manager, et édites la configuration depuis la page correspondante
+- Ou bien sur ton ordinateur, ouvre une fenêtre web à l'adresse: http://\<adress-ip-de-ta-recalbox\>/ pour ouvrir le recalbox-manager, et édites la configuration depuis la page correspondante
 
 ## Wifi
 
