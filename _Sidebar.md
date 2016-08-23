@@ -31,6 +31,7 @@
 - [[Mini How-To|Mini-How-To-(FR)]]
 - [[Périphériques compatibles|Compatibility-(EN)]]
 - [[FAQ|FAQ]]
+- [[Sécurité|Sécurité-(FR)]]
 
 **Español**
 - [[Home|Home-(ES)]]
