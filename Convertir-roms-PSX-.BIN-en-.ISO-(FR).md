@@ -39,7 +39,7 @@ Si votre rom est en 1 fichier BIN et que vous avez supprimé le .CUE, pas de sou
 4b. Sauf que je viens d'avoir un autre cas avec Rayman, composé de Rayman.bin et Rayman.cue : comme vous pouvez le voir dans la capture ci-dessous, le fichier .cue est beaucoup plus complet et indexe en plus les pistes audio du jeu. Les fichiers .CUE ne sont pas tous aussi complets, mais c'est une bonne habitude de toujours travailler avec le .cue
 ![](http://img15.hostingpics.net/pics/98664320160613030000IsoBuster3.png)
 
-Voici une archive contenant les fichiers CUE pour toutes les roms PSX : [cue_and_sbis](http://www.emuparadise.me/Sony_Playstation_ISOs/cues_and_sbis/51948-download)
+Voici une archive contenant les fichiers CUE pour toutes les roms PSX : [cue_and_sbis](https://www.google.fr/#q=cue_and_sbis)
 
 
 5. Dans la colonne de gauche, clic droit sur la racine [CD], puis Extraire CD <image>    >    Données brutes (.BIN, .ISO)
@@ -67,7 +67,7 @@ Il y a plusieurs méthodes, vous pouvez essayer :
 
 * En passant par le navigateur Chrome sur ce site (bouton Add)
 * Pour Linux et OSX il y a des méthodes en ligne de commande, où la méthode est de glisser les fichiers dans le terminal Vous trouverez des tutoriaux appropriés en cherchant les termes "BIN.ECM" et "Un-ECM" + le nom de votre système d'exploitation.
-* Et enfin une autre méthode pour Windows que nous allons développer, est de télécharger le programme Un-ECM.exe (24Ko) [sur cette page](http://www.emuparadise.me/Sony_Playstation_ISOs/ecm_tools/36839).
-Vous extrayez le programme Un-ECM.exe dans un répertoire du même nom parmis vos programmes, et retenez son chemin d'installation. Faites un clic droit sur un fichier .BIN.ECM et faites "Ouvrir avec". Dans la liste des programmes proposés, faites défiler vers le bas, et cliquer sur "Rechercher une autre application sur ce PC" et ouvrez le avec le programme Un-ECM.exe. Vous pouvez cocher la case "toujours ouvrir avec cette application, ainsi à l'avenir un double-clic sur un fichier .BIN.ECM décompressera automatiquement le fichier BIN dans ce même répertoire. 
+* Et enfin une autre méthode pour Windows que nous allons développer, est de télécharger le programme Un-ECM.exe (24Ko) [sur cette page](http://www.google.fr).
+Vous extrayez le programme Un-ECM.exe dans un répertoire du même nom parmi vos programmes, et retenez son chemin d'installation. Faites un clic droit sur un fichier .BIN.ECM et faites "Ouvrir avec". Dans la liste des programmes proposés, faites défiler vers le bas, et cliquer sur "Rechercher une autre application sur ce PC" et ouvrez le avec le programme Un-ECM.exe. Vous pouvez cocher la case "toujours ouvrir avec cette application, ainsi à l'avenir un double-clic sur un fichier .BIN.ECM décompressera automatiquement le fichier BIN dans ce même répertoire. 
 
 Le fichier BIN obtenu est donc utilisable en l'état ou vous pouvez aussi le convertir en ISO comme on l'a vu précédemment.
