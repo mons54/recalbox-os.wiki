@@ -29,8 +29,10 @@ iface eth0 inet static
 By switching to a static IP address, you will lose the configuration of your DNS server(s) in the process.
 In order to get name resolution working, you will have to create a file names /etc/resolv.conf. By default, this files points to an auto-generated file located at /tmp/resolv.conf, so in order to do it once and for all, run the following commands:
 
-`rm /etc/revolv.conf`
-`nano /etc/revolv.conf`
+```
+rm /etc/revolv.conf
+nano /etc/revolv.conf
+```
 
 Enter the following lines, which corresponds to DNS servers of the OpenDNS project:
 ```
