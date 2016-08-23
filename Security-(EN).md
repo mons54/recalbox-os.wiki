@@ -7,7 +7,7 @@ As a general rule:
 
 # Root password
 
-The Recalbox comes with a default root password. Up to version 4.0.0 it is possible to change the root password by doing the following, from a command prompt:
+The Recalbox comes with a default root password. Up to version 4.0.0 it is possible to change the root password by doing the following, from a command prompt(1):
 * Remount the / partition in read-write mode
 
     mount -o remount,rw /
@@ -19,9 +19,18 @@ The Recalbox comes with a default root password. Up to version 4.0.0 it is possi
 Please note that you will have to redo this operation after an update, as updating the Recalbox overwrites files and reset the root password to its default value.
 Version 4.1 and above should get rid of the default password.
 
+(1) To open a command prompt, please refer to this [mini-how-to](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)
+
 # Network services
 
-The Recalbox enables several services by default. While convenient, these are easy entry points for attackers. It is a good practice to disable any service you are not using by editing the 'Network' section of recalbox.conf
+The Recalbox enables several services by default. While convenient, these are easy entry points for attackers. It is a good practice to disable any service you are not using by editing the 'Network' section of recalbox.conf (2)
+
+(2) To edit this file, two options:
+- Open a command prompt, and once connected, type:
+
+    nano recalbox.conf
+
+- Or, from your computer, open a web browser at: http://\<ip-address-of-your-recalbox\>/ in order to access recalbox manager and edit the configuration from the corresponding page.
 
 ## Wifi
 
