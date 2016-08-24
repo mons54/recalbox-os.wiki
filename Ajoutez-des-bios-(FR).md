@@ -62,7 +62,15 @@ fcd403db69f54290b51035d82f835e7b  lynxboot.img
 b2a8570de2e850c5acf81cb80512d9f6  tos.img
 
 -ODYSSEY2/VIDEOPAC :
-562d5ebf9e030a40d6fabfc2f33139fd  o2rom.bin
+562d5ebf9e030a40d6fabfc2f33139fd  o2rom.bin   
+
+-Dreamcast (only RPI3 - recalbox 4.1.0)   
+e10c53c2f8b90bab96ead2d368858623 dc_boot.bin
+0a93f7940c455905bea6e392dfde92a4 dc_flash.bin   
+   
+-Colecovision (recalbox 4.1.0)
+2c66f5911e5b42b8ebe113403548eee7 coleco.rom
+
 ``` 
 
 - Néo-Géo : 
