@@ -16,7 +16,7 @@ Prenons comme exemple un panel à 7 boutons avec cette disposition :
 Avec Ⓡ _= Gâchette droite = TR_, Ⓛ _= Gâchette gauche = TL_ and Ⓗ _= HK = Hotkey_  
 
 
-Sur RPI B+ et RPI2 vous devez connecter vos boutons en suivant ce pinout :  
+Sur RPI B+, RPI2 et RPi3 vous devez connecter vos boutons en suivant ce pinout :  
 
 ![rpi2 pinout](https://www.dropbox.com/s/cxxl8fghke7xo4j/mk_joystick_arcade_GPIOsb%2B-hk-V2.jpg?raw=1)
 
