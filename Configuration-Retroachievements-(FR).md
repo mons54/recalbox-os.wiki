@@ -55,7 +55,7 @@ Voici la liste des emulateurs/core qui fonctionnent avec retroarch/retoachieveme
 Afficher le menu d'emulationstation ( bouton start)
 
 Options jeux > advanced >  
-* NES > EMULATEUR LIBRETRO > CORE QUICKNES  
+* NES > EMULATEUR LIBRETRO > CORES QUICKNES / FCEUMM  
 * SNES > EMULATEUR LIBRETRO > CORE SNES9X_NEXT  
 * GB/GBC/GBA > DEFAULT 
 * MEGADRIVE > DEFAULT (picodrive) 
