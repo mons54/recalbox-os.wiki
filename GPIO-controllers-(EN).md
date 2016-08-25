@@ -16,7 +16,7 @@ Let's consider a 7 buttons cab panel with this button order :
 With Ⓡ _= Right trigger = TR_, Ⓛ _= Left trigger = TL_ and Ⓗ _= HK = Hotkey_
 
 
-On RPI B+ and RPI2 you must connect your buttons as specified by this pinout :  
+On RPI B+, RPI2 and RPi3 you must connect your buttons as specified by this pinout :  
 
 ![rpi2 pinout](https://www.dropbox.com/s/cxxl8fghke7xo4j/mk_joystick_arcade_GPIOsb%2B-hk-V2.jpg?raw=1)
 
