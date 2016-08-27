@@ -55,7 +55,7 @@ It runs on a micro computer called the Raspberry Pi, and uses a batch of optimiz
 
 ## <a name='first-use'></a>I - First use
 The necessary package :
-- A raspberry PI 1 or 2
+- A raspberry PI 1, 2 or 3
 - 16GB or more SD/microSD card
 - HDMI cable
 - a micro USB power cable **> 1.5AMP**
