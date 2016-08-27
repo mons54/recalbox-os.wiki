@@ -57,7 +57,7 @@ Elle tourne sur un micro-ordinateur appelé Raspberry Pi (RPi), et utilise un en
 
 ## <a name='first-use'></a>I - Première utilisation
 Le package de la recalbox contient les éléments suivant :
-- Un raspberry Pi 1 ou 2
+- Un raspberry Pi 1, 2 ou 3
 - Une carte µSD/SD de 16GB ou plus
 - Un câble HDMI
 - Une alimentation micro USB **>1.5AMP**
