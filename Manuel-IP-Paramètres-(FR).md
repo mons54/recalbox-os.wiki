@@ -2,6 +2,10 @@ Afin de sélectionner une adresse ip fixe pour votre recalbox, vous devrez modif
 
 - [[Obtenez un accès root via Terminal | accès root sur-Terminal- (FR)]] et éditez le fichier avec : `nano /etc/network/interfaces`
 
+Pour une solution permanente vous devez modifier le fichier interfaces.base . Et avant de le modifier, vouis devez monter le ssytème de fichiers en lecture écriture. Essayez les commandes: 
+mount -o remount,rw / 
+nano /etc/network/interfaces.base
+
 - [Partition en écriture pour Recalbox 4.0.0](https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-%28FR%29)   
     
 
