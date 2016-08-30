@@ -1,5 +1,8 @@
 Recalbox is not available for you language ? Translate it is easy and require no technical skill.
 
+# The easy way
+Join us on [POEditor recalbox project](https://poeditor.com/join/project/hEp5Khj4Ck) to edit exsting translation or add you native language !
+
 # Status
 check the status of your language in recalbox : http://archive.recalbox.com/4/rpi2/unstable/last/potstats.html.
 
