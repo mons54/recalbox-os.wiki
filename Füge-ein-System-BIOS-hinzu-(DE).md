@@ -65,9 +65,9 @@ b2a8570de2e850c5acf81cb80512d9f6  tos.img
 ``` 
    
 NeoGeo:  
-Wenn du NeoGeo Spiele verwenden willst, musst du das BIOS In den ROM – Ordner einfügen vom jeweiligen Emulator der benutzt wird für diese Spiele.   
+Wenn du NeoGeo Spiele verwenden willst, musst du das BIOS in den ROM – Ordner vom jeweiligen Emulator einfügen, der für diese Spiele benutzt wird.   
    
-Der BIOS Name und die Prüfsumme müssen die gleichen sein wie hier ersichtlich:   
+Der BIOS Name und die Prüfsumme müssen identisch sein mit den folgenden Daten:   
    
 ```
 FBA and FBA Libretro
