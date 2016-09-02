@@ -45,6 +45,28 @@ Now you're ready to setup your Recalbox for gamestreaming :
 6. Once paired, run `./Moonlight.sh init` to create rom links for Emulation Station + scraping data
 7. restart EmulationStation and enjoy Moonlight !
 
+```
+Using username "root".
+# /etc/init.d/S31emulationstation stop
+# cd /recalbox/scripts/moonlight
+# ./Moonlight.sh pair
+Moonlight Embedded 2.2.0 (EMBEDDED;CEC;PI)
+Too many options: No such file or directory
+Moonlight Embedded 2.2.0 (EMBEDDED;CEC;PI)
+Searching for server...
+Connect to 192.168.0.28...
+Generating certificate...done
+NVIDIA GeForce GTX 960M, GFE 2.11.4.0 (protocol version 7)
+Please enter the following PIN on the target PC: 3660
+1017 / 1017
+Succesfully paired
+# ./Moonlight.sh init
+Fetching games from  ...
+Scraping games ...
+
+```
+
+
 Optional step if you have other compatible moonlight PCs :
 * Edit `/recalbox/share/sysem/configs/moonlight/moonlight.conf`
 * remove the # in front of `#address =`
