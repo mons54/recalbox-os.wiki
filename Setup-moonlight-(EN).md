@@ -63,6 +63,7 @@ Succesfully paired
 # ./Moonlight.sh init
 Fetching games from  ...
 Scraping games ...
+# /etc/init.d/S31emulationstation start
 
 ```
 
