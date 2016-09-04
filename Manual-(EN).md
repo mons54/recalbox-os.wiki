@@ -1,5 +1,5 @@
-# recalbox 3.3.X
-## Manual v1.0.8
+# recalbox 4.X
+## Manual v1.4.0
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
