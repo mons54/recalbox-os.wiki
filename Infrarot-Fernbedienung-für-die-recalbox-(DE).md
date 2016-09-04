@@ -7,15 +7,18 @@ Die _**recalbox**_ kann mit fast jeder Infrarot-Fernbedienung gesteuert werden. 
 ## A - IR-Empfänger
 
 In erster Linie benötigt man einen IR-Empfänger: ein 38KHz TSOP4838 Modul (es funktioniert auch mit einigen anderen Modulen).
+
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/tsop.jpg)
 
 ## B - Jumperkabel weiblich/weiblich
 Um den IR-Empfänger auf einfache Weise anschließen zu können, benötigt man noch 3 Jumperkabel.
+
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/jumpers.jpg)
 
 ## C - Schema
 
 Wie man den IR-Empfänger und die Jumperkabel mit dem RPI verbinden muss, zeigt das folgende Schema:
+
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/schema.png)
 
 Am Ende könnte es z.B. so aussehen:
