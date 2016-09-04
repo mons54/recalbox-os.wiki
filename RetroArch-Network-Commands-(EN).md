@@ -3,7 +3,7 @@ Usually these commands are sent via the **Hotkey** function from the controller.
 
 ##Enable
 But these commands can also be sent to RetroArch via the command line or GPIO pins. For these you have to enable the option **network commands** in the RetroArch menu or change the following line in `retroarch.cfg`: 
-* `network_cmd_enable = «true»`  
+* `network_cmd_enable = "true"`  
 
 ##Send a command via the command line
 The following shows how to send network command via the command line in Linux:  
