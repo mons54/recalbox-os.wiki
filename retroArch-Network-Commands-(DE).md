@@ -3,7 +3,7 @@ Normalerweise werden diese Befehle über die **Hotkey**-Funktion vom Controller 
 
 ##Aktivierung
 Diese Befehle können jedoch auch über die Kommandozeile oder über GPIO-Pins an RetroArch gesendet werden. Dazu muss jedoch zuerst die Option **Network Command** im RetroArch-Menü aktiviert werden oder in der ‘retroarch.cfg’ folgende Zeile abgeändert werden:  
-* `network_cmd_enable = «true»`  
+* `network_cmd_enable = "true"`  
 
 ##Befehl senden über die Kommandozeile
 Die Netzwerk-Befehle können folgendermassen über die Kommandozeile versendet werden (Das Beispiel gilt für Linux):  
