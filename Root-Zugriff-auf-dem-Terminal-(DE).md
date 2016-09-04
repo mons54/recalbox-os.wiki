@@ -8,7 +8,7 @@ Es gibt zwei Wege, um ein Terminal mit Root-Zugriff auf der _**recalbox**_ zu ö
 Um sich via SSH auf die _**recalbox**_ zu verbinden, benötigt man folgende Anmeldeinformationen:
 
 
-- Hostname (_**recalbox**_), oder IP
+- Hostname (_**recalbox**_), oder die IP
 - `root` als Benutzername
 - `recalboxroot` als Passwort
 
