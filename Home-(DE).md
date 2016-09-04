@@ -1,4 +1,4 @@
-# Willkommen zum _recalboxOS_ Wiki!
+# Willkommen im _recalboxOS_ Wiki!
 
 ## Einleitung
 **_recalboxOS_** ist das Betriebssystem von **_recalbox_**, eine Out-Of-The-Box Emulations-Konsole für den Raspberry Pi, basierend auf dem GNU/Linux OS. Siehe http://www.recalbox.com für weitere Informationen.
