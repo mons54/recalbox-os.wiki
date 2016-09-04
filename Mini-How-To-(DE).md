@@ -84,7 +84,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[WIFI debuggen|WIFI-debuggen-(DE)]]
 - [[Netzwerk noch nicht bereit nach KODI-Autostart|Netzwerk-noch-nicht-bereit-nach-KODI-Autostart-(DE)]]
 - [[Blacklist RPi3 WIFI Module|Blacklist-RPi3-WIFI-Module-(DE)]]
-- [[retroArch Netzwerk-Befehle|retroArch-Network-Commands-(DE)]]
+- [[RetroArch Netzwerk-Befehle|RetroArch-Network-Commands-(DE)]]
 
 ### Informationen zu Problemlösungen
 - [[dmesg Ausgang|Problemlösung:-dmesg-Ausgang-(DE)]]
