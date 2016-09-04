@@ -1,6 +1,6 @@
 Du möchstest deine Recalbox an einen DVI Bildschirm anschließen, bekommst aber nur ein schwarzes Bild?
 
-[Bearbeite einfach die config.txt](https://github.com/digitalLumberjack/recalbox-os/wiki/Edit-the-config.txt-file-%28EN%29) (leider nur englisch), kommentiere diese Zeile
+[Bearbeite einfach die config.txt](https://github.com/recalbox/recalbox-os/wiki/%C3%84ndern-der-config.txt-Datei-%28DE%29), kommentiere diese Zeile
 
     hdmi_drive=2
 
