@@ -33,6 +33,21 @@
 - [[FAQ|FAQ]]
 - [[Sécurité|Sécurité-(FR)]]
 
+**Deutsch - WIKI**
+- [[Home|Home-(DE)]]
+- [[Installation|Installation-(DE)]]
+- [[Anleitung|Manual-(DE)]] - V1.08
+- [[recalbox.conf|recalbox.conf-(DE)]]
+- [[Emulatoren|Emulators-(DE)]]
+- [[recalboxOS im Detail|recalboxOS-detailed-(DE)]]
+- [[Veröffentlichungen|Releases-(DE)]]
+- [[Fehler melden|Bug report-(DE)]]
+- [[Mini How-To|Mini-How-To-(DE)]]
+- [[Peripherie - Kompatibilität|Compatibility-(DE)]]
+- [[System - Kompatibilität|Board-Compatibility-(DE)]] - V4.1
+- [[Sicherheit|Security-(DE)]]
+- [[Credits|Credits-(DE)]]
+
 **Español**
 - [[Home|Home-(ES)]]
 - [[Instalación|Instalación-(ES)]]
@@ -48,21 +63,6 @@
 - [[Mini COMO|Mini-COMO-(ES)]]
 - [[Periféricos compatibles|Periféricos-compatibles-(ES)]]
 - [[Créditos|Créditos-(ES)]]
-
-**Deutsch - WIKI**
-- [[Home|Home-(DE)]]
-- [[Installation|Installation-(DE)]]
-- [[Anleitung|Manual-(DE)]] - V1.08
-- [[recalbox.conf|recalbox.conf-(DE)]]
-- [[Emulatoren|Emulators-(DE)]]
-- [[recalboxOS im Detail|recalboxOS-detailed-(DE)]]
-- [[Veröffentlichungen|Releases-(DE)]]
-- [[Fehler melden|Bug report-(DE)]]
-- [[Mini How-To|Mini-How-To-(DE)]]
-- [[Peripherie - Kompatibilität|Compatibility-(DE)]]
-- [[System - Kompatibilität|Board-Compatibility-(DE)]] - V4.1
-- [[Sicherheit|Security-(DE)]]
-- [[Credits|Credits-(DE)]]
 
 **Português**
 - [[Home|Home-(PT)]]
