@@ -2,10 +2,12 @@ Netzwerk-Befehle werden gebraucht, um gewisse Funktionen von RetroArch zu steuer
 
 ##Aktivierung
 Diese Befehle können jedoch auch über die Kommandozeile, oder über GPIO-Pins an RetroArch gesendet werden. Dazu muss jedoch zuerst die Option **Network Command** im RetroArch-Menü aktiviert werden, oder in der ‘retroarch.cfg’ folgende Zeile abgeändert werden:  
+
 `network_cmd_enable = "false"` wird zu `network_cmd_enable = "true"`
 
 ##Befehl über die Kommandozeile senden
-Die Netzwerkbefehle können mit folgendem Befehl über die Kommandozeile versendet werden (Das Beispiel gilt für Linux):  
+Die Netzwerkbefehle können mit folgendem Befehl über die Kommandozeile versendet werden (Das Beispiel gilt für Linux):
+  
 ` echo -n "QUIT" | nc -u -w1 127.0.0.1 55355`  
   
 Standardmässig hört RetroArch auf den **Port 55355**.  
