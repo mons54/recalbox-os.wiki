@@ -1,4 +1,4 @@
-Du möchstest deine _**recalbox**_ an einen DVI Bildschirm anschließen, bekommst aber nur ein schwarzes Bild?
+Du möchtest deine _**recalbox**_ an einen DVI Bildschirm anschließen, bekommst aber nur ein schwarzes Bild?
 
 [Bearbeite einfach die config.txt](https://github.com/recalbox/recalbox-os/wiki/%C3%84ndern-der-config.txt-Datei-%28DE%29), in dem Du folgende Zeile
 
