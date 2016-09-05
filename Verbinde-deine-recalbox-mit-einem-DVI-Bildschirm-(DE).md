@@ -9,6 +9,6 @@ mit einer # versiehst
 `#hdmi_drive=2`
 
 In ***recalbox*** ist die `/boot` Partition ab Version 4.0.0 aufwärts nur mit Leserechten gemountet.
-Bevor du also die `config.txt` editieren kannst, musst du die Partition mit Schreibrechten mounten. Verschaffe dir dafür [Root Zufgriff](https://github.com/recalbox/recalbox-os/wiki/Root-Zugriff-auf-dem-Terminal-%28DE%29) und tippe folgendes Kommando in die Commandline:
+Bevor du also die `config.txt` editieren kannst, musst du die Partition mit Schreibrechten mounten. Verschaffe dir dafür [Root Zugriff](https://github.com/recalbox/recalbox-os/wiki/Root-Zugriff-auf-dem-Terminal-%28DE%29) und tippe folgendes Kommando in die Commandline:
 
 `mount -o remount, rw /boot`
