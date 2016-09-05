@@ -8,44 +8,44 @@ see the legend below
 | Amiga 600 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
 | Amstrad cpc | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
 | Apple II | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :question: |
-| Atari 2600 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
+| Atari 2600 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Atari 7800 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Atari ST | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :question: |
+| Atari ST | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | CaveStory | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
 | Commodore 64 | :x: | :x: | :x: | :x: | :x: | :question: |
 | Dreamcast | :x: | :x: | :x: | :snail: :up: | :white_check_mark: | :question: |
-| FDS (Family Disk System) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Final Burn Alpha | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
+| FDS (Family Disk System) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Final Burn Alpha | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Game & Watch | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Game Boy Color | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Game Gear | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
+| Game Boy Color | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Game Gear | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Game Boy | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Game Boy  Advance | :snail: :up: | :snail: :up: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
+| Game Boy  Advance | :snail: :up: | :snail: :up: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Lutro | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Lynx | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Mame | :white_check_mark: :up: *1 | :white_check_mark: :up: *1 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
+| Lynx | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Mame | :white_check_mark: :up: *1 | :white_check_mark: :up: *1 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Master System | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Megadrive | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Moonlight | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: | :question: |
 | MSX 1-2-2+ | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
 | MSX1 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
 | MSX2+ | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Neo Geo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Neo Geo Pocket B&W | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Neo Geo Pocket Color | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
+| Neo Geo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Neo Geo Pocket B&W | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Neo Geo Pocket Color | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Nintendo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Nintendo 64 | :x: | :x: | :white_check_mark: :up: :last_quarter_moon: | :white_check_mark: :last_quarter_moon: | :white_check_mark: | :white_check_mark: |
 | Odyssey 2 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
 | PC (DosBox) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| PC Engine | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
+| PC Engine | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | PC Engine CD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
 | Playstation | :snail: :up: | :snail: :up: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Playstation portable | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| PR Boom | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Scumm VM | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Sega 32 X | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Sega CD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| Sega SG 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
+| PR Boom | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Scumm VM | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Sega 32 X | :x: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Sega CD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Sega SG 1000 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Super Nintendo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Supergrafx | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
 | Vectrex | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
