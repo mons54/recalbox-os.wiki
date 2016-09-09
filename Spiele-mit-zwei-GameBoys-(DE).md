@@ -1,6 +1,6 @@
 Mit **_recalbox_** ist es möglich 2-Player-Games auf dem GameBoy zu spielen, indem zwei GameBoys emuliert werden.  
   
-Ändere die [[recalbox.conf|recalbox.conf-(EN)]]-Datei und ersetze den GameBoy-Emulator durch `tgbdual`.  
+Ändere die [[recalbox.conf|recalbox.conf-(DE)]]-Datei und ersetze den GameBoy-Emulator durch `tgbdual`.  
   
     # ------------ I - EMULATORS CHOICES ----------- #
     ## You can override the global configuration here
