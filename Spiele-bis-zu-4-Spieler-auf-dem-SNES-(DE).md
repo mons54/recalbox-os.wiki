@@ -1,7 +1,7 @@
 Mit **_recalbox_** kannst du mit bis zu 4 Spielern SNES (Super Nintendo) spielen.  
   
 Dazu brauchst du 4 Controller (1 Controller pro Spieler) welche alle konfiguriert sind.
-Ändere die [[recalbox.conf|recalbox.conf-(DE)]]-Datei und ersetze den SNES-Emulator durch `snes9x_next`.  
+Bearbeite die [[recalbox.conf|recalbox.conf-(DE)]]-Datei und ersetze den SNES-Emulator durch `snes9x_next`.  
   
     # ------------ I - EMULATORS CHOICES ----------- #
     ## You can override the global configuration here
