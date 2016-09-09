@@ -23,6 +23,8 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Konvertiere "iso + cue + track wav/bin" zu "bin + cue"|Konvertiere-iso-+-cue-+-track-wav-/-bin-zu-bin-+-cue-(DE)]]
 - [[ATARI ST Button-Konfiguration|ATARI-ST-Konfiguration-(DE)]]
 - [[Migriere deine Scrapes von v3 zu v4|Migriere-deine-Scrapes-von-v3-zu-v4-(DE)]]
+- [[Pixel Perfect Modus |Pixel-Perfect-(DE)]]   
+- [[Konvertiere *.gme Speicherdatei für PSX zu *.srm Speicherdatei für RetroArch|gme-to-srm-(DE)]]
 
 ### Emulatoren
 - [[Controller Zuordnung in FBA ändern|Controller-Zuordnung-in-FBA-ändern-(DE)]]
