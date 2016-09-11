@@ -9,7 +9,7 @@ Bearbeite die [[recalbox.conf|recalbox.conf-(DE)]]-Datei und ersetze den SNES-Em
   
 Speichern und **_recalbox_** neustarten.  
   
-Starte ein SNES Spiel, z.B. _Micro Machines_. Öffne danach das RetroArch-Menüt mit **Hotkey + B** und ändere die folgenden Parameter:  
+Starte ein SNES Spiel, z.B. _Micro Machines_. Öffne danach das RetroArch-Menü mit **Hotkey + B** und ändere die folgenden Parameter:  
   
     Setting / Configuration / Save Configuration On Exit : ON
     Setting / Input / User 2 Device Type / Multitap
@@ -17,4 +17,4 @@ Starte ein SNES Spiel, z.B. _Micro Machines_. Öffne danach das RetroArch-Menüt
   
 Du kannst die Einstellung _Save Configuration On Exit_ wieder zurück auf _OFF_ setzen, wenn du das Spiel neugestartet hast. Falls du das nicht machst ist die Gefahr grösser, dass ungewollte Änderungen beim Beenden von RetroArch gespeichert werden.  
   
-Und voilà. Das Spiel funktoniert und du bist der Star der Pary!  
+Und voilà. Das Spiel funktioniert und du bist der Star der Party!  
