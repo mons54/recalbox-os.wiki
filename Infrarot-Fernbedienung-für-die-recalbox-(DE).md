@@ -45,11 +45,11 @@ Die config.txt kann wahlweise im Root der SD Karte, oder per SSH unter `/boot/co
 
 In der config.txt sucht man folgende Zeile
 
-`#dtoverlay = lirc-RPI` 
+`#dtoverlay = lirc-rpi` 
 
 und entfernt die Raute (#). Danach sollte die Zeile wie folgt aussehen:
 
-`dtoverlay = lirc-RPI`
+`dtoverlay = lirc-rpi`
 
 Anschließend Speichern und das System neu starten.
 
