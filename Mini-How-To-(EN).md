@@ -43,10 +43,10 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Plug any infrared remote control|Infra-red-remote-control-on-the-Recalbox-(EN)]]
 - [[A complete guide about video configuration|Video-configuration-detailled-(EN)]]
 - [[Audio HiFiBerry|Audio-HiFiBerry-(EN)]]
-- [[Configure your Adafruit 2.8" resistive 320x240 TFT Screen]]
-- [[Configure your WaveShare 3.2" 320x240 TFT Screen]]
-- [[Configure your Geekwrom HD 3.5 800x480 Inch TFT]]
-- [[Why your WaveShare 3.5" 320×480 TFT Screen is not usable?]]
+- [[Configure your Adafruit 2.8" resistive 320x240 TFT Screen|Adafruit-28r-Config-(EN)]]
+- [[Configure your WaveShare 3.2" 320x240 TFT Screen|Waveshare-32-Config-(EN)]]
+- [[Configure your Geekwrom HD 3.5 800x480 Inch TFT|Geekwrom-HD-35-Config-(EN)]]
+- [[Why your WaveShare 3.5" 320×480 TFT Screen is not usable?|Waveshare-35-Not-Usable-(EN)]]
 
 #### Controllers
 - [[PS3 controllers|PS3-controllers-drivers-(EN)]]
