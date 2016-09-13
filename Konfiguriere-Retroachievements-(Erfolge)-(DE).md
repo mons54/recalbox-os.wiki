@@ -5,8 +5,8 @@ Diese Heraufsforderungs-Funktionalität wurde Stück für Stück zu RetroArch hi
 ##Account erzeugen
 [Registriere](http://retroachievements.org/createaccount.php) dich auf [retroachievements.org](http://www.retroachivements.org).  
 Merke dir unbedingt deinen Nickname (Benutzername) sowie dein Passwort. Diese Angaben werden später gebraucht um RetroAchievements in RetroArch zu konfigurieren.  
-##Account-Aktivierung in EmulationStation unter Recalbox 4.0.0
-* Verbinde eine Tastatur mit **_recalbox_**
+##Account-Aktivierung in EmulationStation unter ***recalbox*** 4.0.0
+* Verbinde eine Tastatur mit ***recalbox***
 * Öffne das EmulationStation-Menü (mit Start)
 Navigiere zu `Spieloptionen> Retroachievements-Optionen`  
   
@@ -19,17 +19,17 @@ Navigiere zu `Spieloptionen> Retroachievements-Optionen`
   
 * Passwort > Trage hier dein **Passwort** ein  
   
-##Account-Aktivierung (manuell) unter Recalbox 4.0.0
+##Account-Aktivierung (manuell) unter ***recalbox*** 4.0.0
 ###Bearbeite die recalbox.conf-Datei
-Via SSH mit PuTTY und dem Befehl **nano**:  
+Via SSH mit PuTTY und dem Befehl `nano`:  
   
-* `nano /recalbox/share/system/recalbox.conf` (Leerschlag zwischen **nano** und **/**)  
+* `nano /recalbox/share/system/recalbox.conf` (Leerschlag zwischen `nano` und `/`)  
   
 oder mit 
   
 * [WinSCP und dem Texteditor Notepad++]( https://github.com/recalbox/recalbox-os/wiki/Netzwerk-Zugriff-mit-WinSCP-(DE))  
   
-Füge die folgenden Zeilen hinzu und ersetze _username_ und _password_ mit den Angaben, die du bei der Registrierung gewählt hast.  
+Füge die folgenden Zeilen hinzu und ersetze `username` und `password` mit den Angaben, die du bei der Registrierung gewählt hast.  
   
     ## Enable retroarchievements (0,1)   
     ## Lege dein www.retroachievements.org username/password fest  
@@ -37,8 +37,8 @@ Füge die folgenden Zeilen hinzu und ersetze _username_ und _password_ mit den A
     global.retroachievements.username=username  
     global.retroachievements.password=password  
   
-Speichere die recalbox.conf-Datei ab und starte **_recalbox_** neu.  
-##Konfiguration von kompatiblen Emulatoren/Core mit RetroAchievements
+Speichere die recalbox.conf-Datei ab und starte ***recalbox*** neu.  
+##Konfiguration von kompatiblen Emulatoren/Cores mit RetroAchievements
 Nicht jeder libretro Core ist mit RetroAchievements kompatibel. Nachfolgend siehst du eine List emit Emulatoren/Cores, die mit RetroArch/RetroAchievements arbeiten.  
   
 Öffne das EmulationStation-Menü (mit Start) und navigiere zu Spieloptionen > Erweitert >  
