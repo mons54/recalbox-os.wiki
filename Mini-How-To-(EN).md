@@ -46,6 +46,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Utility and Use of the fbcp (frame buffer copy) program|Utility-Use-fbcp-(EN)]]
 - [[Configure your small TFT screen on SPI Bus |TFT-Screen-SPI-Bus-(EN)]]
 - [[Configure your small TFT screen on DPI Bus|TFT-Screen-DPI-Bus-(EN)]]
+- [[Configure your cathodic screen on DPI Bus|Cathodic-Screen-DPI-Bus-(EN)]]
 - [[Analog Audio Output on Pi Zero|Analog-Audio-Pi-Zero-(EN)]]
 
 #### Controllers
