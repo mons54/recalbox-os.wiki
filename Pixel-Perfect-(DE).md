@@ -18,11 +18,11 @@ EmulationStation Haupt-Menü konfigurieren:
   
 Beispiele einiger Spiele:  
   
-<a href="http://en.zimagez.com/zimage/1000miglia.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/avatar/1000miglia.png" alt="Photo hosted by zimagez.com" /></a>
-<a href="http://en.zimagez.com/zimage/goulsandgost.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/avatar/goulsandgost.png" alt="Photo hosted by zimagez.com" /></a>
-<a href="http://en.zimagez.com/zimage/gradius3.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/avatar/gradius3.png" alt="Photo hosted by zimagez.com" /></a>
-<a href="http://en.zimagez.com/zimage/metalslugscreen1.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/avatar/metalslugscreen1.png" alt="Photo hosted by zimagez.com" /></a>
-<a href="http://en.zimagez.com/zimage/pacman21.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/avatar/pacman21.png" alt="Photo hosted by zimagez.com" /></a>
-<a href="http://en.zimagez.com/zimage/rtype1.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/avatar/rtype1.png" alt="Photo hosted by zimagez.com" /></a>
-<a href="http://en.zimagez.com/zimage/ssf3third3.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/avatar/ssf3third3.png" alt="Photo hosted by zimagez.com" /></a>
-<a href="http://en.zimagez.com/zimage/viewpoint2.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/avatar/viewpoint2.png" alt="Photo hosted by zimagez.com" /></a>
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample2.PNG" alt="" width="200">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample3.PNG" alt="" width="200">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample4.PNG" alt="" width="200">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample5.PNG" alt="" width="200">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample6.PNG" alt="" width="200">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample7.PNG" alt="" width="200">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample8.PNG" alt="" width="200">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample1.PNG" alt="" width="200">
