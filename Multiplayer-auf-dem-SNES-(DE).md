@@ -1,6 +1,6 @@
 Auf der ***recalbox*** kannst du mit bis zu 4 Spielern SNES (Super Nintendo Entertainment System) spielen.  
   
-Dazu brauchst du 4 Controller (1 Controller pro Spieler) welche alle konfiguriert sind.
+Dazu brauchst du 4 Controller (1 Controller pro Spieler), die alle konfiguriert sind.
 Bearbeite die [[recalbox.conf|recalbox.conf-(DE)]]-Datei und ersetze den SNES-Emulator durch `snes9x_next`.  
   
     # ------------ I - EMULATORS CHOICES ----------- #
@@ -9,7 +9,7 @@ Bearbeite die [[recalbox.conf|recalbox.conf-(DE)]]-Datei und ersetze den SNES-Em
   
 Speichern und ***recalbox*** neustarten.  
   
-Starte ein SNES Spiel, z.B. _Micro Machines_. Öffne danach das RetroArch-Menü mit **Hotkey + B** und ändere die folgenden Parameter:  
+Starte ein SNES Spiel, z.B. _Micro Machines_. Öffne danach das RetroArch-Menü mit **Hotkey+B** und ändere die folgenden Parameter:  
   
     Setting / Configuration / Save Configuration On Exit : ON
     Setting / Input / User 2 Device Type / Multitap
