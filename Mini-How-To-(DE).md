@@ -18,7 +18,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Spielen von Doom mit PRBOOM|PRBOOM-(DE)]]
 - [[Moonlight-Konfiguration (4.0.0, 3.3.x)|Moonlight-Konfiguration-(DE)]]
 - [[Spiele 2 Spieler Games mit GameBoy|Spiele-mit-zwei-GameBoys-(DE)]]
-- [[Spiele Multiplayer auf dem SNES|Spiele-bis-zu-4-Spieler-auf-dem-SNES-(DE)]]
+- [[Multiplayer auf dem SNES|Multiplayer-auf-dem-SNES-(DE)]]
 - [[Retroachievements (Erfolge)|Konfiguriere-Retroachievements-(Erfolge)-(DE)]]
 - [[Konvertiere "iso + cue + track wav/bin" zu "bin + cue"|Konvertiere-iso-+-cue-+-track-wav-/-bin-zu-bin-+-cue-(DE)]]
 - [[ATARI ST Button-Konfiguration|ATARI-ST-Konfiguration-(DE)]]
