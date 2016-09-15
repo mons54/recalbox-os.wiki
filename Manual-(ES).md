@@ -147,7 +147,7 @@ Para los mandos de 2 botones (NES, PcEngine, GameBoy, etc) se usan los botones B
 
 #### <a name='keyboardmapping'></a>6 - Asignación de teclado
 Si no has conseguido configurar ningún mando o prefieres hacerlo así, puedes conectar un teclado USB a la recalbox.
-"Intro" es **START**, "Barra espaciadora" es **SELECT**, "Q" es **VOLVER**, "S" es **ACEPTAR**
+"Intro" es **START**, "Barra espaciadora" es **SELECT**, "S" es **VOLVER**, "A" es **ACEPTAR**
 
 #### <a name='gpiocontrollers'></a>7 - Mandos GPIO
 Puedes conectar tus mandos de recreativa directamente al interfaz GPIO de la Raspberry. Para obtener más detalles visita [[GPIO controllers|GPIO-controllers-(EN)]]
@@ -228,8 +228,8 @@ Puedes configurar directamente tu WiFi desde [[recalbox.conf|recalbox.conf-(ES)]
 
 **Comandos del interfaz :**
 
-A → Seleccionar
-B → Volver
+B → Seleccionar
+A → Volver
 Y → Favorito
 X → Lanzar Kodi
 Start → Menú
