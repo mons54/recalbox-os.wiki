@@ -170,7 +170,7 @@ For 2 buttons controllers (nes, pcengine, gameboy etc) the mapped buttons are B 
 
 #### <a name='keyboardmapping'></a>6 - Keyboard mapping
 If you totally failed at the controller configuration or just want to configure a controller, you can attach a wired USB keyboard to the recalbox.
-Enter is **START**, Space is **SELECT**, Q is **BACK**, S is **OK**
+Enter is **START**, Space is **SELECT**, S is **BACK**, A is **OK**
 
 #### <a name='gpiocontrollers'></a>7 - GPIO controllers
 You can connect your arcade joysticks and buttons directly on the raspberry GPIOs. See [[GPIO controllers|GPIO-controllers-(EN)]]
@@ -256,8 +256,8 @@ You can configure this directly from your wifi using [[recalbox.conf|recalbox.co
 
 **Frontend commands :**
 
-A → Select  
-B → Back  
+B → Select  
+A → Back  
 Y → Switch Favorite  
 X → Launch Kodi  
 Start → Menu  
