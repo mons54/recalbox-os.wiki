@@ -170,7 +170,7 @@ Bei Controllern mit 2 Buttons (NES, PC Engine, GameBoy, etc.) sind die belegten 
 
 #### <a name='keyboardmapping'></a>6 - Tastatur-Belegung
 Solltest Du mit der Controller-Konfiguration nicht zurechtkommen oder Du willst einfach keinen Controller einrichten, kannst Du eine USB Tastatur an die _**recalbox**_ einstecken.
-Entertaste ist **START**, Leerstaste (Space) ist **AUSWÄHLEN**, Q ist **ZURÜCK**, S ist **OK**
+Entertaste ist **START**, Leerstaste (Space) ist **AUSWÄHLEN**, S ist **ZURÜCK**, A ist **OK**
 
 #### <a name='gpiocontrollers'></a>7 - GPIO Controller
 Du kannst Deine Arcade Joysticks und Buttons direkt mit Raspberry GPIOs verbinden. Siehe [[GPIO Controller|GPIO-Controller-(DE)]]
@@ -257,8 +257,8 @@ Du kannst die benötigten Daten direkt in Deine: [[recalbox.conf|recalbox.conf-(
 
 **Oberflächen Funktionen :**
 
-A → Auswählen  
-B → Zurück  
+B → Auswählen  
+A → Zurück  
 Y → Favoriten wechseln  
 X → Kodi starten  
 Start → Menü  
