@@ -36,7 +36,7 @@ see the legend below
 | Nintendo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Nintendo 64 | :x: | :x: | :white_check_mark: :up: :last_quarter_moon: | :white_check_mark: :last_quarter_moon: | :white_check_mark: | :white_check_mark: |
 | Odyssey 2 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
-| PC (DosBox) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Dos | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | PC Engine | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | PC Engine CD | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
 | Playstation | :snail: :up: | :snail: :up: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
