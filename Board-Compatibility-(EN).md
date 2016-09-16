@@ -13,7 +13,7 @@ see the legend below
 | Atari ST | :x: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: |
 | CaveStory | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
 | Commodore 64 | :x: | :x: | :x: | :x: | :x: | :question: |
-| Dreamcast | :x: | :x: | :x: | :snail: :up: | :white_check_mark: | :x: |
+| Dreamcast | :x: | :x: | :x: | :snail: :up: | :white_check_mark: | :x: *3 |
 | FDS (Family Disk System) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Final Burn Alpha | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Game & Watch | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :question: |
@@ -76,3 +76,5 @@ see the legend below
 *1 : imame4all - romset 0.37b5
 
 *2 : on tv hdmi 1 only
+
+*3 : requires an OpenGL >=3.1 GPU (glxinfo | grep "OpenGL version string:")
