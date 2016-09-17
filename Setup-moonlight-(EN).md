@@ -77,7 +77,7 @@ Optional step if you have other compatible moonlight PCs :
 Recalbox can only handle 1 gamestream PC for now. Support for several host PCs may arrive in a later release
 
 ## b. Version >= 3.3.0 beta15
-1. Quit EmulationStation (through SSH or pressing F4)
+1. Quit EmulationStation (through SSH or pressing F4) /etc/init.d/S31emulstation stop
 2. login as root
 3. make sure /recalbox/share/roms/moonlight exists. Otherwise, `mkdir -p /recalbox/share/roms/moonlight`
 4. `cd /recalbox/scripts/moonlight`
@@ -86,7 +86,7 @@ or in SSH , `nano /recalbox/scripts/moonlight/Moonlight.sh`
 6. run `./Moonlight.sh pair`, and enter the given digit on your computer
 7. Once paired, run `./Moonlight.sh init` to create rom links for Emulation Station + scraping data
 8. run `./Moonlight.sh map` to configure your controller (single player pad only supported for now, keyboard + mouse work flawlessly)
-9. restart EmulationStation and enjoy Moonlight !
+9. restart EmulationStation (/etc/init.d/S31emulstation restart) and enjoy Moonlight !
 
 ## c. 3.3.0 beta7 <= Version < 3.3.0 beta15 **
 
