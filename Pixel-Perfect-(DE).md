@@ -18,11 +18,11 @@ EmulationStation Haupt-Menü konfigurieren:
   
 Beispiele einiger Spiele:  
   
-<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample2.PNG" alt="" width="200">
-<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample3.PNG" alt="" width="200">
-<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample4.PNG" alt="" width="200">
-<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample5.PNG" alt="" width="200">
-<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample6.PNG" alt="" width="200">
-<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample7.PNG" alt="" width="200">
-<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample8.PNG" alt="" width="200">
-<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample1.PNG" alt="" width="200">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample2.PNG" alt="" width="500">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample3.PNG" alt="" width="500">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample4.PNG" alt="" width="500">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample5.PNG" alt="" width="500">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample6.PNG" alt="" width="500">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample7.PNG" alt="" width="500">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample8.PNG" alt="" width="500">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/82e2dc7a99cc06e6c500a574e017138efc270360/wiki/images/pixelPerfectExample1.PNG" alt="" width="500">
