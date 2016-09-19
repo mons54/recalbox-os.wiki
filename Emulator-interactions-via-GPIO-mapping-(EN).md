@@ -1,5 +1,9 @@
 Network commands are used to control certain parts of RetroArch. To achieve this, commands are sent to RetroArch via UDP (User Datagram Protocol).  
-Usually in ***recalbox*** these commands are sent via the **Hotkey** function from the controller. For example to reset the game you press **Hotkey + A** or to save the game you press **Hotkey + Y**.  Remember this works only with emulators which are part of libretro.
+  
+Usually in ***recalbox*** these commands are sent via the **Hotkey** function from the controller. For example to reset the game you press **Hotkey + A** or to save the game you press **Hotkey + Y**.  
+  
+Remember this works only with **RetroArch / emulators which are part of libretro**.
+  
 ##Enable
 But these commands can also be sent to RetroArch via the command line or GPIO pins. For these you have to enable the option **network commands** in the RetroArch menu or change the following line in `retroarch.cfg`: 
 * `network_cmd_enable = «true»` 
@@ -32,7 +36,11 @@ The following script shows how to send the network command **RESET** to RetroArc
     while True:  
         time.sleep(10)  
 
-With this script it is not only possible to **RESET** the emulators but you can use the needed command from a variety of commands. You are able to **QUIT** the emulators (return to EmulationStation), **LOAD** or **SAVE** a state, **PAUSE** the game etc. To achieve this, just replace the **RESET** from the **COMMAND = RESET** with a command of your choice. You can also remap the pins from the Raspberry Pi.  
+With this script it is not only possible to **RESET** the emulators but you can use the needed command from a variety of commands. You are able to **QUIT** the emulators (return to EmulationStation), **LOAD** or **SAVE** a state, **PAUSE** the game etc. To achieve this, just replace the **RESET** from the **COMMAND = RESET** with a command of your choice.  
+  
+_**ATTENTION: This script might not work with all RetroArch network commands. For some it does but for other it needs more work to get it running (e.g. FASTFORWARD_HOLD).**_  
+  
+You can also remap the pins from the Raspberry Pi.  
   
 And do **NOT** forget: ***recalbox*** has already built-in options to reset, start and shutdown the hardware you are using via buttons and GPIO:  
   
