@@ -42,6 +42,8 @@ Um das zu erreichen, muss lediglich die folgende Zeile im Script geändert werde
   
 `COMMAND = RESET`zu `COMMAND = BefehlDeinerWahl`  
   
+_**ACHTUNG: Dieses Script funktioniert nicht Out-of-the-Box mit allen RetroArch-Befehlen. Für manche funktioniert es, für andere jedoch braucht es mehr Arbeit und Abänderungen um es zum Laufen zu bringen (z.B. FASTFORWARD_HOLD).**_
+  
 Die Pins vom Raspberry Pi können ebenfalls geändert werden.  
   
 Und vergiss **NICHT**: ***recalbox*** hat bereits integrierte Optionen um die Hardware zu starten, zurückzusetzen und herunterzufahren via Druckknöpfe und GPIO-Pins:  
