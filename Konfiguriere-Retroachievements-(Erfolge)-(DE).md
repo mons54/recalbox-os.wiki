@@ -8,12 +8,12 @@ Merke dir unbedingt deinen Nickname (Benutzername) sowie dein Passwort. Diese An
 ##Account-Aktivierung in EmulationStation unter ***recalbox*** 4.0.0
 * Verbinde eine Tastatur mit ***recalbox***
 * Öffne das EmulationStation-Menü (mit Start)
-Navigiere zu `Spieloptionen> Retroachievements-Optionen`  
+Navigiere zu `Spieleinstellungen > Retroachievements Einstellungen`  
   
-![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/menu_es_retroachievements1.png)
-![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/menu_es_retroachievements2.png) 
+![](https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/Retroachievementseinstellungen.png)
+![](https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/Retroachievements.png) 
     
-* RetroAchievements > **AN**  
+* RetroAchievements > **ON**  
   
 * Benutzername > Trage hier deinen **Nickname** ein  
   
