@@ -14,7 +14,7 @@ Fertig!
   
 EmulationStation Haupt-Menü konfigurieren:  
   
-<a href="http://en.zimagez.com/zimage/pixelperfectesmenu.php" target="_blank" title="Photo hosted by zimagez.com"><img src="http://en.zimagez.com/avatar/pixelperfectesmenu.png" alt="Photo hosted by zimagez.com" /></a>  
+<img src="https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/Spieleinstellungen.png" alt="" width="500">
   
 Beispiele einiger Spiele:  
   
