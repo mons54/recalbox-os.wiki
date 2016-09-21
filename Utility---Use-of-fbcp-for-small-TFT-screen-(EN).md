@@ -15,4 +15,4 @@ As Recalbox does not use use Xorg or another Graphic server, all displays are ma
 
 In the case of the use or an SPI/I2C TFT screen, this new screen gets the second framebuffer (/dev/fb1) and dos not take profit of the GPU.
 
-And in the case of recalbox, all the programm send their displays on /dev/fb0.
+And in the case of recalbox, all the programm send their displays on /dev/fb0. So if you try to use it with a small I2C/TFT screen, you 
