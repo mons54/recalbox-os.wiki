@@ -14,4 +14,36 @@ As discribed in the page https://learn.adafruit.com/introducing-the-raspberry-pi
 
 But, if you read carefully it uses the PWM on the GPIO #40 and #45 which are not brought out on the Pi Zero. 
 
-The solution consosts in getting to PWM0 on GPIO #18 (ALT5) and PWM1 on GPIO #13 (ALT0) or GPIO #19 (ALT5) and create your own filtering circuit.
+The solution consists in getting to PWM0 on GPIO #18 (ALT5) and PWM1 on GPIO #13 (ALT0) or GPIO #19 (ALT5) and create your own filtering circuit.
+
+The manipulation is discribed in details in the page https://learn.adafruit.com/adding-basic-audio-ouput-to-raspberry-pi-zero/pi-zero-pwm-audio
+
+With recalbox, the simpler way is to add this line in the `config.txt` file. It will reconfigure the pins at boot without any external software or services. The PWMO will be on the GPIO #18 (pin 12 on the connector), and PWM1 on GPIO #13 (pin 33 on the connector).
+
+`dtoverlay=pwm-2chan,pin=18,func=2,pin2=13,func2=4`
+
+As described in the page https://hackaday.io/project/9467-piboy-zero/log/35090-pi-zero-pwm-audio-device-tree-overlay, you can make you own overlay with the following source code
+
+
+`/dts-v1/;`
+`/plugin/;`
+
+`/ {`
+  `compatible = "brcm,bcm2708";`
+
+  `fragment@0 {`
+    `target = <&gpio>;`
+    `__overlay__ {`
+      `pinctrl-names = "default";`
+      `pinctrl-0 = <&pwm_audio_pins>;`
+
+    `pwm_audio_pins: pwm_audio_pins {`
+	`brcm,pins = <13 18>;   /* gpio no ('BCM' number) */`
+	`brcm,function = <4 2>; /* 0:in, 1:out, 2: alt5, 3: alt4, 4: alt0, 5: alt1, 6: alt2, 7: alt3 */`
+	`brcm,pull = <0 0>;     /* 2:up 1:down 0:none */`
+      `};`
+    `};`
+  `};`
+ `};`
+
+dtoverlay=pwm-2chan,pin=18,func=2,pin2=13,func2=4
