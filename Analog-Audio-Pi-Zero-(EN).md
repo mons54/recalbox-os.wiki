@@ -56,4 +56,10 @@ and you copy the pwm-audio-pi-zero-overlay.dtbo file in /boot/overlays of your r
 ```
 dtoverlay=pwm-audio-pi-zero
 ```
+#Quick test of the sound output
 
+You can test if it works without creating the filtering circuit. You can connect a headphone speaker directly between the PWM pin and a ground as chown in the next figure. 
+
+It should work but the sound can have flaw. 
+
+#Enhance the sound output
