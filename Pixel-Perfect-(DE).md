@@ -31,9 +31,3 @@ Beispiele einiger Spiele:
 <img src="https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/pixelPerfectExample6.PNG" alt="" width="500">
 <img src="https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/pixelPerfectExample7.PNG" alt="" width="500">
 <img src="https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/pixelPerfectExample8.PNG" alt="" width="500">
-
-***
-
-***
-
-***
