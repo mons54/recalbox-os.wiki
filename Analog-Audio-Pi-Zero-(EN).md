@@ -8,4 +8,10 @@ This is not really true. If you use an HDMI-VGA converter, you could be lucky to
 
 But if you use a Pi zero, you certainly want to integrate it in a small device, with a small TFT screen on SPI/I2C/DPI bus, and you do not have space for this converter.
 
-So a solution exists : 
+# How audio is made on Raspberry Pi
+
+As discribed in the page https://learn.adafruit.com/introducing-the-raspberry-pi-zero/audio-outputs, the others Raspberry Pi use 2 PWM outputs with a filtering circuit to create the sound output. On this page you will find the real electonic device embedded in the Raspberry Pi to create sound.
+
+But, if you read carefully it uses the PWM on the GPIO #40 and #45 which are not brought out on the Pi Zero. 
+
+The solution consosts in getting to PWM0 on GPIO #18 (ALT5) and PWM1 on GPIO #13 (ALT0) or GPIO #19 (ALT5) and create your own filtering circuit.
