@@ -24,3 +24,14 @@ And in the case of recalbox, all programs send their displays on `/dev/fb0`. So 
 So fbcp allows you to display the content of `/dev/fb0`thanks to taken snapshot. 
 
 This method is not needed in the case of screen which use the DPI display mode https://www.raspberrypi.org/documentation/hardware/raspberrypi/dpi/README.md
+
+# Modified version of the recalbox fbcp program
+
+Actually, fbcp is not yet included in recalbox, but it should be available in the 4.1 release.
+the original program has been modofoed to try to get more than 28 FPS, with reducing the wait time :
+
+`
+        //usleep(25 * 1000);
+        usleep(5 * 1000); //only 5 ms to try to get 60fps
+`
+
