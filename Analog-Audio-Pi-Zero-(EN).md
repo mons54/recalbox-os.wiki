@@ -44,9 +44,10 @@ As described in the page https://hackaday.io/project/9467-piboy-zero/log/35090-p
       };
     };
   };
- };```
+ };
+```
 
-you compile it with 
+You compile it with 
 
 ```
 output/build/linux-FIRMWARE/scripts/dtc/dtc -@ -I dts -O dtb -o pwm-audio-pi-zero-overlay.dtbo pwm-audio-pi-zero-overlay.dts
