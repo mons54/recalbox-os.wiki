@@ -1,5 +1,5 @@
 ##Ziel
-Das Ziel von Pixel Perfect ist es, eine genaue Bildwiedergabe der Spiele auf modernen Bildschirmen zu ermöglichen.  
+Pixel Perfect ist der Versuch, eine möglichst originalgetreue Bildwiedergabe der Spiele auf modernen Bildschirmen zu ermöglichen.  
 
 ##Schritte
 1. Öffne das EmulationStation Haupt-Menü mit Start.  
