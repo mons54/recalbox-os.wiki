@@ -66,6 +66,18 @@ It should work but the sound can have flaw.
 
 #Enhance the sound output
 
+In order to create your filter you'll need some electronic components : 
+* 2 270 Ohms resistances
+* 2 150 Ohms ressitances
+* 2 10nF capacitors
+* 2 33nF capacitors
 
+Here is the schematics
+
+![audioFilter_bb.png](http://images.morere.eu/audioFilter_bb.png)
+
+and the real filter
 
 ![audioFilter.jpg](http://images.morere.eu/audioFilter.jpg)
+
+You'll need to amplify the output because the signals are filtered and have very low levels.
