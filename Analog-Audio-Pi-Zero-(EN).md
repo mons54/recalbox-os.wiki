@@ -65,3 +65,7 @@ You can test if it works without creating the filtering circuit. You can connect
 It should work but the sound can have flaw. 
 
 #Enhance the sound output
+
+
+
+![audioFilter.jpg](http://images.morere.eu/audioFilter.jpg)
