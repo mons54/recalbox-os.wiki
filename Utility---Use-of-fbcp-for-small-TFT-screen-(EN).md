@@ -40,7 +40,7 @@ If you want to try it, you'll need to compile it. You can get my rb-4.1.X-fbcp b
 
 This program does not require a lot of dependance and should compile on 4.0 and 4.1 releases. To create and install the program in your recalbox-buildroot tree, just run `make rpi-fbcp` at your recalbox-buildroot tree root directory. You'll get the `fbcp` program in the output/target/usr/bin directory when the compilation will finished.
 
-After that juste run the global `make` to create the recalbox img file with the fbcp program, or just copy it to the /usr/bin directory of the recabox partition of your recalbox SD card. 
+After that juste run the global `make` to create the recalbox img file with the fbcp program, or just copy it to the `/usr/bin` directory of the recabox partition of your recalbox SD card. 
 
 After that, read the page https://github.com/recalbox/recalbox-os/wiki/TFT-Screen-SPI-Bus-%28EN%29 to configure your screen and run it at startup.
 
