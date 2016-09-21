@@ -27,6 +27,8 @@ This method is not needed in the case of screen which use the DPI display mode h
 
 # Modified version of the recalbox fbcp program
 
+https://github.com/ian57/rpi-fbcp
+
 Actually, fbcp is not yet included in recalbox, but it should be available in the 4.1 release.
 the original program has been modofoed to try to get more than 28 FPS, with reducing the wait time :
 
@@ -34,4 +36,13 @@ the original program has been modofoed to try to get more than 28 FPS, with redu
         //usleep(25 * 1000);
         usleep(5 * 1000); //only 5 ms to try to get 60fps
 `
+
+If you want to try it, you'll need to compile it. You can get my rb-4.1.X-fbcp branch or just add the  rpi-fbcp directory in the package directory https://github.com/ian57/recalbox-buildroot/tree/rb-4.1.X-fbcp/package/rpi-fbcp with its 2 makefiles to make a try.
+
+This program does not require a lot of dependance and should compile on 4.0 and 4.1 releases. To create and install the program in your recalbox-buildroot tree, just run `make rpi-fbcp` at your recalbox-buildroot tree root directory. You'll get the `fbcp` program in the output/target/usr/bin directory when the compilation will finished.
+
+After that juste run the global `make` to create the recalbox img file with the fbcp program, or just copy it to the /usr/bin directory of the recabox partition of your recalbox SD card. 
+
+After that, read the page https://github.com/recalbox/recalbox-os/wiki/TFT-Screen-SPI-Bus-%28EN%29 to configure your screen and run it at startup.
+
 
