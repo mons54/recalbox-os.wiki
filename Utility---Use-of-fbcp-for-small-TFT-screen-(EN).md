@@ -34,6 +34,7 @@ the original program has been modofoed to try to get more than 28 FPS, with redu
 
 `
         //usleep(25 * 1000);
+
         usleep(5 * 1000); //only 5 ms to try to get 60fps
 `
 
