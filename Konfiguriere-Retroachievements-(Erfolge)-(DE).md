@@ -1,12 +1,14 @@
 ##Herausforderungen/Erfolge mit RetroArch
-Die Website [retroachievements.org](http://www.retroachievements.org) schlägt Herausforderungen/Erfolge/Trophäen auf Plattformen wie z.B. NES, SNES, GB, GBC, GBA, Genesis/Megadrive, TurboGrafx16/PCEngine vor.  
+Die Webseite [retroachievements.org](http://www.retroachievements.org) bietet Herausforderungen/Erfolge/Trophäen für Plattformen wie z.B. NES, SNES, GB, GBC, GBA, Genesis/Megadrive, TurboGrafx16/PCEngine an.  
   
-Diese Heraufsforderungs-Funktionalität wurde Stück für Stück zu RetroArch hinzugefügt.  
-##Account erzeugen
+Diese Heraufsforderungsfunktionalität wurde Stück für Stück zu RetroArch hinzugefügt.
+  
+##Account erstellen
 [Registriere](http://retroachievements.org/createaccount.php) dich auf [retroachievements.org](http://www.retroachivements.org).  
 Merke dir unbedingt deinen Nickname (Benutzername) sowie dein Passwort. Diese Angaben werden später gebraucht um RetroAchievements in RetroArch zu konfigurieren.  
+
 ##Account-Aktivierung in EmulationStation unter ***recalbox*** 4.0.0
-* Verbinde eine Tastatur mit ***recalbox***
+* Verbinde eine Tastatur mit deiner ***recalbox***
 * Öffne das EmulationStation-Menü (mit Start)
 Navigiere zu `Spieleinstellungen > Retroachievements Einstellungen`  
   
@@ -37,9 +39,10 @@ Füge die folgenden Zeilen hinzu und ersetze `username` und `password` mit den A
     global.retroachievements.username=username  
     global.retroachievements.password=password  
   
-Speichere die recalbox.conf-Datei ab und starte ***recalbox*** neu.  
-##Konfiguration von kompatiblen Emulatoren/Cores mit RetroAchievements
-Nicht jeder libretro Core ist mit RetroAchievements kompatibel. Nachfolgend siehst du eine List emit Emulatoren/Cores, die mit RetroArch/RetroAchievements arbeiten.  
+Speichere die recalbox.conf-Datei ab und starte deine ***recalbox*** neu.  
+
+##Konfiguration von mit RetroAchievements kompatiblen Emulatoren/Cores 
+Nicht jede *libretro* Core ist mit RetroAchievements kompatibel. Nachfolgend siehst du eine Liste mit Emulatoren/Cores, die mit RetroArch/RetroAchievements arbeiten.  
   
 Öffne das EmulationStation-Menü (mit Start) und navigiere zu Spieloptionen > Erweitert >  
   
@@ -47,12 +50,12 @@ Nicht jeder libretro Core ist mit RetroAchievements kompatibel. Nachfolgend sieh
 * SNES > EMULATOR LIBRETRO > CORE SNES9X_NEXT  
 * GB/GBC/GBA > DEFAULT  
 * MEGADRIVE > DEFAULT (picodrive)  
-* PCENGINE >DEFAULT (Dies wird derzeit nicht durch den libretro Core unterstützt)  
+* PCENGINE > DEFAULT (Dies wird derzeit nicht durch die libretro Core unterstützt)  
   
 So könnte deine RetroAchievements-Seite dann aussehen. Hier kannst du auch neue Herausforderungen finden, die es zu meistern gilt.  
   
 <a href="http://www.zimagez.com/zimage/retroachivement.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/retroachivement.png" alt="Visionner l'image" /></a>  
   
-Um die Herausforderungen/Trophäen in RetroArch zu sehen, musst du nur das RetroArch-Menüt öffnen mit **Hotkey + B**. Navigiere dann zu Quick Menu> Achievements list.  
+Um die verfügbaren Herausforderungen/Trophäen eines Spiels in RetroArch sehen zu können, musst du das RetroArch-Menü mit **Hotkey+B** öffnen. Navigiere dann zu Quick Menu> Achievements list.  
   
 Besuche [diese Seite](http://retroachievements.org/gameList.php) für eine Liste von kompatiblen Spielen.  
