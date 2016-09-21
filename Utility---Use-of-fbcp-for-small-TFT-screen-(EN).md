@@ -1,18 +1,22 @@
+This page is under construction. feel free to correct it and append it ;)
+
 # What is fbcp
 
 https://github.com/tasanakorn/rpi-fbcp
 
 This program used for copy primary framebuffer to secondary framebuffer (eg. FBTFT). It require lastest raspberry pi firmware (> 2013-07-11) to working properly.
 
-fbcp takes a snapshot of /dev/fb0, copies it to /dev/fb1 and waits 25ms before repeating.
+fbcp takes a snapshot of `/dev/fb0`, copies it to `/dev/fb1` and waits 25ms before repeating.
 Snapshotting takes ~10ms and with a 25ms delay it gives roughly 1000/(10+25) = 28fps
 CPU usage: ~2%
-Note: Snapshot and /dev/fb1 driver refresh is not syncronized.
+Note: Snapshot and `/dev/fb1` driver refresh is not syncronized.
 
 # Why do we need fbcp
 
-As Recalbox does not use use Xorg or another Graphic server, all displays are made on the first frame buffer (/dev/fb0) (HDMI or composite output) which use the power of the GPU and hardware acceleration. 
+As Recalbox does not use use Xorg or another Graphic server, all displays are made on the first frame buffer (`/dev/fb0`) (HDMI or composite output) which use the power of the GPU and hardware acceleration. 
 
-In the case of the use or an SPI/I2C TFT screen, this new screen gets the second framebuffer (/dev/fb1) and dos not take profit of the GPU.
+In the case of the use or an SPI/I2C TFT screen, this new screen gets the second framebuffer (`/dev/fb1`) and dos not take profit of the GPU.
 
-And in the case of recalbox, all the programm send their displays on /dev/fb0. So if you try to use it with a small I2C/TFT screen, you 
+And in the case of recalbox, all programs send their displays on `/dev/fb0`. So if you try to use it with a small I2C/TFT screen, you'll get no display at all even if your display is well configured and activated.
+
+So fbcp allows you to display the content of `/dev/fb0`thanks to taken snapshot. 
