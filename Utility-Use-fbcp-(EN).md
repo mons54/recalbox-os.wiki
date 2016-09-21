@@ -1,5 +1,7 @@
 # What is fbcp
 
+https://github.com/tasanakorn/rpi-fbcp
+
 This program used for copy primary framebuffer to secondary framebuffer (eg. FBTFT). It require lastest raspberry pi firmware (> 2013-07-11) to working properly.
 
 fbcp takes a snapshot of /dev/fb0, copies it to /dev/fb1 and waits 25ms before repeating.
