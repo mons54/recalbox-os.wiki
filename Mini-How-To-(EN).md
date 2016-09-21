@@ -43,7 +43,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Plug any infrared remote control|Infra-red-remote-control-on-the-Recalbox-(EN)]]
 - [[A complete guide about video configuration|Video-configuration-detailled-(EN)]]
 - [[Audio HiFiBerry|Audio-HiFiBerry-(EN)]]
-- [[Utility and Use of the fbcp (frame buffer copy) program|Utility-Use-fbcp-(EN)]]
+- [[Utility and Use of the fbcp (frame buffer copy) program|Utility---Use-of-fbcp-for-small-TFT-screen-(EN)]]
 - [[Configure your small TFT screen on SPI Bus |TFT-Screen-SPI-Bus-(EN)]]
 - [[Configure your small TFT screen on DPI Bus|TFT-Screen-DPI-Bus-(EN)]]
 - [[Configure your cathodic screen on DPI Bus|Cathodic-Screen-DPI-Bus-(EN)]]
