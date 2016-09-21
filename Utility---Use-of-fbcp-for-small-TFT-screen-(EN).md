@@ -36,7 +36,9 @@ the original program has been modofoed to try to get more than 28 FPS, with redu
 
 `usleep(5 * 1000); //only 5 ms to try to get 60fps`
 
-If you want to try it, you'll need to compile it. You can get my rb-4.1.X-fbcp branch or just add the  rpi-fbcp directory in the package directory https://github.com/ian57/recalbox-buildroot/tree/rb-4.1.X-fbcp/package/rpi-fbcp with its 2 makefiles to make a try.
+If you want to try it, you'll need to compile it. 
+
+You can get my rb-4.1.X-fbcp branch or just add the  rpi-fbcp directory in the package directory https://github.com/ian57/recalbox-buildroot/tree/rb-4.1.X-fbcp/package/rpi-fbcp with its 2 makefiles to make a try.
 
 This program does not require a lot of dependance and should compile on 4.0 and 4.1 releases. To create and install the program in your recalbox-buildroot tree, just run `make rpi-fbcp` at your recalbox-buildroot tree root directory. You'll get the `fbcp` program in the output/target/usr/bin directory when the compilation will finished.
 
