@@ -60,6 +60,8 @@ dtoverlay=pwm-audio-pi-zero
 
 You can test if it works without creating the filtering circuit. You can connect a headphone speaker directly between the PWM pin and a ground as chown in the next figure. 
 
+![audioTest.jpg](http://images.morere.eu/audioTest.jpg)
+
 It should work but the sound can have flaw. 
 
 #Enhance the sound output
