@@ -32,9 +32,10 @@ https://github.com/ian57/rpi-fbcp
 Actually, fbcp is not yet included in recalbox, but it should be available in the 4.1 release.
 the original program has been modofoed to try to get more than 28 FPS, with reducing the wait time :
 
-`//usleep(25 * 1000);`
-
-`usleep(5 * 1000); //only 5 ms to try to get 60fps`
+```
+//usleep(25 * 1000);
+usleep(5 * 1000); //only 5 ms to try to get 60fps
+```
 
 If you want to try it, you can to compile it or get the right binary from https://github.com/ian57/rpi-fbcp according to your Pi version.
 
