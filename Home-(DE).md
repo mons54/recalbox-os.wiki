@@ -39,7 +39,7 @@ Momentan werden Emulatoren für folgende Systeme unterstützt:
 - MSX 2
 - MSX 2+
 - ScummVM
-- RBOOM
+- PRBOOM
 - Vectrex
 - Wonderswan Color
 - NeoGeo Pocket Color
