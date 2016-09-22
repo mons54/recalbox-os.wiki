@@ -63,7 +63,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Create custom config and inputs for emulators|How-to-use-custom-config-for-emulators-(EN)]]
 - [[Using your XArcade device|XArcade-configuration-(EN)]]
 - [[Set recalbox for your USB keyboard encoder|keyboard-encoder-configuration-(EN))]]
-- [[Juyao contrllers configuration|Juyao-(EN)]]
+- [[Juyao controllers configuration|Juyao-(EN)]]
 
 
 #### Filesystem
