@@ -65,7 +65,6 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Netzwerk-Zugriff mit WinSCP|Netzwerk-Zugriff-mit-WinSCP-(DE)]]
 - [[Automatisches Installieren einer USB Festplatte anstelle der “share” Partition|Automatisches-Installieren-einer-USB-Festplatte-anstelle-der-„share“-Partition-(DE)]]
 - [[Eigenes Startup-Script hinzufügen|Eigenes-Startup-Script-hinzufügen-(DE)]]
-- [[EmulationStation-Themes ändern|EmulationStation-Themes-ändern-(DE)]]
 - [[NOOBS Bildschirm überspringen|NOOBS-Bildschirm-überspringen-(DE)]]
 - [[Sicherungskopie deiner Scrapes|Sicherungskopie-deiner-Scrapes-(DE)]]
 - [[SD-Karte klonen|SD-Karte-klonen-(DE)]]
@@ -97,6 +96,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[recalbox Support (4.0.0)|recalbox-Support-(DE)]]
 
 ### FrontEnd (EmulationStation/RetroArch) Anpassung
+- [[Themes hinzufügen | Add-emulationstation-themes-(DE)]]
 - [[Konsolenreihenfolge in EmulationStation ändern|Konsolenreihenfolge-in-EmulationStation-ändern-(DE)]]
 - [[RetroArch-Menü ändern um XBM-Menü-Treiber zu benutzen|RetroArch-Menü-ändern-um-XBM-Menü-Treiber-zu-benutzen-(DE)]]
 
