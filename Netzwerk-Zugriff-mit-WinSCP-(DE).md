@@ -21,18 +21,19 @@
  - Port Nummer `22`
  - Benutzername `root`
  - Kennwort `recalboxroot`
- - Speichere nun die Änderungen
-- Speichere die Sitzung mit einem Namen deiner Wahl ab: `Recalbox` oder so  
+ - Speichere nun die Änderungen  
+  
+**4.** Es öffnet sich ein Fenster wo du deiner Sitzung einen Namen deiner Wahl zuordnen kannst z.B. `Recalbox`. Darunter kannst du noch einen Haken bei `Passwort speichern (nicht empfohlen)` setzen.   
 
-**4.** Die Software ist nun konfiguriert. 
+**5.** Die Software ist nun konfiguriert. 
    
-**5.** Auf der linken Seite im Fenster siehst du nun alle deine konfigurierten Verbindungen. Wähle deine ***recalbox***-Verbindung an und drücke auf «Verbinden».  
+**6.** Auf der linken Seite im Fenster siehst du nun alle deine konfigurierten Verbindungen. Wähle deine ***recalbox***-Verbindung an und drücke auf «Verbinden».  
   
-**6.** Ein Infofenster, mit der Meldung `Passwort eingeben`, öffnet sich. Gebe hier erneut `recalboxroot` ein und drücke OK.
+**7.** Falls du den Haken bei **Punkt 4** nicht gesetzt hast, öffnet sich ein Infofenster, mit der Meldung `Passwort eingeben`. Gebe hier erneut `recalboxroot` ein und drücke OK.
     
-**7.** Du bist jetzt verbunden.  
+**8.** Du bist jetzt verbunden.  
   
-**8.** Navigiere zu `Einstellungen` und danach zu `Listenfenster` und setze einen Haken bei `Versteckte Dateien anzeigen`. Dies ist nützlich um den Ordner `.emulationstation` zu öffnen, um z.B. Themes zu bearbeiten.  
+**9.** Navigiere zu `Einstellungen` und danach zu `Listenfenster` und setze einen Haken bei `Versteckte Dateien anzeigen`. Dies ist nützlich um den Ordner `.emulationstation` zu öffnen, um z.B. Themes zu bearbeiten.  
 
 ##Benutzung
 Die Benutzung von WinSCP ist sehr intuitiv. Standardmässig findest du deinen Computer auf der linken und deine ***recalbox*** auf der rechten Seite (mit der Einstellung `Commander`).  
