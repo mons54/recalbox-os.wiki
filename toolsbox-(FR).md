@@ -31,9 +31,9 @@ liste la compatibilité des romsets arcade pour recalboxOS
     
 ### Utilitaires pour gérer vos roms en local sur votre PC :   
 
-* [Universal XML Scraper – Scrappez vos roms en FR](http://blog.recalbox.com/forums/topic/soft-universal-xml-scraper-scrappez-vos-roms-en-fr/) : Universal XML Scraper vous permet de Scraper vos répertoires de roms simplement en se basant sur le site screenscraper.fr qui est une base de données FR  (local) 
-* [Universal XML Editor – Éditez simplement vos fichiers xml](http://blog.recalbox.com/forums/topic/soft-universal-xml-editor-editez-simplement-vos-fichiers-xml/)   (local)
-* [Universal ROM Cleaner – Nettoyez vos romset d'un clic](http://blog.recalbox.com/forums/topic/soft-universal-rom-cleaner-nettoyez-vos-romset-dune-main/)   (local)
+* [Universal XML Scraper – Scrappez vos roms en FR]https://forum.recalbox.com/topic/2274/soft-universal-xml-scraper-scrappez-vos-roms-depuis-windows-scrape-your-roms-from-windows/) : Universal XML Scraper vous permet de Scraper vos répertoires de roms simplement en se basant sur le site screenscraper.fr qui est une base de données FR  (local) 
+* [Universal XML Editor – Éditez simplement vos fichiers xml](https://github.com/Universal-Rom-Tools/Universal-XML-Editor/releases)   (local)
+* [Universal ROM Cleaner – Nettoyez vos romset d'un clic](https://forum.recalbox.com/topic/2344/soft-universal-rom-cleaner-nettoyez-vos-romset-d-une-main-clean-your-romset-with-one-hand/46)   (local)
 * [Filtrer vos jeux d'arcade par genre](http://blog.recalbox.com/forums/topic/soft-filtrer-par-genre-vos-jeux-darcade/) (local)   
     
 ### Utilitaires pour gérer les romsets au format CD (iso, img, bin)    
