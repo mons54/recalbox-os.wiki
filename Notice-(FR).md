@@ -98,7 +98,7 @@ Rappelez vous que la configuration des manettes dans recalbox est basée sur une
 
 #### <a name='xboxcontrollers'></a>2 – Manettes XBox 360
 Les manettes sans fil Xbox 360 nécessitent un dongle spécifique pour fonctionner.
-Si vous possèdez une manette Xbox 360 filaire ou sans fil, il vous est conseillé d'activer [le pilote xboxdrv via recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28FR%29) pour profiter du meilleur support possible de votre manette.
+Si vous possédez une manette Xbox 360 filaire ou sans fil, il vous est conseillé d'activer [le pilote xboxdrv via recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28FR%29) pour profiter du meilleur support possible de votre manette.
 
 Puis redémarrez votre recalbox avec votre manette ou votre dongle branché.
 
@@ -162,7 +162,7 @@ Vous pouvez également connecter des manettes originales de PSOne, Nes, Snes, Me
 #### <a name='virtualgamepads'></a>8 - Virtual Gamepads
 
 Avec le projet de Miroof [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) vous pouvez ajouter jusqu'à 4 manettes avec vos smartphones/tablettes !
-Démarrez le naviguateur web de votre smartphone, puis tapez l'adresse IP de votre recalbox suivie du port de communication (port=8080). Vous pouvez trouver l'adresse IP de votre recalbox dans le menu [Options réseau](#es-settings-network)
+Démarrez le navigateur web de votre smartphone, puis tapez l'adresse IP de votre recalbox suivie du port de communication (port=8080). Vous pouvez trouver l'adresse IP de votre recalbox dans le menu [Options réseau](#es-settings-network)
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones-350px.png)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones.png)
 
@@ -194,7 +194,7 @@ En pressant start, vous serez en mesure de modifier certains réglages système.
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/settings.jpg)
 
-#### <a name='es-settings-sys'></a>1 - OPTIONS SYSTEME
+#### <a name='es-settings-sys'></a>1 - OPTIONS SYSTÈME
 Vous accèderez aux **informations système**, **la sélection de la langue**, **aux réglages de l'overclocking**; **ceux de mise à jour** et **ceux de Kodi**.
 Vous pouvez modifier l'overclock de votre RPi. Le classement des presets d'overclock pour le RPi1, par ordre croissant de vitesse, donne : 
 *NONE* < *HIGH* < *TURBO* < *EXTREM*
@@ -204,11 +204,11 @@ Il est également conseiller d'overclocker le RPi2 si vous voulez émuler la N64
 
 #### <a name='es-settings-games'></a>2 - OPTIONS DES JEUX
 Ce menu propose comme réglages :  **format jeux** (16/9, 4/3), **lisser les jeux** et **rembobinage**
-L'option **rembobinage** vous authorise à effectuer des retours dans le temps lors de votre partie.
+L'option **rembobinage** vous autorise à effectuer des retours dans le temps lors de votre partie.
 
 :warning: _Cela peut ralentir certains émulateurs (snes, psx)_ si vous l'activez par défaut. Vous pouvez l'activer seulement pour certains émulateur via [[recalbox.conf|recalbox.conf-(FR)]].   
 
-Vous pouvez également configurer facilement les *shaders* pour les différents systèmes. L'option **shader set** permet de sélectionner les différents pack de shaders disponibles avec recalbox. Les shaders **scanlines** activent les scanlines sur tous les systèmes afin d'obtenir un rendu proche d'un écran CRT. Les shaders **retro** sont un pack de shaders, correspondant au meilleur shader à appliquer à chaque système. Les shaders composant ce pack, sont choisis par la communautée et vous apporteront l'expérience de jeux la plus proche de l'expérience originale pour chaque système !   
+Vous pouvez également configurer facilement les *shaders* pour les différents systèmes. L'option **shader set** permet de sélectionner les différents pack de shaders disponibles avec recalbox. Les shaders **scanlines** activent les scanlines sur tous les systèmes afin d'obtenir un rendu proche d'un écran CRT. Les shaders **retro** sont un pack de shaders, correspondant au meilleur shader à appliquer à chaque système. Les shaders composant ce pack, sont choisis par la communauté et vous apporteront l'expérience de jeux la plus proche de l'expérience originale pour chaque système !   
 Pour plus d'informations, regardez [[Configuration des shaders|Shaders-configuration-(FR)]].   
 
 Vous pouvez aussi changer de *shader* en plein jeu, en utilisant votre manette. Utilisez les [Commandes spéciales](#duringgame-special) Hotkey + R2 ou Hotkey + L2 pour voir s'afficher le shader suivant ou précédent.   
@@ -241,7 +241,7 @@ B → Retour
 Y → Favoris  
 X → Démarrer Kodi  
 Start → Menu  
-Select → Options (sur l'écran système, ouvre le menu de rédemarrage)  
+Select → Options (sur l'écran système, ouvre le menu de redémarrage)  
 R → Page Suivante  
 L → Page Précédente 
 
@@ -326,7 +326,7 @@ N'hésitez pas à venir parler de votre liste de jeux favoris sur le forum de re
 http://blog.recalbox.fr/forums/
 
 ### <a name='network-arcade'></a>B - Arcade games
-Si vous souhaitez ajouter des jeux d'arcade à votre recalbox, vous devez lire le *mini how to* [Ajoutez des jeux d'arcade](https://github.com/recalbox/recalbox-os/wiki/Ajoutez-des-jeux-d'arcade-%28FR%29) et/ou, pour apprendre comment verifier ses romset avec [[Vérifier la version de vos roms|Vérifier-la-version-de-vos-roms-avec-clrmamepro-(FR)]].    
+Si vous souhaitez ajouter des jeux d'arcade à votre recalbox, vous devez lire le *mini how to* [Ajoutez des jeux d'arcade](https://github.com/recalbox/recalbox-os/wiki/Ajoutez-des-jeux-d'arcade-%28FR%29) et/ou, pour apprendre comment vérifier ses romset avec [[Vérifier la version de vos roms|Vérifier-la-version-de-vos-roms-avec-clrmamepro-(FR)]].    
 Il est également possible d'activer [[l'Unibios NeoGeo|Use-Neogeo-Unibios-(EN)]] pour obtenir plus d'options dans vos jeux.   
 
 ### <a name='network-scummvm'></a>C - Jeux Scummvm
@@ -374,7 +374,7 @@ Plus d'informations dans [[Mini HowTo - Connectez votre recalbox à un écran DV
 
 
 ### <a name='hard-reset'></a>C -  Restauration complète de la recalbox
-Si vous voulez restaurer complétement votre recalbox, branchez un clavier USB et maintenez la touche MAJ en allumant la console. Vous pourrez alors réinstaller recalboxOS à partir de ce menu. 
+Si vous voulez restaurer complètement votre recalbox, branchez un clavier USB et maintenez la touche MAJ en allumant la console. Vous pourrez alors réinstaller recalboxOS à partir de ce menu. 
 Attention, cette procédure efface toutes les données.
 
 ### <a name='root-access'></a>D - Accès ROOT
