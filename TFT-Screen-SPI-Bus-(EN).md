@@ -46,6 +46,12 @@ For a start you can try :
 dtoverlay=pitft28-resistive,rotate=90,speed=32000000,fps=20
 ```
 
+In the case of a capacitive screen, just replace by 
+
+```
+dtoverlay=pitft28-capacitive,rotate=90,speed=32000000,fps=20
+```
+
 When rebooting, the screen should start with a white screen and after a few second, it sshould turn black. It's the sign that the screen is now supported. But you'll get no images until you are not running fbcp which copy the image from the HDMI output on the SPI bus for your TFT screen. We need to run the fbcp program. 
 
 Now you should use a SSH connection to your Raspberry Pi to make/check the following steps (see https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).
@@ -113,6 +119,8 @@ Save the file, and reboot. The screen should now work perfectly. If you encounte
 ```
 ps aux | grep fbcp
 ```
+
+This 2,8" screen works well but can be too small and too expensive (35€) regarding the chinise clones  (12€). Let's configure a Waveshare 3,2" TFT screen found on Banggood for a price 
 
 # Configure your Waveshare 3,2" resistif TFT screen
 
