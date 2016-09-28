@@ -81,3 +81,9 @@ and the real filter
 ![audioFilter.jpg](http://images.morere.eu/audioFilter.jpg)
 
 You'll need to amplify the output because the signals are filtered and have very low levels.
+
+# Amplification and volume control
+
+You can use a small 5V 2x3W amplificator as this one http://www.ebay.fr/itm/121952326706?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT. You can add a an stereo audio potentiometer to be able to tune the volume of the sound.
+
+![audioAmpli.jpg](http://images.morere.eu/audioAmpli.jpg)
