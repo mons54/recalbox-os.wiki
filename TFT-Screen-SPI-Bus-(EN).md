@@ -69,7 +69,7 @@ We can test the screen display by launching the program fbcp from the ssh connec
 fbcp
 ```
 
-juste type CTRL-C to stop the display. If it works we can go further and run fcbp at recalbox start.
+just type CTRL-C to stop the display. If it works we can go further and run fcbp at recalbox start.
 
 Create a new file name S11fbcp in /etc/init.d/ :
 
@@ -120,8 +120,91 @@ Save the file, and reboot. The screen should now work perfectly. If you encounte
 ps aux | grep fbcp
 ```
 
-This 2,8" screen works well but can be too small and too expensive (35€) regarding the chinise clones  (12€). Let's configure a Waveshare 3,2" TFT screen found on Banggood for a price 
+This 2,8" screen works well but can be too small and too expensive (35€) regarding the chinise clones  (12€). Let's configure a Waveshare 3,2" TFT screen found on Banggood for a price lower than 15€
 
 # Configure your Waveshare 3,2" resistif TFT screen
 
-# Why is the  Waveshare 3,5" resistif TFT screen isnot usable with Recalbox
+The screen is the following http://www.banggood.com/3_2-Inch-TFT-LCD-Display-Module-Touch-Screen-For-Raspberry-Pi-B-B-A-p-1011516.html. A 3.2 Inch TFT LCD Display Module Touch Screen For Raspberry Pi B+ B A+. It's resolution is the same as the 2,8" : 320x240. It is actually a waveshare screen http://www.waveshare.com/3.2inch-rpi-lcd-b.htm. 
+
+This screen is not supported by default by the kernel overlays. We'll need to add the specific overlays for this type of screen to make it work. 
+
+These files can be found at the following address : https://github.com/swkim01/waveshare-dtoverlays
+
+Get the files waveshare35a-overlay.dtb and waveshare32b-overlay.dtb respectively for the WaveShare 3,2" 320x240 screen and the WaveShare 3,5" 320x480 screen. For the new 4.4 kernels, we have to rename the dtb files in dtbo files to match the new naming of the overlay tree. Rename waveshare35a-overlay.dtb to waveshare35a.dtbo and waveshare32b-overlay.dtb to waveshare32b.dtbo and copy them in the /boot/overlays directory
+
+Now we modify the /boot/config.txt file to support the new screen :
+
+```
+#tft screen
+ 
+#Waveshare 3.2 TFT Screen
+#same resolution for hdmi and tft
+hdmi_force_hotplug=1
+hdmi_cvt=320 240 60 1 0 0 0
+hdmi_group=2                
+hdmi_mode=1                 
+hdmi_mode=87                
+ 
+dtparam=spi=on              
+dtoverlay=waveshare32b:rotate=270,speed=82000000
+```
+
+We can test the screen display by launching the program fbcp from the ssh connection by running :
+
+```
+fbcp
+```
+
+just type CTRL-C to stop the display. If it works we can go further and run fcbp at recalbox start.
+
+Create a new file name S11fbcp in /etc/init.d/ :
+
+```
+#!/bin/sh
+ 
+case "$1" in
+        start)
+                printf "Starting fbcp ... "
+                start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec /usr/bin/fbcp -- -n
+                echo "done."
+                ;;
+        stop)
+                printf "Stopping fbcp ..."
+                start-stop-daemon -K -q -p /var/run/fbcp.pid
+                echo "done."
+                ;;
+        restart)
+                $0 stop
+                sleep 1
+                $0 start
+                ;;
+        *)
+                echo "usage: $0 {start|stop|restart}"
+                ;;
+esac
+```
+Make it runnable :
+
+```
+chmod 755 S11fbcp
+```
+This script will be launch at recalbox startup, and will run the fbcp program
+
+Modifiy the recalbox.conf file like :
+
+```
+#global.videomode=DMT 87 HDMI
+global.videomode=default
+
+#global.ratio=auto
+global.ratio=4/3
+```
+
+Save the file, and reboot. The screen should now work perfectly. If you encounter some problems, first check that the fbcp program is running with : 
+
+```
+ps aux | grep fbcp
+```
+
+
+# Why is the  Waveshare 3,5" resistif TFT screen is not usable with Recalbox
