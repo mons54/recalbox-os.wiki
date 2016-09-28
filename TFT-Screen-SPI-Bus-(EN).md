@@ -1,3 +1,5 @@
+This integration method is temporary and for Recalbox 4.0. With the next release 4.1, most of the manipulations will be superfluous due to the fbcp program integration.
+
 # Configure your Adafruit 2,8" capacitive/resistive TFT screen
 
 This screen can be found at https://www.adafruit.com/product/1601. As the overlays already exists for this screen in the directory /boot/overlays, it will be supported with a simple configuration. 
