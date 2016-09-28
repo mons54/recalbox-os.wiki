@@ -48,7 +48,7 @@ dtoverlay=pitft28-resistive,rotate=90,speed=32000000,fps=20
 
 When rebooting, the screen should start with a white screen and after a few second, it sshould turn black. It's the sign that the screen is now supported. But you'll get no images until you are not running fbcp which copy the image from the HDMI output on the SPI bus for your TFT screen. We need to run the fbcp program. 
 
-Now you should use a SSH connection to your Raspberry Pi to make/check the following steps.
+Now you should use a SSH connection to your Raspberry Pi to make/check the following steps (see https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).
 
 Get or compile the right binary from https://github.com/ian57/rpi-fbcp according to your Pi version. Copy it in the /usr/bin directory. You'll need to get write access on the system for that :
 
@@ -56,6 +56,14 @@ Get or compile the right binary from https://github.com/ian57/rpi-fbcp according
 mount -o remount, rw /boot
 mount -o remount, rw /
 ```
+
+We can test the screen display by launching the program fbcp from the ssh connection by running :
+
+```
+fbcp
+```
+
+juste type CTRL-C to stop the display. If it works we can go further and run fcbp at recalbox start.
 
 Create a new file name S11fbcp in /etc/init.d/ :
 
@@ -100,7 +108,11 @@ global.videomode=default
 global.ratio=4/3
 ```
 
-Save the file, and reboot. The screen should now work perfectly.
+Save the file, and reboot. The screen should now work perfectly. If you encounter some problems, first check that the fbcp program is running with : 
+
+```
+ps aux | grep fbcp
+```
 
 # Configure your Waveshare 3,2" resistif TFT screen
 
