@@ -206,5 +206,9 @@ Save the file, and reboot. The screen should now work perfectly. If you encounte
 ps aux | grep fbcp
 ```
 
+https://youtu.be/hcFk_vjQLVo
+
 
 # Why is the  Waveshare 3,5" resistif TFT screen is not usable with Recalbox
+
+https://youtu.be/HJXQAEaVhKE
