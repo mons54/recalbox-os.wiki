@@ -215,7 +215,9 @@ https://youtu.be/hcFk_vjQLVo
 
 # Why is the  Waveshare 3,5" resistif TFT screen is not usable with Recalbox
 
-A video of a working screen
+This screen cannot be used for arcade with recalbox. The SPI bus does not have sufficient bandwidth to deal with this resolution 480x320. If you increas the bus speed the display becomes unstable in colors. During my tests I only be able to get 20-25 FPS. This screen is usable with an X server but not in the arcade mode. 
+
+A video of a working 3,5 screen, but with FPS issues.
 
 [![Waveshare 3,5" resistif TFT](http://img.youtube.com/vi/HJXQAEaVhKE/0.jpg)](http://www.youtube.com/watch?v=HJXQAEaVhKE)
 
