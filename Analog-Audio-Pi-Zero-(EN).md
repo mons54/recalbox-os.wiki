@@ -1,3 +1,5 @@
+**Recalbox version** : 4.0.0
+
 # No audio output on the Pi zero! Really
 
 Yes! to keep the Pi Zero small and low cost, the headphone audio filter isn't included. No jack connection to get some music from your recalbox. You can still get digital audio out via HDMI so if you plug it your Pi into a monitor with speakers, that will work fine.
