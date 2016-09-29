@@ -70,3 +70,31 @@ Save the file and restart recalbox... it should be enough, you can now watch the
 
 
 [![Geekwrom HD 3.5 Inch TFT Display Shield 800x480](http://img.youtube.com/vi/qKdItNspYVM/0.jpg)](http://www.youtube.com/watch?v=qKdItNspYVM)
+
+
+## Adafruit 5" and 7" TFT screen
+
+To use these screen (https://www.adafruit.com/product/2353, https://www.adafruit.com/products/1596), you'll need the Adafruit DPI TFT Kippah for Raspberry Pi with Touch Support https://www.adafruit.com/products/2453 to make them work.
+
+They use the DPI mode too. The configuration of the config.txt file is the following :
+
+```
+#3.5 HD tft screen 800x480
+dtoverlay=dpi24
+overscan_left=0
+overscan_right=0
+overscan_top=0
+overscan_bottom=0
+#Adafruit
+framebuffer_width=800
+framebuffer_height=480
+dtparam=spi=off
+dtparam=i2c_arm=off
+enable_dpi_lcd=1
+display_default_lcd=1
+dpi_group=2
+dpi_mode=87
+dpi_output_format=0x6f005
+hdmi_timings=800 0 40 48 88 480 0 13 3 32 0 0 0 60 0 32000000 6
+display_rotate=3
+```
