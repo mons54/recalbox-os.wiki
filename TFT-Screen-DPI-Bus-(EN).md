@@ -68,4 +68,5 @@ display_rotate=3
 
 Save the file and restart recalbox... it should be enough, you can now watch the amazing images displayed on this screen
 
- 
+
+[![Geekwrom HD 3.5 Inch TFT Display Shield 800x480](http://img.youtube.com/vi/qKdItNspYVM/0.jpg)](http://www.youtube.com/watch?v=qKdItNspYVM)
