@@ -120,13 +120,13 @@ This 2,8" screen works well but can be too small and too expensive (35€) regar
 
 The screen is the following http://www.banggood.com/3_2-Inch-TFT-LCD-Display-Module-Touch-Screen-For-Raspberry-Pi-B-B-A-p-1011516.html. A 3.2 Inch TFT LCD Display Module Touch Screen For Raspberry Pi B+ B A+. It's resolution is the same as the 2,8" : 320x240. It is actually a waveshare screen http://www.waveshare.com/3.2inch-rpi-lcd-b.htm. 
 
-This screen is not supported by default by the kernel overlays. We'll need to add the specific overlays for this type of screen to make it work. 
+This screen is not supported by default by the kernel's overlays. We'll need to add the specific ones to make the screen work. 
 
 These files can be found at the following address : https://github.com/swkim01/waveshare-dtoverlays
 
-Get the files waveshare35a-overlay.dtb and waveshare32b-overlay.dtb respectively for the WaveShare 3,2" 320x240 screen and the WaveShare 3,5" 320x480 screen. For the new 4.4 kernels, we have to rename the dtb files in dtbo files to match the new naming of the overlay tree. Rename waveshare35a-overlay.dtb to waveshare35a.dtbo and waveshare32b-overlay.dtb to waveshare32b.dtbo and copy them in the /boot/overlays directory
+Get the files  `waveshare35a-overlay.dtb` and `waveshare32b-overlay.dtb` respectively for the WaveShare 3,2" 320x240 screen and the WaveShare 3,5" 320x480 screen. For the new 4.4 kernels, we have to rename the dtb files in dtbo files to match the new overlay tree naming. Rename `waveshare35a-overlay.dtb` to `waveshare35a.dtbo` and ̀waveshare32b-overlay.dtb` to ̀waveshare32b.dtbò and copy them in the `/boot/overlays directory
 
-Now we modify the /boot/config.txt file to support the new screen :
+Now we modify the ̀`/boot/config.txt` file to support the new screen :
 
 ```
 #tft screen
@@ -143,15 +143,13 @@ dtparam=spi=on
 dtoverlay=waveshare32b:rotate=270,speed=82000000
 ```
 
-We can test the screen display by launching the program fbcp from the ssh connection by running :
-
+We can test the screen by running the `fbcp` program with :
 ```
 fbcp
 ```
+just type CTRL-C to stop the display. If it works, we can go further and run `fcbp` at Recalbox boot.
 
-just type CTRL-C to stop the display. If it works we can go further and run fcbp at recalbox start.
-
-Create a new file name S11fbcp in /etc/init.d/ :
+Create a new file named `S11fbcp` in `/etc/init.d/` :
 
 ```
 #!/bin/sh
@@ -178,13 +176,12 @@ case "$1" in
 esac
 ```
 Make it runnable :
-
 ```
 chmod 755 S11fbcp
 ```
-This script will be launch at recalbox startup, and will run the fbcp program
+This script will be launch at recalbox startup, and will run the `fbcp` program
 
-Modifiy the recalbox.conf file like :
+Modifiy the ̀recalbox.conf` file like :
 
 ```
 #global.videomode=DMT 87 HDMI
@@ -194,13 +191,13 @@ global.videomode=default
 global.ratio=4/3
 ```
 
-Save the file, and reboot. The screen should now work perfectly. If you encounter some problems, first check that the fbcp program is running with : 
+Save the file, and reboot. The screen should now work perfectly. If you encounter some problems, first check that the `fbcp` program is running with : 
 
 ```
 ps aux | grep fbcp
 ```
 
-A video of a working screen
+A working screen in video :
 
 [![Waveshare 3,2" resistif TFT](http://img.youtube.com/vi/hcFk_vjQLVo/0.jpg)](http://www.youtube.com/watch?v=hcFk_vjQLVo)
 
@@ -209,13 +206,12 @@ https://youtu.be/hcFk_vjQLVo
 
 # Why is the  Waveshare 3,5" resistif TFT screen is not usable with Recalbox
 
-This screen cannot be used for arcade with recalbox. The SPI bus does not have sufficient bandwidth to deal with this resolution 480x320. If you increas the bus speed the display becomes unstable in colors. During my tests I only be able to get 20-25 FPS. This screen is usable with an X server but not in the arcade mode. 
+This screen cannot be used for arcade with Recalbox. The SPI bus does not have sufficient bandwidth to deal with this higher 480x320 resolution. If you increas the bus speed the display becomes unstable (colors, flickering). During my tests I only be able to get 20-25 FPS. This screen is usable with an X server  with slow frame rate but not in arcade mode which requires higher frame rates. 
 
 As described in this page https://learn.adafruit.com/running-opengl-based-games-and-emulators-on-adafruit-pitft-displays/3-dot-5-pitft, it is not recommended to use this screen for gaming. "With twice as many pixels to push to the screen, the 3.5" PiTFT is noticably slower than its more compact brethren and we strongly recommend against it for gaming." Now you konw!
 
-A video of a working 3,5 screen, but with FPS issues.
+A working 3,5 screen with FPS issues in video :
 
 [![Waveshare 3,5" resistif TFT](http://img.youtube.com/vi/HJXQAEaVhKE/0.jpg)](http://www.youtube.com/watch?v=HJXQAEaVhKE)
-
 
 https://youtu.be/HJXQAEaVhKE
