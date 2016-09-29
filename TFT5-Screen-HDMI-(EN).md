@@ -1,3 +1,5 @@
+**Recalbox version** : any
+
 # Configure your 5" HDMI TFT screen
 
 You can find this screen at  : http://www.banggood.com/5-Inch-800-x-480-HDMI-TFT-LCD-Touch-Screen-For-Raspberry-PI-2-Model-B-B-A-B-p-1023438.html
