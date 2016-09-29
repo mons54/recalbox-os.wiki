@@ -29,6 +29,43 @@ This screen has a small size, and provides a 800x480 resolution. Its specificati
 
 ![hd-tftScreen.png](http://images.morere.eu/hd-tftScreen.png)
 
-I found this amazing screen on a chinise site : http://www.banggood.com/Geekwrom-HD-3_5-Inch-TFT-Display-Shield-800x480-For-Raspberry-Pi-3B-2B-With-2-Keys-And-Remote-IR-p-1069730.html for a price lower than 40€. 
+I found this amazing screen on the chinese site : http://www.banggood.com/Geekwrom-HD-3_5-Inch-TFT-Display-Shield-800x480-For-Raspberry-Pi-3B-2B-With-2-Keys-And-Remote-IR-p-1069730.html for a price lower than 40€. 
 
-This one 
+It can be used as is, without the fbcp program. Fbcp is not more needed as the DPI mode uses directly the GPU.
+
+To get the support of this screen, juste add the following lines your /boot/config.txt. 
+
+Now you should use a SSH connection to your Raspberry Pi to make/check the following steps (see https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).
+
+Turn the filesystem in ReadWrite mode to be able to make the modifications :
+```
+mount -o remount, rw /boot
+mount -o remount, rw /
+```
+Edit the /boot/config.txt file with nano or vim and add :
+
+```
+#3.5 HD tft screen 800x480
+dtoverlay=dpi24
+overscan_left=0
+overscan_right=0
+overscan_top=0
+overscan_bottom=0
+
+#Banggood
+framebuffer_width=800
+framebuffer_height=480
+dtparam=spi=off
+dtparam=i2c_arm=off
+enable_dpi_lcd=1
+display_default_lcd=1
+dpi_output_format=0x6f015
+dpi_group=2
+dpi_mode=87
+hdmi_timings=480 0 16 16 24 800 0 4 2 2 0 0 0 60 0 32000000 6
+display_rotate=3
+```
+
+Save the file and restart recalbox... it should be enough, you can now watch the amazing images displayed on this screen
+
+ 
