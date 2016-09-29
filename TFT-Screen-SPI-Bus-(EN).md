@@ -217,6 +217,8 @@ https://youtu.be/hcFk_vjQLVo
 
 This screen cannot be used for arcade with recalbox. The SPI bus does not have sufficient bandwidth to deal with this resolution 480x320. If you increas the bus speed the display becomes unstable in colors. During my tests I only be able to get 20-25 FPS. This screen is usable with an X server but not in the arcade mode. 
 
+As described in this page https://learn.adafruit.com/running-opengl-based-games-and-emulators-on-adafruit-pitft-displays/3-dot-5-pitft, it is not recommended to use this screen for gaming. "With twice as many pixels to push to the screen, the 3.5" PiTFT is noticably slower than its more compact brethren and we strongly recommend against it for gaming." Now you konw!
+
 A video of a working 3,5 screen, but with FPS issues.
 
 [![Waveshare 3,5" resistif TFT](http://img.youtube.com/vi/HJXQAEaVhKE/0.jpg)](http://www.youtube.com/watch?v=HJXQAEaVhKE)
