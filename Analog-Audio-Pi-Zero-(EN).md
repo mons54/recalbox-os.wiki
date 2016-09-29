@@ -47,7 +47,7 @@ As described in the page https://hackaday.io/project/9467-piboy-zero/log/35090-p
  };
 ```
 
-You compile it with 
+If you have setup buildroot as described in https://github.com/recalbox/recalbox-os/wiki/Compilation-%26-Modifications-%28EN%29 and already built recalbox, you can compile the dts with :
 
 ```
 output/build/linux-FIRMWARE/scripts/dtc/dtc -@ -I dts -O dtb -o pwm-audio-pi-zero-overlay.dtbo pwm-audio-pi-zero-overlay.dts
