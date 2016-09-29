@@ -8,6 +8,15 @@ You can make it work on Recalbox by configuring the /boot/config.txt file
 
 Remember, the TFP401 driver does not have a video scaler! If you don't feed it exactly 800×480 pixels the image will not stretch/shrink to fit! So we need to configure the resolution in the config.txt
 
+Now you should use a SSH connection to your Raspberry Pi to make/check the following steps (see https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).
+
+Turn the filesystem in ReadWrite mode to be able to make the modifications :
+```
+mount -o remount, rw /boot
+mount -o remount, rw /
+```
+Edit the /boot/config.txt file with nano or vim and add :
+
 ```
 # uncomment if hdmi display is not detected and composite is being output
 hdmi_force_hotplug=1
