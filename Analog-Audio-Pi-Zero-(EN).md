@@ -1,4 +1,4 @@
-# No audio output on the Pi zero! Really?
+# No audio output on the Pi zero! Really
 
 Yes! to keep the Pi Zero small and low cost, the headphone audio filter isn't included. No jack connection to get some music from your recalbox. You can still get digital audio out via HDMI so if you plug it your Pi into a monitor with speakers, that will work fine.
 
@@ -52,38 +52,14 @@ You compile it with
 ```
 output/build/linux-FIRMWARE/scripts/dtc/dtc -@ -I dts -O dtb -o pwm-audio-pi-zero-overlay.dtbo pwm-audio-pi-zero-overlay.dts
 ```
-and you copy the pwm-audio-pi-zero-overlay.dtbo file in `/boot/overlays` directory of your recalbox. The configuration is now simpler in the `config.txt` file: 
+and you copy the pwm-audio-pi-zero-overlay.dtbo file in /boot/overlays of your recalbox. The configuration is now simpler : 
 ```
 dtoverlay=pwm-audio-pi-zero
 ```
 #Quick test of the sound output
 
-You can test if it works without creating the filtering circuit. You can connect a headphone speaker directly between the PWM pin and a ground of the GPIO as chown in the next figure. 
+You can test if it works without creating the filtering circuit. You can connect a headphone speaker directly between the PWM pin and a ground as chown in the next figure. 
 
-![audioTest.jpg](http://images.morere.eu/audioTest.jpg)
-
-It should work but the sound can have some flaw. 
+It should work but the sound can have flaw. 
 
 #Enhance the sound output
-
-In order to create your filter you'll need some electronic components : 
-* 2 x 270 Ohms resistances
-* 2 x 150 Ohms ressitances
-* 2 x 10µF capacitors
-* 2 x 33nF capacitors (can be replaced by 22nF or 10nF capacitors)
-
-Here is the schematics
-
-![audioFilter_bb.png](http://images.morere.eu/audioFilter_bb.png)
-
-and the real filter
-
-![audioFilter.jpg](http://images.morere.eu/audioFilter.jpg)
-
-You'll need to amplify the output because the signals are filtered and have very low levels.
-
-# Amplification and volume control
-
-You can use a small 5V 2x3W amplificator as this one http://www.ebay.fr/itm/121952326706?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT. You can add a an stereo audio potentiometer to be able to tune the volume of the sound.
-
-![audioAmpli.jpg](http://images.morere.eu/audioAmpli.jpg)
