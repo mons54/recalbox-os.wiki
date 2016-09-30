@@ -10,7 +10,7 @@ You can make it work on Recalbox by configuring the /boot/config.txt file
 
 Remember, the TFP401 driver does not have a video scaler! If you don't feed it exactly 800×480 pixels the image will not stretch/shrink to fit! So we need to configure the resolution in the config.txt
 
-COnnect to your Pi (either SSH -> https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29 or on a local tty).
+Connect to your Pi (either SSH -> https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29 or on a local tty).
 
 Make `/boot` writable to edit the required file :
 ```bash
