@@ -10,7 +10,7 @@ Pero también incluimos un archivo de configuración todo en uno llamado recalbo
 
 ### CARACTERÍSTICAS ###
 
-- Soporte para Atari 2600, Atari 7800, NES, Game Boy, Game Boy color, Game Boy Advance, Super Nintendo, Famicom Disk System, Master System, Megadrive (Genesis), Gamegear, Game and Watch, Lynx, NeoGeo, NeoGeo Pocket, FBA (algunas ROMs), iMame4all (algunas ROMs), PCEngine, Supergrafx, MSX1/2, PSX, Sega Cd, Sega 32X, Sega SG1000, Playstation, ScummVM, Vectrex, VirtualBoy y Wonderswan.
+- Soporte para Amstrad CPC, Atari 2600, Atari 7800, NES, Game Boy, Game Boy color, Game Boy Advance, Super Nintendo, Famicom Disk System, Master System, Megadrive (Genesis), Gamegear, Game and Watch, Lynx, NeoGeo, NeoGeo Pocket, FBA (algunas ROMs), iMame4all (algunas ROMs), PCEngine, Supergrafx, MSX1/2, PSX, Sega Cd, Sega 32X, Sega SG1000, Playstation, ScummVM, Vectrex, VirtualBoy,  Wonderswan y ZX Spectrum.
 - Construido con buildroot, el sistema de archivos raíz tan solo ocupa 150MB comprimido.
 - Sistema de recuperación basado en NOOBS: reinstala directamente desde tu tarjeta SD o descarga la última versión de la red.
 - Soporte para Wifi.
