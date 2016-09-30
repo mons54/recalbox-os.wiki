@@ -13,13 +13,13 @@ This mode is very useful, you can tune very finely your display parameters : tim
 
 This mode comes with new overlays, which allow you to produce a RGB signal thanks to the VGA666 (Gert Passive VGA adapter 666 for Raspberry-Pi B+ https://github.com/fenlogic/vga666) (http://www.banggood.com/VGA-666-Adapter-Board-For-Raspberry-Pi-3-Model-B-2B-B-A-p-1071309.html). 
 
-```
+```ini
 dtoverlay=vga666
 ```
 
 You will be able to use the 5" http://www.adafruit.com/products/1596, 7" http://www.adafruit.com/products/2354 Adafruit TFT screen thanks to the  Adafruit DPI TFT Kippah for Raspberry Pi with Touch Support https://www.adafruit.com/products/2453
 
-```
+```ini
 dtoverlay=dpi24
 ```
 
@@ -38,13 +38,13 @@ To get the support of this screen, juste add the following lines your /boot/conf
 Now you should use a SSH connection to your Raspberry Pi to make/check the following steps (see https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).
 
 Turn the filesystem in ReadWrite mode to be able to make the modifications :
-```
+```bash
 mount -o remount, rw /boot
 mount -o remount, rw /
 ```
 Edit the /boot/config.txt file with nano or vim and add :
 
-```
+```ini
 #3.5 HD tft screen 800x480
 dtoverlay=dpi24
 overscan_left=0
@@ -78,7 +78,7 @@ To use these screen (https://www.adafruit.com/product/2353, https://www.adafruit
 
 They use the DPI mode too. The configuration of the config.txt file is the following :
 
-```
+```ini
 #3.5 HD tft screen 800x480
 dtoverlay=dpi24
 overscan_left=0
