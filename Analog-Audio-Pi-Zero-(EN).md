@@ -22,12 +22,15 @@ The manipulation is discribed in details in the page https://learn.adafruit.com/
 
 With recalbox, the simpler way is to add this line in the `config.txt` file. It will reconfigure the pins at boot without any external software or services. The PWMO will be on the GPIO #18 (pin 12 on the connector), and PWM1 on GPIO #13 (pin 33 on the connector).
 
-`dtoverlay=pwm-2chan,pin=18,func=2,pin2=13,func2=4`
+```ini
+dtoverlay=pwm-2chan,pin=18,func=2,pin2=13,func2=4
+```
 
 As described in the page https://hackaday.io/project/9467-piboy-zero/log/35090-pi-zero-pwm-audio-device-tree-overlay, you can make you own overlay with the following source code
 
 
-```/dts-v1/;
+```c
+/dts-v1/;
 /plugin/;
 
 / {
@@ -51,11 +54,11 @@ As described in the page https://hackaday.io/project/9467-piboy-zero/log/35090-p
 
 If you have setup buildroot as described in https://github.com/recalbox/recalbox-os/wiki/Compilation-%26-Modifications-%28EN%29 and already built recalbox, you can compile the dts with :
 
-```
+```bash
 output/build/linux-FIRMWARE/scripts/dtc/dtc -@ -I dts -O dtb -o pwm-audio-pi-zero-overlay.dtbo pwm-audio-pi-zero-overlay.dts
 ```
 and you copy the pwm-audio-pi-zero-overlay.dtbo file in /boot/overlays of your recalbox. The configuration is now simpler : 
-```
+```ini
 dtoverlay=pwm-audio-pi-zero
 ```
 #Quick test of the sound output
