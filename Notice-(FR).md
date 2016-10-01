@@ -294,7 +294,6 @@ L2 -> Shader précédent
 
 
 Dans FBA et Mame, utilisez la touche SELECT pour ajouter un crédit.
-Dans Mame si votre hotkey est définie sur Select, vous devrez quitter le jeu avec **R1 + Start** (afin de pouvoir ajouter des crédit avec Select).
 
 Pour accéder au menu de configuration de retroarch, pressez *Hotkey* + *B*
 Si vous désirez configurer retroarch et sauvegarder votre configuration, activez l'option "Save settings on Exit" dans le menu de retroarch. une fois cette option activée, toutes les modification effectuées dans le menu seront sauvegardées.
