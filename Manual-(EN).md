@@ -316,8 +316,6 @@ You can load a state with **Hotkey** + **X**
 
 
 In FBA and Mame, press Select to add a credit.
-In Mame, if your Hotkey is Select, you will have to quit with R1 + Start (in order to have select as coin)
-
 
 You can access retroarch configuration menu with *Hotkey* + *B*
 If you want to configure retroarch and save the config, you can select the "Save Settings on Exit" in the retroarch menu. After that, all configuration you make in rgui will be saved.
