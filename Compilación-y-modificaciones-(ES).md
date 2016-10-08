@@ -18,7 +18,7 @@ Una vez hecho esto clona el repositorio y elige la rama unified. Usaremos la var
 
 ```
 arch=rpi2
-git clone https://github.com/digitalLumberjack/recalbox-buildroot.git recalbox-buildroot-${arch}
+git clone https://github.com/recalbox/recalbox-buildroot.git recalbox-buildroot-${arch}
 cd recalbox-buildroot-${arch}
 ```
 
