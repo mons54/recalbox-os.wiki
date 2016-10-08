@@ -14,7 +14,7 @@ Para compilar el buildroot de recalbox debes instalar las siguientes dependencia
 ```
 sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip imagemagick
 ```
-Una vez hecho esto clona el repositorio y elige la rama unified. Usaremos la variable arch para especificar la versión de RPi que tenemos (rpi1 o rpi2)
+Una vez hecho esto clona el repositorio y elige la rama unified. Usaremos la variable arch para especificar la versión de RPi que tenemos (rpi1, rpi2, rpi3, odroidxu4 o x86)
 
 ```
 arch=rpi2
@@ -68,7 +68,7 @@ Recalbox rescue necesita tres archivos para instalar las tres particiones de rec
 - root.tar.xz se extraerá en la segunda partición, tipo EXT4, llamada root y montada como / en el sistema.
 - share.tar.xz se extraerá en la tercera partición, tipo FAT32, llamada SHARE y montada como /recalbox/share en el sistema.
 
-¿Recuerdas la variable *arch* que establecimos como *rpi* o *rpi2* ?
+¿Recuerdas la variable *arch* que establecimos como *rpi1*, *rpi2*, *rpi3*, *odroidxu4* o *x86* ?
 
 Vamos a copiar los tres archivos de golpe:
 ```
