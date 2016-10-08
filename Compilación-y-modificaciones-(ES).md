@@ -41,7 +41,7 @@ Ahora sigue leyendo.
 ### B - recalbox-rescue
 Si has instalado la dependencias de recalbox-buildroot, simplemente clona y compila el proyecto recalbox-rescue:
 ```
-git clone https://github.com/digitallumberjack/recalbox-rescue
+git clone https://github.com/recalbox/recalbox-rescue
 cd recalbox-rescue
 git checkout recalbox
 lupdate -no-obsolete recovery/recovery.pro
