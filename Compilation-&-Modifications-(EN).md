@@ -71,7 +71,7 @@ Recalbox rescue need 3 archives to install the recalboxOS 3 partitions:
 - the root.tar.xz will be extracted to the 2nd partition, type EXT4, named root, mounted on / on the system
 - the share.tar.xz will be extracted to the 3rd partition, type FAT32, named SHARE, mounted on /recalbox/share on the system
 
-Remember our *arch* variable we set to *rpi* or *rpi2* ? 
+Remember our *arch* variable we set to *rpi1*, *rpi2*, *rpi3*, *odroidxu4* or *x86* ? 
 
 Let's copy the 3 archives in one command :  
 ```
