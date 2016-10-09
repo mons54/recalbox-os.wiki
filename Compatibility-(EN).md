@@ -122,7 +122,8 @@ This is a project led by several members of the community to share all the Perip
 ### KEYBOARD ENCODER USB
 | Device | Status | Last tested version | Comment
 | :--------------: | :--------------: | :--------------: | :--------------: |
-|iPAC2 | :white_check_mark: | 4.0.0 | | see [keyboard tutorial](https://github.com/recalbox/recalbox-os/wiki/keyboard-encoder-configuration-%28EN%29%29)
+|iPAC2 | :white_check_mark: | 4.0.0 |  see [keyboard tutorial](https://github.com/recalbox/recalbox-os/wiki/keyboard-encoder-configuration-%28EN%29%29) |
+| Ultra Slim Rii | :x: | 4.0.5 | 
 
 ### Bluetooth Dongle
 | Device | Status | Last tested version | Comment
