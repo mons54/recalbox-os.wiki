@@ -58,7 +58,7 @@ Dieses Vorgehen funktioniert für PSX und SegaCD.
 1.3. Wähle deine `.cue`-Datei.  
 1.4. Klicke auf „Öffnen“ oder mit Rechtsklick auf „Mount to create virtual drive“ (Einbinden um virtuelles Laufwerk zu erzeugen).  
   
-<a href="http://www.zimagez.com/zimage/016019fe576eac96b7407f56bb49a612c9.php" target="_blank" title="monter une image"><img src="http://www.zimagez.com/miniature/016019fe576eac96b7407f56bb49a612c9.png" alt="monter une image" /></a>  
+<img src="https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/cue+bin example 1.PNG" alt=""> 
   
 2. Lade dir <a href="http://www.digital-digest.com/software/download.php?sid=470&amp;ssid=0&amp;did=1">Imgburn </a> herunter.  
 2.1 Software installieren.  
@@ -68,8 +68,8 @@ Dieses Vorgehen funktioniert für PSX und SegaCD.
 2.5 Klicke auf den „Schreiben“-Button (3).  
 2.6 Nun musst du nur noch warten bis die Dateien erzeugt wurden.  
   
-<a href="http://www.zimagez.com/zimage/024d744099a60824eb8efb29c454e97d53.php" target="_blank" title="create image from disque"><img src="http://www.zimagez.com/miniature/024d744099a60824eb8efb29c454e97d53.png" alt="create image from disque" /></a>
-<a href="http://www.zimagez.com/zimage/0341d13848c6947322b21e7f6f0da45306.php" target="_blank" title="create"><img src="http://www.zimagez.com/miniature/0341d13848c6947322b21e7f6f0da45306.png" alt="create" /></a>  
+<img src="https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/cue+bin example 2.PNG" alt="">
+<img src="https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/cue+bin example 3.PNG" alt="">   
   
 Nachdem die Konvertierung abgeschlossen wurde, kannst du das virtuelle Laufwerk wieder «entfernen». Gehe dazu mit einen Rechtsklick auf das Icon von „Daemon Tools“ und wähle dann „Unmount“ (Auswerfen).  
   
