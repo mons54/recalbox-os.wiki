@@ -3,7 +3,7 @@ Hier wird erklärt, wie sich `.iso` und `.cue`-Dateien, sowie `.wav`-Audiodateie
 * **.cue-Datei:** Eine `.cue`-Datei (Cuesheet) ist eineTextdatei, die normalerweise Metadaten (z.B. Titellängen, Gesamtspieldauer) über Abbilder von CDs enthält, die benötigt werden, um diese auf eine CD brennen zu können.
 * **.iso-Datei:** Eine `.iso`-Datei (ISO-Image) enthält ein identisches Speicherabbild des Dateisystems einer CD oder DVD. Das Dateisystem wird beim Erzeugen eines ISO-Abbildes unverändert kopiert, wodurch die Berechtigungen, sowie andere Metadaten, unverändert enthalten bleiben.
 * **.bin-Datei:** Eine`.bin`-Datei ist wie eine `.iso`-Datei ein Speicherabbild einer CD, oder DVD. Der Unterschied ist aber, dass dieses Abbild in **binärer** Form vorliegt. Das bedeutet es ist keine Textdatei, die nur druckbare Zeichen enthält, sondern sie kann auch beliebige Bitmuster enthalten. Binärdateien können je nach Format auch Datenteile enthalten, die als Texte/Zeichen interpretierbar sind. Zu einer `.bin`-Datei gehört immer auch eine `.cue`-Datei, die alle Informationen (Metadaten) des Abbilds enthält.
-* **.wav-Datei:** Eine `.wav`-Datei (WAVE Form Audio) dient der digitalen Speicherung von Audiodaten. In den allermeisten Fällen enthält eine `.wav`-Datei dabei unkompimierte Rohdaten. Der Verzicht auf eine Komprimierung bedeutet folglich, dass die Audiodatei in höchster Qualität gespeichert ist. Allerdings erfordert dies einen enormem Speicherbedarf. Zwei Minuten Musik können schnell um die 20 Megabyte (MB) Platz belegen.
+* **.wav-Datei:** Eine `.wav`-Datei (WAVE Form Audio) dient der digitalen Speicherung von Audiodaten. In den allermeisten Fällen enthält eine `.wav`-Datei dabei unkomprimierte Rohdaten. Der Verzicht auf eine Komprimierung bedeutet folglich, dass die Audiodatei in höchster Qualität gespeichert ist. Allerdings erfordert dies einen enormem Speicherbedarf. Zwei Minuten Musik können schnell um die 20 Megabyte (MB) Platz belegen.
 Da die Abbildung einer Audio CD in einem ISO-Image nicht möglich ist (eine Audio-CD besitzt kein ISO9660 Dateisystem, sondern die Audiodaten sind direkt PCM kodiert auf den Datenträger geschrieben), kann es vorkommen, dass das Spiel als `.iso`-Datei und die Audio-Tracks als einzelne .wav-Dateien vorliegen. Zusätzlich existiert noch eine `.cue`-Datei, welche alle Informationen zu den Audio-Dateien enthält.  
 Um nun die Datei-Flut zu reduzieren, können die `.iso`- und die `.wav`-Dateien zu einer einzigen `.bin`-Datei zusammengefasst werden. So hat man am Schluss noch zwei Dateien, bestehend aus einer PCM kodierten Datei (`.bin`) und einer Textdatei (`.cue`) mit der Aufteilung der `.bin`-Datei in Tracks.  
 
@@ -52,7 +52,7 @@ Nachfolgend beschreiben wir eine Möglichkeit, `.iso` + `.cue` mit `.wav`-Dateie
   
 Dieses Vorgehen funktioniert für PSX und SegaCD.  
   
-1. Lade dir <a href="http://eu-uk7.disk-tools.com/request?p=a6574b3d8017942f37e77e7611a397e3/DTLiteInstaller.exe">daemons tools Lite (freeware)</a> herunter.  
+1. Lade dir <a href="http://eu-uk7.disk-tools.com/request?p=a6574b3d8017942f37e77e7611a397e3/DTLiteInstaller.exe">Daemon Tools Lite (freeware)</a> herunter.  
 1.1. Software installieren.  
 1.2. Starte das Programm und wähle „Image Disc“ an und klicke auf das „+“-Zeichen.  
 1.3. Wähle deine `.cue`-Datei.  
