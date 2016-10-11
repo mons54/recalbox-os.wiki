@@ -13,7 +13,7 @@ Was brauchst du dafür?
 
 ###Erster Schritt (Für PC und MAC)
 
-Wenn du z.B. deine SNES-ROMs scrapen möchtest, so erzeuge auf deinem Computer einen Ordner mit dem Titel `snes`. Dieser Ordner muss sich am selben Ort wie deine ROMs befinden. Die ROMs düfen .smc oder.zip-Format haben. Lege ebenfalls die Datei `scraper.exe` (Auf Windows) oder `scraper` (Für MAC/UNIX), die du bereits heruntergeladen hast, an diesem Ort ab.  
+Wenn du z.B. deine SNES-ROMs scrapen möchtest, so erzeuge auf deinem Computer einen Ordner mit dem Titel `snes`. In diesen Ordner kopierst du deine SNES-ROMs. Die ROMs dürfen die Dateiendung .smc, .sfc oder .zip haben. Lege ebenfalls die Datei `scraper.exe` (Für Windows) oder `scraper` (Für MAC/UNIX), die du bereits heruntergeladen hast, in diesem Ordner ab.  
 
 Du bist nun bereit, deine SNES-ROMs zu scrapen.  
 
@@ -21,12 +21,16 @@ Du bist nun bereit, deine SNES-ROMs zu scrapen.
 
 ####Für PC
 
-Drücke Shift+Rechtsklick in deinem SNES-Ordner und wähle „Eingabeaufforderung hier öffnen“.  
+Drücke Shift+Rechtsklick auf deinem SNES-Ordner und wähle „Eingabeaufforderung hier öffnen“.  
 Nachdem sich das Fenster geöffnet hat, führe Folgendes aus:  
   
 `scraper.exe -image_path="~/.emulationstation/downloaded_images/SYSTEM_NAME" -no_thumb=true -max_width=375`  
   
 Ersetze **SYSTEM_NAME** mit dem Namen des Systems, das du scrapen willst: _snes_, _nes_, _mastersystem_, etc...  
+Am Beispiel SNES sieht der Befehl dann folgendermaßen aus:
+
+`scraper.exe -image_path="~/.emulationstation/downloaded_images/snes" -no_thumb=true -max_width=375` 
+
 Drücke nun Enter und warte bis der Vorgang abgeschlossen ist.  
   
 Wenn du Arcade-ROMs scrapen willst (**MAME** oder **FBA** inklusive **NeoGeo**) führe den folgenden Befehl aus:  
@@ -50,6 +54,10 @@ Führe im Terminal-Fenster folgenden Befehl aus:
 `./scraper -image_path="~/.emulationstation/downloaded_images/SYSTEM_NAME" -no_thumb=true -max_width=375`  
   
 Ersetze **SYSTEM_NAME** mit dem Namen des Systems, das du scrapen willst: _snes_, _nes_, _mastersystem_, etc...  
+Am Beispiel SNES sieht der Befehl dann folgendermaßen aus:
+
+`./scraper -image_path="~/.emulationstation/downloaded_images/snes" -no_thumb=true -max_width=375`  
+
 Drücke nun Enter und warte bis der Vorgang abgeschlossen ist.  
   
 Wenn du Arcade-ROMs scrapen willst (**MAME** oder **FBA** inklusive **NeoGeo**) führe den folgenden Befehl aus:
