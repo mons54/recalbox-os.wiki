@@ -75,7 +75,7 @@ Bevor du mit dem Kopieren beginnst, musst du **zwingend EmulationStation beenden
 Dafür gibt es zwei Möglichkeiten:  
   
 - Starte deine ***recalbox*** und drücke **ALT + F4** wenn du eine Tastatur verbunden hast.
-- Öffne ein Terminal-Fenster (z.B. mit Putty) mit [Root-Zugriff] (https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).  
+- Öffne ein Terminal-Fenster (z.B. mit Putty) mit [Root-Zugriff](https://github.com/recalbox/recalbox-os/wiki/Root-Zugriff-auf-dem-Terminal-%28DE%29) 
   
 In beiden Fällen kannst du nun EmulationStation mit dem folgenden Befehl beenden:  
   
@@ -83,7 +83,7 @@ In beiden Fällen kannst du nun EmulationStation mit dem folgenden Befehl beende
   
 Um nun die Dateien zu kopieren, öffne den `system`-Ordner deiner ***recalbox*** über dein Netzwerk. Darin erzeugst du einen Ordner `backup_scrape` und fügst die beiden Ordner `downloaded_images` und `gamelists` ein.
   
-Nun kannst du die folgenden Anweisungen ausführen: [Mini How-To – Sektion "Wiederherstellung"] (https://github.com/recalbox/recalbox-os/wiki/Root-Zugriff-auf-dem-Terminal-%28DE%29). 
+Nun kannst du die folgenden Anweisungen ausführen: [Mini How-To – Sektion "Wiederherstellung"] (https://github.com/recalbox/recalbox-os/wiki/Sicherungskopie-deiner-Scrapes-%28DE%29#wiederherstellung). 
   
 Vergiss nicht EmulationStation neuzustarten wenn du alles fertiggestellt hast. Führe dazu folgenden Befehl aus:  
   
