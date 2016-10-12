@@ -1,6 +1,6 @@
 Du kannst deine Spiele mit deinem Computer scrapen. Diese Methode prüft die Hash-Signatur deiner ROMs und nicht ihre Namen. Das macht diese Methode effizienter und schneller.  
 
-Zuerst ein grosses Danke an [NeB](http://blog.recalbox.com/forums/users/neb/) für dieses How-To!  
+Zuerst ein grosses Danke an [NeB](http://blog.recalbox.com/forums/user/neb/) für dieses How-To!  
 
 Eine französische Version findest du im [Forum](http://blog.recalbox.com/forums/topic/tuto-scraper-ses-jeux-depuis-son-pc-plus-efficacement/).  
   
@@ -9,11 +9,11 @@ Was brauchst du dafür?
 - Einen Computer
 - Die vorkompilierten Binärdateien für dein Betriebssystem: https://github.com/sselph/scraper/releases  
 
-:warning: Dieses How-To wurde für PC und MAC geschrieben. Es lässt sich aber sehr einfach auch auf Linux anwenden.  
+:HINWEIS: Dieses How-To wurde für PC und MAC geschrieben. Es lässt sich aber sehr einfach auch auf Linux anwenden.  
 
 ###Erster Schritt (Für PC und MAC)
 
-Wenn du z.B. deine SNES-ROMs scrapen möchtest, so erzeuge auf deinem Computer einen Ordner mit dem Titel `snes`. In diesen Ordner kopierst du deine SNES-ROMs. Die ROMs dürfen die Dateiendung .smc, .sfc oder .zip haben. Lege ebenfalls die Datei `scraper.exe` (Für Windows) oder `scraper` (Für MAC/UNIX), die du bereits heruntergeladen hast, in diesem Ordner ab.  
+Wenn du bspw. deine SNES-ROMs scrapen möchtest, legst Du auf deinem Computer einen Ordner mit dem Titel `snes` an. In diesen Ordner kopierst du deine SNES-ROMs. Die ROMs dürfen die Dateiendung .smc, .sfc oder .zip haben. Lege ebenfalls die Datei `scraper.exe` (Für Windows) oder `scraper` (Für MAC/UNIX), die du bereits heruntergeladen hast, in diesem Ordner ab.  
 
 Du bist nun bereit, deine SNES-ROMs zu scrapen.  
 
@@ -33,7 +33,7 @@ Am Beispiel SNES sieht der Befehl dann folgendermaßen aus:
 
 Drücke nun Enter und warte bis der Vorgang abgeschlossen ist.  
   
-Wenn du Arcade-ROMs scrapen willst (**MAME** oder **FBA** inklusive **NeoGeo**) führe den folgenden Befehl aus:  
+Wenn du Arcade-ROMs scrapen willst (**MAME** oder **FBA** inklusive **NeoGeo**) führe folgenden Befehl aus:  
   
 `scraper.exe -mame -mame_img "m,t,s" -image_path="~/.emulationstation/downloaded_images/MAME_ODER_FBA_ODER_NEOGEO" -no_thumb=true -max_width=375`  
   
@@ -68,9 +68,9 @@ Ersetze **MAME_ODER_FBA_ODER_NEOGEO** durch _mame_, _fba_ oder _neogeo_.
 
 ###Dritter Schritt (Für PC und MAC)
 
-An diesem Punkt hast du nun deine ROM-Sets sowie die dazugehörigen Scrape-Dateien. Diese müssen nun deine ***recalbox*** kopiert werden.  
+An diesem Punkt hast du nun deine ROM-Sets sowie die dazugehörigen Scrape-Dateien. Diese müssen nun auf deine ***recalbox*** kopiert werden.  
   
-Bevor du aber damit beginnst, muss du **zwingend EmulationStation beenden**.  
+Bevor du mit dem Kopieren beginnst, musst du **zwingend EmulationStation beenden**.  
   
 Dafür gibt es zwei Möglichkeiten:  
   
