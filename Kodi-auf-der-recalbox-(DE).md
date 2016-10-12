@@ -7,7 +7,9 @@ Im Unterschied zu einem reinen Mediaplayer nutzt Kodi „zusätzliche Inhalte“
 Das Programm kann unter anderem Filmposter, Darstellerlisten, Untertitel oder Trailer abrufen.
 Grundlage dafür ist die Erweiterungsmöglichkeit von Kodi mittels herunterladbarer Plugins, die von Drittanbietern zur Verfügung gestellt werden. So werden u.a. Internet-Videoportale wie YouTube, Hulu oder Veoh, ebenso die Mediatheken der ARD und des ZDF über Kodi abrufbar. Auch die Integration von Video-on-Demand-Diensten ist inzwischen durch zusätzliche Plugins möglich.
 
-## Kodi starten und beenden:
+Informationen zu den einzelnen Einstellungen und Funktionen finden sich im Kodi-Wiki (englisch): [Kodi-Wiki](http://kodi.wiki)
+
+## Kodi starten, beenden und ausblenden:
 
 Kodi kann innerhalb der EmulationStation mit drücken der X-Taste gestartet werden.
 
@@ -27,6 +29,16 @@ Mit „Verlassen“ kehrt man in das EmulationStation Menü zurück.
 ![neu_screenshot11_30p](https://cloud.githubusercontent.com/assets/21189571/19234532/86f62bb2-8eec-11e6-8be6-6b3ae6affa5a.png)
 
 ![kodi power_112p](https://cloud.githubusercontent.com/assets/21189571/19234682/6b0dbf0e-8eed-11e6-9ecf-dbc840f10af7.png)
+
+Falls man die Funktion der X-Taste nicht benötigt, kann man diese in den Systemeinstellungen deaktivieren.
+
+![1 systemeinstellungen_kodi einstellungen_36p](https://cloud.githubusercontent.com/assets/21189571/19312799/47eb0218-9094-11e6-9171-91f9b18d0bd6.png)
+
+![1 kodi mit x starten_36p](https://cloud.githubusercontent.com/assets/21189571/19312877/a14a3680-9094-11e6-9be1-848c27f6f2cd.png)
+
+Wenn das Kodi Media Center nicht benötigt wird, kann man es auch vollständig aus dem Menü nehmen lassen. 
+
+![1 kodi aktivieren_36p](https://cloud.githubusercontent.com/assets/21189571/19312966/0b6bc740-9095-11e6-97df-18dcb057205f.png)
 
 ## Controller-Konfiguration:
 
