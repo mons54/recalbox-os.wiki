@@ -16,7 +16,6 @@
 - [[Peripheral Compatibility|Compatibility-(EN)]]
 - [[Board Compatibility|Board-Compatibility-(EN)]]
 - [[Security|Security-(EN)]]
-- [Setup-a-dual-boot-raspbian-recalboxOS](https://github.com/recalbox/recalbox-os/wiki/Setup-a-dual-boot-raspbian-recalboxOS-(EN))
 - [[Credits|Credits-(EN)]]
 
 **Français** (En traduction pour la 3.3.0)
