@@ -27,6 +27,7 @@ Nachdem sich das Fenster geöffnet hat, führe Folgendes aus:
 `scraper.exe -image_path="~/.emulationstation/downloaded_images/SYSTEM_NAME" -no_thumb=true -max_width=375`  
   
 Ersetze **SYSTEM_NAME** mit dem Namen des Systems, das du scrapen willst: _snes_, _nes_, _mastersystem_, etc...  
+  
 Am Beispiel SNES sieht der Befehl dann folgendermaßen aus:
 
 `scraper.exe -image_path="~/.emulationstation/downloaded_images/snes" -no_thumb=true -max_width=375` 
