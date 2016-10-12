@@ -7,7 +7,7 @@
 - [[recalbox.conf 3.2.x (old)|recalbox.conf-3.2.x-(EN)]]
 - [[Emulators|Emulators-(EN)]]
 - [[recalboxOS detailled|recalboxOS-detailed-(EN)]]
-- [[Setup-a-dual-boot-raspbian-recalboxOS-(EN)||Setup-a-dual-boot-raspbian-recalboxOS-(EN)]]
+- [[Setup-a-dual-boot-raspbian-recalboxOS-||https://github.com/recalbox/recalbox-os/wiki/Setup-a-dual-boot-raspbian-recalboxOS-(EN)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
 - [[Development - basics|Recalbox-development---basics-(EN)]]
 - [[Releases|Releases-(EN)]]
