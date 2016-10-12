@@ -210,6 +210,81 @@ This screen cannot be used for arcade with Recalbox. The SPI bus does not have s
 
 As described in this page https://learn.adafruit.com/running-opengl-based-games-and-emulators-on-adafruit-pitft-displays/3-dot-5-pitft, it is not recommended to use this screen for gaming. "With twice as many pixels to push to the screen, the 3.5" PiTFT is noticably slower than its more compact brethren and we strongly recommend against it for gaming." Now you konw!
 
+But if you want to make if work, you can follow this : 
+
+Get the files  `waveshare35a-overlay.dtb` and `waveshare32b-overlay.dtb` respectively for the WaveShare 3,2" 320x240 screen and the WaveShare 3,5" 320x480 screen. For the new 4.4 kernels, we have to rename the dtb files in dtbo files to match the new overlay tree naming. Rename `waveshare35a-overlay.dtb` to `waveshare35a.dtbo` and ̀waveshare32b-overlay.dtb` to ̀waveshare32b.dtbò and copy them in the `/boot/overlays directory
+
+Now we modify the ̀`/boot/config.txt` file to support the new screen :
+
+```ini
+#tft screen
+#Waveshare 3.5 TFT Screen
+#same resolution for hdmi and tft
+hdmi_force_hotplug=1
+hdmi_cvt=480 320 60 1 0 0 0
+hdmi_group=2
+hdmi_mode=1
+hdmi_mode=87
+ 
+dtparam=spi=on
+dtoverlay=waveshare35a:rotate=270,speed=27000000
+```
+
+We can test the screen by running the `fbcp` program with :
+```bash
+fbcp
+```
+just type CTRL-C to stop the display. If it works, we can go further and run `fcbp` at Recalbox boot.
+
+Create a new file named `S11fbcp` in `/etc/init.d/` :
+
+```bash
+#!/bin/sh
+ 
+case "$1" in
+        start)
+                printf "Starting fbcp ... "
+                start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec /usr/bin/fbcp -- -n
+                echo "done."
+                ;;
+        stop)
+                printf "Stopping fbcp ..."
+                start-stop-daemon -K -q -p /var/run/fbcp.pid
+                echo "done."
+                ;;
+        restart)
+                $0 stop
+                sleep 1
+                $0 start
+                ;;
+        *)
+                echo "usage: $0 {start|stop|restart}"
+                ;;
+esac
+```
+Make it runnable :
+```bash
+chmod 755 S11fbcp
+```
+This script will be launch at recalbox startup, and will run the `fbcp` program
+
+Modifiy the ̀recalbox.conf` file like :
+
+```ini
+#global.videomode=DMT 87 HDMI
+global.videomode=default
+
+#global.ratio=auto
+global.ratio=3/2
+```
+
+Save the file, and reboot. The screen should now work perfectly. If you encounter some problems, first check that the `fbcp` program is running with : 
+
+```bash
+ps aux | grep fbcp
+```
+
+
 A working 3,5 screen with FPS issues in video :
 
 [![Waveshare 3,5" resistif TFT](http://img.youtube.com/vi/HJXQAEaVhKE/0.jpg)](http://www.youtube.com/watch?v=HJXQAEaVhKE)
