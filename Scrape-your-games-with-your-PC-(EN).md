@@ -1,3 +1,6 @@
+**Outdated wiki, needs overhaul!**  
+Take a look at [[BATCH] Scrape your roms on your PC](https://forum.recalbox.com/topic/2594/batch-scrape-your-roms-on-your-pc-fastscraper/9)
+
 First, thanks to [NeB](http://blog.recalbox.com/forums/users/neb/) for this how-to!   
 You'll find his french version on the [forum](http://blog.recalbox.com/forums/topic/tuto-scraper-ses-jeux-depuis-son-pc-plus-efficacement/).   
 <br><br>
