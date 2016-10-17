@@ -28,7 +28,7 @@ Para cambiar un CD mientras juegas, necesitas activar 2 o 3 opciones en el menú
 * Dirígete a "Settings/general settings" y cambia la opción "configuration save on exit" a "on". Ten cuidado, a partir de este punto, todos los cambios que hagas en RetroArch quedarán guardados.
 * Vuelve atrás, selecciona "Quit RetroArch" y regresa a tu juego.
 
-Cuando dentro de tu juego encuentres una pantalla solicitandote que cambies de CD (swap CD), solo debes retirar el CD de forma virtual (Hotkey + atajo al disco que deseas), debes cambiar de CD y luego cerrar el reproductor de disco virtual, tu juego iniciará el siguiente CD.
+Cuando dentro de tu juego encuentres una pantalla solicitandote que cambies de CD (swap CD), solo debes retirar el CD de forma virtual (Hotkey + atajo para la opcion "disk eject toggle"), debes cambiar de CD y luego cerrar el reproductor de disco virtual, tu juego iniciará el siguiente CD.
 
 ## CD swap para PCSX-reARMed (r22)
 
@@ -38,4 +38,3 @@ Cuando dentro de tu juego encuentres una pantalla solicitandote que cambies de C
 * Selecciona "Quick Menu", y luego "core disk options"
 * Retira el CD virtual seleccionando la opción "disk cycle tray status"
 * Selecciona el archivo que buscas (debe estar ubicado en recalbox/roms/psx) seleccionando "disk image apped""
-
