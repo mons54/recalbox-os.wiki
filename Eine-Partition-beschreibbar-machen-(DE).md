@@ -12,4 +12,4 @@ Beim nächsten Neustart ist das System erneut nur lesbar (read-only).
 
 ### Mit WinSCP:
 
-![winscp_60p](https://cloud.githubusercontent.com/assets/21189571/19683688/88a8c94c-9ab3-11e6-91d1-9574bfa4615f.png)
+![winscp_60p](https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/WinSCP.PNG)
