@@ -12,7 +12,7 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 
 ### Spiele-Controller
 - PlayStation 3 Sixaxis (mit Bluetooth Dongle) : :white_check_mark:
-- PlayStation 3 DualShock 3 (mith Bluetooth Dongle) : :white_check_mark:
+- PlayStation 3 DualShock 3 (mit Bluetooth Dongle) : :white_check_mark:
 - PlayStation 3 ShanwWan Clone : :white_check_mark: siehe [[PS3 Controller|PS3-controllers-drivers-(DE)]] 
 - PlayStation 3 GASIA Clone : :white_check_mark: siehe [[PS3 Controller|PS3-controllers-drivers-(DE)]]
 - PlayStation 3 BigBen interactive BB4259 :white_check_mark:
