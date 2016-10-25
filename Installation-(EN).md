@@ -6,7 +6,7 @@ Use a card formater software from https://www.sdcard.org/downloads/formatter_4/ 
 * Start the **SDCard formatter** program and format the whole card in _**FAT32**_.   
    
  * _For information : if you are using a 64Go SDCard, your formater software may force format in exFAT.   
-So if you have this problem, you can try [minitool partition wizard ](http://www.partitionwizard.com/free-partition-manager.html) (windows only)_
+So if you have this problem, you can try [minitool partition wizard ](http://www.partitionwizard.com/free-partition-manager.html) or [guiformat](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) (windows only)_
 
 * Download recalboxOS.zip from the last recalboxOS release at https://github.com/digitalLumberjack/recalbox-os/releases
 
