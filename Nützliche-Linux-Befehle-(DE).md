@@ -81,7 +81,7 @@ Führe danach den folgenden Befehl aus, mit der entsprechenden PID von Mupen64:
   
 `kill -1 <DEINE_PID>`  
   
-Danach gelangst zu zurück zu EmulationStation.  
+Danach gelangst du zurück zu EmulationStation.  
 
 ##EmulationStation starten / stoppen
 EmulationStation stoppen:  
