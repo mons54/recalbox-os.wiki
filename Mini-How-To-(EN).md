@@ -82,7 +82,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[[4.0.0] Make a partition writable|Make-a-partition-writable-(EN)]]
 - [[Customizing Recalbox with the System directory | Customizing-System-directory-(EN)]]
 - [[Install recalbox without keyboard (old 3.2.11)|Auto install recalbox without keyboard (EN)]]
-- [[Use an external usb storage device on recalbox (3.3.0 and lower|Auto-mount-of-usb-in-place-of-share-partition-(EN)]]
+- [[Use an external usb storage device on recalbox (3.3.0 and lower)|Auto-mount-of-usb-in-place-of-share-partition-(EN)]]
 - [[Use an external usb storage device on recalbox (4.0.0)|Use-an-external-usb-storage-device-on-recalbox-(EN)]]
 
 #### Network 
