@@ -3,7 +3,6 @@
 - [[Installation|Installation-(EN)]]
 - [[Manual|Manual-(EN)]]
 - [[recalbox.conf|recalbox.conf-(EN)]]
-- [[recalbox.conf 3.2.x (old)|recalbox.conf-3.2.x-(EN)]]
 - [[Emulators|Emulators-(EN)]]
 - [[recalboxOS detailled|recalboxOS-detailed-(EN)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
@@ -17,7 +16,7 @@
 - [[Security|Security-(EN)]]
 - [[Credits|Credits-(EN)]]
 
-**Français** (En traduction pour la 3.3.0)
+**Français**
 - [[Home|Home-(FR)]]
 - [[Installation|Installation-(FR)]]
 - [[Notice|Notice-(FR)]]
