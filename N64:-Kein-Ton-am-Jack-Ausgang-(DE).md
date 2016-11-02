@@ -1,4 +1,4 @@
-Wenn Du den Jack Ausgang (die Ausgabe mit einem Klinkenstecker) des RPi`s verwendest, und kein Ton vorhanden ist, befolgt diese Anweisungen.
+Wenn Du den Jack Ausgang (die Ausgabe mit einem Klinkenstecker) des RPi`s verwendest, und kein Ton vorhanden ist, befolge diese Anweisungen.
 
 Man benötigt [Root-Zugriff auf dem Terminal](https://github.com/recalbox/recalbox-os/wiki/Root-Zugriff-auf-dem-Terminal-%28DE%29)
 
