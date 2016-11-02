@@ -3,7 +3,7 @@ Der N64 Emulator befindet sich in der Beta Phase. Einige Spiele funktionieren pe
 Eine mögliche Lösung ist:
 
 * Drücken Sie `F4`, um EmulationStation zu beenden
-* Drücken Sie `ALT + F2` an einer kabelgebundenen Tastatur, um die Befehlskonsole anzuzeigen
+* Drücken Sie `ALT + F2` an einer kabelgebundenen Tastatur, um den Terminal anzuzeigen
 * Login mit dem Benutzer `root` und dem Passwort `recalboxroot`
 * Geben Sie folgendes ein: `cd ../recalbox/scripts`    
 * Danach `nano emulatorlauncher.sh`, um die Datei zu bearbeiten
