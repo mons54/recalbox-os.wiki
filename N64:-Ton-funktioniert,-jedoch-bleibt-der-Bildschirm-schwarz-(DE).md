@@ -2,16 +2,16 @@ Der N64 Emulator befindet sich in der Beta Phase. Einige Spiele funktionieren pe
 
 Eine mögliche Lösung ist:
 
-* Drücken Sie `F4`, um EmulationStation zu beenden
-* Drücken Sie `ALT + F2` an einer kabelgebundenen Tastatur, um den Terminal anzuzeigen
+* Drückt `F4`, um EmulationStation zu beenden
+* Drückt `ALT + F2` an einer kabelgebundenen Tastatur, um den Terminal anzuzeigen
 * Login mit dem Benutzer `root` und dem Passwort `recalboxroot`
-* Geben Sie folgendes ein: `cd ../recalbox/scripts`    
+* Folgendes eingeben: `cd ../recalbox/scripts`    
 * Danach `nano emulatorlauncher.sh`, um die Datei zu bearbeiten
-* Finden Sie folgende Zeilen:
+* Findet folgende Zeilen:
 `if [[ « $emulator » == « n64″ ]]; then /recalbox/scripts/runcommand.sh 4 « SDL_VIDEO_GL_DRIVER=/usr/lib/libGLESv2.so mupen64plus –corel…`
-* Ersetzen Sie die Zahl `4` durch die Zahl `2`
+* Ersetzt die Zahl `4` durch die Zahl `2`
 * Nun müssten die Zeilen wie folgt aussehen:
 `if [[ « $emulator » == « n64″ ]]; then /recalbox/scripts/runcommand.sh 2 « SDL_VIDEO_GL_DRIVER=/usr/lib/libGLESv2.so mupen64plus –corel…`
-* Drücken Sie `STRG + X`, um den Editor zu beenden, und dann `Y`, um die Änderungen zu speichern.
+* Drückt `STRG + X`, um den Editor zu beenden, und dann `Y`, um die Änderungen zu speichern.
 
 Zum Schluss noch einen Neustart des Systems durchführen.
