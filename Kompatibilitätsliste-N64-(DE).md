@@ -10,7 +10,7 @@ Es wird empfohlen, den RPi2 zu übertakten, um N64 Spiele zu spielen.
 
 | Spiele | Region | Plugin - N64 | Plugin - Rice| Plugin - GLiden64 |   
 | :------------ | :--------------: | :--------------: | :--------------: | :--------------: |
-| 007 Goldeneye  |   PAL | :x: |  :x:  |  :eight_pointed_black_star: <br>(langsam und gelegentliches einfrieren)   |
+| 007 Goldeneye  |   PAL | :x: |  :x:  |  :eight_pointed_black_star: <br>(langsam und gelegentliches Einfrieren)   |
 | 1080 Snowboarding (japan-usa)  |   NTSC | :x: |  ?  |  :white_check_mark:  |
 | A bug's life |   PAL |   ? | ? |  :white_check_mark:  |
 | Bakuretsu Muteki Bangaioh   |   NTSC | :eight_pointed_black_star: |  :white_check_mark:  |  :eight_pointed_black_star: <br>Tonfehler (zu langsam)  |
