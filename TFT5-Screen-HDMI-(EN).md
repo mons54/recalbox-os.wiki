@@ -38,5 +38,5 @@ If the image has not the good resolution during emulation, you'll need to edit t
 ```
 global.videomode=default
 ```
-to use the default configuration from the config.txt
+to use the default configuration from the `config.txt`. Check this post to see this with pictures https://forum.recalbox.com/topic/4539/how-to-config-portable-5-inch-screen-pics-inside
 
