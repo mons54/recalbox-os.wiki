@@ -32,3 +32,11 @@ max_usb_current=1
 
 ```
 The line `max_usb_current=1` increases the Pi max USB output current. This way your pi will supply enough power to your screen. Be sure that the main power supply is powerful enough for all your devices
+
+If the image has not the good resolution during emulation, you'll need to edit the file `recalbox.conf` and change the `global.videomode` variable : 
+
+```
+global.videomode=default
+```
+to use the default configuration from the config.txt
+
