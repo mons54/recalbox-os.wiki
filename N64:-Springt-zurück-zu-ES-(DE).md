@@ -1,3 +1,16 @@
+Wenn beim Starten eines N64 Spiels nur ein schwarzer Bildschirm zu sehen ist und kurze Zeit später die Rückkehr in EmulationStation erfolgt, kann das zwei Ursachen haben.
+
+1. Der Controller wurde nicht vollständig konfiguriert
+2. Der Video-Modus ist nicht korrekt eingestellt
+
+
+## 1. Controller konfigurieren:
+
+Bei der Controller-Konfiguration ist es wichtig, dass die "L" Tasten belegt werden. Eine kleine, aber wichtige Konfiguration.   
+
+ 
+## 2. Video-Modus einstellen:
+
 Mupen64plus wird von _**recalbox**_ nicht automatisch konfiguriert, so wie das der Fall bei den anderen Emulatoren ist. Das muss manuell erledigt werden.
 
 Der N64 Video-Modus wird in der [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28DE%29) definiert. 
