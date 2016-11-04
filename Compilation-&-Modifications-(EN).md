@@ -15,6 +15,12 @@ To compile recalbox buildroot, install following dependencies :
 ```
 sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip default-jre imagemagick subversion
 ```
+on a Ubuntu 16.04 fresh install, you'll need these dependancies : 
+
+```
+sudo apt-get install build-essential git mercurial texinfo zip default-jre imagemagick subversion hgsubversion autoconf automake bison scons libglib2.0-dev
+```
+
 Then clone the repository and select the unified branch. We will use the arch variable to specify the version of rpi we are on (rpi1, rpi2, rpi3, odroidxu4 or x86)
 
 ```
