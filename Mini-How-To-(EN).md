@@ -107,6 +107,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Add themes to EmulationStation | Add-emulationstation-themes-(EN)]]
 - [[Change Console entries order in EmulationStation (EN)]]
 - [[Change RetroArch Menu to use XMB Driver Menu (EN)]]
+- [[Add Custom Music to EmulationStation (EN)]]
 
 #### Others
 - [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
