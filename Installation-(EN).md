@@ -36,7 +36,10 @@ I strongly recommend the highest overclock, "*EXTREM*" setting on all my RPi1, w
 
 6) Select the image and the drive in Win32DiskImager.exe like on the following screenshot and click on Write
 
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/burn/Win32DiskImager.png)
+
 7) Once finished, go on your usb key/sdcard and check that it looks like this :
 
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/burn/burn_drive.png)
 
 Next : read the [[Manual|Manual-(EN)]] and the [[Mini How-To|Mini-How-To-(EN)]] 
