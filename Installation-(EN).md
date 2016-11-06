@@ -32,6 +32,8 @@ I strongly recommend the highest overclock, "*EXTREM*" setting on all my RPi1, w
 
 4) Extract recalbox.img.gz (gz is like zip, ie it's a compressed file)
 
+**Warning** : some browsers like Opera/Safari take the liberty to unzip the file by themself and badly rename them. If the file is more than 500MB, it is already unzipped.
+
 5) Insert a usb key or a sdcard on your computer
 
 6) Select the image and the drive in Win32DiskImager.exe like on the following screenshot and click on Write
