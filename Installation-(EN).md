@@ -1,3 +1,5 @@
+# Simple way with Noobs (rpi only)
+
 You can install the recalboxOS on a fat32 formatted sd card.  
 **You must use at least a 8GB micro sd card, and we recommend the Sandisk Ultra series.**  
 
@@ -20,5 +22,21 @@ At the end of the install, the Emulationstation screen will show up, and you wil
 
 If you are on a RPi 1 model B or B+, you should **really** overclock your RPi to have best performance possible. Go in the **System Setting** menu and change your overclock settings.    
 I strongly recommend the highest overclock, "*EXTREM*" setting on all my RPi1, which may void your warranty but is unbelievably smoother in games than any other configuration.
+
+# Burn on a sdcard or an usb key from an image file
+1) Download http://recalbox.remix.free.fr/bin/Win32DiskImager-0.9.5-binary.zip
+
+2) Download an image on http://recalbox.remix.free.fr
+
+3) unzip Win32DiskImager-0.9.5-binary.zip and run Win32DiskImager.exe
+
+4) Extract recalbox.img.gz (gz is like zip, ie it's a compressed file)
+
+5) Insert a usb key or a sdcard on your computer
+
+6) Select the image and the drive in Win32DiskImager.exe like on the following screenshot and click on Write
+
+7) Once finished, go on your usb key/sdcard and check that it looks like this :
+
 
 Next : read the [[Manual|Manual-(EN)]] and the [[Mini How-To|Mini-How-To-(EN)]] 
