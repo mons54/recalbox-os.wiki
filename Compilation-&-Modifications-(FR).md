@@ -20,7 +20,7 @@ sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-de
 
 Sur une Ubuntu 16.04 fraîchement installée, vous aurez besoin des paquets suivants :
 ```
-sudo apt-get install build-essential git libncurses5-dev libssl-dev mercurial texinfo zip default-jre imagemagick subversion hgsubversion autoconf automake bison scons libglib2.0-dev
+sudo apt-get install build-essential git libncurses5-dev libssl-dev mercurial texinfo zip default-jre imagemagick subversion hgsubversion autoconf automake bison scons libglib2.0-dev libsdl2-dev
 ```
 
 Puis clonez le dépôt et sélectionnez la branche unified. Nous utiliserons la variable arch pour spécifier sur quelle version de rpi nous sommes (rpi1, rpi2 ou rpi3)
