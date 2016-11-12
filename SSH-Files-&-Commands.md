@@ -3,7 +3,7 @@
 
     ssh root@[IP address of Recalbox]
 
-**Mount Recalbox**  
+**Mount Recalbox in Read/Write Mode**  
 
     mount -o remount, rw /boot  
 
@@ -15,7 +15,9 @@
 
     /etc/init.d/S31emulationstation start  
 
+**Change the Root password**
 
+    passwd
 ***
 
 
