@@ -18,8 +18,17 @@
 **Change the Root password**
 
     passwd
-***
 
+**Reboot Recalbox**
+
+    reboot
+
+**Check the CPU Temperature**
+
+    cat /sys/class/thermal/thermal_zone0/temp  
+
+Then divide the result by 1000 to get the temperature in Celcius.
+***
 
 ##Files
 RPi specific configuration, like, the overscan settings, overclocking, default video mode etc...
