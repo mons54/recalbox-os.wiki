@@ -156,6 +156,7 @@ This is a project led by several members of the community to share all the Perip
 | ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) | :white_check_mark: | | 
 | Plugable Technologies USB-BT4LE | :white_check_mark: | | 
 | Sitecom CN-512 v1 001 | :white_check_mark: | | 
+| SoundBot SB340 | :white_check_mark: | | 
 | Trendnet TBW-102UB | :white_check_mark: | | 
 | Trendnet TBW-107UB | :white_check_mark: | 4.0.0-beta4 | latency problem detected 
 | Trust Ultra Small Bluetooth 2 USB Adapter 10m BT-2400p (15542) | :white_check_mark: | 4.0.0-beta | 
