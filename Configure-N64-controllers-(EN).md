@@ -1,3 +1,4 @@
+## RECALBOX V3.3.0 ONLY
 Mupen64plus is not auto-configured by recalbox as the other emulators. So you need to do it manually.  
  
 _For information : Your **Hotkey** button will be automatically assigned to the emulator exit function._
