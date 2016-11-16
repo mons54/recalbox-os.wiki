@@ -32,7 +32,7 @@ I strongly recommend the highest overclock, "*EXTREM*" setting on all my RPi1, w
 
 4) Extract recalbox.img.gz (gz is like zip, ie it's a compressed file)
 
-**Warning** : some browsers like Opera/Safari take the liberty to unzip the file by themself and badly rename them. If the file is more than 1GB, it is already unzipped.
+**Warning** : some browsers like Opera/Chrome/Safari take the liberty to unzip the file by themself and badly rename them. If the file is more than 1GB, it is already unzipped.
 
 5) Insert a usb key or a sdcard on your computer
 
