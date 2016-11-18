@@ -99,6 +99,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Themes hinzufügen | Add-emulationstation-themes-(DE)]]
 - [[Konsolenreihenfolge in EmulationStation ändern|Konsolenreihenfolge-in-EmulationStation-ändern-(DE)]]
 - [[RetroArch-Menü ändern um XBM-Menü-Treiber zu benutzen|RetroArch-Menü-ändern-um-XBM-Menü-Treiber-zu-benutzen-(DE)]]
+- [[Eigene Musik hinzufügen|Eigene-Musik-zu-EmulationStation-hinzufügen-(DE)]]
 
 ### Sonstiges
 - [[Dual-Boot einrichten: Raspbian / recalboxOS|Dual-Boot-einrichten:-Raspbian-/-recalboxOS-(DE)]]
