@@ -111,3 +111,4 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Kunstwerke schnell scrapen mit Fullscrape|Kunstwerke-schnell-scrapen-mit-Fullscrape-(DE)]]
 - [[Wie installiere ich eine ext4-share-Partition auf einem Mac|Wie-installiere-ich-eine-ext4-share-Partition-auf-einem-Mac-(DE)]]
 - [[Korrupte Partition debuggen|Korrupte-Partition-debuggen-(DE)]]
+- [[Kopiere ROMs vom PC auf die SD-Karte via USB-Stick (oder externe Festplatte)| Kopiere-ROMs-vom-PC-auf-die-SD-Karte-via-USB-Stick-(oder-externe-Festplatte)]]
