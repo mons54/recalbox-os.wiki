@@ -37,14 +37,13 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[N64 - Audio mais pas de vidéo (old 3.2.11)|N64---Audio-mais-pas-de-vidéo-(FR)]]
 - [[N64 - Pas de son avec prise jack |N64-pas-de-son-jack-(FR)]]
 - [[N64 - Retour sous Emulationstation (recalbox 3.3.x)|N64-retour-sous-ES-(FR)]]
-- [[Kodi dans recalbox|Kodi-dans-recalbox-(FR)]]
 - [[Créer une configuration custom par emulateur|Créer-une-configuration-custom-par-emulateur-(FR)]]
 
 #### Audio / Vidéo
 - [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
 - [[Connectez votre recalbox à un écran DVI |Connectez-votre-recalbox-à un écran DVI-(FR)]]
 - [[Réglage de la taille de l'image en utilisant l'overscan|Overscan-settings-(FR)]]
-- [[Kodi sur recalbox|Kodi-sur-recalbox-(FR)]]
+- [[Kodi dans recalbox|Kodi-dans-recalbox-(FR)]]
 - [[Utiliser une télécommande infrarouge|Utiliser-une-telecommande-infrarouge-(FR)]]
 - [[Guide complet sur la configuration video|Guide-complet-sur-la-configuration-video-(FR)]]   
 - [[Audio HiFiBerry|Audio-HiFiBerry-(FR)]]
