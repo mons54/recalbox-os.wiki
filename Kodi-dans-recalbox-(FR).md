@@ -28,4 +28,11 @@ Votre application Yatse est alors connectée :
 
 Si vous aimez Yatse, n'oubliez pas d'acheter le débloqueur d'application afin d'obtenir de nouvelles fonctionnalités et soutenir les développeurs.
 
- 
+ ## Pas de son sur la sortie Jack :
+
+Si vous avez configuré Kodi pour utiliser la sortie Jack (à la place de HDMI) et que vous n'obtenez aucun son, essayer d'ajouter ces variables de configuration dans le fichier `/boot/config.txt` : 
+```
+hdmi_ignore_edid_audio=1
+hdmi_force_edid_audio=0
+```
+Cela forcera Kodi à utiliser la sortie Jack.
