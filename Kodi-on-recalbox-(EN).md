@@ -76,3 +76,12 @@ The current default mapping is :
 - joystick2left: Left
 - joystick2right: Right
 - hotkey: nothing
+
+## No sound on Jack output :
+
+If you configured Kodi to use the Jack audio output but you get no sound at all, try to put these configuration variables in the `/boot/config.txt` file : 
+```
+hdmi_ignore_edid_audio=1
+hdmi_force_edid_audio=0
+```
+It will force the audio through the Jack output.
