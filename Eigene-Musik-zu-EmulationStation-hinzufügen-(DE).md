@@ -10,4 +10,4 @@ Wenn du deine eigene Musik in EmulationStation geniessen möchtest, so kannst du
   
 **5.** Füge nun deine `.ogg`-Datei  im Verzeichnis `\recalbox\share\music` ein.  
 
-**6.** Neutarten und fertig.
+**6.** Neustarten und fertig.
