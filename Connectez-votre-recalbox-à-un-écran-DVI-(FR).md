@@ -1,4 +1,4 @@
-Vous devez connecter votre recalbox sur un écran DVI mais vous obtenez un écran noir ?
+Vous devez connecter votre recalbox sur un écran DVI mais vous obtenez un écran noir ou une ligne rose sur le bord de l'écran ?
 
 Alors [[éditez le fichier config.txt|Editer-le-fichier-config.txt-(FR)]], et commentez la ligne   
 `hdmi_drive=2`  
