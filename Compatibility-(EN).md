@@ -86,7 +86,7 @@ This is a project led by several members of the community to share all the Perip
 | LIONCAST arcade fighting stick for PS2, PS3, PC | :white_check_mark: | | 
 | MadCatz Fightstick TE-S for PS3 | :white_check_mark: | 4.0.0-beta1 | All buttons including home and turbo functional.
 | MadCatz Fightstick Alpha PS4 | :white_check_mark: | 4.0.0-beta3 |
-| Mad Catz Arcade Fightstick Tournament Edition 2 | :white_check_mark: | 4.0.0-beta6 |
+| Mad Catz Arcade Fightstick Tournament Edition 2 PS3/PS4 | :white_check_mark: | 4.0.0-beta6 |
 | MAYFLASH XBOX 360 / PS3 / PC Arcade Fighting Stick V2 | :white_check_mark: | | 
 | Mayflash PS2 PS3 PC USB Universal Arcade Fighting Stick | :white_check_mark: | | 
 | Mortal Kombat - Edition Ultimate PS3 | :x: | | 
