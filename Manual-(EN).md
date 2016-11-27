@@ -85,7 +85,7 @@ As of 4.0.0, the internal bluetooth device is not supported by recalbox for conn
 
 In order to associate a _PS3 controller_, first connect the controller to the USB port and **wait 10 seconds**. After this you can now disconnect the controller and press the Home button to initiate the wireless connection.
 
-For asian copies of the PS3 DualShock 3 (such as GASIA or SHANWAN), you eill need to adust some settings. See [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
+For asian copies of the PS3 DualShock 3 (such as GASIA or SHANWAN), you will need to adust some settings. See [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
 
 If unsure about the power supply and power consumption of the devices attached, try to avoid charging the SixAxis on the RPi as this may cause stability issues. In this case plug the controller on the recalbox **only** to associate your controller with your recalbox.
 
