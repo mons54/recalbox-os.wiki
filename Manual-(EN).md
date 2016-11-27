@@ -81,12 +81,15 @@ Wired and wireless _PS3 Dualshock_ and _Xbox 360_ controllers are supported. Man
 **Note:** By default the PS3 controller is selected in the config. If you are using other controllers it may be necessary to de-select the PS3 controller, select the controller you are using, save the config & reboot. Find your controller below for more specifics. 
 
 #### <a name='ps3controllers'></a>1 - PS3 controllers
-You must have a bluetooth dongle to use a PS3 wireless controller.
-You cannot charge the sisaxis on the RPi, you must charge controllers directly on the usb power.  
-Plug the controller on the recalbox **only** to associate your controller with your recalbox.  
-In order to associate a _PS3 controller_, plug the controller on the recalbox and **wait 10 seconds**. You can now unplug the controller and press the Home button.
+As of 4.0.0, the internal bluetooth device is not supported by recalbox for connecting to PS3 controllers wirelessly. If you want to use a PS3 controller wirelessly, you must use a compatible bluetooth dongle.
 
-For asian copies of the PS3 dualshock 3 (aka GASIA or SHANWAN) see [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
+In order to associate a _PS3 controller_, first connect the controller to the USB port and **wait 10 seconds**. After this you can now disconnect the controller and press the Home button to initiate the wireless connection.
+
+For asian copies of the PS3 DualShock 3 (such as GASIA or SHANWAN), you eill need to adust some settings. See [[PS3 controllers drivers|PS3-controllers-drivers-(EN)]]
+
+If unsure about the power supply and power consumption of the devices attached, try to avoid charging the SixAxis on the RPi as this may cause stability issues. In this case plug the controller on the recalbox **only** to associate your controller with your recalbox.
+
+If you understand the parameters involved or want to try using the SixAxis over a USB connection, you need to disable the ps3 bluetooth driver in recalbox.conf by setting controllers.ps3.enabled=0
 
 Remember that the configuration of the controllers in recalbox is based on the SNES buttons assignment : 
 
