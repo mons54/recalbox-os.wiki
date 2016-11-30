@@ -3,7 +3,7 @@ Consigliamo di usare un programma per formattare come https://www.sdcard.org/dow
 
 1) Scarica il file recalboxOS.zip dall'ultima release dal repository github: https://github.com/digitalLumberjack/recalbox-os/releases
 
-2) unzipppa il file recalboxOS.zip, e copia tutti i file unzippati sulla tua scheda SD che hai già formattato.
+2) unzippa il file recalboxOS.zip, e copia tutti i file unzippati sulla tua scheda SD che hai già formattato.
 
 3) Accendi e fai partire il tuo RaspberryPi e installa la recalboxOS !
 
