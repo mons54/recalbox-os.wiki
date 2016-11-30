@@ -16,6 +16,8 @@ in
 Du verwendest ein bestehendes Retro-Konsolengehäuse (NES, N64 etc.) und willst den originalen Reset-Button verwenden, um ein Reset des aktuellen Spiels durchzuführen und nicht um die gesamte Hardware (Raspberry Pi etc.) neuzustarten.
 Das folgende Script zeigt, wie mit den GPIO-Pins 5 und 6 der Netzwerk-Befehl **RESET** an RetroArch gesendet wird, um so das Spiel zurückzusetzen:
 
+    #!/usr/bin/env python
+    
     import RPi.GPIO as GPIO
     import time
     import socket
