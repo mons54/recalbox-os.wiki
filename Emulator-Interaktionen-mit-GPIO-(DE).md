@@ -50,7 +50,7 @@ Die Pins vom Raspberry Pi können ebenfalls geändert werden.
   
 **NICHT VERGESSEN**: ***recalbox*** hat bereits integrierte Optionen um die Hardware via Druckknöpfe und GPIO-Pins zu starten, zurückzusetzen und herunterzufahren:  
   
-https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-%28EN%29    
+https://github.com/recalbox/recalbox-os/wiki/Start---Stop-Button-zu-deiner-recalbox-hinzufügen-%28DE%29  
   
 ##Befehle
 Die folgenden Befehle werden von RetroArch unterstützt:  
