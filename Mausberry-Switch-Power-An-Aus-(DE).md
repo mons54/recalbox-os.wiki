@@ -1,5 +1,5 @@
 #Einführung
-Mit Mausberry-Circuits kannst du deine ***recalbox*** ein- und ausschalten per Knopfdruck. Diese Art von Schaltkreis kann benutzt werden um z.B. den Original-Ein-Aus-Schalter, Reset-Taster sowie die Power-LED eines NES (Nintendo Entertainment System) zu benutzen. Natürlich können auch andere Taster / Schalter dazu benutzt werden.  
+Mit Mausberry-Circuits kannst du deine ***recalbox*** per Knopfdruck ein- und ausschalten. Diese Art von Schaltkreis kann benutzt werden um z.B. den Original-Ein-Aus-Schalter, Reset-Taster sowie die Power-LED eines NES (Nintendo Entertainment System) zu benutzen. Natürlich können auch andere Taster / Schalter dazu benutzt werden.  
   
 Eine Alternative zu den Mausberry-Circuits bietet der folgende Wiki-Artikel: https://github.com/recalbox/recalbox-os/wiki/Start---Stop-Button-zu-deiner-recalbox-hinzuf%C3%BCgen-%28DE%29  
     
