@@ -12,7 +12,9 @@ Le monnayeur comparateur fonctionne par comparaison entre la pièce insérée et
 Le monnayeur analyse la signature électronique de la pièce insérée et la compare avec la signature électronique de la pièce témoin. 
 Si la pièce insérée a une signature proche de la pièce témoin, la pièce est acceptée→ sinon la pièce est refusée.→
 Lorsqu'une pièce est acceptée, le monnayeur génère une impulsion électrique à destination Raspberry.
+
 Cette impulsion est reconnue par Recalbox (Touche Select) et un crédit de jeu est alors octroyé au joueur.
+
 Note : il est possible d'utiliser des jetons métalliques (« token ») à la place des pièces.
 
 Très simple à base de quatre fils:
