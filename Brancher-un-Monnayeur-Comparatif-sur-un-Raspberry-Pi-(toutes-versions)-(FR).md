@@ -57,7 +57,7 @@ https://www.amazon.fr/SODIAL-poles-distance-Bornier-250V/dp/B00I00OHHY/ref=pd_si
 
 5 - Câblage 
 
-/!\ N'hésitez surtout pas à tester votre carte AVANT de la raccorder à votre raspberry et monnayeur /!\
+/!\N'hésitez surtout pas à tester votre carte AVANT de la raccorder à votre raspberry et monnayeur/!\
 
 Le câblage du monnayeur avec un Raspberry Pi nécessite donc l' installation de ce "hack clavier" ENTRE le monnayeur ET le GPIO de votre Raspberry pi.
 
