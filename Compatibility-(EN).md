@@ -20,6 +20,7 @@ This is a project led by several members of the community to share all the Perip
 | Transcend Premium 300x class 10 | :x: | 
 | Verbatim Micro SDHC Card 32GB Class 10 | :x: | 
 | Lexar 633x UHC-i 16 GB | :x: |
+| PNY Elite microSDXC CARD 128GB | :white_check_mark: | v4.0 final |
 | Strontium 32GB MicroSDHC UHS-1 NITRO 466X Class 10 | :white_check_mark: |
 | Strontium 16GB MicroSDHC UHS-1 NITRO 433X Class 10 | :white_check_mark: |
 | SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: |
