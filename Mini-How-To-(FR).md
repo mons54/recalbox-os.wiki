@@ -61,7 +61,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Créer une configuration custom par emulateur|Créer-une-configuration-custom-par-emulateur-(FR)]]
 - [[Configurer des contrôleurs Juyao| Juyao-(FR)]]
 - [[3.3.0 - Configurez des contrôleurs sous N64 | Configuration-controleurs-n64-(FR)]]
-- [[Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) (FR)]]
+- [[Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) | Brancher un Monnayeur Comparatif sur un Raspberry Pi (toutes versions) (FR)]]
 
 #### Système
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
