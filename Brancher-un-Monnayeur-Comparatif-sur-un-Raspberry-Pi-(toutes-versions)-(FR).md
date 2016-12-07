@@ -18,12 +18,15 @@ Cette impulsion est reconnue par Recalbox (Touche Select) et un crédit de jeu e
 Note : il est possible d'utiliser des jetons métalliques (« token ») à la place des pièces.
 
 Très simple à base de quatre fils:
+
 . Rouge: +12V à brancher sur une alimentation 12V/1A.
  
 https://www.amazon.fr/noir-s%C3%A9curit%C3%A9-CCTV-alimentation-cam%C3%A9ra/dp/B00B0T5D5W/ref=sr_1_1?ie=UTF8&qid=1481099754&sr=8-1&keywords=Alimentation+12V%2F1A)
 
 . Blanc: Insert coin à brancher sur le gpio (ou controlleur USB), correspondant à la touche "Select" sous recalbox.
+
 . Noir: Masse à brancher sur le 0V de l'alimentation 12V/1A.
+
 . 2 Gris: Compteur (non utilisés ici)
 
 2 - Installation avec un Raspberry Pi 
