@@ -80,3 +80,5 @@ Se reporter à la documentation spécifique à votre modèle pour bien identifie
 • https://fr.wikipedia.org/wiki/Raspberry_Pi 
 
 • https://www.raspberrypi.org/
+
+![Photo](https://s3-eu-west-1.amazonaws.com/forums.recalbox.com/3d871d4c-f742-4bf7-93fc-0b805a49fce1.jpg)
