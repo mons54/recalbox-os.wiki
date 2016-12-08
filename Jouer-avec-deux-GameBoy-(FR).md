@@ -1,5 +1,20 @@
-Il est possible de jouer à deux joueurs avec deux GameBoy sur Recalbox.  
+Il est possible de jouer à deux joueurs avec deux GameBoy sur Recalbox. 2 méthodes pour y arriver 
 
+# La méthode "no edit"
+1. Allumer la recalbox
+2. Une fois sous EmulationStation, selectionner la game boy
+3. Dans la liste de jeux, se positionner sur le jeu voulu et appuyer sur SELECT
+4. Sélectionner "Editer les données du jeu"
+5. Emulateur: selectionner "libretro"/ Core selectionnez "TGBDUAL"/ Joueurs rentrez "2"
+6. Sauvegarder
+7. Lancer le jeu
+8. Quand le jeu démarre, aller dans le menu de RetroArch en faisant "HotKey+B"
+9. settings/configuration --> mettre "save configuration on" sur "ON"
+10. toujours dans le menu de RetroArch, quick menu/Options/Mettre "GB link enable (restart)" sur "enable"
+11. settings/configuration --> remettre "save configuration on" sur "OFF"
+
+
+# L'ancienne méthode, à la dure
 Editez le fichier [[recalbox.conf|recalbox.conf-(FR)]] pour remplacer l'émulateur GameBoy par `tgbdual`
 ```
 # ------------ I - EMULATORS CHOICES ----------- #
