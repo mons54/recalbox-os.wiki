@@ -31,8 +31,8 @@ Remount partition on read-write
 Go to the ```/boot/overlays``` directory and download the dtbo file 
 
 ```bash
-# cd /boot/overlays
-# wget  https://github.com/raspberrypi/firmware/raw/master/boot/overlays/dpi24.dtbo
+cd /boot/overlays
+wget  https://github.com/raspberrypi/firmware/raw/master/boot/overlays/dpi24.dtbo
 ```
 Now you can use the directive
 
