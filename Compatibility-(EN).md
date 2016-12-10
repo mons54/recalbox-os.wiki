@@ -62,7 +62,7 @@ This is a project led by several members of the community to share all the Perip
 | Saitek P880 | :white_check_mark: | | 
 | Slickblue(TM) Wireless Bluetooth Game Pad Controller For Sony Playstation 3 | :x: | | 
 | Snakebyte idroid:con (with bluetooth dongle) | :white_check_mark: | v3.3beta17 | 
-| Snakebyte blu:con (with bluetooth dongle) | :x: | | 
+| Snakebyte blu:con (with bluetooth dongle) | :x: | v4.0-rpi2-build15| 
 | Subsonic Bluetooth Controller PS3 | :white_check_mark: | | (gasia driver) see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 | Thrustmaster T-Wireless | :white_check_mark: | | 
 | VZTEC USB Double Shock Controller Game Pad Joystick VZ-GA6002 | :white_check_mark: | v4.0.0-beta3 | 
