@@ -42,7 +42,7 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 - 8BITDO pad collection : :white_check_mark: see [[8bitdo auf recalbox|8bitdo on recalbox (DE)]]
 - Xiaomi Controller : :white_check_mark: (muss nach jeder Trennung neu verbunden werden (Pairing))
 - Freebox Controller : :white_check_mark: (Analog Modus)
-- Snakebyte blu:con (mit Bluetooth Dongle):  :x: (v4.0-rpi2-build15)
+- Snakebyte blu:con (mit Bluetooth Dongle):  :x:
 
 ### Arcade Sticks
 - 8BITDO FC30 / NES30 Arcade Joystick (USB only) : :white_check_mark:
