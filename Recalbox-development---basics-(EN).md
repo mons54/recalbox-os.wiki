@@ -34,7 +34,7 @@ At the time of this writting, the Recalbox current development version is 4.1. U
 The lines above compile for the rpi2, but you can change it and get the list of available configs in configs/recalbox-*
 
 ```
-sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip default-jre imagemagick
+sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip default-jre imagemagick subversion 
 git clone https://github.com/recalbox/recalbox-buildroot.git
 cd recalbox-buildroot
 git checkout origin/rb-4.1.X
