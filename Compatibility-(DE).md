@@ -11,6 +11,7 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 - Transcend 8GB & 32GB Klasse 10 :white_check_mark:
 
 ### Spiele-Controller
+- PlayStation 2 SilverChest (PS2-WRC) (über PS2 zu USB Adapter) : :white_check_mark:
 - PlayStation 3 Sixaxis (mit Bluetooth Dongle) : :white_check_mark:
 - PlayStation 3 DualShock 3 (mit Bluetooth Dongle) : :white_check_mark:
 - PlayStation 3 ShanwWan Clone : :white_check_mark: siehe [[PS3 Controller|PS3-controllers-drivers-(DE)]] 
