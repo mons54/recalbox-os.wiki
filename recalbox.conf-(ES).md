@@ -16,7 +16,6 @@ Este archivo no se sobrescribe cuando actualizas la recalbox pero sí `/recalbox
 
 - **A - System Options** (opciones de sistema)
  - activar o desactivar el arranque de recalbox-manager
- - cambiar la pantalla de arranque (para arranques largos cuando /share está en un NAS)
  - cambiar el tema del menú emulationstation
  - ocultar Kodi en emulationstation
  - arrancar Kodi durante el arranque
