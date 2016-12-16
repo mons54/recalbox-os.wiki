@@ -31,7 +31,7 @@ sdtv_mode=2
 hdmi_ignore_hotplug=1
 ```
 
-Em seguida, edite [[recalbox.conf|recalbox.conf-(EN)]] e definir o _global.videomode_ para **defaul**:
+Em seguida, edite [[recalbox.conf|recalbox.conf-(EN)]] e definir o _global.videomode_ para **default**:
 ```
 global.videomode=default
 ```
