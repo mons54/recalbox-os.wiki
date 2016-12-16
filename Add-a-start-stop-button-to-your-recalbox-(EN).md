@@ -1,6 +1,6 @@
 You can add a Power button to start/stop your **recalbox** since 4.0 beta 3.  
 The button can either be a push button, aka _momentary switch_ or a ON/OFF button aka _latching switch_.  
-Note: Some GPIOs have built-in pull up resistors so it's best to use normally open (abbreviated NO) switches with these pins. 
+Note about the momentary switch: Some GPIOs have built-in pull up resistors so it's best to use normally open (abbreviated NO) switches with these pins. 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/switch/switch-battle.jpg)
 
 To wire the switch to the Raspberry Pi GPIO, just connect one pin to the **GPIO3** (the **fifth** gpio from top left), and an other to the ground on its right (the **sixth** gpio):  
