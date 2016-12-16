@@ -3,13 +3,30 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 
 ***
 ### SD-KARTEN
-- Samsung Evo MB-MP16D (UHS-I Grade 1 Klasse 10) :  :white_check_mark: 
-- Samsung Evo MB-MP32D (UHS-I Grade 1 Klasse 10) :  :white_check_mark:  
-- Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Klasse 10) :  :x: 
-- Sandisk Ultra Serie Klasse 10 :  :white_check_mark:  
-- Toshiba SD-C016UHS1 (UHS-I Grade 1 Klasse 10) :  :white_check_mark: 
-- Transcend Premium 300x Klasse 10 :  :x:  
-- Transcend 8GB & 32GB Klasse 10 :white_check_mark:
+| Marke | Serie | Modell | Speicher | Klasse | Typ | 	 | Version |
+| :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
+| ADATA | Premier | AUSDH32GUICL10-RA1 | 32GB | Class-10 | µSD | :x: | ??? |
+| Lexar | ----- | 633x (LSDMI16GBB1EU633R) | 16GB | Class-10 | µSD | :x: | ??? |
+| PNY | Elite | P-SDU128U185EL-GE | 128GB | Class-10 | µSD | :white_check_mark: | v4.0.0-final |
+| QUMOX | ----- | ----- | 64GB | Class-10 | µSD | :white_check_mark: | ??? |
+| Samsung | Evo | MB-MP16D | 16GB | Class-10 | µSD | :white_check_mark: | ??? |
+| Samsung | Evo | MB-MP32D | 32GB | Class-10 | µSD | :white_check_mark: | ??? |
+| Samsung | Evo | MB-MP16DA/EU | 16GB | Class-10 | µSD | :x: | ??? |
+| Samsung | Evo | MB-MP64DA/EU | 64GB | Class-10 | µSD | :white_check_mark: | v3.3-beta17 |
+| SanDisk | Extreme PLUS | SDSQXSG-016G-GN6MA | 16GB | Class-10 | µSD | :white_check_mark: | ??? |
+| SanDisk | Extreme PLUS | SDSQXSG-032G-GN6MA | 32GB | Class-10 | µSD | :white_check_mark: | ??? |
+| SanDisk | Ultra | SDSDQUA-008G-U46A | 8GB | Class-10 | µSD | :white_check_mark: | ??? |
+| SanDisk | Ultra | SDSQUNC-016G-GZFMA | 16GB | Class-10 | µSD | :white_check_mark: | ??? |
+| SanDisk | Ultra | SDSQUNC-032G-GZFMA | 32GB | Class-10 | µSD | :white_check_mark: | ??? |
+| SanDisk | Ultra | SDSQUNC-128G-GZFMA | 128GB | Class-10 | µSD | :white_check_mark: | ??? |
+| Strontium | Nitro | 433x (SRN16GTFU1C) | 16GB | Class-10 | µSD | :white_check_mark: | ??? |
+| Strontium | Nitro | 466x (SRN32GTFU1C) | 32GB | Class-10 | µSD | :white_check_mark: | ??? |
+| Toshiba | Professional | SD-C016UHS1BL5A | 16GB | Class-10 | µSD | :white_check_mark: | v4.0.0 |
+| Toshiba | Exceria | M302-EA | 16GB | Class-10 | µSD | :white_check_mark: | v4.0.0 |
+| Transcend | Premium | 300x | 16GB | Class-10 | µSD | :x: | ??? |
+| Transcend | Premium | 300x | 32GB | Class-10 | µSD | :x: | ??? |
+| Transcend | Premium | 400x | 32GB | Class-10 | µSD | :white_check_mark: | ??? |
+| Verbatim | ----- | VB-TFHC10-32G | 32GB | Class-10 | µSD | :x: | ??? |
 
 ### Spiele-Controller
 - PlayStation 2 SilverChest (über einfachen PS2 zu USB Adapter) : :white_check_mark:
