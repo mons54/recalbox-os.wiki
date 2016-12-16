@@ -9,7 +9,7 @@ Faça partição rw com o comando abaixo:
 `mount -o remount,rw /boot`    
     
 
-Em seguida, editar o arquivo [[/boot/config.txt|Edit-the-config.txt-file-(EN)]] e **comentar todas as linhas que comecem com `hdmi_`**, e adicionar um dos **sdtv_mode** suportados:
+Em seguida, editar o arquivo [[/boot/config.txt|Edit-the-config.txt-file-(EN)]] e **comente todas as linhas que comecem com `hdmi_`**, e adicione um dos **sdtv_mode** suportados:
 
 ```
 sdtv_mode=0    Normal NTSC   
@@ -18,9 +18,9 @@ sdtv_mode=2    Normal PAL
 sdtv_mode=3    Brazilian version of PAL – 525/60 rather than 625/50, different subcarrier
 ``` 
 
-e, finalmente, adicionar ``` hdmi_ignore_hotplug=1``` para forçar o adaptador
+e, finalmente, adicione ``` hdmi_ignore_hotplug=1``` para forçar o adaptador
 
-Se você estiver usando o Recalbox OS 4.0 ou superior, o arquivo de configuração é somente leitura. Você vai precisar usar **Noobs** para editar o arquivo de configuração:
+Se você estiver usando o Recalbox OS 4.0 ou superior, o arquivo de configuração deverá estar como **somente leitura**. Você vai precisar usar **Noobs** para editar o arquivo de configuração:
 
 Conecte um teclado usb e aperte Shift na inicialização para acessar o menu de recuperação. Em seguida, aperte "e" para entrar no menu de edição, e faça as alterações aqui. Você pode alternar o mapeamento da linguagem do teclado com a tecla "l" e "k". https://github.com/recalbox/recalbox-os/wiki/Edit-the-config.txt-file-(EN)
 
