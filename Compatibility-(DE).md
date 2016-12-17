@@ -26,7 +26,7 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 | Transcend | Premium | 300x | 16GB | Class-10 | :x: |
 | Transcend | Premium | 300x | 32GB | Class-10 | :x: |
 | Transcend | Premium | 400x | 32GB | Class-10 | :white_check_mark: |
-| Verbatim | ----- | VB-TFHC10-32G | 32GB | 10 | :x: |
+| Verbatim | ----- | VB-TFHC10-32G | 32GB | Class-10 | :x: |
 
 ### Spiele-Controller
 - PlayStation 2 SilverChest (über einfachen PS2 zu USB Adapter) : :white_check_mark:
