@@ -98,7 +98,7 @@ _, segacd_
 _, neogeo_
 _, mame_
 _, fba_
-_, fbalibretro_
+_, fba_libretro_
 _, ngp_
 _, gw_
 _, vectrex_
@@ -123,7 +123,7 @@ _, psx_
 * **megadrive / mastersystem / gamegear / sega32x / segacd / sg1000 :** genesisplusgx - picodrive  
 * **neogeo :** imame4all - fba  
 * **mame :** imame4all - mame2003
-* **fbalibretro :** fba  
+* **fba_libretro :** fba  
 * **ngp :** mednafen_ngp  
 * **gw :** gw  
 * **vectrex :** vecx  
