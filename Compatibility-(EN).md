@@ -6,6 +6,7 @@ This is a project led by several members of the community to share all the Perip
 ### SD CARDS
 | Device | Status | Last tested version |
 | :--------------: | :--------------: | :--------------: |
+| Kingston SDC10/32GBSP Micro SD SDHC/SDXC Class 10 UHS-I 32Go | :x: | 
 | Energizer 8GB Micro Sd Card Class 10 UHS-I | :white_check_mark: | 
 | QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I | :white_check_mark: | 
 | Samsung Evo MB-MP16D (UHS-I Grade 1 Class 10) | :white_check_mark: | 
