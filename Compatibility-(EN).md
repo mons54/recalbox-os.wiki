@@ -38,6 +38,7 @@ This is a project led by several members of the community to share all the Perip
 | CronusMAX Adapter (Xbox360 Out) | :white_check_mark: | v3.3beta17 | 
 | Freebox controller | :white_check_mark: | | analogique mode
 | iBuffalo SNES Classic USB Gamepad | :white_check_mark: | | The 2 Special Button "Turbo" and "Clear" works well
+| Konix PS3/PC | :white_check_mark: | | 
 | Logitech Rumblepad 2 USB | :white_check_mark: | | 
 | Logitech Cordless Rumblepad 2 (with 2.4GHz RF USB dongle) | :white_check_mark: | | 
 | Logitech Gamepad F310 (USB) | :white_check_mark: | | 
