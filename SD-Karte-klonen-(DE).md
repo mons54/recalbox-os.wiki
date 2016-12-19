@@ -1,5 +1,9 @@
 Um deine SD-Karte zu **klonen** und somit ein vollständiges **Backup** deiner ***recalbox*** zu erhalten, kannst du folgende Software-Anwendungen benutzen:  
-* **Windows**: [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/) (mit der READ Funktion)
+* **Windows**: [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/) (mit der READ Funktion), alternativ [HDD Raw Copy Tool](http://hddguru.com/software/HDD-Raw-Copy-Tool/) (erstellt komprimierte Images, portable Version verfügbar)
+
+Sollte Deine microSD - Karte nicht in ihrer vollen Größe erkannt und nur die erste Partition gesichert werden, versuche es mit einem Update der SD-card reader Treiber oder verwende einen externen USB - card reader.
+
+<br>
 * **MacOS X**: [ApplePi Baker]( http://www.tweaking4all.com/software/macosx-software/macosx-apple-pi-baker/)
 * **Linux**: Benutze den DD-Befehl in der Kommandozeile (Terminal). Mehr Informationen dazu findest du unten. 
 
