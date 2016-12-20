@@ -4,7 +4,7 @@ Le site internet [retroachievements.org](http://www.retroachievements.org) propo
 Cette fonctionnalité de challenge a été ajouté il y a peu à retroarch.
 
 ### **Création d'un compte** :  
-Vous devez [créer un compte](http://retroachievements.org/createaccount.php) sur le site [retroachievements.org](http://www.retroachivements.org).
+Vous devez [créer un compte](http://retroachievements.org/createaccount.php) sur le site [retroachievements.org](http://www.retroachievements.org).
 
 Noter votre pseudonyme (Username) et votre mot de passe (password) dans un coin car ils vont servir à configurer retroachivements dans retroarch.
 
