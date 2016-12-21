@@ -362,6 +362,8 @@ For example, if you copied the folder "Broken Sword 1" in the scummvm directory.
 
 Your game will appear in the frontend, and you will be able to change it's metadata if you want to display a good name. 
 
+You can quit the game and get Scummvm options by using the *Ctrl* + *F5* shortcut.
+
 ### <a name='network-screenshots'></a>D - Screenshots
 Press Hotkey + L1 in emulators to take a screenshot. The png file is saved in the "screenshots" directory, you can access on the network.  
 Share your best screenshots with us on http://blog.recalbox.com/forums/
