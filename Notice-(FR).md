@@ -337,6 +337,8 @@ Par exemple, si vous copiez le répertoire "Broken Sword 1" dans le dossier scum
 
 Votre jeu apparaîtra alors dans l'interface et vous pourrez alors modifier ses metadata si vous voulez afficher son vrai nom dans emulationstation.
 
+Vous pouvez quitter le jeu et obtenir le menu principal de Scummvm en utilisant le raccourci-clavier *Ctrl* + *F5*.
+
 ### <a name='network-screenshots'></a>D - Captures d’écran
 En appuyant sur Hotkey + L1 dans les émulateurs, vous pourrez faire une capture d’écran. Le fichier png est alors placé dans le dossier “screenshots”, accessible depuis le réseau. 
 N’hésitez pas à venir partager sur nos forums vos meilleurs scores et vos meilleurs shots !
@@ -359,7 +361,7 @@ Les manettes sont dorénavant supportées dans Kodi. Mais si vous préférez, vo
 Branchez la manette et attendez 10 secondes. Débranchez alors la manette, et appuyez sur le bouton HOME.
 
 - La manette PS3 semble morte
-Il faut réinitialiser la manette. Utilisez un trombone pour appuyer sur le bouton situé derrière la manette, à l'intérieur du petit trou, à droite de la visse du milieu. 
+Il faut réinitialiser la manette. Utilisez un trombone pour appuyer sur le bouton situé derrière la manette, à l'intérieur du petit trou, à droite de la vis du milieu. 
 
 ### <a name='trouble-other'></a>B - Autres problèmes
 
