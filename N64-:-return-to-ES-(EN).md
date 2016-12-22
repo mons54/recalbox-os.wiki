@@ -1,7 +1,7 @@
 Mupen64plus is not auto-configured by recalbox as the other emulators. So you need to do it manually.  
 
 The N64 video mode is set in your [recalbox.conf file](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29).   
-By default, we are using the video mode : `n64.videomode=DMT 9 HDMI`   
+By default, we are using the video mode : `n64.videomode=DMT 4 HDMI`   
 
 This mode display a resolution of **800x600**.   
 We defined this resolution by default, because RPI2 can't emulate N64 at a higher resolution with a good framerate.   
@@ -63,7 +63,7 @@ Group CEA has 5 modes:
 ```
 
 I'll edit my [recalbox.conf file](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29) like this :   
-- video mode by default : `n64.videomode=DMT 9 HDMI`   
+- video mode by default : `n64.videomode=DMT 4 HDMI`   
 - new video mode : `n64.videomode=CEA 1 HDMI`  
 
 ###Particular case : CRT screen  
