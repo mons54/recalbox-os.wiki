@@ -5,7 +5,7 @@ By default, we are using the video mode : `n64.videomode=DMT 4 HDMI`
 
 This mode display a resolution of **640x480**.   
 We defined this resolution by default, because RPI2 can't emulate N64 at a higher resolution with a good framerate.   
-So **800x600** is the **resolution max** to use on recalbox.   
+So **640x480** is the **resolution max** to use on recalbox.   
 
 But, every screens don't have the same video mode compatibility.   
 So, when you try to start a N64 game, you may have a black screen with a return to Emulationstation.   
