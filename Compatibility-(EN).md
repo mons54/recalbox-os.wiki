@@ -4,27 +4,27 @@ This is a project led by several members of the community to share all the Perip
 
 ***
 ### SD CARDS
-| Device | Status | Last tested version | Actual GB |
-| :--------------: | :--------------: | :--------------: |
-| Kingston SDC10/32GBSP Micro SD SDHC/SDXC Class 10 UHS-I 32Go | :x: | :x: |
-| Energizer 8GB Micro Sd Card Class 10 UHS-I | :white_check_mark: | :x: |
-| QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I | :white_check_mark: | :x: |
-| Samsung Evo MB-MP16D (UHS-I Grade 1 Class 10) | :white_check_mark: | :x: |
-| Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) | :x: | :x: |
-| Adata Premier 32GB microSDHC Card (UHS-I Class 10) | :x: | :x: |
-| Samsung Evo MB-MP32D (UHS-I Grade 1 Class 10) | :white_check_mark: |:x: | 
-| Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :white_check_mark: | v3.3beta17 | :x: |
-| SanDisk Ultra Series class 10 | :white_check_mark: | :x: |
-| SanDisk Extreme Plus microSDHC | :white_check_mark: | :x: |
-| Transcend 8GB & 32GB class 10 | :white_check_mark: | :x: |
-| Transcend 32GB (TS32GUSDU1PE) UHS-1 Class 10| :white_check_mark: | :x: |
-| Transcend Premium 300x class 10 | :x: | :x: |
-| Verbatim Micro SDHC Card 32GB Class 10 | :x: | :x: | 
-| Lexar 633x UHC-i 16 GB | :x: | :x: |
-| PNY Elite microSDXC CARD 128GB | :white_check_mark: | v4.0 final | 106gb |
-| Strontium 32GB MicroSDHC UHS-1 NITRO 466X Class 10 | :white_check_mark: | :x: |
-| Strontium 16GB MicroSDHC UHS-1 NITRO 433X Class 10 | :white_check_mark: | :x: |
-| SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: | :x: |
+| Device | Status | Last tested version | Actual GB |  
+| :--------------: | :--------------: | :--------------: |  
+| Kingston SDC10/32GBSP Micro SD SDHC/SDXC Class 10 UHS-I 32Go | :x: | :x: |  
+| Energizer 8GB Micro Sd Card Class 10 UHS-I | :white_check_mark: | :x: |  
+| QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I | :white_check_mark: | :x: |  
+| Samsung Evo MB-MP16D (UHS-I Grade 1 Class 10) | :white_check_mark: | :x: |  
+| Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) | :x: | :x: |  
+| Adata Premier 32GB microSDHC Card (UHS-I Class 10) | :x: | :x: |  
+| Samsung Evo MB-MP32D (UHS-I Grade 1 Class 10) | :white_check_mark: |:x: |   
+| Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :white_check_mark: | v3.3beta17 | :x: |  
+| SanDisk Ultra Series class 10 | :white_check_mark: | :x: |  
+| SanDisk Extreme Plus microSDHC | :white_check_mark: | :x: |  
+| Transcend 8GB & 32GB class 10 | :white_check_mark: | :x: |  
+| Transcend 32GB (TS32GUSDU1PE) UHS-1 Class 10| :white_check_mark: | :x: |  
+| Transcend Premium 300x class 10 | :x: | :x: |  
+| Verbatim Micro SDHC Card 32GB Class 10 | :x: | :x: |   
+| Lexar 633x UHC-i 16 GB | :x: | :x: |  
+| PNY Elite microSDXC CARD 128GB | :white_check_mark: | v4.0 final | 106gb |  
+| Strontium 32GB MicroSDHC UHS-1 NITRO 466X Class 10 | :white_check_mark: | :x: |  
+| Strontium 16GB MicroSDHC UHS-1 NITRO 433X Class 10 | :white_check_mark: | :x: |  
+| SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: | :x: |  
 
 
 ### Pad Controller
