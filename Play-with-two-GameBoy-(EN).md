@@ -13,7 +13,7 @@ gbc.ratio=custom
 ```
 Save, then restart your Recabox.
 
-Launch a GameBoy game, like Ballon Kid for instance. Open the Retroarch menu with the Hotkey button and the B button. Cahnge the following parameters:
+Launch a GameBoy game, like Ballon Kid for instance. Open the Retroarch menu with the Hotkey button and the B button. Change the following parameters:
 ```
 Setting / Configuration / Save Configuration On Exit : ON
 Quick menu / Core Options / GB Link Enable (restart) : enabled
