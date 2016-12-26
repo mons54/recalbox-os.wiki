@@ -1,5 +1,5 @@
 So here we are. You want to compile the recalboxOS. Maybe you even want to add you own components to the OS.
-Be sure you understand the different projects composing the recalboxOS : [[recalboxOS detailled|recalboxOS-detailled-(EN)]]
+Be sure you understand the different projects composing the recalboxOS : [[recalboxOS detailled|recalboxOS-detailed-(EN)]]
 
 The following will show you how to compile the projects, and create the recalboxOS sd card manually. If you just want to play, jump to [[Installation|Installation-(EN)]].
 
