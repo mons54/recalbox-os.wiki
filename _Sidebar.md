@@ -4,7 +4,7 @@
 - [[Manual|Manual-(EN)]]
 - [[recalbox.conf|recalbox.conf-(EN)]]
 - [[Emulators|Emulators-(EN)]]
-- [[recalboxOS detailled|recalboxOS-detailed-(EN)]]
+- [[recalboxOS detailed|recalboxOS-detailed-(EN)]]
 - [[Compilation & Modifications|Compilation-&-Modifications-(EN)]]
 - [[Development - basics|Recalbox-development---basics-(EN)]]
 - [[Releases|Releases-(EN)]]
