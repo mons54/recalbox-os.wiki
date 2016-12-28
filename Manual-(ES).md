@@ -267,17 +267,17 @@ Durante el juego, puedes ejecutar los comandos especiales.
 
 Pulsa **Hotkey** en el mando y uno de los siguientes botones:
 
-Y → Guardar instantánea
-X → Cargar instantánea
-Start → Salir
+Y → Guardar instantánea  
+X → Cargar instantánea  
+Start → Salir  
 B → Menú  
-Arriba → Ranura de instantánea anterior
-Abajo → Siguiente ranura de instantánea
-L1 → Captura de pantalla
-Derecha → Acelerar el juego
-Izquierda → Rebobinar (si se ha activado)
-R2 → Siguiente filtro
-L2 → Filtro anterior
+Arriba → Ranura de instantánea anterior  
+Abajo → Siguiente ranura de instantánea  
+L1 → Captura de pantalla  
+Derecha → Acelerar el juego  
+Izquierda → Rebobinar (si se ha activado)  
+R2 → Siguiente filtro  
+L2 → Filtro anterior  
 
 En FBA y MAME, pulsa Select para añadir un crédito.
 En MAME, si tu Hotkey es Select, tendrás que salir con R1 + Start (para poder añadir créditos con Select)
