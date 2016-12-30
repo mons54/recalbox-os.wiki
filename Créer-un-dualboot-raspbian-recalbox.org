@@ -12,7 +12,7 @@ Zhitom a partagé son expérience pour créer un dualboot avec raspbian et recal
 Par défaut, le timing  de la fenêtre pour la sélection de l’OS est de dix secondes et passé ce temps, le système lancera automatiquement le dernier os préalablement démarré.
 
 
-/Pour information : /
+/Pour information :/
 
 /lors de l'installation d'un dual boot sur une carte µsd de 16Go, la répartition de l'espace libre par défaut est la suivante: 4,1Go pour raspbian et 3Go pour recalbox./
 
