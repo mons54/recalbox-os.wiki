@@ -1,30 +1,31 @@
 
 This is a project led by several members of the community to share all the Peripherals that work "plug and play", and peripherals that do not work.  
-**Feel free to add or edit this page to create a compatibility database for recalboxOS !**
+**Feel free to add or edit this page to create a compatibility database for RecalboxOS !**
 
 ***
 ### SD CARDS
 | Device | Status | Last tested version | Actual GB |  
 | :--------------: | :--------------: | :--------------: | :--------------: |  
-| Kingston SDC10/32GBSP Micro SD SDHC/SDXC Class 10 UHS-I 32Go | :x: |     
-| Energizer 8GB Micro Sd Card Class 10 UHS-I | :white_check_mark: |     
+| Adata Premier 32GB microSDHC Card (UHS-I Class 10) | :x: |     
+| Energizer 8GB Micro Sd Card Class 10 UHS-I | :white_check_mark: |  
+| Kingston SDC10/32GBSP Micro SD SDHC/SDXC Class 10 UHS-I 32Go | :x: |  
+| Kingston MicroSD (Class 4) - 8GB | :white_check_mark: | Recalbox 4/RPi 2B| 7,21GB / 4GB free for games
+| Lexar 633x UHC-i 16 GB | :x: | 
+| PNY Elite microSDXC CARD 128GB | :white_check_mark: | v4.0 final | 106gb |     
 | QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I | :white_check_mark: |   
 | Samsung Evo MB-MP16D (UHS-I Grade 1 Class 10) | :white_check_mark: |     
-| Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) | :x: |     
-| Adata Premier 32GB microSDHC Card (UHS-I Class 10) | :x: |    
+| Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) | :x: |
 | Samsung Evo MB-MP32D (UHS-I Grade 1 Class 10) | :white_check_mark: |        
-| Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :white_check_mark: | v3.3beta17 |       
+| Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :white_check_mark: | v3.3beta17 |  
+| SanDisk Extreme Plus microSDHC | :white_check_mark: |   
+| SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: | 
 | SanDisk Ultra Series class 10 | :white_check_mark: |     
-| SanDisk Extreme Plus microSDHC | :white_check_mark: |     
 | Transcend 8GB & 32GB class 10 | :white_check_mark: |    
 | Transcend 32GB (TS32GUSDU1PE) UHS-1 Class 10| :white_check_mark: |     
 | Transcend Premium 300x class 10 | :x: |     
-| Verbatim Micro SDHC Card 32GB Class 10 | :x: |     
-| Lexar 633x UHC-i 16 GB | :x: |    
-| PNY Elite microSDXC CARD 128GB | :white_check_mark: | v4.0 final | 106gb |    
+| Verbatim Micro SDHC Card 32GB Class 10 | :x: |           
 | Strontium 32GB MicroSDHC UHS-1 NITRO 466X Class 10 | :white_check_mark: |    
-| Strontium 16GB MicroSDHC UHS-1 NITRO 433X Class 10 | :white_check_mark: |    
-| SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: |    
+| Strontium 16GB MicroSDHC UHS-1 NITRO 433X Class 10 | :white_check_mark: |      
 
 
 ### Pad Controller
@@ -65,6 +66,7 @@ This is a project led by several members of the community to share all the Perip
 | Slickblue(TM) Wireless Bluetooth Game Pad Controller For Sony Playstation 3 | :x: | | 
 | Snakebyte idroid:con (with bluetooth dongle) | :white_check_mark: | v3.3beta17 | 
 | Snakebyte blu:con (with bluetooth dongle) | :x: | v4.0-rpi2-build15| 
+| Speedlink Strike FX - PS3 (USB cable) | :x: | v4.0.0 - rpi2B| 
 | Subsonic Bluetooth Controller PS3 | :white_check_mark: | | (gasia driver) see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 | Thrustmaster T-Wireless | :white_check_mark: | | 
 | VZTEC USB Double Shock Controller Game Pad Joystick VZ-GA6002 | :white_check_mark: | v4.0.0-beta3 | 
@@ -139,7 +141,8 @@ This is a project led by several members of the community to share all the Perip
 | BCM2046B1 | :white_check_mark: | | 
 | Belkin Mini Bluetooth v4.0 Adapter | :white_check_mark: | | 
 | BigTec BIG121 | :x: | | 
-| Billionton USBBT02-B-DX | :x: | | 
+| Billionton USBBT02-B-DX | :white_check_mark: | | 
+| Cambridge Silicon Radio ‪Bluetooth | :white_check_mark: |v4.0.0 - rpi2B| 
 | CLiPtec USB Bluetooth Dongle Ver. 4.0 + EDR RZB939 | :white_check_mark: | | 
 | CSL - V4.0 USB nano Adaptateur Bluetooth avec DEL Class 4.0 | :white_check_mark: | | 
 | CSR Ltd Bluetooth Dongle (HCI mode) | :x: | | 
@@ -188,7 +191,7 @@ This is a project led by several members of the community to share all the Perip
 | Tenda W311Ma Wireless N150 Mini High Gain USB Adapter | :white_check_mark: | |
 | TP-LINK TL-WN822N 300Mbps High Gain Wireless USB Adapter | :white_check_mark: | v4.0.0-dev |
 | TP-LINK TL-WN823N 300Mbps Wireless Mini USB Adapter | :white_check_mark: | |
-| TP-Link TL-WN722N High Gain Wireless USB Adapter | :x: | |
+| TP-Link TL-WN722N High Gain Wireless USB Adapter | :white_check_mark: |v4.0.0 - rpi2B |
 | TP-Link TL-WN725N Nano WiFi N 150 Mbps | :x: | |
 | Wi-key 150 | :white_check_mark: | |
 | Wi-Pi Wifi Dongle | :white_check_mark: | |
