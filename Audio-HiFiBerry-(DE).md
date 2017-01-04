@@ -8,7 +8,7 @@ Um dem Raspberry Pi ein hochwertiges Audiosignal zu entnehmen, kann eine HiFiBer
 - DAC+ Pro
 
 **Raspberry Pi A und B**
-- DAC Standard version with RCA connectors
+- DAC Standard Version mit RCA Anschlüssen
 
 Die Eigenschaften der verschiedenen Versionen können unter **[hifiberry.com](http://www.hifiberry.com)** nachgeschaut werden.
 Die DAC+ Boards können ohne weiteren Aufwand direkt auf die GPIO Pins gesteckt werden. Diejenigen Pins, die nicht vom DAC+ benötigt werden, können weiterhin für andere Anwendungen benutzt werden. Dazu müssen auf dem DAC+ Board weitere Header angelötet werden. In der Abbildung unten ist ersichtlich welche GPIOs benötigt werden.
