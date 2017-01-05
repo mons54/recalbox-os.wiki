@@ -51,7 +51,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Tastatureingaben via GPIO|Tastatureingaben-via-GPIO-(DE)]]
 - [[Spiele mit deinen Original-Controllern mit DB9|DB9-Controller-(DE)]]
 - [[Spiele mit deinen Original-Controllern mit Gamecon|Gamecon-Controller-(DE)]]
-- [[Spiel emit deinem Smartphone mit Virtual Gamepads|Virtual-Gamepads-(DE)]]
+- [[Spiele mit deinem Smartphone mit Virtual Gamepads|Virtual-Gamepads-(DE)]]
 - [[Xin-mo Konfiguration|Xin-mo-(DE)]]
 - [[Konfiguriere N64 Controller|Konfiguriere-N64-Controller-(DE)]]
 - [[Erzeuge individuell angepasste Konfigurationen und Eingänge für Emulatoren|Wie-man-individuelle-Konfigurationen-für-Emulatoren-benutzt-(DE)]]
