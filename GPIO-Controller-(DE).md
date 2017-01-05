@@ -17,7 +17,7 @@ Mit Ⓡ _= Rechter Auslöser = TR_, Ⓛ _= Linker Auslöser = TL_ and Ⓗ _= Hot
   
 Wenn du ein RPi B+, RPi 2 oder ein RPi 3 benutzt, musst du die Knöpfe und den Joystick nach folgendem Schema verdrahten:  
   
-![rpi2 pinout](https://www.dropbox.com/s/cxxl8fghke7xo4j/mk_joystick_arcade_GPIOsb%2B-hk-V2.jpg?raw=1)  
+![rpi2 pinout](https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/GpioControllerPinout.PNG)  
   
 Die Knöpfe kannst du **direkt auf Ground (GND)** verdrahten, da der Treiber _gpio internal pullups_ aktiviert. Das bedeutet, die GPIO-Eingänge haben den Logiklevel **High** und werden bei Knopfdruck auf GND zum Logiklevel **Low** gezogen.  
   
