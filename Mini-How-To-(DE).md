@@ -55,7 +55,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Xin-mo Konfiguration|Xin-mo-(DE)]]
 - [[Konfiguriere N64 Controller|Konfiguriere-N64-Controller-(DE)]]
 - [[Erzeuge individuell angepasste Konfigurationen und Eingänge für Emulatoren|Wie-man-individuelle-Konfigurationen-für-Emulatoren-benutzt-(DE)]]
-- [[Benutze dein XArcade Gerät|XArcade-Konfiguration-(DE)]]
+- [[Benutze dein X-Arcade Gerät|XArcade-Konfiguration-(DE)]]
 - [[Einrichten von recalbox für USB Tastatur-Encoder|Tastatur-Encoder-Konfiguration-(DE))]]
 - [[Juyao Controller Konfiguration|Juyao-(DE)]]
 
