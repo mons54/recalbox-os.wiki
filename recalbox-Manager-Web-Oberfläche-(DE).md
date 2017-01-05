@@ -2,7 +2,7 @@ Eine Neuerung seit ***recalbox*** 3.3-beta12 ist ein Web-Interface um auf die **
   
 Dieses Interface wurde entwickelt um es allen Benutzern (ob Anfänger oder Profi) zu ermöglichen, ihre eigene ***recalbox*** auf eine sehr einfache Art und Weise zu verwalten.
 
-##Wie benutzt du das ***recalbox*** Web-Interface:  
+##Wie benutzt du den ***recalbox*** Web-Manager:  
 
 * Öffne den Internet-Browser deiner Wahl
 * Öffne danach die folgende Seite: `http://[IP-Adresse-Deiner-Recalbox]`
