@@ -4,14 +4,6 @@
 
 Il suffit de créer un fichier eboot contenant vos images iso,bin, img via le logiciel gratuit psx2psp.
 
-**Vérifier que le fichier es_system.cfg uniquement sous version 3.x.x**
-
-Via le terminal rendez vous vers `/root/.emultationstation/es_system.cfg `
-
-Editez-le vérifier que les extensions .pbp .PBP sont présentes
-
-`<extension>.img .IMG .pbp .PBP .bin .BIN .cue .CUE .iso .ISO</extension>`
-
 
 **Création du fichier eboot**
 
