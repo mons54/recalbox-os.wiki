@@ -26,7 +26,7 @@ I strongly recommend the highest overclock, "*EXTREM*" setting on all my RPi1, w
 # Burn on a sdcard or an usb key from an image file
 1) Download http://recalbox.remix.free.fr/bin/Win32DiskImager-0.9.5-binary.zip
 
-2) Download an image on http://recalbox.remix.free.fr
+2) Download an image in .img format once available
 
 3) unzip Win32DiskImager-0.9.5-binary.zip and run Win32DiskImager.exe
 
