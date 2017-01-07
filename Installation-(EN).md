@@ -24,7 +24,7 @@ If you are on a RPi 1 model B or B+, you should **really** overclock your RPi to
 I strongly recommend the highest overclock, "*EXTREM*" setting on all my RPi1, which may void your warranty but is unbelievably smoother in games than any other configuration.
 
 # Burn on a sdcard or an usb key from an image file
-1) Download http://recalbox.remix.free.fr/bin/Win32DiskImager-0.9.5-binary.zip
+1) Download Win32DiskImager from https://sourceforge.net/projects/win32diskimager/files/latest/download
 
 2) Download an image in .img format once available
 
