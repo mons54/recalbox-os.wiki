@@ -128,7 +128,7 @@ This is a project led by several members of the community to share all the Perip
 |[Juyao](http://www.juyao999.com/h-pd-65-0_304_12_-1.html)| :white_check_mark: | 4.0.0 | Need usbhid (need test for 4.1.0)|
 | [ZERO-DELAY-PCBA](https://www.focusattack.com/ps3-pc-zero-delay-usb-encoder-pcb-japan-style-controls/) | :white_check_mark: | 4.0.2 | commandé [ici](http://www.banggood.com/Game-DIY-Arcade-Set-Kits-Replacement-Parts-USB-Encoder-to-PC-Joystick-and-Buttons-p-1039974.html) |
 | DragonRise | :white_check_mark: | 4.0.5 | Out of box |
-| XCSOURCE 2 Joueurs Encodeur USB| :white_check_mark: | 4.0.0 | need USBHID quick |   
+| [XCSOURCE 2 Joueurs Encodeur USB](https://www.amazon.fr/XCSOURCE-Joueurs-Encodeur-Manette-AC491/dp/B01LAUYMQ6?tag=httpwwwrecalb-21)| :white_check_mark: | 4.0.0 | need USBHID quick |   
    
 
 ### KEYBOARD ENCODER USB
