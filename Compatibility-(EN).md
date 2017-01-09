@@ -19,6 +19,7 @@ This is a project led by several members of the community to share all the Perip
 | Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :white_check_mark: | v3.3beta17 |  
 | SanDisk Extreme Plus microSDHC | :white_check_mark: |   
 | SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: | 
+| SanDisk Ultra Plus 64GB UHS-1 Class 10 | :white_check_mark: |    
 | SanDisk Ultra Series class 10 | :white_check_mark: |     
 | Transcend 8GB & 32GB class 10 | :white_check_mark: |    
 | Transcend 32GB (TS32GUSDU1PE) UHS-1 Class 10| :white_check_mark: |     
@@ -26,7 +27,7 @@ This is a project led by several members of the community to share all the Perip
 | Verbatim Micro SDHC Card 32GB Class 10 | :x: |           
 | Strontium 32GB MicroSDHC UHS-1 NITRO 466X Class 10 | :white_check_mark: |    
 | Strontium 16GB MicroSDHC UHS-1 NITRO 433X Class 10 | :white_check_mark: |      
-| SanDisk Ultra Plus 64GB UHS-1 Class 10 | :white_check_mark: |      
+  
 
 ### Pad Controller
 | Device | Status | Last tested version | Comment
