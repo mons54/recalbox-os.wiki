@@ -1,6 +1,6 @@
 ***recalboxOS*** beinhaltet den [mk_arcade_joystick_gpio](https://github.com/digitalLumberjack/mk_arcade_joystick_rpi) - Treiber, durch welchen du Controller direkt an die GPIO-Pins anschliessen kannst.  
   
-Wenn du also ein **Bartop**, **Arcade-Machine** oder eine **portable Gamekonsole** machen willst, brauchst du keine USB-Controller um zu spielen. Du kannst die Steuerelemente direkt an die GPIO-Pins anschliessen.  
+Wenn du also einen **Bartop**, eine **Arcade-Machine**, oder eine **portable Gamekonsole** bauen willst, brauchst du keine USB-Controller, um zu spielen. Du kannst die Steuerelemente direkt an die GPIO-Pins anschliessen.  
   
 Der Treiber kann bis zu **2 Controller** verwalten, welche je aus einem **4-Wege-Joystick** und **9 Knöpfen** bestehen.  
   
@@ -28,4 +28,4 @@ Damit deine GPIO-Controller auch ordungsgemäss funktionieren, musst du deinen T
   
  `controllers.gpio.enabled=1`  
   
-Und schon hast du es geschafft! Die GPIO-Controller sind in den Systemen sowie im Front-End bereits Out-Of-The-Box konfiguriert.
+Und schon hast du es geschafft! Die GPIO-Controller sind in den Systemen, sowie im Front-End bereits Out-Of-The-Box konfiguriert.
