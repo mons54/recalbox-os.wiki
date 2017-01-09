@@ -26,7 +26,7 @@ This is a project led by several members of the community to share all the Perip
 | Verbatim Micro SDHC Card 32GB Class 10 | :x: |           
 | Strontium 32GB MicroSDHC UHS-1 NITRO 466X Class 10 | :white_check_mark: |    
 | Strontium 16GB MicroSDHC UHS-1 NITRO 433X Class 10 | :white_check_mark: |      
-
+| SanDisk Ultra Plus 64GB UHS-1 Class 10 | :white_check_mark: |      
 
 ### Pad Controller
 | Device | Status | Last tested version | Comment
