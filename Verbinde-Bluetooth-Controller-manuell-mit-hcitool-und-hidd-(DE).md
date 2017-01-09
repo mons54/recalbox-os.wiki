@@ -8,11 +8,11 @@ Du kannst einen Bluetooth Controller auch manuell verbinden, anstatt ihn durch d
   
 `hcitool scan`  
   
-**3.** Das gibt die die MAC-Adresse deines Controllers zurück, was ungefähr so aussieht:  
+**3.** Das gibt dir die MAC-Adresse deines Controllers zurück, was ungefähr so aussieht:  
   
 `aa:bb:cc:dd:ee:ff               Name:Bluetooth HID`  
   
-**4.** Stelle danach die Verbindung zu deinem Controller her:  
+**4.** Stelle danach die Verbindung zu deinem Controller mit folgendem Befehl her:  
   
 `hidd --connect aa:bb:cc:dd:ee:ff`  
   
