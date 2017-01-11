@@ -4,7 +4,7 @@ Gewisse X-Arcade Controller werden ab ***recalbox*** v4.0.0 unterstützt. Die fo
 * X-Arcade Dual Joystick
 
 ##_recalbox_-Konfiguration
-Damit dein X-Arcace Controller funktioniert, musst du die **recalbox.conf**-Datei editieren und folgende Zeile wie folgt ändern:  
+Damit dein X-Arcade Controller funktioniert, musst du die **recalbox.conf**-Datei editieren und folgende Zeile wie folgt ändern:  
   
     controllers.xarcade.enabled=1  
   
