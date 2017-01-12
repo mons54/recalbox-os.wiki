@@ -8,9 +8,9 @@ _**The system won't format your device, only create new files on it.**_
 # Optionnal : Sync your USB key with your SD
 Recalbox can manually synchronize your USB key with your SD. This step is optional but must be done before setting your storage device to your USB key. Here are the steps :
 
-1. Start your Recalbox
-2. Plugin the USB key whenever you want
-3. SSH to your pi, or open a terminal on it
+1. Start your Recalbox.
+2. Plugin the USB key whenever you want.
+3. SSH to your pi, or open a terminal on it. ([Root access on terminal](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-(EN)))
 4. `cd /recalbox/scripts`
 5. `./recalbox-sync.sh list` will show the available devices. For example :
 ```
