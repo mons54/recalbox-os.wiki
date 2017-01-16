@@ -13,7 +13,7 @@ Then you will have a choice :
 ### A - recalbox-buildroot
 To compile recalbox buildroot, install following dependencies :
 ```
-sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip default-jre imagemagick subversion
+sudo apt-get install build-essential git libncurses5-dev qt5-default qttools5-dev-tools mercurial libdbus-glib-1-dev texinfo zip default-jre imagemagick subversion bc
 ```
 On a Ubuntu 16.04 fresh install, you'll need these dependencies : 
 
