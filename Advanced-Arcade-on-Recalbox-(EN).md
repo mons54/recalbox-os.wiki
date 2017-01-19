@@ -33,25 +33,28 @@ _Recalbox (all versions)_
  * ·Parents 560/560
  * ·Clones 990/990
  * ·Others 690/690
- * ·BIOS 1/1
- * _(If one game doesn't work on romset 0.37b5, you can try the romset mame 0.81 version)_
-* _roms folder :_ mame
+ * ·BIOS: 1
+ *  Samples: 35
+ *  CHDs: 0
+* _roms folder:_ mame
 * You can find the list of compatible games in your recalbox at  [/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all_gamelist.txt)
 * You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/mame/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/mame/clrmamepro/imame4all.dat)
+* If a game doesn't work with imame4all (MAME 0.37b5 romsets), you can try `lr-mame2003`with a MAME 0.78 ROM set
 
 #### lr-mame2003
 _Recalbox (since v3.3.0-beta-11)_
 * lr-mame2003 is more recent mame emulator than imame4all. It brings new games compatibility and is only available on RPI2
 * It uses the mame romset version : **0.78** (December 2003)
- * Size : 8.09GB
- * Romsets emulated : 4 705 (includes clones etc...)
+ * Romsets emulated : 4,705
  * Active Sets 4705/4705
  * ·Parents 1042/1042
  * ·Clones 2039/2039
  * ·Others 1624/1624
- * ·BIOS 1/1
-* _roms folder :_ mame
-* You can find the list of compatible games in your recalbox at _(coming soon)_
+ * ·BIOS: 15
+ *  Samples: 56
+ *  CHDs: 56
+* _roms folder:_mame
+* You can find the list of compatible games in your recalbox at (coming soon)_
 * You can find the .dat file with rom checksum for clrmamepro at [/recalbox/recalbox-os/master/wiki/dat/mame2003.dat](https://raw.githubusercontent.com/recalbox/recalbox-os/master/wiki/dat/mame2003.dat)
 
 #### libretro FBA  
@@ -60,7 +63,7 @@ _Recalbox (since v3.3.0-beta-11)_
 _Recalbox (v3.2.11)_
 * It uses the FBA romset version : *FBA 0.2.97.30** which is based on MAME 0.154 (Jul 2014)
  * Size : 9.15GB
- * Romsets emulated : 3 369 (includes clones etc...)
+ * Romsets emulated : 3,369 (includes clones etc...)
  * Active Sets 3369/3369
  * ·Parents 710/710
  * ·Clones 2146/2146
