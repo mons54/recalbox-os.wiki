@@ -2,6 +2,10 @@ Tout d'abord, pour ce tutorial, j'ai répris des éléments de la notice fournie
 
 http://www.smallcab.net/monnayeur-comparatif-facade-p-902.html
 
+version Amazon 👍 
+
+https://www.amazon.fr/gp/product/B018VEURLS/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1
+
 Aussi, sachez qu'en aucun cas je ne fais de publicité pour les enseignes ci dessous, ce ne sont juste que des exemples.
 
 Enfin je ne saurai être tenu responsable en cas de problème.
