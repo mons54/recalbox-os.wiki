@@ -121,6 +121,7 @@ This is a project led by several members of the community to share all the Perip
 |Retrode | :white_check_mark: | 3.2.11 | Need Usbhid | 
 |[4nes4snes](http://www.raphnet.net/electronique/4nes4snes/index_en.php)| :white_check_mark: | 3.3.0 |
 | SFC/USB | :white_check_mark: | 4.0.0 | [Vendor](http://www.ebay.fr/itm/252576734267?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT) | 
+| Playstation 3 adapter | :white_check_mark: | 4.0.0 | [Vendor](http://www.ebay.fr/itm/290808748135?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT) | 
 
  
 ### ENCODER USB
