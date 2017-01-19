@@ -2,36 +2,47 @@
 
 This page is dedicated to beginners for helping them to easily play arcade games on the recalbox.
 
-Arcade has long been the most complicated of emulations due to its very own nature : arcade machines don't all use the same hardware, so they all have to be emulated independently.  
-Imagine you want to play 5 different arcade games, you could have to use 5 different hardware emulators, whereas playing 5 different SNES games will only need the one and only SNES emulator.
+Arcade has long been the most complicated of emulations due to its very own nature: arcade machines don't all use the same hardware, so they all have to be emulated independently. Imagine you want to play 5 different arcade games, you could have to use 5 different hardware emulators, whereas playing 5 different SNES games will only need the one and only SNES emulator.
 
-That's why MAME has been invented : MAME is kind of a meta-emulator, it brings all the different emulated hardwares of arcade machines into one system, making it simpler for the user to play arcade games without any knowledge of the underlying arcade machine on wich the games are launched. It is no small feat and this is why MAME is so complicated to use.
+That's why MAME has been invented: MAME is kind of a meta-emulator, it brings all the different emulated hardwares of arcade machines into one system, making it simpler for the user to play arcade games without any knowledge of the underlying arcade machine on which the games are launched. It is no small feat and this is why MAME is so complicated to use.
 
+## General MAME Principles
 
-### General MAME Principles
-
-There are only two main principles to know to get a good grasp of how to use MAMEon your recalbox : Romsets and BIOS/driver files
+There are only two main principles to know to get a good grasp of how to use MAME on your recalbox: Romsets and BIOS/driver files
 
 ### Romsets
 
-A romset is a set of all the different game roms emulated by a MAME version.  
-A romset contains parent game roms wich are roms corresponding to the 'main' version of a game and clone game roms which are 'alternative' versions of a parent rom. As you can guess, in most cases we will discard all clone roms and only used the main (or parent) ones.
-
 Most of the code used to make those game roms playable is included in the MAME emulator. Sadly this means that there is a strong and close relationship between a MAME version and the game roms versions : When MAME releases a new version, game roms may need to be updated to fit to the new emulator version.
 
-To keep it simple : if you use a certain MAME emulator, say version 0.78, you also have to get your hands on and use the 0.78 version of the romset. Some games from another romset may work with your version but **the only way to be sure that the most games are working is to use only a MAME version in conjunction with the romset of the same version**.
+To keep it simple: if you use a certain MAME emulator, say version 0.78, you also have to get your hands on and use the 0.78 version of the romset. Some games from another romset may work with your version but **the only way to be sure that the most games are working is to use only a MAME version in conjunction with the romset of the same version**.
+
+---
+
+In addition to having a version number, arcade ROMs can be formatted three ways:
+
+* **Non-merged**: All ROMs can be used standalone because each zip contains all the files needed to run that game, including any files from 'parent ROMs'. This is the recommended format.
+* **Split**: Some ROMS that are considered clones, translations, or bootlegs also require a "parent ROM" to run. The parent ROM is often the first or most common variant of a game. In some cases the parent is not the most popular or best working version of the game, however. For example, in a Split set pacman.zip (a clone), will not work without puckman.zip (its parent).
+* **Merged**: Clones are merged into the parent ROM zip, meaning that more than one game is stored per file. Merged ROM sets are not recommended.
+
+---
 
 For recent versions (such as the one used by fba_librero, see below) there are less and less modifications of game roms, so it is sometime possible to use an older set and still have most of the games playable.
 
-### BIOS / Drivers
-Some of the game roms from a romset may additionaly need BIOS files, the most well known case beeing neogeo games. Let's use that as an example :  
-If you want to use neogeo games, you'll have to copy the needed bios/driver file (in that case neogeo.zip) in the same folder as the game. That's all !
+
+### BIOS and other files
+Some games may additionally need BIOS files, the most well known case being Neo Geo games. For example: Neo Geo games require `neogeo.zip` in the same folder as the game.
 
 Off course if you use different subfolders for your games (genre subfolders or hardware type subfolders for instance) you'll have to copy the BIOS file in every folder containing games which may need it. **Given that they are pretty small sized, it's better to copy them all in each of your subfolders**.
 
-Where do i find the BIOS files do you say ? Well it's very simple : they are included in your romset !
 So if a game doesn't launch and goes back right away to the Emulation Station screen, just try to find the relevant BIOS file and copy it in the game folder.
 
+**Samples**
+
+Some games require an additional zip file with recorded sounds or music in order for audio to work correctly. The path where these samples should be copied varies from emulator to emulator.
+
+**CHDs**
+
+Some games require data from an internal hard drive, CD-ROM, laserdisk, or other media in order to be emulated -- those forms of media are packaged as CHD files. CHDs files should be copied to subfolders within the folder where the MAME ROM zips have been installed.
 
 ## Arcade Emulation on Recalbox
 
@@ -40,9 +51,9 @@ Just using two of them will be enough for running the majority of games on your 
 
 Those two systems are :
 
-* Mame
-  * _mame/romset version :_ 0.78
-  * _roms folder :_ mame
+* MAME
+  * mame/romset version:_0.78
+  * roms folder:_mame
 
 * FBA_libretro
   * FBA is kind of an alternative version of MAME (emulating less arcade machines), but it follows exactly the same principles which I just explained
@@ -68,10 +79,10 @@ You're now just a few steps away from playing some awesome arcade games on your 
 
 First we aref going to copy BIOS/drivers files from our romsets. Contraty to other systems, these files must not be copied into the bios folder but to the roms folder.
  
-* Get these BIOS/Drivers files from your MAME 0.78 romset and copy them into the mame roms folder :
-_acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.zip, megatech.zip, neogeo.zip, nss.zip, pgm.zip, playch10.zip, skns.zip, stvbios.zip, taitofx1.zip, tps.zip_
+* Get these BIOS/Drivers files from your MAME 0.78 romset and copy them into the mame roms folder:
+acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.zip, megatech.zip, neogeo.zip, nss.zip, pgm.zip, playch10.zip, skns.zip, stvbios.zip, taitofx1.zip, tps.zip_
 
-* Copy these BIOS/Drivers files from your FBA_libretro 0.167 or 0.161 romset and copy them into the fba_libretro roms folder, I only needed two of them : _neogeo.zip_ and _pgm.zip_
+* Copy these BIOS/Drivers files from your FBA_libretro 0.167 or 0.161 romset and copy them into the fba_libretro roms folder, I only needed two of them: neogeo.zip_and pgm.zip_
 
 
 ###Copy games
