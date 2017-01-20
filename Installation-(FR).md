@@ -5,8 +5,8 @@ Utilisez le logiciel de formatage disponible à cette adresse : https://www.sdc
 
 * Démarrez le programme **SDCard formatter** et formatez l'intégralité de la carte SD en _**FAT32**_.  
    
-_Pour information : si vous utilisez une carte SD de 64Go, il se peut que votre logiciel de formatage force la partition en exFat.   
-Si vous rencontrez ce soucis, vous pouvez essayer le logiciel suivant : [minitool partition wizard](http://www.partitionwizard.com/free-partition-manager.html) (seulement compatible windows) choisir partition principale  dans les choix de formatage.
+_Pour information : si vous utilisez une carte SD de 64Go ou plus, il se peut que votre logiciel de formatage force la partition en exFat.   
+Si vous rencontrez ce soucis, vous pouvez essayer le logiciel suivant : [FAT32 Format](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) (Windows seulement).
 
 * Téléchargez le fichier recalboxOS.zip dans sa dernière version à l'adresse suivante : https://github.com/digitalLumberjack/recalbox-os/releases  
 
