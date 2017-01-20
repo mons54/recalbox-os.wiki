@@ -11,8 +11,10 @@
 
 **Installation:**
 - Open an ssh session from your computer to the raspberry.
-- Once connected copy and paste this command in the session ssh
-`wget -q -O /recalbox/share/system/exit-emu-1b-installer https://gist.github.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/9b2138c196d7e6732eb9657c34029c51dd3b75db/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`
+- Once connected copy and paste this command in the ssh session.
+ 
+`wget -q -O /recalbox/share/system/exit-emu-1b-installer
+https://gist.github.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/9b2138c196d7e6732eb9657c34029c51dd3b75db/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`
 
 After a few seconds if the result is an on-screen message sayin **Starting button**
 
