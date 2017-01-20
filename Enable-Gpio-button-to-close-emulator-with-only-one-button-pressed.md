@@ -21,7 +21,7 @@ After a few seconds if the result is an on-screen message sayin **Starting butto
 Everything has gone correctly and we already have the button script installed and working.
 
 
-Installed Files:
+**Installed Files:**
 
 - [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/b9248718a208e293d332feed0a9cbc27)
 - [/etc/init.d/S98exit-emu-1b](https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda)
