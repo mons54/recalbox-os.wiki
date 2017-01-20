@@ -58,7 +58,7 @@ This is a project led by several members of the community to share all the Perip
 | PlayStation 3 ShanwWan Clone | :white_check_mark: | | see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 | PlayStation 3 Sixaxis (With bluetooth dongle) | :white_check_mark: | | 
 | PlayStation 3 Rock Candy (With bluetooth dongle) | :white_check_mark: | | 
-| PlayStation 4 DualShock 4 (USB) | :white_check_mark: | v3.3beta17 | 
+| PlayStation 4 DualShock 4 (USB) | :white_check_mark: | v3.3beta17 | see [blacklist audio module](https://github.com/recalbox/recalbox-os/wiki/PS4-controllers-blacklist-audio-(EN))|
 | RetroUSB SNES pad | :white_check_mark: | | 
 | Razer Sabertooth | :white_check_mark: | v4.0.0-beta2 | 
 | Saitek P380 | :white_check_mark: | | 
