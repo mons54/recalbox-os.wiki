@@ -1,0 +1,25 @@
+ Este script python habilita un botón para cerrar el emulador mediante el uso de un solo botón y no dos, hk+start, como funciona por defecto.  
+ El Script es compatible con cualquier función previa o script asignado al botón que se vaya a usar para salir del emulador.  
+ El botón asignado por defecto es player one Start, aunque esta función se puede asignar a cualquier botón (pronto un método y explicación de como hacerlo) ya que no afecta al funcionamiento previo del sistema.  
+ Una vez instalado, para cerrar el emulador hay que mantener presionado 0,5 segundos el botón de player one start, el tiempo que hay que mantener pulsado el botón para que se cierre el emulador también se puede modificar (pronto ...)
+
+**Se necesita:**
+* Una raspberry pi con recalbox que utilice controles Gpio (no es necesario boton libre)
+* La raspberry debe estar configurada para disponer de [acceso a internet](https://github.com/recalbox/recalbox-os/wiki/Manual-%28ES%29/_edit#es-settings-network)
+* Un ordenador desde el cual poder establecer una [sesión SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) con tu sistema recalbox (en windows o mac necesitaras algún programa para ello tipo putty o similar)
+
+
+**Instalación:**  
+* Abre una sesión SSH con tu raspberry/recalbox
+* Una vez conectado copia y pega el siguiente comando en tu raspberry/recalbox
+'wget -q -O /recalbox/share/system/exit-emu-1b-installer https://gist.github.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/9b2138c196d7e6732eb9657c34029c51dd3b75db/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer'  
+
+Después de unos segundos si el resultado es un mensaje en pantalla que dice Starting button, entonces todo ha ido bien y el script ya esta instalado y el botón operativo, en caso contrario asegúrate que tu recalbox tiene acceso a Internet y vuelve a poner el comando anterior en una sesión SSH.
+
+**Archivos instalados**
+
+* [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/b9248718a208e293d332feed0a9cbc27)
+* [https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda](https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda)
+
+
+
