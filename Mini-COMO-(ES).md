@@ -74,6 +74,7 @@ Mientras los traducimos la lista también enlaza a los artículos en inglés.
   - controllers.log
 
 #### Otros
+- [[Habilitar botón Gpio para cerrar el emulador con un solo botón|Habilitar botón Gpio para cerrar el emulador con un solo botón]]
 - [[Setup a dual boot raspbian/recalboxOS|Setup a dual boot raspbian/recalboxOS-(EN)]]
 - [[Setup a dual boot archlinux/recalboxOS with noobs lite|Setup a dual boot archlinux/recalboxOS-(EN)]]
 - [[Check MD5 checksum|Check MD5 checksum-(EN)]]
