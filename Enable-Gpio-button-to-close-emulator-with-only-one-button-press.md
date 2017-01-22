@@ -44,7 +44,7 @@ This change only affects Retroarch, although this is covered most emulators of t
 **Tips&Tricks:**  
 * If at any time you need to assign the emulator close function to another button, you just have to re-run the installation command mentioned above and in the installation put the new port number you want.  
 * If you modify the configuration of your emulator and leaving with the button assigned in the installation these are lost, make sure that in the file:
-`/recalbox/share/system/configs/retroarch/retroarchcustom.cfg`
+`/recalbox/share/system/configs/retroarch/retroarchcustom.cfg`  
 Or in the custom retroarch configuration file that you use the parameter:
 `Network_cmd_enable` has value` = "true" `.  
 * If for any reason the script stops working and the button loses its function of closing the emulator you can recover its operation by means of the command:  
