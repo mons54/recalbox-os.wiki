@@ -1,4 +1,4 @@
- Este script python habilita un botón para cerrar el emulador mediante el uso de un solo botón y no dos, hk+start, como funciona por defecto.  
+ Este script python habilita un botón para cerrar el emulador mediante el uso de un solo botón y no dos, HK+Start, como funciona por defecto.  
  El Script es compatible con cualquier función previa o script asignado al botón que se vaya a usar para salir del emulador.  
  El botón asignado por defecto es player one Start, aunque esta función se puede asignar a cualquier botón (pronto un método y explicación de como hacerlo) ya que no afecta al funcionamiento previo del sistema.  
  Una vez instalado, para cerrar el emulador hay que mantener presionado 0,5 segundos el botón de player one start, el tiempo que hay que mantener pulsado el botón para que se cierre el emulador también se puede modificar (pronto ...)
@@ -11,15 +11,31 @@
 
 **Instalación:**  
 * Abre una sesión SSH con tu raspberry/recalbox
-* Una vez conectado copia y pega el siguiente comando en tu raspberry/recalbox
-'wget -q -O /recalbox/share/system/exit-emu-1b-installer https://gist.github.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/9b2138c196d7e6732eb9657c34029c51dd3b75db/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer'  
+* Una vez conectado copia y pega el siguiente comando en tu raspberry/recalbox  
+`wget -q -O /recalbox/share/system/exit-emu-1b-installer https://gist.github.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/9b2138c196d7e6732eb9657c34029c51dd3b75db/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`  
 
 Después de unos segundos si el resultado es un mensaje en pantalla que dice Starting button, entonces todo ha ido bien y el script ya esta instalado y el botón operativo, en caso contrario asegúrate que tu recalbox tiene acceso a Internet y vuelve a poner el comando anterior en una sesión SSH.
 
 **Archivos instalados**
 
 * [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/b9248718a208e293d332feed0a9cbc27)
-* [https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda](https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda)
+* [/etc/init.d/S98exit-emu-1b](https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda)
 
+**Información:**  
+En la configuración por defecto de Retroarch el script cierra los emuladores por fuerza bruta mediante un comando killall, lo que en función del core en uso puede provocar perdida de algún cambio de configuración del emulador realizado durante la partida. Por ejemplo sucede con Mame2003.  
+Para evitarlo he implementado el cierre del emulador vía comando de red para retroarch, para que este cambio funcione, debes modificar un parámetro de configuración de Retroarch.
 
+* Abre una sesión ssh
+* Edita el fichero `/recalbox/share/system/configs/retroarch/retroarchcustom.cfg`
+* modifica el parámetro `network_cmd_enable = "false"`  
+* dejándolo en true  `network_cmd_enable = "true"`
 
+Ahora Retroarch se cerrará correctamente y no se perderán los cambios de configuración en los emus.
+
+**Nota:**  
+ Este cambio solo afecta a Retroarch, aunque con ello quedan cubiertos la mayoría de los emuladores del sistema, emuladores como Fb2x, scummvm o mupen64plus se siguen cerrando por fuerza bruta, en cuanto averigüe otra manera la implementaré.
+
+**Trucos:**  
+Si por cualquier motivo el script deja de funcionar y el botón pierde su función de cerrar el emulador puedes recuperar su funcionamiento mediante el comando: 
+'/etc/init.d/S98exit-emu-1b restart'  
+que deberás teclear en una sesión ssh
