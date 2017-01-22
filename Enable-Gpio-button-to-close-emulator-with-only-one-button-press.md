@@ -46,4 +46,4 @@ This change only affects Retroarch, although this is covered most emulators of t
 
 * If for any reason the script stops working and the button loses its function of closing the emulator you can recover its operation by means of the command:  
 `/etc/init.d/S98exit-emu-1b restart`  
-you should type in an [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) session
+you should type in an [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) session.
