@@ -12,7 +12,7 @@
 **Instalación:**  
 * Abre una sesión SSH con tu raspberry/recalbox
 * Una vez conectado copia y pega el siguiente comando en tu raspberry/recalbox  
-`wget -q -O /recalbox/share/system/exit-emu-1b-installer https://gist.github.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/9b2138c196d7e6732eb9657c34029c51dd3b75db/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`  
+`wget -q -O /recalbox/share/system/exit-emu-1b-installer https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/9aae97a6ee3338e377a1ec87742ead3eaa4fec8f/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`  
 
 Después de unos segundos si el resultado es un mensaje en pantalla que dice Starting button, entonces todo ha ido bien y el script ya esta instalado y el botón operativo, en caso contrario asegúrate que tu recalbox tiene acceso a Internet y vuelve a poner el comando anterior en una sesión SSH.
 
