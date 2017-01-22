@@ -41,7 +41,7 @@ Now retroarch will close correctly and you will not miss the configuration chang
 **Note:**  
 This change only affects Retroarch, although this is covered most emulators of the system, emulators like Fb2x, scummvm or mupen64plus are still closed by brute force, as soon as I figure out another way I will implement it.
 
-**Cheats:**  
+**Tips&Tricks:**  
 If for any reason the script stops working and the button loses its function of closing the emulator you can recover its operation by means of the command:
 `/etc/init.d/S98exit-emu-1b restart`   
 you should type in an [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) session
