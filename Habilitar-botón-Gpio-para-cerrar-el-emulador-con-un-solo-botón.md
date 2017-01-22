@@ -16,7 +16,7 @@
  
 El Instalador mostrará una lista de las posibles asignaciones de puertos Gpio correspondientes al mapeado de Gpio para recalbox coincidiendo con la imagen siguiente:  
 ![mapa de puertos GPIO](https://camo.githubusercontent.com/11bb2710fe442ef81c35af5f6579dd0036e74bc4/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6378786c386667686b6537786f346a2f6d6b5f6a6f79737469636b5f6172636164655f4750494f73622532422d686b2d56322e6a70673f7261773d31)  
-Tras seleccionar el puerto del botón al que quieres que se asigne el script, el instalador pedir+a el tiempo de retardo para salir del emulador, debes teclear el tiempo deseado en segundos.
+Tras seleccionar el puerto del botón al que quieres que se asigne el script, el instalador pedirá el tiempo de pulsación de botón para salir del emulador, debes teclear el tiempo deseado en segundos.
 
 **(es importante dar respuesta a las dos preguntas o el instalador fallará)**
 
