@@ -35,6 +35,8 @@ Para evitarlo he implementado el cierre del emulador vía comando de red para Re
  Este cambio solo afecta a Retroarch, aunque con ello quedan cubiertos la mayoría de los emuladores del sistema, emuladores como Fb2x, scummvm o mupen64plus se siguen cerrando por fuerza bruta, en cuanto averigüe otra manera la implementaré.
 
 **Trucos:**  
-Si por cualquier motivo el script deja de funcionar y el botón pierde su función de cerrar el emulador puedes recuperar su funcionamiento mediante el comando:   
+* Si en algún momento necesitas asignar la funciona de cierre de emulador a otro botón solo tienes que volver a ejecutar el comando de instalación mencionado mas arriba y en la instalación poner el nuevo numero de puerto que deseas.  
+
+* Si por cualquier motivo el script deja de funcionar y el botón pierde su función de cerrar el emulador puedes recuperar su funcionamiento mediante el comando:   
 `/etc/init.d/S98exit-emu-1b restart  `  
 que deberás teclear en una sesión [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)
