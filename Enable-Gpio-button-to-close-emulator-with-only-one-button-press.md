@@ -14,8 +14,11 @@
 - Once connected copy and paste this command in the ssh session.
  
 `wget -q -O /recalbox/share/system/exit-emu-1b-installer
-https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/02a6167bdb21bd02c0f0c0a433e12d69697ff4d2/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`
+https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/02a6167bdb21bd02c0f0c0a433e12d69697ff4d2/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`  
 
+The Installer will display a list of possible Gpio port mappings corresponding to the Gpio mapping for recalbox matching the following image:  
+
+![Gpio ports map](https://camo.githubusercontent.com/11bb2710fe442ef81c35af5f6579dd0036e74bc4/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6378786c386667686b6537786f346a2f6d6b5f6a6f79737469636b5f6172636164655f4750494f73622532422d686b2d56322e6a70673f7261773d31)
 After a few seconds if the result is an on-screen message sayin **Starting button**
 
 Everything has gone correctly and we already have the button script installed and working.
@@ -28,14 +31,8 @@ Everything has gone correctly and we already have the button script installed an
   
 **Warning**  
 In default configuration of Retroarch the script closes the emulators by brute force using a command killall which depending on the core in use, could cause loss of some configuration change of the emulator made during the game. For example it happens with Mame2003.
-To avoid this I have implemented the closing of the emulator via network command for retroarch, in order for this change to work, you must modify a parameter of Retroarch configuration.
+To avoid this I have implemented the closing of the emulator via network command for retroarch.
 
-* Open an [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) session
-* Edit the file `nano /recalbox/share/system/configs/retroarch/retroarchcustom.cfg`
-* Modify the parameter `network_cmd_enable = "false"`
-* Leaving it in true `network_cmd_enable = "true"`
-* Save changes `Crtl + x` then `y`  
-  
 Now retroarch will close correctly and you will not miss the configuration changes in the emus.
 
 **Note:**  
