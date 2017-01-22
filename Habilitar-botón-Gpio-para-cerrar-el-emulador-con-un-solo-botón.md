@@ -29,7 +29,7 @@ Después de unos segundos si el resultado es un mensaje en pantalla que dice Sta
 
 **Información:**  
 En la configuración por defecto de Retroarch el script cierra los emuladores por fuerza bruta mediante un comando killall, lo que en función del core en uso puede provocar perdida de algún cambio de configuración del emulador realizado durante la partida. Por ejemplo sucede con Mame2003.  
-Para evitarlo he implementado el cierre del emulador vía comando de red para Retroarch-
+Para evitarlo he implementado el cierre del emulador vía comando de red para Retroarch.
 
 **Nota:**  
  Este cambio solo afecta a Retroarch, aunque con ello quedan cubiertos la mayoría de los emuladores del sistema, emuladores como Fb2x, scummvm o mupen64plus se siguen cerrando por fuerza bruta, en cuanto averigüe otra manera la implementaré.
