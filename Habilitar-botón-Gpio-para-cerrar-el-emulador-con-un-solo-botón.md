@@ -29,7 +29,8 @@ Para evitarlo he implementado el cierre del emulador vía comando de red para re
 * Edita el fichero `nano /recalbox/share/system/configs/retroarch/retroarchcustom.cfg`
 * Modifica el parámetro `network_cmd_enable = "false"`  
 * Dejándolo en true  `network_cmd_enable = "true"`
-* Guarda los cambios `Crtl + x` y luego `y`
+* Guarda los cambios `Crtl + x` y luego `y`  
+  
 Ahora Retroarch se cerrará correctamente y no se perderán los cambios de configuración en los emus.
 
 **Nota:**  
