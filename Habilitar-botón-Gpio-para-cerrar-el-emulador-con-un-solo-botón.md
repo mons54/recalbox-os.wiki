@@ -12,7 +12,7 @@
 **Instalación:**  
 * Abre una sesión SSH con tu raspberry/recalbox
 * Una vez conectado copia y pega el siguiente comando en tu raspberry/recalbox  
-`wget -q -O /recalbox/share/system/exit-emu-1b-installer https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/c4d3eaff7dd92a9086bffdbc3663e7cf385e09d9/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`  
+`wget -q -O /recalbox/share/system/exit-emu-1b-installer https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/d650fcbbd21c8957741063b7da3ddec3f385c192/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`  
  
 El Instalador mostrará una lista de las posibles asignaciones de puertos Gpio correspondientes al mapeado de Gpio para recalbox coincidiendo con la imagen siguiente:  
 ![mapa de puertos GPIO](https://camo.githubusercontent.com/11bb2710fe442ef81c35af5f6579dd0036e74bc4/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6378786c386667686b6537786f346a2f6d6b5f6a6f79737469636b5f6172636164655f4750494f73622532422d686b2d56322e6a70673f7261773d31)  
