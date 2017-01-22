@@ -14,7 +14,7 @@
 - Once connected copy and paste this command in the ssh session.
  
 `wget --quiet --show-progress -O /recalbox/share/system/exit-emu-1b-installer
-https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/ce75a51752c0e059dee66c5fe2017885525e4dac/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`  
+https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/392c7bab5f28054c7cc1c1937d19d6837c77c2ba/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`  
 
 The Installer will display a list of possible Gpio port mappings corresponding to the Gpio mapping for recalbox matching the following image:  
 
