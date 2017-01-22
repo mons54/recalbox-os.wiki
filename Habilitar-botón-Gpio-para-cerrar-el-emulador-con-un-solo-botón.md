@@ -25,17 +25,17 @@ Después de unos segundos si el resultado es un mensaje en pantalla que dice Sta
 En la configuración por defecto de Retroarch el script cierra los emuladores por fuerza bruta mediante un comando killall, lo que en función del core en uso puede provocar perdida de algún cambio de configuración del emulador realizado durante la partida. Por ejemplo sucede con Mame2003.  
 Para evitarlo he implementado el cierre del emulador vía comando de red para retroarch, para que este cambio funcione, debes modificar un parámetro de configuración de Retroarch.
 
-* Abre una sesión ssh
-* Edita el fichero `/recalbox/share/system/configs/retroarch/retroarchcustom.cfg`
-* modifica el parámetro `network_cmd_enable = "false"`  
-* dejándolo en true  `network_cmd_enable = "true"`
-
+* Abre una sesión [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)
+* Edita el fichero `nano /recalbox/share/system/configs/retroarch/retroarchcustom.cfg`
+* Modifica el parámetro `network_cmd_enable = "false"`  
+* Dejándolo en true  `network_cmd_enable = "true"`
+* Guarda los cambios `Crtl + x` y luego `y`
 Ahora Retroarch se cerrará correctamente y no se perderán los cambios de configuración en los emus.
 
 **Nota:**  
  Este cambio solo afecta a Retroarch, aunque con ello quedan cubiertos la mayoría de los emuladores del sistema, emuladores como Fb2x, scummvm o mupen64plus se siguen cerrando por fuerza bruta, en cuanto averigüe otra manera la implementaré.
 
 **Trucos:**  
-Si por cualquier motivo el script deja de funcionar y el botón pierde su función de cerrar el emulador puedes recuperar su funcionamiento mediante el comando: 
-'/etc/init.d/S98exit-emu-1b restart'  
-que deberás teclear en una sesión ssh
+Si por cualquier motivo el script deja de funcionar y el botón pierde su función de cerrar el emulador puedes recuperar su funcionamiento mediante el comando:   
+`/etc/init.d/S98exit-emu-1b restart  `  
+que deberás teclear en una sesión [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)
