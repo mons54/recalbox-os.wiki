@@ -1,7 +1,7 @@
  Este script python habilita un botón para cerrar el emulador mediante el uso de un solo botón y no dos, HK+Start, como funciona por defecto.  
  El Script es compatible con cualquier función previa o script asignado al botón que se vaya a usar para salir del emulador.  
  El botón asignado por defecto es player one Start, aunque esta función se puede asignar a cualquier botón ya que no afecta al funcionamiento previo del sistema.  
- Una vez instalado, para cerrar el emulador hay que mantener presionado 0,5 segundos el botón de player one start, el tiempo que hay que mantener pulsado el botón para que se cierre el emulador también se puede modificar (pronto ...)
+ Una vez instalado, para cerrar el emulador hay que mantener presionado 0,5 segundos el botón de player one start, el tiempo que hay que mantener pulsado el botón para que se cierre el emulador también se puede modificar durante la instalación.
 
 **Se necesita:**
 * Una raspberry pi con recalbox que utilice controles Gpio (no es necesario boton libre)
