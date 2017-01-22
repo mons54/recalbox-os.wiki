@@ -25,5 +25,23 @@ Everything has gone correctly and we already have the button script installed an
 
 - [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/b9248718a208e293d332feed0a9cbc27)
 - [/etc/init.d/S98exit-emu-1b](https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda)
+  
+**Warning**  
+In default configuration of Retroarch the script closes the emulators by brute force using a command killall which depending on the core in use, could cause loss of some configuration change of the emulator made during the game. For example it happens with Mame2003.
+To avoid this I have implemented the closing of the emulator via network command for retroarch, in order for this change to work, you must modify a parameter of Retroarch configuration.
 
+* Open an [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) session
+* Edit the file `nano /recalbox/share/system/configs/retroarch/retroarchcustom.cfg`
+* Modify the parameter `network_cmd_enable = "false"`
+* Leaving it in true `network_cmd_enable = "false"`
+* Save changes `Crtl + x` then `y`  
+  
+Now retroarch will close correctly and you will not miss the configuration changes in the emus.
 
+**Note:**  
+This change only affects Retroarch, although this is covered most emulators of the system, emulators like Fb2x, scummvm or mupen64plus are still closed by brute force, as soon as I figure out another way I will implement it.
+
+**Cheats:**  
+If for any reason the script stops working and the button loses its function of closing the emulator you can recover its operation by means of the command:
+`/etc/init.d/S98exit-emu-1b restart`   
+you should type in an [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) session
