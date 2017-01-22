@@ -33,7 +33,7 @@ To avoid this I have implemented the closing of the emulator via network command
 * Open an [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) session
 * Edit the file `nano /recalbox/share/system/configs/retroarch/retroarchcustom.cfg`
 * Modify the parameter `network_cmd_enable = "false"`
-* Leaving it in true `network_cmd_enable = "false"`
+* Leaving it in true `network_cmd_enable = "true"`
 * Save changes `Crtl + x` then `y`  
   
 Now retroarch will close correctly and you will not miss the configuration changes in the emus.
