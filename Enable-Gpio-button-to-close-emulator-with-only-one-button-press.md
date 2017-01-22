@@ -45,5 +45,5 @@ This change only affects Retroarch, although this is covered most emulators of t
 * If at any time you need to assign the emulator close function to another button, you just have to re-run the installation command mentioned above and in the installation put the new port number you want.  
 
 * If for any reason the script stops working and the button loses its function of closing the emulator you can recover its operation by means of the command:  
-`/etc/init.d/S98exit-emu-1b restart` 
+`/etc/init.d/S98exit-emu-1b restart`  
 you should type in an [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) session
