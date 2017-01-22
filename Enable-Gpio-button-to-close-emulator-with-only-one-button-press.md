@@ -1,6 +1,6 @@
  This python script for raspeberry pi enables a button to close the emulator by pressing a single Gpio button.
  It is compatible with any other function or script previously assigned to the buttons.
- The button selected by default is player one start, it can be changed (soon method and explanation) for any other as it does not delete any previous function.
+ The button selected by default is player one start, it can be changed during install for any other as it does not delete any previous function.
  The emulator closes after holding down the button for at least 0.5 sec.
  The activation delay of the button can also be modified.
  
