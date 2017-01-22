@@ -13,6 +13,12 @@
 * Abre una sesión SSH con tu raspberry/recalbox
 * Una vez conectado copia y pega el siguiente comando en tu raspberry/recalbox  
 `wget -q -O /recalbox/share/system/exit-emu-1b-installer https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/9aae97a6ee3338e377a1ec87742ead3eaa4fec8f/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`  
+  
+El Instalador mostrará una lista de las posibles asignaciones de puertos Gpio correspondientes al mapeado de Gpio para recalbox coincidiendo con la imagen siguiente:  
+![mapa de puertos GPIO](https://camo.githubusercontent.com/11bb2710fe442ef81c35af5f6579dd0036e74bc4/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6378786c386667686b6537786f346a2f6d6b5f6a6f79737469636b5f6172636164655f4750494f73622532422d686b2d56322e6a70673f7261773d31)  
+Tras seleccionar el puerto del botón al que quieres que se asigne el script, el instalador pedir+a el tiempo de retardo para salir del emulador, debes teclear el tiempo deseado en segundos.
+
+**(es importante dar respuesta a las dos preguntas o el instalador fallará)**
 
 Después de unos segundos si el resultado es un mensaje en pantalla que dice Starting button, entonces todo ha ido bien y el script ya esta instalado y el botón operativo, en caso contrario asegúrate que tu recalbox tiene acceso a Internet y vuelve a poner el comando anterior en una sesión SSH.
 
@@ -23,15 +29,7 @@ Después de unos segundos si el resultado es un mensaje en pantalla que dice Sta
 
 **Información:**  
 En la configuración por defecto de Retroarch el script cierra los emuladores por fuerza bruta mediante un comando killall, lo que en función del core en uso puede provocar perdida de algún cambio de configuración del emulador realizado durante la partida. Por ejemplo sucede con Mame2003.  
-Para evitarlo he implementado el cierre del emulador vía comando de red para retroarch, para que este cambio funcione, debes modificar un parámetro de configuración de Retroarch.
-
-* Abre una sesión [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)
-* Edita el fichero `nano /recalbox/share/system/configs/retroarch/retroarchcustom.cfg`
-* Modifica el parámetro `network_cmd_enable = "false"`  
-* Dejándolo en true  `network_cmd_enable = "true"`
-* Guarda los cambios `Crtl + x` y luego `y`  
-  
-Ahora Retroarch se cerrará correctamente y no se perderán los cambios de configuración en los emus.
+Para evitarlo he implementado el cierre del emulador vía comando de red para Retroarch-
 
 **Nota:**  
  Este cambio solo afecta a Retroarch, aunque con ello quedan cubiertos la mayoría de los emuladores del sistema, emuladores como Fb2x, scummvm o mupen64plus se siguen cerrando por fuerza bruta, en cuanto averigüe otra manera la implementaré.
