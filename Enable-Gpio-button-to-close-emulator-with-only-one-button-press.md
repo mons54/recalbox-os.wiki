@@ -14,7 +14,7 @@
 - Once connected copy and paste this command in the ssh session.
  
 `wget -q -O /recalbox/share/system/exit-emu-1b-installer
-https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/9aae97a6ee3338e377a1ec87742ead3eaa4fec8f/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`
+https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/02a6167bdb21bd02c0f0c0a433e12d69697ff4d2/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b-installer && /recalbox/share/system/exit-emu-1b-installer`
 
 After a few seconds if the result is an on-screen message sayin **Starting button**
 
