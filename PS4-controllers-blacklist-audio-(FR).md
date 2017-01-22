@@ -1,5 +1,5 @@
-The PS4 controllers have an integrated audio module that prevents the broadcast of sound on your tv, or speaker.  
-You need to blacklist audio module.   
+Certains PS4 controllers ont un module audio intégré qui empêche la diffusion du son sur votre tv ou haut-parleur.  
+Vous devez blacklister ce module audio pour récupérer le son sur votre périphérique. 
     
 
 Connexion en ssh via putty     
