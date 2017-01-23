@@ -13,7 +13,7 @@
 - Open an ssh session from your computer to the raspberry.
 - Once connected copy and paste this command in the ssh session.
  
-`wget --quiet --show-progress -O /recalbox/share/system/exit-emu-1b https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/5e77562e892522189f5cda1098e329de8ebae5c0/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b && /recalbox/share/system/exit-emu-1b install`  
+`wget --quiet --show-progress -O /recalbox/share/system/exit-emu-1b https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/0e37d60d8fcf747196e7474eccd4ce53c8f862d8/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b && /recalbox/share/system/exit-emu-1b install`  
 
 The Installer will display a list of possible Gpio port mappings corresponding to the Gpio mapping for recalbox matching the following image:  
 
