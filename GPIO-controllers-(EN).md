@@ -26,5 +26,5 @@ You can connect you button **directly to the ground** as the driver enable _gpio
 ### Configuration ###
 In [[recalbox.conf|recalbox.conf-(EN)]], enable the gpio driver by setting controllers.gpio.enabled to 1 : `controllers.gpio.enabled=1` and you're done ! The GPIO are configured out of the box in the frontend and systems.  
 
-**Related**  
-* [http://pastebin.com/YXf8Smqi](https://github.com/recalbox/recalbox-os/wiki/Enable-Gpio-button-to-close-emulator-with-only-one-button-press)
+###Related:###
+* [Enable Gpio button to close emulator with only one button press](https://github.com/recalbox/recalbox-os/wiki/Enable-Gpio-button-to-close-emulator-with-only-one-button-press)
