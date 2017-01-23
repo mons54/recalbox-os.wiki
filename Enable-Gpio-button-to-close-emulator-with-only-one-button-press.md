@@ -30,7 +30,7 @@ Everything has gone correctly and we already have the button script installed an
 
 * [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/b9248718a208e293d332feed0a9cbc27)
 * [/etc/init.d/S98exit-emu-1b](https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda)
-* [/recalbox/share/system/exit-emu-1b](https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/0e37d60d8fcf747196e7474eccd4ce53c8f862d8/exit-emu-1b-installer)  
+* [/recalbox/share/system/exit-emu-1b](https://gist.github.com/Phantiss/3e0cab70f7084431e1c389d633e53662)  
 
 ### Uninstall:  
 * Open [[ssh sesion|https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-(EN)]]
