@@ -29,5 +29,8 @@ You might also want to change the menu settings, still in [[recalbox.conf|recalb
  - By setting the `system.es.menu` to `none`, only the game selection menu (SELECT) will be available.
 - For emulators :
  - By setting the `system.emulators.specialkey` to `nomenu` you will disable the access to emulators menus
- - By setting the `system.emulators.specialkey` to `none` you will disable all specials keys in games except the exit combination.
+ - By setting the `system.emulators.specialkey` to `none` you will disable all specials keys in games except the exit combination.  
+  
+### Related:
+* [Enable Gpio button to close emulator with only one button press](https://github.com/recalbox/recalbox-os/wiki/Enable-Gpio-button-to-close-emulator-with-only-one-button-press)
 
