@@ -181,27 +181,27 @@ This is a project led by several members of the community to share all the Perip
 
 
 ### Wifi Dongle
-| Device | Status | Last tested version | Comment
-| :--------------: | :--------------: | :--------------: | :--------------: |
-| Belkin N300 F7D2102 | :white_check_mark: | |
-| CSL 300 Mbit/s WLAN Stick with antenna (Realtek 8191SU chipset) | :x: | |
-| Canakit Wifi Adapter (Chipset Ralink 5370) | :white_check_mark: | |
-| D-link dwl 123 | :x: | |
-| Edimax EW-7811UN | :white_check_mark: | v3.3beta17 & v4.0.0-dev |
-| Edimax EW-7811UTC - AC600 (Chipset Realtek 8812au) | :x: | |
-| EDUP EP-N8508 USB Nano WiFi 150Mbps | :white_check_mark: | |
-| Hercules HWNUm-300 | :x: | |
-| Lindy 52213 Dongle USB 3.0 WiFi Bluetooth | :white_check_mark: | |
-| Netgear WIFI USB N300 Nano WNA3100M | :white_check_mark: | |
-| Ourlink (RTl8192cu Chipset) | :white_check_mark: | | http://www.adafruit.com/product/1012
-| Ralink RT5370 Wi-fi 802.11n with Antenna | :white_check_mark: | |
-| Tenda W311Ma Wireless N150 Mini High Gain USB Adapter | :white_check_mark: | |
-| TP-LINK TL-WN822N 300Mbps High Gain Wireless USB Adapter | :white_check_mark: | v4.0.0-dev |
-| TP-LINK TL-WN823N 300Mbps Wireless Mini USB Adapter | :white_check_mark: | |
-| TP-Link TL-WN722N High Gain Wireless USB Adapter | :white_check_mark: |v4.0.0 - rpi2B |
-| TP-Link TL-WN725N Nano WiFi N 150 Mbps | :x: | |
-| Wi-key 150 | :white_check_mark: | |
-| Wi-Pi Wifi Dongle | :white_check_mark: | |
+| Device | Status | Chipset | Last tested version | Comment
+| :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
+| Belkin N300 F7D2102 | :white_check_mark: | | |
+| CSL 300 Mbit/s WLAN Stick with antenna | :x: | RT 8191SU | |
+| Canakit Wifi Adapter | :white_check_mark: | RT5370 | |
+| D-link dwl 123 | :x: | RT5370| |
+| Edimax EW-7811UN | :white_check_mark: | RTL8188CUS | v3.3beta17 & v4.0.0-dev |
+| Edimax EW-7811UTC - AC600 | :x: | RT8812au | |
+| EDUP EP-N8508 USB Nano WiFi 150Mbps | :white_check_mark: |  | |
+| Hercules HWNUm-300 | :x: | | |
+| Lindy 52213 Dongle USB 3.0 WiFi Bluetooth | :white_check_mark: | | |
+| Netgear WIFI USB N300 Nano WNA3100M | :white_check_mark: | | |
+| Ourlink | :white_check_mark: | RTl8192cu | | http://www.adafruit.com/product/1012
+| Ralink Wi-fi 802.11n with Antenna | :white_check_mark: | RT5370 | |
+| Tenda W311Ma Wireless N150 Mini High Gain USB Adapter | :white_check_mark: | | |
+| TP-LINK TL-WN822N 300Mbps High Gain Wireless USB Adapter | :white_check_mark: | | v4.0.0-dev |
+| TP-LINK TL-WN823N 300Mbps Wireless Mini USB Adapter | :white_check_mark: | | |
+| TP-Link TL-WN722N High Gain Wireless USB Adapter | :white_check_mark: | |v4.0.0 - rpi2B |
+| TP-Link TL-WN725N Nano WiFi N 150 Mbps | :x: | | |
+| Wi-key 150 | :white_check_mark: | | |
+| Wi-Pi Wifi Dongle | :white_check_mark: | | |
 
 ### Self-powered USB Hub
 | Device | Status | Comment|
