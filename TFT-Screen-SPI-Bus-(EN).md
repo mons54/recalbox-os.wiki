@@ -59,7 +59,7 @@ Get or compile the right binary from https://github.com/ian57/rpi-fbcp according
 mount -o remount, rw /boot
 mount -o remount, rw /
 ```
-after getting the binary, verify the file has the executable right. In doubt just run : 
+After getting the binary, verify the file has the executable right. In doubt just run : 
 ```
 chmod 755 fbcp 
 ```
@@ -147,8 +147,12 @@ hdmi_mode=87
 dtparam=spi=on              
 dtoverlay=waveshare32b:rotate=270,speed=82000000
 ```
-
-We can test the screen by running the `fbcp` program with :
+After getting the binary, verify the file has the executable right. In doubt just run : 
+```
+chmod 755 fbcp 
+```
+before copying it in the `/usr/bin` directory.
+Now we can test the screen by running the `fbcp` program with :
 ```bash
 fbcp
 ```
@@ -234,8 +238,12 @@ hdmi_mode=87
 dtparam=spi=on
 dtoverlay=waveshare35a:rotate=270,speed=27000000
 ```
-
-We can test the screen by running the `fbcp` program with :
+After getting the binary, verify the file has the executable right. In doubt just run : 
+```
+chmod 755 fbcp 
+```
+before copying it in the `/usr/bin` directory.
+Now we can test the screen by running the `fbcp` program with :
 ```bash
 fbcp
 ```
