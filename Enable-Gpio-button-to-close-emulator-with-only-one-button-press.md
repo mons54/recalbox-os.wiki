@@ -4,12 +4,12 @@
  The emulator closes after holding down the button for at least 0.5 sec.
  The activation delay of the button can also be modified.
  
- **Necessary:**
+### Necessary:
  - A recalbox machine in raspeberry pi that uses Gpio controls (it is not necessary free button)
  - The raspeberry pi must have [Internet access](https://github.com/recalbox/recalbox-os/wiki/Manual-%28EN%29#user-content-6---network-settings) 
  - A computer from which to be able to make an [Root SSH session](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) with raspberry (on windows or mac you may need a program like putty)
 
-**Installation:**
+### Install:
 - Open an ssh session from your computer to the raspberry.
 - Once connected copy and paste this command in the ssh session.
  
@@ -26,22 +26,27 @@ After a few seconds if the result is an on-screen message sayin **Starting butto
 Everything has gone correctly and we already have the button script installed and working.
 
 
-**Installed Files:**
+### Installed Files:
 
-- [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/b9248718a208e293d332feed0a9cbc27)
-- [/etc/init.d/S98exit-emu-1b](https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda)
-  
-**Warning**  
+* [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/b9248718a208e293d332feed0a9cbc27)
+* [/etc/init.d/S98exit-emu-1b](https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda)
+* [/recalbox7share/system/exit-emu-1b](https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/0e37d60d8fcf747196e7474eccd4ce53c8f862d8/exit-emu-1b-installer)  
+
+### Uninstall:  
+* Open [[ssh sesion|https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-(EN)]]
+* type `/recalbox/share/system/exit-emu-1b uninstall`  
+
+### Warning  
 In default configuration of Retroarch the script closes the emulators by brute force using a command killall which depending on the core in use, could cause loss of some configuration change of the emulator made during the game. For example it happens with Mame2003.
 To avoid this I have implemented the closing of the emulator via network command for retroarch.
 
 Now retroarch will close correctly and you will not miss the configuration changes in the emus.
 
-**Note:**  
+### Note:    
 This change only affects Retroarch, although this is covered most emulators of the system, emulators like Fb2x, scummvm or mupen64plus are still closed by brute force, as soon as I figure out another way I will implement it.
 
-**Tips&Tricks:**  
-* If at any time you need to assign the emulator close function to another button, you just have to re-run the installation command mentioned above and in the installation put the new port number you want.  
+### Tips&Tricks:  
+* If at any time you need to assign the emulator close function to another button, you just have to re-run the installer by command `/recalbox/share/system/exit-emu-1b install` and in the installation put the new port number you want.  
 * If you modify the configuration of your emulator and leaving with the button assigned in the installation these are lost, make sure that in the file:
 `/recalbox/share/system/configs/retroarch/retroarchcustom.cfg`  
 Or in the custom retroarch configuration file that you use the parameter:
