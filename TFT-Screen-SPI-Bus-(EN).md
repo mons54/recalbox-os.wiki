@@ -59,7 +59,12 @@ Get or compile the right binary from https://github.com/ian57/rpi-fbcp according
 mount -o remount, rw /boot
 mount -o remount, rw /
 ```
-We can test the screen display by running the `fbcp`program from the ssh connection with the following command :
+after getting the binary, verify the file has the executable right. In doubt just run : 
+```
+chmod 755 fbcp 
+```
+before copying it in the `/usr/bin` directory.
+Now we can test the screen display by running the `fbcp` program from the ssh connection with the following command :
 
 ```bash
 fbcp
