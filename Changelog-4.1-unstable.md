@@ -39,8 +39,10 @@
 Now supports PS3 controlelrs and standard BT controller through RPI3 bluetooth chip
 - PS4 Dualshock4 support
 - Xbox one S / Elite usb support
-- Add xin-mo 20pins players and ipega 9028
-
+- Add usb encoder : xin-mo 20pins and 18pins 2players , juyao 2 players, XCSOURCE 2
+- Controllers ipega 9028   
+- Adapters MayFlash  
+  
 ### Emulators
 - Bumped to last version of retroarch and its cores
 - New PSP emulator : PPSSPP (not full speed)
