@@ -20,7 +20,7 @@ The Installer will display a list of possible Gpio port mappings corresponding t
 ![Gpio ports map](https://camo.githubusercontent.com/11bb2710fe442ef81c35af5f6579dd0036e74bc4/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6378786c386667686b6537786f346a2f6d6b5f6a6f79737469636b5f6172636164655f4750494f73622532422d686b2d56322e6a70673f7261773d31)  
   
 After selecting the port of the button to which you want the script to be assigned, the installer will ask for the delay time to exit the emulator, you must type the desired time in seconds. **(It is important to answer both questions or the installer will fail)**.  If something go wrong simply repeat above command.  
-After a few seconds if the result is an on-screen message sayin **Starting button** everything has gone correctly and we already have the button script installed and working.
+After a few seconds if the result is an on-screen message sayin **Starting button** everything has gone correctly and you already have the button script installed and working.
 
 
 ### Installed Files:
