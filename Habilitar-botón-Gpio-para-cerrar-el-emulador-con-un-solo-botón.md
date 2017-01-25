@@ -17,8 +17,8 @@
 El Instalador mostrará una lista de las posibles asignaciones de puertos Gpio correspondientes al mapeado de Gpio para recalbox coincidiendo con la imagen siguiente:  
 ![mapa de puertos GPIO](https://camo.githubusercontent.com/11bb2710fe442ef81c35af5f6579dd0036e74bc4/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6378786c386667686b6537786f346a2f6d6b5f6a6f79737469636b5f6172636164655f4750494f73622532422d686b2d56322e6a70673f7261773d31)  
 Tras seleccionar el puerto del botón al que quieres que se asigne el script, el instalador pedirá el tiempo de pulsación de botón para salir del emulador, debes teclear el tiempo deseado en segundos.
-
-**(es importante dar respuesta a las dos preguntas o el instalador fallará)**
+**(es importante dar respuesta a las dos preguntas o el instalador fallará)**.  
+Si algo sale mal durante la instalación simplemente repite el proceso.  
 
 Después de unos segundos si el resultado es un mensaje en pantalla que dice Starting button, entonces todo ha ido bien y el script ya esta instalado y el botón operativo, en caso contrario asegúrate que tu recalbox tiene acceso a Internet y vuelve a poner el comando anterior en una sesión SSH.
 
@@ -30,17 +30,17 @@ Después de unos segundos si el resultado es un mensaje en pantalla que dice Sta
 
 ### Desinstalar:  
 * Abre una sesion [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-(EN))  
-* Teclea `/recalbox/share/system/exit-emu-1b install`
+* Teclea `/recalbox/share/system/exit-emu-1b uninstall`
 
 ### Información:  
-En la configuración por defecto de Retroarch el script cierra los emuladores por fuerza bruta mediante un comando killall, lo que en función del core en uso puede provocar perdida de algún cambio de configuración del emulador realizado durante la partida. Por ejemplo sucede con Mame2003.  
+En la configuración por defecto de Retroarch el script cierra los emuladores por fuerza bruta mediante un comando killall, lo que en función del core en uso puede provocar perdida de algún cambio de configuración del emulador realizado durante la partida. Por ejemplo sucede con Mame2003. 
 Para evitarlo he implementado el cierre del emulador vía comando de red para Retroarch.
 
 **Nota:**  
  Este cambio solo afecta a Retroarch, aunque con ello quedan cubiertos la mayoría de los emuladores del sistema, emuladores como Fb2x, scummvm o mupen64plus se siguen cerrando por fuerza bruta, en cuanto averigüe otra manera la implementaré.
 
 **Trucos:**  
-* Si en algún momento necesitas asignar la función de cierre de emulador a otro botón, o variar el tiempo qhe hay que mantener pulsado el mismo, solo tienes que teclear `/recalbox/share/system/exit-emu-1b install` en una sesión [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-(EN)).  
+* Si en algún momento necesitas asignar la función de cierre de emulador a otro botón, o variar el tiempo que hay que mantener pulsado el mismo, solo tienes que teclear `/recalbox/share/system/exit-emu-1b install` en una sesión [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-(EN)).  
 * Si modificas la configuración de tu emulador y saliendo con el botón asignado en la instalación estos se pierden, asegúrate de que en el archivo:  
 `/recalbox/share/system/configs/retroarch/retroarchcustom.cfg`  
 o en el archivo personalizado de configuración de retroarch que utilices el párametro:  
