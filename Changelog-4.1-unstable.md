@@ -22,6 +22,7 @@
  - JAPANESE
  - RUSSIAN
  - HUNGARIAN
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_lang.png)
 
 ### System
 - The upgrade process now check if download files are not corrupted before starting the upgrade.
@@ -55,6 +56,8 @@ Now supports PS3 controlelrs and standard BT controller through RPI3 bluetooth c
 
 ### EmulationStation
 - Added virtual keyboard
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_osk.png)
 - Added custom ratio per game option
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_ratio.png)
 - Possibility to force emulationstation videomode
 - Added system.es.hidesystemview system.es.selectedsystem and system.es.bootongamelist to fully customize the emulator to boot on !
