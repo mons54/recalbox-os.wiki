@@ -149,6 +149,8 @@ Let's not go through every parameters with command line switches, but focus on w
 
 For example `libretro:pocketsnes:BR2_PACKAGE_LIBRETRO_POCKETSNES` means "emulator **libretro** has a core called **pocketsnes** and this core's buildroot variable is **BR2_PACKAGE_LIBRETRO_POCKETSNES**". In fact, if you know how the es_systems.cfg looks like, it's pretty easy. 
 
+Mind the syntax : emulator:core:variable each field being seperated by a colon `:`
+
 Once empack finished its job, it made the recalbox-romfs-snes package so that libretro can handle 4 different cores. Here is the result of the package
 ```
 $ ls -lR output/build/recalbox-romfs-psp
@@ -221,3 +223,7 @@ This way, defconfigs don't need to be modified for emulators, Buildroot follows 
 At the end, you'll find:
 - ex_systems.cfg in output/target/recalbox/share_init/system/.emulationstation
 - the roms folder in output/target/recalbox/share_init/roms
+
+# Pro tips
+- read any package made by empack, you will see the full syntax used to generate the .mk
+- say you want tos add a mame2010 core to the mame system : find the command line that generated the current recalbox-romfs-mame (see previous tip) and add a new parameter. Despite empack won't erase an existing package (just delete it), empack will generate a new package with your new core. Edits are shorter as you just need to do the emodifications linked to your new core
