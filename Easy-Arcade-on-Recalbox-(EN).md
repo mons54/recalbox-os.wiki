@@ -12,6 +12,9 @@ There are only two main principles to know to get a good grasp of how to use MAM
 
 ### Romsets
 
+A romset is a set of all the different game roms emulated by a MAME version.  
+A romset contains parent game roms wich are roms corresponding to the 'main' version of a game and clone game roms which are 'alternative' versions of a parent rom. As you can guess, in most cases we will discard all clone roms and only used the main (or parent) ones.
+
 Most of the code used to make those game roms playable is included in the MAME emulator. Sadly this means that there is a strong and close relationship between a MAME version and the game roms versions : When MAME releases a new version, game roms may need to be updated to fit to the new emulator version.
 
 To keep it simple: if you use a certain MAME emulator, say version 0.78, you also have to get your hands on and use the 0.78 version of the romset. Some games from another romset may work with your version but **the only way to be sure that the most games are working is to use only a MAME version in conjunction with the romset of the same version**.
@@ -78,7 +81,7 @@ First we aref going to copy BIOS/drivers files from our romsets. Contraty to oth
 * Get these BIOS/Drivers files from your MAME 0.78 romset and copy them into the mame roms folder:
 _acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.zip, megatech.zip, neogeo.zip, nss.zip, pgm.zip, playch10.zip, skns.zip, stvbios.zip, taitofx1.zip, tps.zip_
 
-* Copy these BIOS/Drivers files from your FBA_libretro 0.167 or 0.161 romset and copy them into the fba_libretro roms folder, I only needed two of them: neogeo.zip_ and _pgm.zip_
+* Copy these BIOS/Drivers files from your FBA_libretro 0.167 or 0.161 romset and copy them into the fba_libretro roms folder, I only needed two of them: _neogeo.zip_ and _pgm.zip_
 
 
 ###Copy games
