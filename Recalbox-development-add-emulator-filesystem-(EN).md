@@ -16,16 +16,30 @@ usage: empack.py [-h] -s SYSTEM -e EXTENSIONS [-f FULLNAME] [-p PLATFORM]
                  [-t THEME]
                  packageDetails [packageDetails ...]
 ```
+empack must be run from the top of your repo as it will check the required tree structure below.
+
+Switches between brackets are not mandatory. If you don't specify them, they will default to the system name.
+
+Here is a small table showing the long name of each switch:
+
+Short name|Long name
+----------|---------
+-s|--system
+-e|--extension
+-f|--fullname
+-p|--platform
+-t|--theme
+
 ## The easy case
 The psp recalbox-romfs was generated using : `./scripts/linux/empack.py -s psp -e '.iso .ISO .cso .CSO' -f 'Sony Playstation Portable' -p psp -t psp BR2_PACKAGE_PPSSPP
 `
 Let's break it down
-- `-s psp` that's the ES system name
+- `-s psp` that's the ES system name, giving the name to the roms folder and the ES system name
 - `-e '.iso .ISO .cso .CSO'` are the extensions the emulator handles
 - `-f 'Sony Playstation Portable'` is the full name of the system
 - `-p psp` is the platform name (that's an ES specific thing for scraping)
 - `-t psp` is the name of the theme to be applied in ES
-- `BR2_PACKAGE_PPSSPP` is the buildroot variable of the package
+- `BR2_PACKAGE_PPSSPP` is the buildroot variable of the PPSSPP package
 
 Here is the output: 
 ```
