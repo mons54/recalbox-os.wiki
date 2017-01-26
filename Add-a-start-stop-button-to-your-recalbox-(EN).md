@@ -42,3 +42,6 @@ If you take a resistor with lower Ohms than the result, the LED is brighter but 
 If you take a resistor with higher Ohms than the result, the LED is less bright and it's safe.<br />
 If you have a negative result, your LED is too powerfull, you don't need a resistor but your LED emit less light than it should, but it's safe.<br />
 And if you want your LED emit less light, choose an higher resistor or add a resistor if you have not added one. If you want your LED emit more light, don't, choose another LED. 
+
+### Related:  
+[[Enable Gpio button to close emulator with only one button press|https://github.com/recalbox/recalbox-os/wiki/Enable-Gpio-button-to-close-emulator-with-only-one-button-press]]
