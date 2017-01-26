@@ -88,7 +88,7 @@ Now lets look in depth the recalbox-romfs-psp package:
 - the xml part will be generated with the .mk file when buildroot will make recalbox-romfs
 
 Once Buildroot will `make recalbox-romfs-psp` here are the results of the package :
-```
+```sh
 $ ls -lR output/build/recalbox-romfs-psp
 output/build/recalbox-romfs-psp:
 total 8
@@ -163,7 +163,7 @@ Let's not go through every parameters with command line switches, but focus on w
 
 For example `libretro:pocketsnes:BR2_PACKAGE_LIBRETRO_POCKETSNES` means "emulator **libretro** has a core called **pocketsnes** and this core's buildroot variable is **BR2_PACKAGE_LIBRETRO_POCKETSNES**". In fact, if you know how the es_systems.cfg looks like, it's pretty easy. 
 
-Mind the syntax : emulator:core:variable each field being seperated by a colon `:`
+Mind the syntax : _emulator_**:**_core_**:**_variable_ each field being seperated by a colon `:`
 
 Once empack finished its job, it made the recalbox-romfs-snes package so that libretro can handle 4 different cores. Here is the result of the package
 ```
