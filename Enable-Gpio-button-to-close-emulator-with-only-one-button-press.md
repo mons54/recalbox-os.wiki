@@ -13,7 +13,7 @@
 - Open an ssh session from your computer to the raspberry.
 - Once connected copy and paste this command in the ssh session.
  
-`wget --quiet --show-progress -O /recalbox/share/system/exit-emu-1b https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/b990c17a8fdaf5c4c728e8b08a1b1cd67a1a0b1d/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b && /recalbox/share/system/exit-emu-1b install`  
+`wget --quiet --show-progress -O /recalbox/share/system/exit-emu-1b https://gist.githubusercontent.com/Phantiss/1960191116bb00957e216f1425e95197/raw/74d484addd6855a7976b7ebadec6af5d7f2830ff/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b && /recalbox/share/system/exit-emu-1b install`  
 
 The Installer will display a list of possible Gpio port mappings corresponding to the Gpio mapping for recalbox matching the following image:  
 
@@ -25,9 +25,9 @@ After a few seconds if the result is an on-screen message sayin **Starting butto
 
 ### Installed Files:
 
-* [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/b9248718a208e293d332feed0a9cbc27)
-* [/etc/init.d/S98exit-emu-1b](https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda)
-* [/recalbox/share/system/exit-emu-1b](https://gist.github.com/Phantiss/3e0cab70f7084431e1c389d633e53662)  
+* [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/f6e37fa7ae0041bd51a9c8d8c9c6537d)
+* [/etc/init.d/S98exit-emu-1b](https://gist.github.com/Phantiss/460eb6f2dfcbe5d8ac26791554907cac)
+* [/recalbox/share/system/exit-emu-1b](https://gist.github.com/Phantiss/1960191116bb00957e216f1425e95197)  
 
 ### Uninstall:  
 * Open [[ssh sesion|https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-(EN)]]
