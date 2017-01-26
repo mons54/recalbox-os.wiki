@@ -24,9 +24,9 @@ Después de unos segundos si el resultado es un mensaje en pantalla que dice Sta
 
 **Archivos instalados**
 
-* [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/f6e37fa7ae0041bd51a9c8d8c9c6537d)
+* [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/408f4d6dad9557da23e5e703294ffecc)
 * [/etc/init.d/S98exit-emu-1b](https://gist.github.com/Phantiss/460eb6f2dfcbe5d8ac26791554907cac)  
-* [/recalbox/share/system/exit-emu-1b](https://gist.github.com/Phantiss/1960191116bb00957e216f1425e95197)  
+* [/recalbox/share/system/exit-emu-1b](https://gist.github.com/Phantiss/bae3525cc643a9714c4ebc60167ed2d7)  
 
 ### Desinstalar:  
 * Abre una sesion [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-access-on-terminal-(EN))  
