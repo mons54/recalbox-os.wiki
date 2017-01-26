@@ -18,31 +18,27 @@ To keep it simple: if you use a certain MAME emulator, say version 0.78, you als
 
 ---
 
-In addition to having a version number, arcade ROMs can be formatted three ways:
+In addition to having a version number, romsets can be found in three different flavours :
 
 * **Non-merged**: All ROMs can be used standalone because each zip contains all the files needed to run that game, including any files from 'parent ROMs'. This is the recommended format.
 * **Split**: Some ROMS that are considered clones, translations, or bootlegs also require a "parent ROM" to run. The parent ROM is often the first or most common variant of a game. In some cases the parent is not the most popular or best working version of the game, however. For example, in a Split set pacman.zip (a clone), will not work without puckman.zip (its parent).
 * **Merged**: Clones are merged into the parent ROM zip, meaning that more than one game is stored per file. Merged ROM sets are not recommended.
+
+**For recalbox the recommanded type of romset is the non-merged version**
 
 ---
 
 For recent versions (such as the one used by fba_librero, see below) there are less and less modifications of game roms, so it is sometime possible to use an older set and still have most of the games playable.
 
 
-### BIOS and other files
-Some games may additionally need BIOS files, the most well known case being Neo Geo games. For example: Neo Geo games require `neogeo.zip` in the same folder as the game.
+### BIOS / Drivers
+Some of the game roms from a romset may additionaly need BIOS files, the most well known case beeing neogeo games. Let's use that as an example :  
+If you want to use neogeo games, you'll have to copy the needed bios/driver file (in that case _neogeo.zip_) in the same folder as the game. That's all !
 
 Off course if you use different subfolders for your games (genre subfolders or hardware type subfolders for instance) you'll have to copy the BIOS file in every folder containing games which may need it. **Given that they are pretty small sized, it's better to copy them all in each of your subfolders**.
 
+Where do i find the BIOS files do you say ? Well it's very simple : they are included in your romset !
 So if a game doesn't launch and goes back right away to the Emulation Station screen, just try to find the relevant BIOS file and copy it in the game folder.
-
-**Samples**
-
-Some games require an additional zip file with recorded sounds or music in order for audio to work correctly. The path where these samples should be copied varies from emulator to emulator.
-
-**CHDs**
-
-Some MAME games require data from an internal hard drive, CD-ROM, laserdisk, or other media in order to be emulated -- those forms of media are packaged as CHD files. CHDs files should be copied to subfolders within the folder where the MAME ROM zips have been installed.
 
 ## Arcade Emulation on Recalbox
 
@@ -51,9 +47,9 @@ Just using two of them will be enough for running the majority of games on your 
 
 Those two systems are :
 
-* MAME
-  * mame/romset version:_0.78
-  * roms folder:_mame
+* Mame
+  * _mame/romset version :_ 0.78
+  * _roms folder :_ mame
 
 * FBA_libretro
   * FBA is kind of an alternative version of MAME (emulating less arcade machines), but it follows exactly the same principles which I just explained
@@ -80,9 +76,9 @@ You're now just a few steps away from playing some awesome arcade games on your 
 First we aref going to copy BIOS/drivers files from our romsets. Contraty to other systems, these files must not be copied into the bios folder but to the roms folder.
  
 * Get these BIOS/Drivers files from your MAME 0.78 romset and copy them into the mame roms folder:
-acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.zip, megatech.zip, neogeo.zip, nss.zip, pgm.zip, playch10.zip, skns.zip, stvbios.zip, taitofx1.zip, tps.zip_
+_acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.zip, megatech.zip, neogeo.zip, nss.zip, pgm.zip, playch10.zip, skns.zip, stvbios.zip, taitofx1.zip, tps.zip_
 
-* Copy these BIOS/Drivers files from your FBA_libretro 0.167 or 0.161 romset and copy them into the fba_libretro roms folder, I only needed two of them: neogeo.zip_and pgm.zip_
+* Copy these BIOS/Drivers files from your FBA_libretro 0.167 or 0.161 romset and copy them into the fba_libretro roms folder, I only needed two of them: neogeo.zip_ and _pgm.zip_
 
 
 ###Copy games
