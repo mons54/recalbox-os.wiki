@@ -75,3 +75,4 @@ Now supports PS3 controlelrs and standard BT controller through RPI3 bluetooth c
 - Changed button name icon (for X B Y A ) to button position icon
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_osk.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_ratio.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_onroms.png)
