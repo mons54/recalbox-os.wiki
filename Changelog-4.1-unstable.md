@@ -72,5 +72,6 @@ Now supports PS3 controlelrs and standard BT controller through RPI3 bluetooth c
 - Added custom ratio per game option
 - Possibility to force emulationstation videomode
 - Added system.es.hidesystemview system.es.selectedsystem and system.es.bootongamelist to fully customize the emulator to boot on !
+- Changed button name icon (for X B Y A ) to button position icon
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_osk.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_ratio.png)
