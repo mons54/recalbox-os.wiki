@@ -33,6 +33,9 @@
 - Added security on passwords in recalbox.conf
 - MP3 support custom musics
 - Added multiple firmware for bt and wifi dongles
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/splash.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_retroachievements.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_secu.png)
 
 ### Controllers
 - Added support of internal rpi3 bluetooth  
@@ -55,11 +58,19 @@ Now supports PS3 controlelrs and standard BT controller through RPI3 bluetooth c
 - New Arcade emulator : AdvanceMame
 - New FBA version : 0.2.97.39
 - Add IPF format to Atari ST
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_psp.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_dc.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_apple2.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_c64.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_dosbox.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_coleco.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_glupen64.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_advancemame.png)
 
 ### EmulationStation
 - Added virtual keyboard
-![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_osk.png)
 - Added custom ratio per game option
-![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_ratio.png)
 - Possibility to force emulationstation videomode
 - Added system.es.hidesystemview system.es.selectedsystem and system.es.bootongamelist to fully customize the emulator to boot on !
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_osk.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_ratio.png)
