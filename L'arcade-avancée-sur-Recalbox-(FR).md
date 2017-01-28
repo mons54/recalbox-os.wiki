@@ -15,7 +15,7 @@ Pour vérifier la compatibilité de vos jeux, vous pouvez utiliser clrmamepro et
 
 #### piFBA
 _Recalbox (toutes les versions)_
-* piFBA est le mieux optimisé des émulateurs FBA sur la RecalBox
+* piFBA est le mieux optimisé des émulateurs FBA sur la RecalBox mais est compatible avec beaucoup moins de jeux que fba_libretro. A n'utiliser que si vous avez un pi0/1 ou si vous voulez améliorez les performances d'un jeu particulier ramant sur fba_libretro
 * Il utilise le romset MAME version: **FBA 0.2.96.71** qui est basé sur le set MAME 0.114 (Avril 2007)
  * Poids : 3.62GB
  * Romsets émulées : 684 (Pas de clone dans ce set)
