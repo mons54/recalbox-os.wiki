@@ -10,7 +10,7 @@ snes.core=snes9x_next
 
 Save, then restart your Recabox.
 
-Launch a SNES game, like Micro Machines for instance. Open the Retroarch menu with the Hotkey button and the B button. Cahnge the following parameters:
+Launch a SNES game, like Micro Machines for instance. Open the Retroarch menu with the Hotkey button and the B button. Change the following parameters:
 ```
 Setting / Configuration / Save Configuration On Exit : ON
 Setting / Input / User 2 Device Type / Multitap
