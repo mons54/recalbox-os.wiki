@@ -15,7 +15,7 @@ In order to verify the roms your have, you can use clrmamepro, and use the [[clr
 
 #### piFBA
 _Recalbox (all versions)_
-* piFBA is the most optimized FBA emulator on Recalbox but has a less better compatibility list than fba_libretro. Use only if you own a pi0/1 or if a specific game has performance issues on fba_libretro 
+* piFBA is the most optimized FBA emulator on Recalbox but has a far less better compatibility list than fba_libretro. Use only if you own a pi0/1 or if a specific game has performance issues on fba_libretro 
 * It uses the FBA romset version : **FBA 0.2.96.71** which is based on MAME 0.114 (April 2007)
  * Size : 3.62GB
  * Romsets emulated : 684 (no clones in this)
