@@ -1,5 +1,7 @@
 ### Version 4.1 (still in development)
 
+![YouTube Logo](http://fs5.directupload.net/images/170124/s77vqacz.png) [Performance Videos on YouTube](http://bit.ly/2gPe5wx)
+
 see the legend below
 
 | Software | RPI 0 | RPI 1 | RPI 2 | RPI 3 | Odroid XU4 | Odroid C2 | PC (x86) | PC (x86_64) |
