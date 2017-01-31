@@ -75,6 +75,11 @@
 - Possibility to force emulationstation videomode
 - Added system.es.hidesystemview system.es.selectedsystem and system.es.bootongamelist to fully customize the emulator to boot on !
 - Changed button name icon (for X B Y A ) to button position icon
+- Added an option to show hidden games
+- Added custom favorites icons for each system
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_osk.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_ratio.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_onroms.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_hidden1.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_hidden2.png)
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_favList.png)
