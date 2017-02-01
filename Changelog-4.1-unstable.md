@@ -77,6 +77,7 @@
 - Changed button name icon (for X B Y A ) to button position icon
 - Added an option to show hidden games
 - Added custom favorites icons for each system
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/virtual_keyboard.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_osk.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_ratio.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_onroms.png)
