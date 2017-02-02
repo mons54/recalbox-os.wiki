@@ -154,6 +154,7 @@ This is a project led by several members of the community to share all the Perip
 | CSL - V4.0 USB nano Adaptateur Bluetooth avec DEL Class 4.0 | :white_check_mark: | | 
 | CSR Ltd Bluetooth Dongle (HCI mode) | :x: | | 
 | D-Link DBT-122 Dongle Bluetooth 1.2 | :white_check_mark: | | 
+| Digitus Adapter tiny USB Bluetooth V 4.0 | :white_check_mark: | |
 | Dongle Bluegiga Technologies BLED112-V1 4.0 0dBm | :x: | | 
 | EMTEC USB Bluetooth dongle 100m | :white_check_mark: | | 
 | Energy Sistem 1550T | :white_check_mark: | | 
@@ -177,7 +178,7 @@ This is a project led by several members of the community to share all the Perip
 | Trendnet TBW-107UB | :white_check_mark: | 4.0.0-beta4 | latency problem detected 
 | Trust Ultra Small Bluetooth 2 USB Adapter 10m BT-2400p (15542) | :white_check_mark: | 4.0.0-beta | 
 | Trust nano Bluetooth universal 4.0 Adapter | :white_check_mark: | | 
-| Digitus Adapter tiny USB Bluetooth V 4.0 | :white_check_mark: | |
+| VIVANCO USB Bluetooth Dongle v4.0 (30447) | :white_check_mark: | |
 
 
 ### Wifi Dongle
