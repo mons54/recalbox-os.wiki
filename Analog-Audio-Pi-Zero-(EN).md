@@ -81,7 +81,7 @@ Here is the schematics
 		
 and the real filter		
 		
-![audioFilter.jpg](http://images.morere.eu/audioFilter.jpg)		
+![PiZeroAudioFilter.jpg](http://images.morere.eu/PiZeroAudioFilter.jpg)		
 		
 You'll need to amplify the output because the signals are filtered and have very low levels.		
 		
