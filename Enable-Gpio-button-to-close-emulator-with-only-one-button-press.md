@@ -1,5 +1,3 @@
-# Links broken, need help to recover this scripts please!
-
 This python script for raspeberry pi enables a button to close the emulator by pressing a single Gpio button. It is compatible with any other function or script previously assigned to the buttons. The button selected by default is player one start, it can be changed during install for any other as it does not delete any previous function. The emulator closes after holding down the button for at least 0.5 sec. The activation delay of the button can also be modified.
 
 ### [](#necessary)Necessary:
@@ -13,7 +11,7 @@ This python script for raspeberry pi enables a button to close the emulator by p
 *   Open an ssh session from your computer to the raspberry.
 *   Once connected copy and paste this command in the ssh session.
 
-`wget --quiet --show-progress -O /recalbox/share/system/exit-emu-1b https://gist.githubusercontent.com/Phantiss/3e0cab70f7084431e1c389d633e53662/raw/9b5c2c4abe538f6bcd0cb66fb8bc33451b44ac19/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b && /recalbox/share/system/exit-emu-1b install`
+`wget --quiet --show-progress -O /recalbox/share/system/exit-emu-1b https://gist.githubusercontent.com/DjLeChuck/446cd415575f03c927627e378979027d/raw/7a06d2420a5185b25e23909b9d113cc9949363a9/exit-emu-1b-installer && chmod 755 /recalbox/share/system/exit-emu-1b && /recalbox/share/system/exit-emu-1b install`
 
 The Installer will display a list of possible Gpio port mappings corresponding to the Gpio mapping for recalbox matching the following image:
 
@@ -27,9 +25,9 @@ Everything has gone correctly and we already have the button script installed an
 
 ### [](#installed-files)Installed Files:
 
-*   [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/Phantiss/b9248718a208e293d332feed0a9cbc27)
-*   [/etc/init.d/S98exit-emu-1b](https://gist.github.com/Phantiss/813037bfd7c9d22a3cd2887714463eda)
-*   [/recalbox/share/system/exit-emu-1b](https://gist.github.com/Phantiss/3e0cab70f7084431e1c389d633e53662)  
+*   [/recalbox/scripts/rpi-exit-emu-1b.py](https://gist.github.com/DjLeChuck/445ce3d37f41f12d5bf8cb9482db4027)
+*   [/etc/init.d/S98exit-emu-1b](https://gist.github.com/DjLeChuck/5f798b0d4af4071a92111bf61703aeb1)
+*   [/recalbox/share/system/exit-emu-1b](https://gist.github.com/DjLeChuck/446cd415575f03c927627e378979027d)  
 
 ### [](#uninstall)Uninstall:
 
