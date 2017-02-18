@@ -15,6 +15,11 @@ sdtv_mode=1    Japanese version of NTSC – no pedestal
 sdtv_mode=2    Normal PAL   
 sdtv_mode=3    Brazilian version of PAL – 525/60 rather than 625/50, different subcarrier
 ``` 
+To get better sound through the composite output, enable the experimental audio driver for the raspberry pi:
+
+```
+audio_pwm_mode=2
+```
 
 and finally add ``` hdmi_ignore_hotplug=1``` to force composite
 
@@ -25,6 +30,7 @@ Your [[config.txt|Edit-the-config.txt-file-(EN)]] should looks like :
 ```
 sdtv_mode=2
 hdmi_ignore_hotplug=1
+audio_pwm_mode=2
 ```
 
 Then edit [[recalbox.conf|recalbox.conf-(EN)]] and set the _global.videomode_ to default :  
