@@ -11,6 +11,8 @@ _Il est tout à fait possible de faire la même chose depuis le disque dur de vo
 
 **Maintenant sur la Recalbox** 
 
+# Recalbox version <= 4.0.x
+
 depuis un terminal ou depuis une connexion SSH ([Voir le Tuto pour se connecter en SSH](https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29))
 
 Pour V4.0.0 seulement : Avant d'éditer le fstab écrivez ceci :
@@ -73,3 +75,38 @@ Et vous retrouverez toutes vos Roms depuis le NAS.
 Attention:
 
 Si vous mettez à jour Recalbox, un nouveau S31emulationstation sera créé. Ainsi reprennez de : maintenant éditez le fichier **S31emulationstation**
+
+# Recalbox version >= 4.1
+
+Depuis la version 4.1 de Recalbox, le chargement des Roms depuis un partage réseau est grandement simplifié.
+Il est maintenant possible d'indiquer au système que le contenu du dossier **/recalbox/share** doit être monté depuis un partage réseau, sans qu'il soit nécessaire de modifier des fichiers système ou des scripts de démarrage.
+
+depuis un terminal ou depuis une connexion SSH ([Voir le Tuto pour se connecter en SSH](https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29))
+
+Editez le fichier **/boot/recalbox-boot.conf**
+
+Remplacez la ligne :
+```
+sharedevice=INTERNAL
+```
+par la ligne :
+```
+sharedevice=NETWORK
+```
+afin d'indiquer à la Recalbox que le contenu du dossier **/recalbox/share** doit être monté depuis un partage réseau (et non depuis la carte SD)
+
+
+Il est maintenant nécessaire de spécifier les informations de connexion au NAS. Pour cela, deux options possibles :
+* les commandes basiques : `sharenetwork_<nfs|smb><[0-9]>=<SHARE|ROMS|SAVES|BIOS>@<NAS>:<répertoire partagé>:<options>`
+* les commandes avancées : `sharenetwork_cmd<[0-9]>=<commande à exécuter>`
+
+Exemple :
+```
+sharenetwork_smb1=ROMS@192.168.0.1:recalbox/roms:username=recalbox,password=recalbox
+sharenetwork_smb2=SAVES@192.168.0.1:recalbox/saves:username=recalbox,password=recalbox
+```
+
+Autre exemple, avec les commandes avancées :
+```
+sharenetwork_cmd1=mount -o port=2049,nolock,proto=tcp 192.168.0.1:/Documents/recalbox /recalbox/share
+```
