@@ -1,3 +1,5 @@
+# **Obsolète recalboxOS 3.3.0 max**
+
 Mupen64plus n'est pas auto-configuré par Recalbox comme les autres émulateurs. Vous devez le faire manuellement.  
 
 _Pour information : Le bouton **Hotkey** sera automatiquement assigné à la fonction exit de l'émulateur._
