@@ -83,7 +83,12 @@ Il est maintenant possible d'indiquer au système que le contenu du dossier **/r
 
 depuis un terminal ou depuis une connexion SSH ([Voir le Tuto pour se connecter en SSH](https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29))
 
-Editez le fichier **/boot/recalbox-boot.conf**
+Passez le système de fichiers en mode "lecture/écriture" (il est en "lecture uniquement" par défaut). Cette modification restera active jusqu'au prochain redémarrage de la Recalbox :
+```
+mount -o remount,rw /boot
+```
+
+Maintenant, éditez le fichier **/boot/recalbox-boot.conf** avec votre éditeur préféré (**nano**, **vi**)
 
 Remplacez la ligne :
 ```
