@@ -9,6 +9,8 @@ Work in progress... trying to gather all scraper tools in one place.
 
 # ES scraper
 https://github.com/recalbox/recalbox-emulationstation
+[![Recalbox 4.1 - ES scraper](https://s22.postimg.org/y2kry7obl/es_scraper.png)](https://www.youtube.com/watch?v=xd1i1mJdkjU)  
+*click on the image to watch the presentation video
 
 # Universal XML Scraper (UXS)
 https://github.com/Universal-Rom-Tools/Universal-XML-Scraper
