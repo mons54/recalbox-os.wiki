@@ -2,10 +2,10 @@ Work in progress... trying to gather all scraper tools in one place.
 
 | Tool | Windows | Linux | macOS | Console | Arcade | Sources |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| [ES scraper](https://github.com/recalbox/recalbox-os/wiki/_new#es-scraper) |  | recalboxOS |  | 🎮  | 👾 | [ScreenScraper](https://screenscraper.fr/), [TheGamesDB](http://thegamesdb.net/), [MameDB-mirror](http://mamedb.blu-ferret.co.uk/) |
-| [UXS](https://github.com/recalbox/recalbox-os/wiki/_new#universal-xml-scraper-uxs) | ✔️ |  |  | 🎮 | 👾 | [ScreenScraper](https://screenscraper.fr/) |
-| [sselph's scraper](https://github.com/recalbox/recalbox-os/wiki/_new#sselphs-scraper) | ✔️  | ✔️ | ✔️ | 🎮 | 👾 | [ScreenScraper](https://screenscraper.fr/), [TheGamesDB](http://thegamesdb.net/), [MameDB-mirror](http://mamedb.blu-ferret.co.uk/), [ArcadeItalia](http://adb.arcadeitalia.net/), [OpenVGDB](https://github.com/OpenVGDB/OpenVGDB/) |
-| [mamescraper](https://github.com/recalbox/recalbox-os/wiki/_new#mamescraper) | ✔️ | ✔️ | ✔️ |  | 👾 | bigode, [ArcadeItalia](http://adb.arcadeitalia.net/) |
+| [ES scraper](https://github.com/recalbox/recalbox-os/wiki/Scrapers-(EN)#es-scraper) |  | recalboxOS |  | 🎮  | 👾 | [ScreenScraper](https://screenscraper.fr/), [TheGamesDB](http://thegamesdb.net/), [MameDB-mirror](http://mamedb.blu-ferret.co.uk/) |
+| [UXS](https://github.com/recalbox/recalbox-os/wiki/Scrapers-(EN)#universal-xml-scraper-uxs) | ✔️ |  |  | 🎮 | 👾 | [ScreenScraper](https://screenscraper.fr/) |
+| [sselph's scraper](https://github.com/recalbox/recalbox-os/wiki/Scrapers-(EN)#sselphs-scraper) | ✔️  | ✔️ | ✔️ | 🎮 | 👾 | [ScreenScraper](https://screenscraper.fr/), [TheGamesDB](http://thegamesdb.net/), [MameDB-mirror](http://mamedb.blu-ferret.co.uk/), [ArcadeItalia](http://adb.arcadeitalia.net/), [OpenVGDB](https://github.com/OpenVGDB/OpenVGDB/) |
+| [mamescraper](https://github.com/recalbox/recalbox-os/wiki/Scrapers-(EN)#mamescraper) | ✔️ | ✔️ | ✔️ |  | 👾 | bigode, [ArcadeItalia](http://adb.arcadeitalia.net/) |
 
 # ES scraper
 https://github.com/recalbox/recalbox-emulationstation
