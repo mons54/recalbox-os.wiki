@@ -64,7 +64,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Configure N64 controllers|Configure-N64-controllers-(EN)]]
 - [[Create custom config and inputs for emulators|How-to-use-custom-config-for-emulators-(EN)]]
 - [[Using your XArcade device|XArcade-configuration-(EN)]]
-- [[Set recalbox for your USB keyboard encoder|keyboard-encoder-configuration-(EN))]]
+- [[Set recalbox for your USB keyboard encoder|keyboard-encoder-configuration-(EN)]]
 - [[Juyao controllers configuration|Juyao-(EN)]]
 - [[How to connect a coin changer on Raspberry Pi (All Revisions) | How to connect a coin changer on Raspberry Pi (All Revisions) (EN)]]
 
