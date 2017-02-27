@@ -53,7 +53,7 @@ _Recalbox (since v3.3.0-beta-11)_
  * ·BIOS: 15
  *  Samples: 56
  *  CHDs: 56
-* _roms folder:_mame
+* _roms folder:_ mame
 * You can find the list of compatible games in your recalbox at (coming soon)_
 * You can find the .dat file with rom checksum for clrmamepro at [/recalbox/recalbox-os/master/wiki/dat/mame2003.dat](https://raw.githubusercontent.com/recalbox/recalbox-os/master/wiki/dat/mame2003.dat)
 
