@@ -74,7 +74,7 @@ _Recalbox (v3.2.11)_
 * You can find the .dat file with rom checksum for clrmamepro at [/recalbox/share/roms/fba_libretro/clrmamepro/imame4all.dat](https://raw.githubusercontent.com/digitalLumberjack/recalbox-buildroot/recalbox/board/recalbox/share/roms/fba_libretro/clrmamepro/fbalibretro.dat)
 
 _Recalbox (v3.3.0-b7 to v3.3.0-b14)_
-* It uses the FBA romset version : *FBA 0.2.97.36* which is based on MAME 0.161(April 2015)
+* It uses the FBA romset version : *FBA 0.2.97.36* which is based on MAME 0.161 (April 2015)
  * Romsets emulated : 3 743 (includes clones etc...)
  * Active Sets 3743/3743
  * ·Parents 802/802
@@ -82,12 +82,14 @@ _Recalbox (v3.3.0-b7 to v3.3.0-b14)_
  * ·Others 533/533
  * ·BIOS 6/6  
 
-_Recalbox (since v3.3.0-b15)_
-* It uses the FBA romset version : *FBA 0.2.97.37* which is based on MAME 0.167(November 2015)
+_Recalbox (v3.3.0-b15 to v4.0.3)_
+* It uses the FBA romset version : *FBA 0.2.97.37* which is based on MAME 0.167 (November 2015)
 * You can find the changelog at [fbalpha changelog](http://www.fbalpha.com/view/227/)
 * You can find the list of compatible games in your recalbox at [/libretro/libretro-fba/blob/master/gamelist.txt](https://github.com/libretro/libretro-fba/blob/master/gamelist.txt)
 * You can find the .dat file with rom checksum for clrmamepro at [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat](https://raw.githubusercontent.com/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat)
 
+_Recalbox (since v.4.1.0 unstable)
+* It uses the FBA romset version : *FBA 0.2.37.39* which is based on MAME 0.175 (June 2016)
 
 ##### Neogeo system    
 The Neogeo  system is not an emulator itself. You need to configure the core to use in [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29). This will allow you to visually separate the NeoGeo games from the other arcade games, they will appear as a dedicated system in Emulation Station
