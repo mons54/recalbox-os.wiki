@@ -8,7 +8,7 @@ ScummVM is a program which allows you to run certain classic graphical point-and
 
 ###How do I play SCUMM Games in Recalbox?
 
-For each game, you must create a file named from the short name of the game and with the extension scummvm. Short game names can be found at <http://scummvm.org/compatibility/>
+For each game, you must create a an file named from the short name of the game and with the extension scummvm. Short game names can be found at <http://scummvm.org/compatibility/>
 
 For example, to play The Secret of Monkey Island, first you must find the game on the compatibility page on scummvm.org and look up the game on the chart. Here, the short name is "monkey". Therefore, you must create the file monkey.scummvm and place it in the game directory. 
 
