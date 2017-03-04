@@ -52,7 +52,8 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Les pilotes des manettes PS3|PS3-controllers-drivers-(FR)]]
 - [[Manettes PS4 blacklist audio|PS4-controllers-blacklist-audio-(FR)]]
 - [[Connectez manuellement votre contrôleur de bluetooth avec hcitool et hidd | Connectez-bluetooth-commande-avec-hcitool-et-hidd-commande manuelle (FR)]]
-- [[Testez votre joystick avec jstest | Testez-votre-joystick-avec-jstest-(FR)]]
+- [[Testez votre joystick avec jstest | Testez-votre-joystick-avec-jstest-(FR)]](old)
+- [[Testez votre joystick avec sdl2-jstest | Testez-votre-joystick-avec-sdl2-jstest-(FR)]]
 - [[Les contrôleurs GPIO | GPIO-controllers-(FR)]]
 - [[Touches du clavier via GPIO | Touches-du-clavier-via-GPIO-(FR)]]
 - [[Jouez avec votre manette originale en utilisant DB9 | DB9-controllers-(FR)]]
