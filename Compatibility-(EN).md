@@ -34,7 +34,8 @@ This is a project led by several members of the community to share all the Perip
 | :--------------: | :--------------: | :--------------: | :--------------: |
 | 8BITDO pad collection | :white_check_mark: | | see [[8bitdo on recalbox|8bitdo on recalbox (EN)]]
 | Akishop PS360+ | :white_check_mark: | | 
-| Bigben Pad Luxe PS3 | :white_check_mark: | | 
+| Bigben Pad Luxe PS3 | :white_check_mark: | |
+| Bowink Wireless Bluetooth Controllers | :white_check_mark: | v4.0.2 | Select "Shanwan" in config | 
 | CSL - Gamepad USB SNES | :white_check_mark: | | 
 | CSL – USB Wireless Gamepad (Modell 2016) | :white_check_mark: | | 
 | CronusMAX Adapter (Xbox360 Out) | :white_check_mark: | v3.3beta17 | 
