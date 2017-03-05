@@ -5,7 +5,7 @@ You can easily use an external USB storage device to stock your roms, user data 
 Be sure to use a file system compatible with your PC's OS.
 _**The system won't format your device, only create new files on it.**_
 
-# Optionnal : Sync your USB key with your SD
+# Optional : Sync your USB key with your SD
 Recalbox can manually synchronize your USB key with your SD. This step is optional but must be done before setting your storage device to your USB key. Here are the steps :
 
 1. Start your Recalbox.
