@@ -27,9 +27,9 @@ So connect to Recalbox via [ssh](https://github.com/digitalLumberjack/recalbox-o
 Remount partition on read-write  
 ```mount -o remount, rw /boot```  
 
-**IMPORTANT : if you are using the 4.0, the file `dpi24.dtbo` is present included in the directory ```/boot/overlays```. You need toi rename it  `dpi24.dtb` to make the screen work. On RB 4.1, nothing to do.**
+**IMPORTANT : if you are using the 4.0.x, the file `dpi24.dtbo` is present and located in the directory ```/boot/overlays```. You need to rename it  `dpi24.dtb` to make the screen work. On RB 4.1, nothing to do.**
 
-Go to the ```/boot/overlays``` directory and rename the dtbo file 
+Go to the ```/boot/overlays``` directory and rename the dtbo file for RB 4.0.x
 
 ```bash
 cd /boot/overlays
