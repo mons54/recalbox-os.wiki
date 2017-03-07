@@ -23,22 +23,26 @@ You will be able to use the 5" http://www.adafruit.com/products/1596, 7" http://
 dtoverlay=dpi24
 ```
 
-IMPORTANT : if you are using the 4.0, the file dpi24.dtbo is not included in the directory ```/boot/overlays```. So you need to download and install it. 
-
-so connect to Recalbox via [ssh](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)  
+So connect to Recalbox via [ssh](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29)  
 Remount partition on read-write  
 ```mount -o remount, rw /boot```  
-Go to the ```/boot/overlays``` directory and download the dtbo file 
+
+IMPORTANT : if you are using the 4.0, the file `dpi24.dtbo` is present included in the directory ```/boot/overlays```. You need toi rename it  `dpi24.dtb` to make the screen work. On RB 4.1, nothing to do.
+
+Go to the ```/boot/overlays``` directory and rename the dtbo file 
 
 ```bash
 cd /boot/overlays
-wget  https://github.com/raspberrypi/firmware/raw/master/boot/overlays/dpi24.dtbo
+mv dpi24.dtbo dpi24.dtb
 ```
 Now you can use the directive
 
 ```ini
 dtoverlay=dpi24
 ```
+
+
+
 ## Geekwrom HD 3.5 Inch TFT Display Shield 800x480 For Raspberry Pi 3B 2B
 
 This screen has a small size, and provides a 800x480 resolution. Its specifications arte quite good : 
