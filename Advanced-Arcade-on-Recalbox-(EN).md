@@ -89,7 +89,7 @@ _Recalbox (v3.3.0-b15 to v4.0.3)_
 * You can find the .dat file with rom checksum for clrmamepro at [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat](https://raw.githubusercontent.com/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat)
 
 _Recalbox (since v.4.1.0 unstable)
-* It uses the FBA romset version : *FBA 0.2.37.39* which is based on MAME 0.175 (June 2016)
+* It uses the FBA romset version : *FBA 0.2.97.39* which is based on MAME 0.175 (June 2016)
 
 ##### Neogeo system    
 The Neogeo  system is not an emulator itself. You need to configure the core to use in [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29). This will allow you to visually separate the NeoGeo games from the other arcade games, they will appear as a dedicated system in Emulation Station
