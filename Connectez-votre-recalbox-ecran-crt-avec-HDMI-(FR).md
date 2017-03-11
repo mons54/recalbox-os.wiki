@@ -198,3 +198,11 @@ Pour les jeux arcade Mame, le core AdvanceMame à la particularité de calculer 
 Ainsi, nous nous passons d'effectuer une configuration par jeu (comme c'est le cas pour fba_libretro).
 
 Cette partie reste à compléter.
+
+## Thèmes Emulation Station
+Le thème doit être réalisé en 4/3 pour avoir une image bien cadrée, je vous propose un thème crée par Supernature2K:
+https://forum.recalbox.com/topic/6580/release-wip-theme-recalbox-multi-help-needed
+
+Ce thème est configurable, et s'adapte parfaitement aux CRT.
+
+![Thème Recalbox Multi](http://i.imgur.com/6hQFlPO.png)
