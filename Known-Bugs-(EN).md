@@ -10,5 +10,5 @@
 
 **Keep in mind you can't upgrade from 3.X.X to 4.0.0, you need a fresh install**
 
-Please do not create a new issue when reporting an already existing problem, the issue will be closed immediately. If you need support, please post on http://blog.recalbox.com/forums/forum/english/troubleshooting/ or join us on IRC (freenode, #recalbox, or [just click here](https://kiwiirc.com/client/irc.efnet.org/#recalbox))
+Please do not create a new issue when reporting an already existing problem, the issue will be closed immediately. If you need support, please post on https://forum.recalbox.com/category/17/troubleshooting or join us on IRC (freenode, #recalbox, or [just click here](https://kiwiirc.com/client/irc.efnet.org/#recalbox))
 Keep in mind this not a forum, but a way for developpers to track bugs, set milestones, and manage the project.
