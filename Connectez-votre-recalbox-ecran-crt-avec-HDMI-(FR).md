@@ -42,6 +42,7 @@ Les résolutions acceptées par ce type d'écran diffèrent selon le modèle, ma
 * du 240p pour les jeux (résolution de sortie pour quasiment toutes les consoles de cette époque)
 
 Voila à quoi devrait ressembler votre fichier ```/boot/config.txt```
+
 Pour éditer ce fichier, il faut modifier la partition de boot en écriture en suivant ce tutorial : https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-(FR)
 ```
 hdmi_cvt=1920 240 60 1 1 0 0
@@ -69,7 +70,18 @@ Quelques explications.
 Le Raspberry pi démarrera en mode ```hdmi_group=1 hdmi_mode=6```, ce qui correspond à du 480i (interlaced).
 Si le boot s'effectue directement en 240p, les textes des menus et des jeux seraient illisibles. 
 
-La ligne ```hdmi_cvt=1920 240 60 1 1 0 0``` spécifie une résolution de 1920 x 240 x 60 Hz, qui ne servira pas pour le boot, mais sera enregistrée en tant que mode ```DMT 87 HDMI```, que nous utiliserons ultérieurement pour le lancement des jeux.
+La ligne ```hdmi_cvt=1920 240 60 1 1 0 0``` spécifie une résolution de 1920 x 240 x 60 Hz, qui ne servira pas pour le boot, mais sera enregistrée en tant que mode ```DMT 87 HDMI```, que nous utiliserons ultérieurement pour le lancement des jeux. 
+Voici un peu plus d'explication sur cette ligne : 
+```
+hdmi_cvt=<width> <height> <framerate> <aspect> <margins> <interlace> <rb>
+width        width in pixels
+height       height in pixels
+framerate    framerate in Hz
+aspect       aspect ratio 1=4:3, 2=14:9, 3=16:9, 4=5:4, 5=16:10, 6=15:9
+margins      0=margins disabled, 1=margins enabled
+interlace    0=progressive, 1=interlaced
+rb           0=normal, 1=reduced blanking
+```
 
 ## Configuration du fichier recalbox.conf
 Bien que le Raspberry Pi boot en mode vidéo CEA 6 (via le config.txt) j'ai préféré forcer cette configuration pour EmulationStation:
