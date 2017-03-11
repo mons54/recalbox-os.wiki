@@ -30,7 +30,7 @@ https://www.amazon.fr/gp/product/B0033AF5Y0/ref=oh_aui_detailpage_o01_s00?ie=UTF
 
 * Et pour finir, vous aurez besoin de connecteurs BNC mâle / mâle, trouvable en boutique spécialisée d'électronique.
 
-![BNC male male](http://i.imgur.com/W3wi2Lm.png)
+![BNC male male](http://i.imgur.com/UEXCmCR.png)
 
 ***
 
