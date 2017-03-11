@@ -1,3 +1,7 @@
+_**Il est impératif de disposer de la version 4.1 UNSTABLE de Recalbox pour que ces modifications fonctionnent.**_
+
+***
+
 Pour jouer à sa Recalbox sur un écran CRT, plusieurs choix sont possibles.
 * Connexion via la prise HDMI à l'aide d'un adaptateur HDMI ==> VGA ==> BNC/SCART
 * Connexion via les ports GPIO à l'aide d'un adaptateur GPIO ==> VGA ==> BNC/SCART
@@ -148,4 +152,3 @@ Même manipulation que par système, sauf que les fichiers se situent dans votre
 Le contenu du fichier est identique à la configuration par système.
 Le nom du fichier doit être sous la forme rom.zip.cfg
 Donc par exemple : 1944.zip.cfg
-
