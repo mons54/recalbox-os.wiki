@@ -81,7 +81,7 @@ Nous spécifions donc 1920 pixels de large, car 1920 est un multiple de 160, 320
 * Tout passe chez moi dans cette résolution. Mais vous pouvez spécifier une résolution différente par console, avec la ligne suivante:
 ```
 dreamcast.videomode=hdmi_cvt 320 240 60 1 1 0 0
+```
 
 ## Configuration du viewport Retroarch (garder le ratio d'origine, et caler l'image sur son écran)
 
-kk
