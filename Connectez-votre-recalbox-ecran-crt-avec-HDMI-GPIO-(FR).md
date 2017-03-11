@@ -90,3 +90,52 @@ Nous pouvons spécifier pour chaque système, la taille d'affichage, et le déca
 
 Ces fichiers de configs sont à créer dans votre dossier partagé ```/system/configs/retroarch/```
 Ils devront contenir le nom du système (le même que dans le dossier roms), par exemple ```nes.cfg```, ou ```mastersystem.cfg```
+
+Voici le contenu de mon fichier nes.cfg
+```
+aspect_ratio_index = "22"
+video_smooth = "false"
+video_scale_integer = "false"
+video_threaded = "false"
+custom_viewport_width = "1680"
+custom_viewport_height = "224"
+custom_viewport_x = "118"
+custom_viewport_y = "17"
+```
+
+* Pour régler le positionnement de l'écran, il suffit de changer la valeur custom_viewport_x et y, directement en jeu via le menu retroarch (touche Hotkey + B), puis de recopier ces valeurs dans le fichier .cfg du système.
+
+* Voici les viewports width et height que j'ai configuré pour mon CRT:
+```
+nes.cfg
+custom_viewport_width = "1680"
+custom_viewport_height = "224"
+
+snes.cfg
+custom_viewport_width = "1792"
+custom_viewport_height = "224"
+
+gb.cfg  gbc.cfg  gamegear.cfg
+custom_viewport_width = "960"
+custom_viewport_height = "144"
+
+gba.cfg
+custom_viewport_width = "1440"
+custom_viewport_height = "160"
+
+megadrive.cfg  neogeo.cfg  segacd.cfg  sega32x.cfg  fba_libretro.cfg
+custom_viewport_width = "1920"
+custom_viewport_height = "224"
+
+mastersystem.cfg
+custom_viewport_width = "1536"
+custom_viewport_height = "192"
+
+psx.cfg  n64.cfg  
+custom_viewport_width = "1920"
+custom_viewport_height = "240"
+
+pcenginecd.cfg
+custom_viewport_width = "1760"
+custom_viewport_height = "240"
+```
