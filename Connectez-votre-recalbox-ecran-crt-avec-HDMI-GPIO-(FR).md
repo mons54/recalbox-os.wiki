@@ -25,3 +25,35 @@ https://www.amazon.fr/gp/product/B0033AF5Y0/ref=oh_aui_detailpage_o01_s00?ie=UTF
 * Et pour finir, vous aurez besoin de connecteurs BNC mâle / mâle, trouvable en boutique spécialisée d'électronique.
 
 ![BNC male male](http://i.imgur.com/W3wi2Lm.png)
+
+## Configuration du boot de la Recalbox
+Les résolutions acceptées par ce type d'écran diffèrent selon le modèle, mais en général, nous voulons:
+* Du 480i pour EmulationStation (mon écran ne supporte pas le 480p, et les textes sont illisibles en 240p)
+* du 240p pour les jeux (résolution de sortie pour quasiment toutes les consoles de cette époque)
+
+Voila à quoi devrait ressembler votre fichier /boot/config.txt
+`hdmi_cvt=1920 240 60 1 1 0 0
+hdmi_ignore_edid=0xa5000080
+hdmi_pixel_encoding=2
+avoid_safe_mode=1
+disable_overscan=0
+config_hdmi_boost=4
+hdmi_drive=2
+hdmi_group=1
+hdmi_mode=6
+hdmi_force=1
+
+kernel=zImage
+# NOOBS Auto-generated Settings:
+hdmi_force_hotplug=1
+gpu_mem_256=128
+gpu_mem_512=256
+gpu_mem_1024=512
+
+dtparam=audio=on
+boot_delay=3`
+
+Quelques explications.
+Le Raspberry pi démarrera en mode `hdmi_group=1 hdmi_mode=6`, ce qui correspond à du 480i (interlaced).
+Si le boot s'effectue directement en 240p, les textes des menus et des jeux seraient illisibles. 
+La ligne `hdmi_cvt=1920 240 60 1 1 0 0` spécifie une résolution de 1920 x 240 x 60 Hz, qui ne servira pas pour le boot, mais sera enregistrée en tant que mode DMT 87 HDMI, que nous utiliserons ultérieurement pour le lancement des jeux.
