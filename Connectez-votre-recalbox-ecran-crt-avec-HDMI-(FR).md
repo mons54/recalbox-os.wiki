@@ -152,3 +152,5 @@ Même manipulation que par système, sauf que les fichiers se situent dans votre
 Le contenu du fichier est identique à la configuration par système.
 Le nom du fichier doit être sous la forme rom.zip.cfg
 Donc par exemple : 1944.zip.cfg
+
+####FF
