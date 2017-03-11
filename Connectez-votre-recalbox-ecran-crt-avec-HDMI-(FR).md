@@ -45,25 +45,37 @@ Voila à quoi devrait ressembler votre fichier ```/boot/config.txt```
 
 Pour éditer ce fichier, il faut modifier la partition de boot en écriture en suivant ce tutorial : https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-(FR)
 ```
-#kk
+#Définition de la résolution du mode custom DMT 87 HDMI pour la résolution des jeux
 hdmi_cvt=1920 240 60 1 1 0 0
+#Ignore le EDID de votre TV (le CRT peut envoyer de mauvaises informations)
 hdmi_ignore_edid=0xa5000080
+#Force le mode d'encodage des pixels, 2 correspond à Full RGB
 hdmi_pixel_encoding=2
+#Désactive le safe mode au boot du raspberry pi
 avoid_safe_mode=1
+#Ne pas désactiver l'overscan
 disable_overscan=0
+#Evite les interférences de l'adaptateur en boostant le signal HDMI
 config_hdmi_boost=4
+#Force le son sur HDMI
 hdmi_drive=2
+#Selectionne le groupe HDMI CEA
 hdmi_group=1
+#Résolution CEA 6 = 480 interlaced
 hdmi_mode=6
-hdmi_force=1
 
+#Kernel utilisé
 kernel=zImage
+#Utiliser le mode HDMI même si aucun câble n'est connecté
 hdmi_force_hotplug=1
+#paramètres mémoire
 gpu_mem_256=128
 gpu_mem_512=256
 gpu_mem_1024=512
 
+#Paramètre lié à l'audio
 dtparam=audio=on
+#Permet de temporiser le boot
 boot_delay=3
 ```
 
