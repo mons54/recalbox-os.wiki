@@ -59,3 +59,19 @@ Le Raspberry pi démarrera en mode ```hdmi_group=1 hdmi_mode=6```, ce qui corres
 Si le boot s'effectue directement en 240p, les textes des menus et des jeux seraient illisibles. 
 
 La ligne ```hdmi_cvt=1920 240 60 1 1 0 0``` spécifie une résolution de 1920 x 240 x 60 Hz, qui ne servira pas pour le boot, mais sera enregistrée en tant que mode ```DMT 87 HDMI```, que nous utiliserons ultérieurement pour le lancement des jeux.
+
+## ## Configuration du fichier recalbox.conf
+Bien que le Raspberry Pi boot en mode vidéo CEA 6 (via le config.txt) j'ai préféré forcer cette configuration pour EmulationStation:
+```
+system.es.videomode=CEA 6 HDMI
+```
+Nous devons ensuite préciser la résolution de boot pour nos émulateurs, de façon globale:
+```
+global.videomode=DMT 87 HDMI
+```
+Tous les émulateurs seront donc lancé en mode DMT 87 HDMI (mode "custom") contenant via le fichier config.txt, la résolution 1920 x 320 x 60Hz.
+
+**Petite explication pour les 1920 pixels de large:**
+Pour faire court, un écran CRT n'a besoin que d'un nombre de pixels vertical (320 ici) et d'un taux de rafraîchissement vertical (60 Hz ici).
+
+Nous spécifions donc 1920 pixels de large, car 1920 est un multiple de 160, 320, 384... qui sont des résolutions souvent rencontrées. pour les résolutions n'étant pas des multiples, nous devrons calculer avec retroarch l'overscan, c'est à dire les bandes noires nécessaires autour de l'écran pour garder le ratio original.
