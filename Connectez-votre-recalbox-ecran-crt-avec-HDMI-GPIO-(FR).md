@@ -44,7 +44,6 @@ hdmi_mode=6
 hdmi_force=1
 
 kernel=zImage
-# NOOBS Auto-generated Settings:
 hdmi_force_hotplug=1
 gpu_mem_256=128
 gpu_mem_512=256
