@@ -45,6 +45,7 @@ Voila à quoi devrait ressembler votre fichier ```/boot/config.txt```
 
 Pour éditer ce fichier, il faut modifier la partition de boot en écriture en suivant ce tutorial : https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-(FR)
 ```
+#kk
 hdmi_cvt=1920 240 60 1 1 0 0
 hdmi_ignore_edid=0xa5000080
 hdmi_pixel_encoding=2
