@@ -55,6 +55,6 @@ boot_delay=3
 ```
 
 Quelques explications.
-Le Raspberry pi démarrera en mode `hdmi_group=1 hdmi_mode=6`, ce qui correspond à du 480i (interlaced).
+Le Raspberry pi démarrera en mode ```hdmi_group=1 hdmi_mode=6```, ce qui correspond à du 480i (interlaced).
 Si le boot s'effectue directement en 240p, les textes des menus et des jeux seraient illisibles. 
 La ligne `hdmi_cvt=1920 240 60 1 1 0 0` spécifie une résolution de 1920 x 240 x 60 Hz, qui ne servira pas pour le boot, mais sera enregistrée en tant que mode DMT 87 HDMI, que nous utiliserons ultérieurement pour le lancement des jeux.
