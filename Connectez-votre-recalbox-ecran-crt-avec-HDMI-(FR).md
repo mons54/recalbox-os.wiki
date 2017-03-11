@@ -6,13 +6,15 @@ Pour jouer à sa Recalbox sur un écran CRT connecté en HDMI, plusieurs choix s
 * Connexion via la prise HDMI à l'aide d'un adaptateur HDMI / VGA ==> VGA / BNC
 * Connexion via la prise HDMI à l'aide d'un adaptateur HDMI / VGA ==> VGA / PERITEL
 
-# Connecter sa Recalbox sur un écran CRT disposant d'entrée RGB en BNC, via HDMI
+# partie Matériel
+
+## Connecter sa Recalbox sur un écran CRT disposant d'entrée RGB en BNC, via HDMI
 Beaucoup d'écrans CRT professionnels disposent d'entrée RGB en BNC, comme sur cette image en Line 3:
 
 ![](http://www.auschoice.com/images/ebay_images/garage_sale_images_dv/sonytrini-1387169360-8160.jpg)
 Nous aurons donc 3 fils pour les 3 couleurs (Rouge, Vert, Bleu), ainsi que 2 fils pour la synchronisation (verticale et horizontale)
 
-## Connectiques
+### Connectiques
 * Vous aurez besoin d'un adaptateur comme celui ci:
 
 ![Adaptateur HDMI VGA](http://i.imgur.com/WTRfCo6.png)
@@ -29,6 +31,8 @@ https://www.amazon.fr/gp/product/B0033AF5Y0/ref=oh_aui_detailpage_o01_s00?ie=UTF
 * Et pour finir, vous aurez besoin de connecteurs BNC mâle / mâle, trouvable en boutique spécialisée d'électronique.
 
 ![BNC male male](http://i.imgur.com/W3wi2Lm.png)
+
+# Partie logicielle
 
 ## Configuration du boot de la Recalbox
 Les résolutions acceptées par ce type d'écran diffèrent selon le modèle, mais en général, nous voulons:
@@ -153,4 +157,3 @@ Le contenu du fichier est identique à la configuration par système.
 Le nom du fichier doit être sous la forme rom.zip.cfg
 Donc par exemple : 1944.zip.cfg
 
-####FF
