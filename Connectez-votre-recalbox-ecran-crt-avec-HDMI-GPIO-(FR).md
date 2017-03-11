@@ -32,7 +32,7 @@ Les résolutions acceptées par ce type d'écran diffèrent selon le modèle, ma
 * du 240p pour les jeux (résolution de sortie pour quasiment toutes les consoles de cette époque)
 
 Voila à quoi devrait ressembler votre fichier /boot/config.txt
-...
+```
 hdmi_cvt=1920 240 60 1 1 0 0
 hdmi_ignore_edid=0xa5000080
 hdmi_pixel_encoding=2
@@ -52,7 +52,7 @@ gpu_mem_1024=512
 
 dtparam=audio=on
 boot_delay=3
-...
+```
 
 Quelques explications.
 Le Raspberry pi démarrera en mode `hdmi_group=1 hdmi_mode=6`, ce qui correspond à du 480i (interlaced).
