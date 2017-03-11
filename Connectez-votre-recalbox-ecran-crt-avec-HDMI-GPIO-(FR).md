@@ -72,6 +72,7 @@ global.videomode=DMT 87 HDMI
 Tous les émulateurs seront donc lancé en mode DMT 87 HDMI (mode "custom") contenant via le fichier config.txt, la résolution 1920 x 320 x 60Hz.
 
 **Petite explication pour les 1920 pixels de large:**
+
 Pour faire court, un écran CRT n'a besoin que d'un nombre de pixels vertical (320 ici) et d'un taux de rafraîchissement vertical (60 Hz ici).
 
 Nous spécifions donc 1920 pixels de large, car 1920 est un multiple de 160, 320, 384... qui sont des résolutions souvent rencontrées. pour les résolutions n'étant pas des multiples, nous devrons calculer avec retroarch l'overscan, c'est à dire les bandes noires nécessaires autour de l'écran pour garder le ratio original.
