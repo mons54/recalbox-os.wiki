@@ -60,7 +60,7 @@ Si le boot s'effectue directement en 240p, les textes des menus et des jeux sera
 
 La ligne ```hdmi_cvt=1920 240 60 1 1 0 0``` spécifie une résolution de 1920 x 240 x 60 Hz, qui ne servira pas pour le boot, mais sera enregistrée en tant que mode ```DMT 87 HDMI```, que nous utiliserons ultérieurement pour le lancement des jeux.
 
-## ## Configuration du fichier recalbox.conf
+## Configuration du fichier recalbox.conf
 Bien que le Raspberry Pi boot en mode vidéo CEA 6 (via le config.txt) j'ai préféré forcer cette configuration pour EmulationStation:
 ```
 system.es.videomode=CEA 6 HDMI
@@ -82,4 +82,4 @@ Nous spécifions donc 1920 pixels de large, car 1920 est un multiple de 160, 320
 ```
 dreamcast.videomode=hdmi_cvt 320 240 60 1 1 0 0
 
-## ## Configuration du viewport Retroarch (garder le ratio d'origine, et caler l'image sur son écran)
+## Configuration du viewport Retroarch (garder le ratio d'origine, et caler l'image sur son écran)
