@@ -42,6 +42,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 #### Audio / Vidéo
 - [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
 - [[Connectez votre recalbox à un écran DVI |Connectez-votre-recalbox-à un écran DVI-(FR)]]
+- [[Connectez votre recalbox à un écran CRT en utilisant le HDMI/GPIO|Connectez-votre-recalbox-ecran-crt-avec-HDMI-GPIO-(FR)]]
 - [[Réglage de la taille de l'image en utilisant l'overscan|Overscan-settings-(FR)]]
 - [[Kodi dans recalbox|Kodi-dans-recalbox-(FR)]]
 - [[Utiliser une télécommande infrarouge|Utiliser-une-telecommande-infrarouge-(FR)]]
