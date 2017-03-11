@@ -28,7 +28,7 @@ Une fois connecté au port HDMI de votre Recalbox, vous aurez une prise VGA en s
 ![Adaptateur VGA BNC](http://i.imgur.com/UAuajvZ.png)
 https://www.amazon.fr/gp/product/B0033AF5Y0/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
 
-* Et pour finir, vous aurez besoin de 5 connecteurs BNC mâle / mâle, trouvable en boutique spécialisée d'électronique.
+* N'ayant pas trouvé d'adaptateur VGA / BNC avec sortie BNC femelle, j'ai dû utiliser 5 connecteurs BNC mâle / mâle, trouvable en boutique spécialisée d'électronique.
 
 ![BNC male male](http://i.imgur.com/UEXCmCR.png)
 
