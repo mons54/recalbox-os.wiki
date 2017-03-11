@@ -2,8 +2,6 @@ _**IMPORTANT : Il est IMPÉRATIF de disposer de la version 4.1 UNSTABLE de Recal
 
 ***
 
-![](http://i.imgur.com/aSzlqvs.jpg)
-
 Pour jouer à sa Recalbox sur un écran CRT connecté en HDMI, plusieurs choix sont possibles, selon les connectiques de son écran.
 * Connexion via la prise HDMI à l'aide d'un adaptateur HDMI / VGA ==> VGA / BNC
 * Connexion via la prise HDMI à l'aide d'un adaptateur HDMI / VGA ==> VGA / PERITEL
