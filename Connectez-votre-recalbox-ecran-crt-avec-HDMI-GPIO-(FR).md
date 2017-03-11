@@ -6,6 +6,7 @@ Pour jouer à sa Recalbox sur un écran CRT, plusieurs choix sont possibles.
 Beaucoup d'écrans CRT professionnels disposent d'entrée RGB en BNC, comme sur cette image en line 3:
 ![](http://www.auschoice.com/images/ebay_images/garage_sale_images_dv/sonytrini-1387169360-8160.jpg)
 
+## Connectiques
 * Vous aurez besoin d'un adaptateur comme celui ci:
 
 ![Adaptateur HDMI VGA](http://i.imgur.com/WTRfCo6.png)
