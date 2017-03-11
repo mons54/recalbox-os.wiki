@@ -77,3 +77,9 @@ Tous les émulateurs seront donc lancé en mode DMT 87 HDMI (mode "custom") cont
 Pour faire court, un écran CRT n'a besoin que d'un nombre de pixels vertical (320 ici) et d'un taux de rafraîchissement vertical (60 Hz ici).
 
 Nous spécifions donc 1920 pixels de large, car 1920 est un multiple de 160, 320, 384... qui sont des résolutions souvent rencontrées. pour les résolutions n'étant pas des multiples, nous devrons calculer avec retroarch l'overscan, c'est à dire les bandes noires nécessaires autour de l'écran pour garder le ratio original.
+
+* Tout passe chez moi dans cette résolution. Mais vous pouvez spécifier une résolution différente par console, avec la ligne suivante:
+```
+dreamcast.videomode=hdmi_cvt 320 240 60 1 1 0 0
+
+## ## Configuration du viewport Retroarch (garder le ratio d'origine, et caler l'image sur son écran)
