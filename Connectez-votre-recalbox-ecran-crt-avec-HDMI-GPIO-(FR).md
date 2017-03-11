@@ -31,7 +31,7 @@ Les résolutions acceptées par ce type d'écran diffèrent selon le modèle, ma
 * Du 480i pour EmulationStation (mon écran ne supporte pas le 480p, et les textes sont illisibles en 240p)
 * du 240p pour les jeux (résolution de sortie pour quasiment toutes les consoles de cette époque)
 
-Voila à quoi devrait ressembler votre fichier /boot/config.txt
+Voila à quoi devrait ressembler votre fichier ```/boot/config.txt```
 ```
 hdmi_cvt=1920 240 60 1 1 0 0
 hdmi_ignore_edid=0xa5000080
@@ -57,4 +57,4 @@ boot_delay=3
 Quelques explications.
 Le Raspberry pi démarrera en mode ```hdmi_group=1 hdmi_mode=6```, ce qui correspond à du 480i (interlaced).
 Si le boot s'effectue directement en 240p, les textes des menus et des jeux seraient illisibles. 
-La ligne `hdmi_cvt=1920 240 60 1 1 0 0` spécifie une résolution de 1920 x 240 x 60 Hz, qui ne servira pas pour le boot, mais sera enregistrée en tant que mode DMT 87 HDMI, que nous utiliserons ultérieurement pour le lancement des jeux.
+La ligne ```hdmi_cvt=1920 240 60 1 1 0 0``` spécifie une résolution de 1920 x 240 x 60 Hz, qui ne servira pas pour le boot, mais sera enregistrée en tant que mode ```DMT 87 HDMI```, que nous utiliserons ultérieurement pour le lancement des jeux.
