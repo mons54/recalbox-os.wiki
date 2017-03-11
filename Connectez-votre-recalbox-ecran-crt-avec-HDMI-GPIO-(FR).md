@@ -139,3 +139,13 @@ pcenginecd.cfg
 custom_viewport_width = "1760"
 custom_viewport_height = "240"
 ```
+
+### Configuration par jeux
+Pour l'arcade, j'utilise fba_libretro.
+Chaque jeu ou presque ayant une résolution différente, j'ai défini un fichier par jeu, pour garder le ratio original.
+Même manipulation que par système, sauf que les fichiers se situent dans votre dossier partagé ```/system/configs/retroarch/fba_libretro/```
+
+Le contenu du fichier est identique à la configuration par système.
+Le nom du fichier doit être sous la forme rom.zip.cfg
+Donc par exemple : 1944.zip.cfg
+
