@@ -28,7 +28,7 @@ Une fois connecté au port HDMI de votre Recalbox, vous aurez une prise VGA en s
 ![Adaptateur VGA BNC](http://i.imgur.com/UAuajvZ.png)
 https://www.amazon.fr/gp/product/B0033AF5Y0/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
 
-* Et pour finir, vous aurez besoin de connecteurs BNC mâle / mâle, trouvable en boutique spécialisée d'électronique.
+* Et pour finir, vous aurez besoin de 5 connecteurs BNC mâle / mâle, trouvable en boutique spécialisée d'électronique.
 
 ![BNC male male](http://i.imgur.com/UEXCmCR.png)
 
@@ -79,7 +79,7 @@ Nous devons ensuite préciser la résolution de boot pour nos émulateurs, de fa
 ```
 global.videomode=DMT 87 HDMI
 ```
-Tous les émulateurs seront donc lancé en mode DMT 87 HDMI (mode "custom") contenant via le fichier config.txt, la résolution 1920 x 320 x 60Hz.
+Tous les émulateurs seront donc lancé en mode DMT 87 HDMI (mode "custom") contenant via le hdmi_cvt du fichier config.txt, la résolution 1920 x 320 x 60Hz.
 
 
 **Petite explication pour les 1920 pixels de large:**
@@ -96,12 +96,12 @@ dreamcast.videomode=hdmi_cvt 320 240 60 1 1 0 0
 ## Configuration du viewport Retroarch (garder le ratio d'origine, et caler l'image sur son écran)
 ### Configuration par système
 Lors du lancement d'un jeu, celui doit donc démarrer dans une résolution de 320 x 240 x 60 Hz pixels.
-Nous pouvons spécifier pour chaque système, la taille d'affichage, et le décalage si besoin.
+Nous pouvons spécifier pour chaque système, la taille d'affichage réel, et le décalage si besoin.
 
-Ces fichiers de configs sont à créer dans votre dossier partagé ```/system/configs/retroarch/```
+Ces fichiers de configuration sont à créer dans votre dossier partagé ```/system/configs/retroarch/```
 Ils devront contenir le nom du système (le même que dans le dossier roms), par exemple ```nes.cfg```, ou ```mastersystem.cfg```
 
-Voici le contenu de mon fichier nes.cfg
+Voici le contenu de mon fichier ```nes.cfg```
 ```
 aspect_ratio_index = "22"
 video_smooth = "false"
@@ -159,3 +159,14 @@ Le contenu du fichier est identique à la configuration par système.
 Le nom du fichier doit être sous la forme rom.zip.cfg
 Donc par exemple : 1944.zip.cfg
 
+## Cas particuliers
+### Nintendo 64
+Pour gérer les viewports sur l'émulateur Nintendo 64, nous devons sélectionner le core retroarch ```glupen64```.
+Ensuite, de la même façon que pour les autres systèmes, la configuration se trouvera dans un fichier ```n64.cfg```
+
+### AdvanceMame
+Pour les jeux arcade Mame, le core AdvanceMame à la particularité de calculer automatiquement la résolution de chaque jeu, en l'adaptant à votre résolution d'écran.
+
+Ainsi, nous nous passons d'effectuer une configuration par jeu (comme c'est le cas pour fba_libretro).
+
+Cette partie reste à compléter.
