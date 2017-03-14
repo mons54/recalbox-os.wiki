@@ -97,7 +97,6 @@ _acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.
 ## Further Tricks
 
 * If you want to hide your BIOS  files in Emulation Station, edit their metadata with the select menu 
-(not working anymore in 4.0.0 for the moment : just rename them with a .ZIP extension (putting the zip extension in caps) and remove .ZIP use for the related arcade system in es_system.cfg)
 
 * Remember, if you want to use subfolders in your roms folders, just make a copy of BIOS/drivers files into every subfolder and then move your game into the subfolder
 
