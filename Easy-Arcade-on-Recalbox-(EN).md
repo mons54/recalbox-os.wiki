@@ -84,7 +84,7 @@ _acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.
 * Copy these BIOS/Drivers files from your FBA_libretro 0.167 or 0.161 romset and copy them into the fba_libretro roms folder, I only needed two of them: _neogeo.zip_ and _pgm.zip_
 
 
-###Copy games
+### Copy games
 
 * Now check the [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) document and locate which system is the best for the game you want to play :
   * if it's in the mame tab, copy the game rom file from your complete 0.78 romset to the mame roms folders
