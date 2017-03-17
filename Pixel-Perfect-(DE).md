@@ -1,7 +1,7 @@
-##Ziel
+## Ziel  
 Pixel Perfect ist der Versuch, eine möglichst originalgetreue Bildwiedergabe der Spiele auf modernen Bildschirmen zu ermöglichen.  
 
-##Schritte
+## Schritte
 1. Öffne das EmulationStation Haupt-Menü mit Start.  
 2. Navigiere zu den Spieleinstellungen.  
 3. Wähle **Scanlines** oder **Retro** im Unterkapitel _Shader_ aus.  
