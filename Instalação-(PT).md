@@ -4,7 +4,7 @@ Voce pode instalar o recalboxOS num cartão SD formatado em fat32.
 
 Utilize um software para formatar mídia (https://www.sdcard.org/downloads/formatter_4/) para Windows e MacOSX, ou gparted no linux.
 
-* Inicie o programa de formatação de cartão de memória e formate todo o cartã em **_FAT32_** 
+* Inicie o programa de formatação de cartão de memória e formate todo o cartão em **_FAT32_** 
 * Baixe a última versão do Recalbox no site https://github.com/digitalLumberjack/recalbox-os/releases
 * Extraia o conteúdo do arquivo baixado diretamente na raiz do seu cartão de memória
 * Encaixe o cartão de memória no Raspberry Pi, conecte o cabo HDMI e a fonte de energia
