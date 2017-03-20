@@ -1,4 +1,4 @@
-L'option _overscan_ peut être activée si vous avez vous avez un contour noir sur votre image ou si celle-ci est rognée. Pour activer l'_overscan_, aller le menu de l'interface et réglez sur **on** l'option **Overscan** située dans le menu **OPTIONS INTERFACE**.  
+L'option _overscan_ peut être activée si vous avez un contour noir sur votre image ou si celle-ci est rognée. Pour activer l'_overscan_, aller le menu de l'interface et réglez sur **on** l'option **Overscan** située dans le menu **OPTIONS INTERFACE**.  
 Vous devez redémarrer votre rpi après avoir modifié cette option.  
 
 Les réglages de l'overscan sont définis par Noobs lors de la première installation. S'ils ne correspondent pas à votre écran, vous pouvez modifier le réglage de chaque bordure dans votre fichier [[config.txt|Editer-le-fichier-config.txt-(FR)]] : 
