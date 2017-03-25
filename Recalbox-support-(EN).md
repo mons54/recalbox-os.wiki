@@ -24,4 +24,4 @@ Get the archive on your PC then upload it somewhere on the net. For example :
 * [dl.free.fr](http://dl.free.fr/)
 * [zippyshare](http://www.zippyshare.com/)   
 
-Then give the URL to people who asked you the file
+Then give the URL to the people who asked you for the file.
