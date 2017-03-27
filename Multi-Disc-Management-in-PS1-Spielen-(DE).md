@@ -30,7 +30,7 @@ Um eine CD während dem Spielen zu wechseln, musst du 2 oder 3 Optionen im retro
 Wenn du die Meldung für einen CD – Wechsel auf dem Bildschirm siehst, musst du lediglich die CD virtuell auswerfen (Hotkey + Tastenkürzel für die CD – Auswerf Option), die CD wechseln und den CD Spieler virtuell wieder schliessen.
 Das Spiel wird dann auf der nächsten CD gestartet.
 
-Bei Problemen kann dir der folgende Thread im **_recalbox_** Forum helfen (Französisch): [http://blog.recalbox.com/forums/topic/roms-playstation-et-nombre-de-jeux/] (http://blog.recalbox.com/forums/topic/roms-playstation-et-nombre-de-jeux/)
+Bei Problemen kann dir der folgende Thread im **_recalbox_** Forum helfen (Französisch): [https://forum.recalbox.com/topic/482/roms-playstation-et-nombre-de-jeux](https://forum.recalbox.com/topic/482/roms-playstation-et-nombre-de-jeux)
 
 ## CD – Wechsel für PCSX-reARMed (r22)   
 ### Methode mit .bin - Dateien   
