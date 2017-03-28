@@ -14,7 +14,7 @@ How to connect through wifi ?
 * Menu Network, check that the wifi is "on", and enter the network informations
 * Restart recalbox.
 
-### [Through recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29)
+### [Through recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29)
 
 * Plug a RJ45 cable
 * Edit the recalbox.conf file through winscp+notepad/putty/ssh
