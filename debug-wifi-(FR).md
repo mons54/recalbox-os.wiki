@@ -5,11 +5,12 @@ comment se connecter en wifi ?
 * Vérifier que votre dongle wifi fait parti de la [liste de compatibilité](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
 * Vérifier que votre clé wifi soit en WPA2, ne contienne pas de caractères spéciaux de préférence sinon voir plus bas   
 * Vérifier que votre wifi est en mode découverte
+* [Blacklister le wifi intégré](https://github.com/recalbox/recalbox-os/wiki/blacklist-wifi-rpi3-%28FR%29) si vous souhaitez utiliser une clé wifi USB
 
 ### Configuration via emulationstation   
 
 Brancher un clavier   
-Se rendre dans le menu d emulationstation (Start)     
+Se rendre dans le menu d'emulationstation (Start)     
 Options Réseau > Wifi sur On et entrer les informations SSID, Clé    
 Redemarrer recalbox.   
 
