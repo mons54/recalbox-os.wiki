@@ -1,12 +1,12 @@
 comment se connecter en wifi ?
 
-###Pré-requis 
+### Pré-requis 
 
 * Vérifier que votre dongle wifi fait parti de la [liste de compatibilité](https://github.com/recalbox/recalbox-os/wiki/Compatibility-%28EN%29)
 * Vérifier que votre clé wifi soit en WPA2, ne contienne pas de caractères spéciaux de préférence sinon voir plus bas   
 * Vérifier que votre wifi est en mode découverte
 
-###Configuration via emulationstation   
+### Configuration via emulationstation   
 
 Brancher un clavier   
 Se rendre dans le menu d emulationstation (Start)     
@@ -14,7 +14,7 @@ Options Réseau > Wifi sur On et entrer les informations SSID, Clé
 Redemarrer recalbox.   
 
 
-###[Via recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29)
+### [Via recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28FR%29)
 
 * Connecter recalbox via le câble réseau en rj45
 * Modifier le fichier recalbox.conf via winscp et notepad++ ou putty en utilisant la commande nano pour l'édition
