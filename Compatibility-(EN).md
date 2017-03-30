@@ -88,6 +88,8 @@ This is a project led by several members of the community to share all the Perip
 | Sony PlayStation official PAD controller | :white_check_mark: | v 3.3beta 17 & v4.1.0-dev | with Generic USB adapter for 2 PS1/PS2 PAD controllers
 | Sony PlayStation official Dualshock PAD controller | :white_check_mark: | v 3.3beta 17 & v4.1.0-dev | with Generic USB adapter for 2 PS1/PS2 PAD controllers
 | Sony PlayStation Brandery compatible Dualshock PAD controller | :white_check_mark: | v 3.3beta 17 & v4.1.0-dev | with Generic USB adapter for 2 PS1/PS2 PAD controllers
+| Gamesir G3S | :white_check_mark: | v4.0.2 | pad can be configured in menu but behaves weirdly in game
+| Hori Fighting Commander | :white_check_mark: | v4.0.2 | 
 
 ### Arcade Stick
 | Device | Status | Last tested version | Comment
