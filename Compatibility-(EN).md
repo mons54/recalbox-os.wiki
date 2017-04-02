@@ -191,7 +191,8 @@ This is a project led by several members of the community to share all the Perip
 | CSL 300 Mbit/s WLAN Stick with antenna | :x: | RT 8191SU | |
 | Canakit Wifi Adapter | :white_check_mark: | RT5370 | |
 | D-link dwl 123 | :x: | RT5370| |
-| Edimax EW-7811UN | :white_check_mark: | RTL8188CUS | v3.3beta17 & v4.0.0-dev | [amazon.fr](https://www.amazon.fr/gp/product/B003MTTJOY/ref=ox_sc_act_title_1?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96)
+| D-link DWA 131 | :x: | | |
+| Edimax EW-7811UN | :white_check_mark: | RTL8188CUS | v3.3beta17 & v4.0.0-dev | [amazon.fr](https://www.amazon.fr/gp/product/B003MTTJOY/ref=ox_sc_act_title_1?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96) - works but creates instabilities with some other dongles or USB peripherals
 | Edimax EW-7811UTC - AC600 | :x: | RT8812au | |
 | EDUP EP-N8508 USB Nano WiFi 150Mbps | :white_check_mark: |  | |
 | Hercules HWNUm-300 | :x: | | |
@@ -201,7 +202,7 @@ This is a project led by several members of the community to share all the Perip
 | Ralink Wi-fi 802.11n with Antenna | :white_check_mark: | RT5370 | |
 | Tenda W311Ma Wireless N150 Mini High Gain USB Adapter | :white_check_mark: | | |
 | TP-LINK TL-WN822N 300Mbps High Gain Wireless USB Adapter | :white_check_mark: | | v4.0.0-dev |
-| TP-LINK TL-WN823N 300Mbps Wireless Mini USB Adapter | :white_check_mark: | | | [amazon.fr](https://www.amazon.fr/gp/product/B0088TKTY2/ref=ox_sc_act_title_2?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96)
+| TP-LINK TL-WN823N 300Mbps Wireless Mini USB Adapter | :x: | | v4.0.2 |
 | TP-Link TL-WN722N High Gain Wireless USB Adapter | :white_check_mark: | |v4.0.0 - rpi2B | [amazon.fr](https://www.amazon.fr/gp/product/B002SZEOLG/ref=ox_sc_act_title_3?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96)
 | TP-Link TL-WN725N Nano WiFi N 150 Mbps | :x: | | |
 | Wi-key 150 | :white_check_mark: | | |
