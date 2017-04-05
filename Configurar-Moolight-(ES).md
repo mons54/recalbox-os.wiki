@@ -1,4 +1,4 @@
-**#1. Introduccion **
+** #1. Introduccion **
 
 Moonlight es una implementación de código abierto en Java de la opción GameStream de NVIDIA, usado por la consola NVIDIA Shield, que permite el streaming de tus juegos de Steam desde tu PC hacia otro dispositivo con Windows,Linux o MAC(OS X).
 
