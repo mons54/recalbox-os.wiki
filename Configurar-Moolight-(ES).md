@@ -1,14 +1,22 @@
 #1. Introduccion 
+
 Moonlight es una implementación de código abierto en Java de la opción GameStream de NVIDIA, usado por la consola NVIDIA Shield, que permite el streaming de tus juegos de Steam desde tu PC hacia otro dispositivo con Windows,Linux o MAC(OS X).
+
 
 Caracteristicas De Moonlight en Recalbox :
 
 Stream Juegos en tu red local
+
 Soporta hasta 4 jugadores
+
 Resolucion hasta 1080p/60fps
+
 Descodificacion H264 Acelerada por hardware en Raspberry Pi
+
 Soporta Teclado y Raton
+
 Soporta "GeForce Experience 2.11"
+
 
 Requisitos
 
@@ -31,7 +39,7 @@ Configuración automatica para controladores en moonlight
 
 Configuracion sencilla :No necesitas especificar la IP del Host
 
-La configuracion de moonlight se puede modificar en /recalbox/share/sysem/configs/moonlight/moonlight.conf. O a través de la red local en : \Recalbox\User Data\system\configs\moonlight\moonlight.conf
+La configuracion de moonlight se puede modificar en: /recalbox/share/sysem/configs/moonlight/moonlight.conf. O a través de la red local en : \Recalbox\User Data\system\configs\moonlight\moonlight.conf
 
 Notas importantes :
 Si tienes problemas con el emparejado : delete /recalbox/share/system/configs/moonlight/keydir, despues desde el PC desincroniza todos los dispositivos en GFE, entra en tu cuenta NVidia, y prueba a emparejar de nuevo
