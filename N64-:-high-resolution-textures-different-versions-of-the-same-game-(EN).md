@@ -75,7 +75,7 @@ Now we must correct that.
 After renaming, you should check whether the names match.
 If the folder name and file names have been changed, the Hi-Res textures folder can be copied.
 
-#####For safety:   
+##### For safety:   
 Old folder name: MARIOKART64    
 Old file names inside the folder: MARIOKART64#......  
 
