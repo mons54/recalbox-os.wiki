@@ -1,5 +1,5 @@
 ## Information:
-In the [first guide](https://github.com/recalbox/recalbox-os/wiki/N64-high-resolution-textures-%28EN%29) you learned how to use hi-res textures.
+In the [first guide](https://github.com/recalbox/recalbox-os/wiki/N64-%3A-high-resolution-textures-%28EN%29) you learned how to use hi-res textures.
 
 ## General:
 For some games different hi-res textures were created. 
