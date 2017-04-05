@@ -1,9 +1,9 @@
-#1. Introduccion 
+**#1. Introduccion **
 
 Moonlight es una implementación de código abierto en Java de la opción GameStream de NVIDIA, usado por la consola NVIDIA Shield, que permite el streaming de tus juegos de Steam desde tu PC hacia otro dispositivo con Windows,Linux o MAC(OS X).
 
 
-Caracteristicas De Moonlight en Recalbox :
+**Caracteristicas De Moonlight en Recalbox :**
 
 Stream Juegos en tu red local
 
@@ -18,7 +18,7 @@ Soporta Teclado y Raton
 Soporta "GeForce Experience 2.11"
 
 
-Requisitos
+**Requisitos**
 
 Recalbox y requisitos de PC para disfrutar de Moonlight:
 
@@ -31,7 +31,7 @@ Una Tarjeta Grafica nVidia con soporte para Shield (ver http://www.geforce.com/g
 Una conexion cableada, por Wifi, funciona, pero no ofrece una gran experiencia
 
 
-#2. Configuracion Moonlight para Version >= 4.0.0 beta1
+**#2. Configuracion Moonlight para Version >= 4.0.0 beta1**
 
 Recalbox 4.0.0 introduces new features for Moonlight :
 
@@ -41,12 +41,12 @@ Configuracion sencilla :No necesitas especificar la IP del Host
 
 La configuracion de moonlight se puede modificar en: /recalbox/share/sysem/configs/moonlight/moonlight.conf. O a través de la red local en : \Recalbox\User Data\system\configs\moonlight\moonlight.conf
 
-Notas importantes :
+**Notas importantes :**
 Si tienes problemas con el emparejado : delete /recalbox/share/system/configs/moonlight/keydir, despues desde el PC desincroniza todos los dispositivos en GFE, entra en tu cuenta NVidia, y prueba a emparejar de nuevo
 
 Configuración Del Controlador : Si tu controlador no responde como quieres en moonlight, puedes remapear los controles EmulationStation y prueba de nuevo
 
-Ahora estas listo para configurar Recalbox para hacer streaming de juegos :
+**Ahora estas listo para configurar Recalbox para hacer streaming de juegos :**
 
 Quitar EmulationStation (tambien puedes conectarte por SSH o presionando F4)
 Logueate como root (user: root // passwords: recalboxroot)
@@ -57,7 +57,7 @@ introduce la clave de 4 digitos que te ha aparecido en el pc, despues ejecuta:
 `run ./Moonlight.sh init` para crear los roms links en EmulationStation y hacer el scraping de tus juegos
 reinicia EmulationStation y disfruta de Moonlight!
 
-Paso opcional solo si tienes otro PC compatible con moonlight :
+**Paso opcional solo si tienes otro PC compatible con moonlight :**
 
 Edita: /recalbox/share/sysem/configs/moonlight/moonlight.conf
 
