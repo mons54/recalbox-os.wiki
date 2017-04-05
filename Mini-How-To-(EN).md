@@ -27,6 +27,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Pixel Perfect mode |Pixel-Perfect-(EN)]]   
 - [[Convert *.gme save game psx to *.srm save game for retroarch|gme-to-srm-(EN)]]
 - [[N64 - High Resolution Textures|N64-high-resolution-textures-(EN)]]
+- [[N64 - High Resolution Textures - Different versions of the same game|N64-high-resolution-textures-different-versions-of-the-same-game-(EN)]]
 
 #### Emulators
 - [[Change controler mapping in FBA|Change controler mapping in FBA-(EN)]]
