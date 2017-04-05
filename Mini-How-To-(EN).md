@@ -26,6 +26,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Migrate your scrapes from v3 to v4 |Migrate-your-scraps-from-v3-to-v4-(EN)]]
 - [[Pixel Perfect mode |Pixel-Perfect-(EN)]]   
 - [[Convert *.gme save game psx to *.srm save game for retroarch|gme-to-srm-(EN)]]
+- [[N64 - High Resolution Textures|N64-high-resolution-textures-(EN)]]
 
 #### Emulators
 - [[Change controler mapping in FBA|Change controler mapping in FBA-(EN)]]
