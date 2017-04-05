@@ -78,6 +78,6 @@ On Windows you can use for example Tool64 (google is also here your friend).
 
 - Right click on the rom and select Rom Properties…
 
-![](https://cloud.githubusercontent.com/assets/21189571/24712198/82bb47a0-1a22-11e7-9546-baa23e74b550.png))
+![](https://cloud.githubusercontent.com/assets/21189571/24712198/82bb47a0-1a22-11e7-9546-baa23e74b550.png)
 
 Look under Rom Info -> Rom Name:
