@@ -76,12 +76,14 @@ After renaming, you should check whether the names match.
 If the folder name and file names have been changed, the Hi-Res textures folder can be copied.
 
 #####For safety:
-Old folder name: MARIOKART64
-New folder name: MARIOKART64SNES
-
-Old file names inside the folder: MARIOKART64#......
-New file names insode the folder: MARIOKART64SNES#...
+Old folder name: MARIOKART64   
+Old file names inside the folder: MARIOKART64#......  
 
 
-#### Done
+New folder name: MARIOKART64SNES   
+New file names inside the folder: MARIOKART64SNES#...   
+
+
+### Done
+
 Follow these steps for each hi-res texture version you want.
