@@ -26,6 +26,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Pixel Perfect Modus |Pixel-Perfect-(DE)]]   
 - [[Konvertiere *.gme Speicherdatei für PSX zu *.srm Speicherdatei für RetroArch|gme-to-srm-(DE)]]
 - [[N64: High Resolution Texturen|N64: high-resolution-texturen-(DE)]]
+- [[N64: High Resolution Texturen - Verschiedene Versionen von einem Spiel|N64: High-Resolution-Texturen-Verschiedene-Versionen-von-einem-Spiel-(DE)]]
 
 ### Emulatoren
 - [[Controller Zuordnung in FBA ändern|Controller-Zuordnung-in-FBA-ändern-(DE)]]
