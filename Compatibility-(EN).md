@@ -21,7 +21,7 @@ This is a project led by several members of the community to share all the Perip
 | SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: | 
 | SanDisk Ultra Plus 64GB UHS-1 Class 10 | :white_check_mark: |    
 | SanDisk Ultra Series class 10 | :white_check_mark: |     
-| SanDisk Extreme Pro U3 | :white_check_mark: |     
+| SanDisk Extreme Pro U3 | :white_check_mark: | v4.2 |  
 | Transcend 8GB & 32GB class 10 | :white_check_mark: |    
 | Transcend 32GB (TS32GUSDU1PE) UHS-1 Class 10| :white_check_mark: |     
 | Transcend Premium 300x class 10 | :x: |     
