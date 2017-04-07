@@ -177,7 +177,7 @@ This is a project led by several members of the community to share all the Perip
 | ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) | :white_check_mark: | | 
 | Plugable Technologies USB-BT4LE | :white_check_mark: | | 
 | Sitecom CN-512 v1 001 | :white_check_mark: | | 
-| Sitecom CN-516 | :white_check_mark: | raspberry pi 3. V 4.0.2| 
+| Sitecom CN-516 | :white_check_mark: | raspberry pi 3. V 4.0.2| Tested with 8bitdo zero controller. 
 | SoundBot SB340 | :white_check_mark: | | 
 | Trendnet TBW-102UB | :white_check_mark: | | 
 | Trendnet TBW-107UB | :white_check_mark: | 4.0.0-beta4 | latency problem detected 
