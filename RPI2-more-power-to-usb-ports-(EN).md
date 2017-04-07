@@ -12,7 +12,7 @@ Need to connect without using a self-powered USB hub should not exceed the new m
 For example: A hard drive self-powered USB 2.5 inch.   
 
 
-###Exemple d'utilisation : 
+###Example : 
 * Using a USB SSD self powered to store all roms, bios and backups.   
 * USB Wifi gourmet   
 * Reload / Use multiple USB controllers simultaneously   
