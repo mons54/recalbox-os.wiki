@@ -35,7 +35,7 @@ Quelques explications sur les codes et tags que l’on trouve dans les noms des 
  **[c] Cracked** : Version craquée  
  **[f] Fixed** : Optimisé pour mieux tourner sur émulateur  
  **[h] Hack** : Version modifiée, peut aller du cheat mod, du nouveau jeu au hack farfelu et/ou publicitaire  
- **[o] Overdump** : La rom a une taille supérieure à une cartouche standard, ne change rien sur émulateur  
+ **[o] Overdump** : La taille supérieure à celle d'une cartouche standard, ne change rien sur émulateur  
  **[p] Pirate** : Rom non originale  
  **[t] Trained** : Ouvre en général un menu de cheat au lancement de la rom  
  **[T] Translation** : Traduction faite par des fans  
