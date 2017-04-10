@@ -1,29 +1,77 @@
-Quelques explications sur les codes que l’on trouve dans les noms des fichiers de roms.
+Quelques explications sur les codes et tags que l’on trouve dans les noms des fichiers de roms.
 
-**[a] Alternate** : Rom alternative à la rom principale
+### **Tags géographiques :**
 
-**[p] Pirate** : Rom pirate, non originale
+**(1) Japon & Corée**
+**(A) Australie**
+**(B) non USA (Genesis/Megadrive)**
+**(C) Chine**
+**(E) Europe**
+**(F) France**
+**(F) World (Genesis/Megadrive)**
+**(FC) Canada Français**
+**(FN) Finlande**
+**(G) Allemagne**
+**(GR) Grèce**
+**(HK) Hong Kong**
+**(H) Hollande**
+**(I) Itale**
+**(4) USA & Brésil**
+**(J) Japon**
+**(K) Corée**
+**(NL) Pays-Bas**
+**(PD) Domaine Publique**
+**(S) Espagne**
+**(SW) Suisse**
+**(U) USA**
+**(UK) Angletterre**
+**(Unk) Pays inconnu**
 
-**[b] Bad Dump** : Rom mal extraite des mémoires originales, donc susceptible de mal fonctionner
 
-**[t] Trained** : Rom avec trainer, avec menu de triche, rom modifiée
+### **Tags généraux de versions :**
 
-**[f] Fixed** : Rom modifiée pour fonctionner mieux, suite a un bug dans la rom ou pour mieux fonctionner sur émulateurs
-
-**[T-] OldTranslation** : Rom traduite mais obsolète, une nouvelle/meilleure traduction existe
-
-**[T+] NewerTranslation** : Rom traduite, rom actuelle à utiliser
-
-**[h]Hack** : Rom complètement modifiée pour créer un autre jeu
-
+**[a] Alternate** : Version alternative, en général elles fixent des bugs
+**[b] Bad Dump** : Le dump n’a pas été fait correctement, c’est une version corrompue
+**[c] Cracked** : Version craquée
+**[f] Fixed** : Optimisé pour mieux tourner sur émulateur,
+**[h] Hack** : Version modifiée, peut aller du cheat mod, du nouveau jeu au hack farfelu et/ou publicitaire
+**[o] Overdump** : La rom a une taille supérieure à une cartouche standard, ne change rien sur émulateur
+**[p] Pirate** : Rom non originale
+**[t] Trained** : Ouvre en général un menu de cheat au lancement de la rom
+**[T] Translation** : Traduction faite par des fans
+**[T+] Newer Translation** : Traduction faite par des fans
+**[T-] Older Translation** : Rom traduite, rom actuelle à utiliser
 **(-) Unknown Year** : Année inconnue
+**[!] Verified Good Dump** : Version vérifiée et parfaitement jouable, le must-have.
+**(M5) Multilanguage** : 5 langues dans le cas présent
+**(Unl) Unlicensed** : Assez rare, c’est un jeu fini ou non qui n’a jamais été édité
 
-**[o] Overdump** : Rom dont la taille n'est pas correcte (ex une rom de 8Mbits extraite dans une version 16Mbits)
 
-**[!] Verified Good Dump** : Rom testée et approuvée, c’est la plus utilisée
+### **Tags spéciaux :**
 
-**(M#) Multilanguage (# of Languages)** : Nombre de langues dans la rom
+**Gameboy**
+**[C] Color**
+**[S] Super**
+**[BF] Bung Fix** : Pour cartouche physique modifiée (type flash card comme sur DS)
 
-**(Unl) Unlicensed** : Rom sans licence, rom non officielle
+**Super Nintendo**
+**(BS) BS ROMs** : Roms envoyé par satellite sur des téléviseur lors de show tv, n’a jamais eu de support physique
+**(ST) Sufami Turbo** : Cartouche spéciale pour jouer avec deux cartouche GB en même temps sur la sens
+**(NP) Nintendo Power** : Jeux distribués de façon privé (aux abonnés de journaux au Japon)
 
-Source : http://blog.recalbox.com/forums/topic/clavier-azertyquelques-eclairsissement/#post-6290
+**Megadrive**
+**(1) Japon**
+**(4) USA**
+**(5) NTSC Only**
+**(8) PAL Only**
+**(B) non USA** : tourne sur toutes les MG sauf USA
+**[c] Checksum** : rencontre quelques problèmes de checksum
+**[x] Bad Checksum**
+**[R-] Pays** : exemple [RF] pour la France
+
+**NeoGeo Pocket**
+**[M] Mono Only** : audio en mono
+
+**NES/FC**
+**(PC10) PlayChoice 10** : Version arcade basée sur des jeux NES
+**(VS) Versus** : pareil que (PC10) mais non jouable en solo
