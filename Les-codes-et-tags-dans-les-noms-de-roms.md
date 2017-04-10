@@ -55,9 +55,9 @@ __Gameboy__
  **[BF] Bung Fix** : Pour cartouche physique modifiée (type flash card comme sur DS)  
   
 __Super Nintendo__  
- **(BS) BS ROMs** : Roms envoyé par satellite sur des téléviseur lors de show tv, n’a jamais eu de support physique  
- **(ST) Sufami Turbo** : Cartouche spéciale pour jouer avec deux cartouche GB en même temps sur la sens  
- **(NP) Nintendo Power** : Jeux distribués de façon privé (aux abonnés de journaux au Japon)  
+ **(BS) BS ROMs** : Roms envoyé par satellite sur des téléviseur lors de show tv japonais
+ **(ST) Sufami Turbo** : Pour jouer avec deux cartouche GB en même temps sur la snes  
+ **(NP) Nintendo Power** : Jeux distribués de façon privé (aux abonnés de magazines au Japon)  
   
 __Megadrive__  
  **(1) Japon**  
