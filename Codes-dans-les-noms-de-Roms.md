@@ -49,17 +49,17 @@ Quelques explications sur les codes et tags que l’on trouve dans les noms des 
 
 ### **Tags spéciaux :**
   
-**Gameboy**  
+__**Gameboy**__  
  **[C] Color**  
  **[S] Super**  
  **[BF] Bung Fix** : Pour cartouche physique modifiée (type flash card comme sur DS)  
   
-**Super Nintendo**  
+__**Super Nintendo**__  
  **(BS) BS ROMs** : Roms envoyé par satellite sur des téléviseur lors de show tv, n’a jamais eu de support physique  
  **(ST) Sufami Turbo** : Cartouche spéciale pour jouer avec deux cartouche GB en même temps sur la sens  
  **(NP) Nintendo Power** : Jeux distribués de façon privé (aux abonnés de journaux au Japon)  
   
-**Megadrive**  
+__**Megadrive**__  
  **(1) Japon**  
  **(4) USA**  
  **(5) NTSC Only**  
@@ -69,9 +69,9 @@ Quelques explications sur les codes et tags que l’on trouve dans les noms des 
  **[x] Bad Checksum** : Mauvais checksum, gros risques de bug  
  **[R-] Pays** : Par exemple [RF] pour la France  
 
-**NeoGeo Pocket**  
+__**NeoGeo Pocket**__  
  **[M] Mono Only** : Audio en mono  
 
-**NES/FC**  
+__**NES/FC**__  
  **(PC10) PlayChoice 10** : Version arcade basée sur des jeux NES  
  **(VS) Versus** : Idem que (PC10) mais non jouable en solo  
