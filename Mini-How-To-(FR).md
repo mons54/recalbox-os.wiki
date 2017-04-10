@@ -15,7 +15,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Vérifier la version de vos roms avec clrmamepro | Vérifier la version de vos roms avec clrmamepro (FR)]]
 - [[Ajoutez des bios | Ajoutez des bios (FR)]]
 - [[Gestion multi-disc PSX | Gestion multidisc PSX]]
-- [[Les codes/tags dans les noms de roms | Codes dans les noms de Roms]]
+- [[Les codes et tags dans les noms de roms | Les codes et tags dans les noms de roms]]
 - [[Utiliser Neogeo Unibios dans PiFBA | Utiliser Neogeo Unibios dans PiFBA (FR)]]
 - [[Utiliser vos sauvegarde .mcr (ePsxe) dans retroarch PSX | Utiliser-vos-sauvegarde-mcr-(ePsxe)-dans-retroarch-PSX-(srm)-(FR)]]
 - [[Jouer à Doom en utilisant PRBOOM|PRBOOM-(FR)]]
