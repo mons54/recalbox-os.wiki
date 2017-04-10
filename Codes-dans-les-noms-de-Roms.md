@@ -2,30 +2,30 @@ Quelques explications sur les codes et tags que l’on trouve dans les noms des 
 
 ### **Tags géographiques :**
 
-**(1) Japon & Corée**
-**(A) Australie**
-**(B) non USA (Genesis/Megadrive)**
-**(C) Chine**
-**(E) Europe**
-**(F) France**
-**(F) World (Genesis/Megadrive)**
-**(FC) Canada Français**
-**(FN) Finlande**
-**(G) Allemagne**
-**(GR) Grèce**
-**(HK) Hong Kong**
-**(H) Hollande**
-**(I) Itale**
-**(4) USA & Brésil**
-**(J) Japon**
-**(K) Corée**
-**(NL) Pays-Bas**
-**(PD) Domaine Publique**
-**(S) Espagne**
-**(SW) Suisse**
-**(U) USA**
-**(UK) Angletterre**
-**(Unk) Pays inconnu**
+**(1) Japon & Corée** 
+**(A) Australie** 
+**(B) non USA (Genesis/Megadrive)** 
+**(C) Chine** 
+**(E) Europe** 
+**(F) France** 
+**(F) World (Genesis/Megadrive)** 
+**(FC) Canada Français** 
+**(FN) Finlande** 
+**(G) Allemagne** 
+**(GR) Grèce** 
+**(HK) Hong Kong** 
+**(H) Hollande** 
+**(I) Itale** 
+**(4) USA & Brésil** 
+**(J) Japon** 
+**(K) Corée** 
+**(NL) Pays-Bas** 
+**(PD) Domaine Publique** 
+**(S) Espagne** 
+**(SW) Suisse** 
+**(U) USA** 
+**(UK) Angletterre** 
+**(Unk) Pays inconnu** 
 
 
 ### **Tags généraux de versions :**
