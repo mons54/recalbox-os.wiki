@@ -11,12 +11,12 @@ Pour commencer, téléchargez Cyberduck à l’adresse suivante : https://cyberd
 
 Ensuite il faut que votre Raspberry soit connecté à votre réseau local.
 
-Vous pouvez trouver l’adresse ip de votre raspberry via le menu « options réseau »   
+Vous pouvez trouver l’adresse ip de votre raspberry via le menu « options réseau », (l'adresse exacte est requise, le nom de réseau ne suffira pas).  
    
 ![text alternatif](http://i.imgur.com/j6JPi37.png.jpg)   
     
 
-Chez moi l’ip est automatiquement réglée sur "192.168.1.16" (l'adresse exacte est requise, le nom de réseau ne suffira pas).
+Chez moi l’ip est automatiquement réglée sur "192.168.1.16".  
 
 Ensuite ouvrez Cyberduck et faîtes « ouvrir une connexion »
 - Comme protocole au lieu de FTP mettez SFTP et dans le champ « port » mettez « 22 »
@@ -26,17 +26,17 @@ Ensuite ouvrez Cyberduck et faîtes « ouvrir une connexion »
 Cliquez ensuite sur le bouton « connecter » et autorisez les empreintes inconnues.   
  
 ![OSX](http://i.imgur.com/8u6bNOe.png)  
-![WIN](http://i.imgur.com/Vp4KGmz.png)  
+![WIN](http://i.imgur.com/iC90kEX.png)  
   
 Ensuite pour sauver la configuration dans un signet :   
     
 ![OSX](http://i.imgur.com/ePuP7Ez.png)   
-![WIN](http://i.imgur.com/ji3TJD8.png)     
+![WIN](http://i.imgur.com/dwyIpJO.png)     
 
 profitez-en pour le renommer avant de fermer la fenêtre :   
 
 ![OSX](http://i.imgur.com/WexZz6G.png) 
-![WIN](http://i.imgur.com/2Ae4hMh.png)   
+![WIN](http://i.imgur.com/vJcPf3A.png)   
 Voilà, votre signet est sauvegardé.       
      
 Le dossier config.txt se trouve dans `/boot/`
@@ -48,7 +48,7 @@ Pour les bidouilleurs avertis, vous pouvez passer les droits de la SD en écritu
 Dans Cyberduck dans le menu "aller" utilisez l’option envoyer une commande   
    
 ![OSX](http://i.imgur.com/1KWkCrH.png)  
-![WIN](http://i.imgur.com/fe2yJdR.png)  
+![WIN](http://i.imgur.com/nNqzrhW.png)  
 
 Et entrez :   
 
