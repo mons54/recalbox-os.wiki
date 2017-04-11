@@ -11,7 +11,7 @@ Commencez par télécharger Cyberduck à l’adresse suivante : https://cyberduc
 
 Ensuite il faut que votre Raspberry soit connecté à votre réseau local.
 
-Vous pouvez trouver l’adresse ip de votre raspberry via le menu « options réseau », l'adresse ip est requise (le nom de réseau ne suffit pas).  
+Comme nom de serveur vous pouvez utiliser "recalbox" ou l'adresse Ip de votre raspberry. Vous pouvez la trouver via le menu « options réseau », 
    
 ![text alternatif](http://i.imgur.com/j6JPi37.png.jpg)   
     
@@ -20,7 +20,7 @@ Chez moi l’ip est automatiquement réglée sur "192.168.1.16".
 
 Ensuite ouvrez Cyberduck et faîtes « ouvrir une connexion »
 - Comme protocole au lieu de FTP mettez SFTP et dans le champ « port » mettez « 22 »
-- Dans le champ « serveur » rentrez l’adresse ip de votre raspberry
+- Dans le champ « serveur » rentrez l’adresse ip de votre raspberry ou mettez "recalbox"
 - nom d’utilisateur : root
 - mot de passe : recalboxroot  
 Cliquez ensuite sur le bouton « connecter » et autorisez les empreintes inconnues.   
