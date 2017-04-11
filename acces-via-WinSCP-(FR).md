@@ -5,7 +5,7 @@
 
 * Téléchargez et installer le logiciel WinSCP
  - Pour [Windows](http://winscp.net/)
- - Pour Mac Osx il n'y a pas de version de WinSCP, cependant vous pouvez utiliser Cyberduck. Consultez ce wiki : [Connexion réseau SSH avec Cyberduck](https://github.com/recalbox/recalbox-os/wiki/Editing-acces-SSH-with-cyberduck-%28FR%29)
+ - Pour Mac Osx il n'y a pas de version de WinSCP, cependant vous pouvez utiliser Cyberduck en SFTP (SSH). Consultez ce wiki : [[Accès SFTP (SSH) avec Cyberduck OSX/WIN (FR) |Accès-SFTP-(SSH)-avec-Cyberduck-OSX-WIN-(FR)]]
 
 * Facultatif : Connaitre l'adresse IP de votre recalbox. Suivez le [[mini How-to dédié | Know-IP-reseau (FR)]] si vous ne la connaissez pas.
 
