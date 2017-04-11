@@ -31,12 +31,12 @@ Cliquez ensuite sur le bouton « connecter » et autorisez les empreintes inco
 Ensuite pour sauver la configuration dans un signet :   
     
 ![OSX](http://i.imgur.com/ePuP7Ez.png)   
-![WIN](http://i.imgur.com/jXIraxP.png)     
+![WIN](http://i.imgur.com/rqtvM9D.png)     
 
 profitez-en pour le renommer avant de fermer la fenêtre :   
 
 ![OSX](http://i.imgur.com/WexZz6G.png) 
-![WIN](http://i.imgur.com/VZJvcG3.png)   
+![WIN](http://i.imgur.com/pnIBXUL.png)   
 Voilà, votre signet est sauvegardé.       
      
 Le dossier config.txt se trouve dans `/boot/`
