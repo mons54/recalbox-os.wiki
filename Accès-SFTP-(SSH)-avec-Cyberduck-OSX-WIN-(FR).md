@@ -22,7 +22,7 @@ Ensuite ouvrez Cyberduck et faîtes « ouvrir une connexion »
 - Comme protocole au lieu de FTP mettez SFTP et dans le champ « port » mettez « 22 »
 - Dans le champ « serveur » rentrez l’adresse ip de votre raspberry
 - nom d’utilisateur : root
-- mot de passe : recalboxroot
+- mot de passe : recalboxroot  
 Cliquez ensuite sur le bouton « connecter » et autorisez les empreintes inconnues.   
  
 ![OSX](http://i.imgur.com/8u6bNOe.png)  
