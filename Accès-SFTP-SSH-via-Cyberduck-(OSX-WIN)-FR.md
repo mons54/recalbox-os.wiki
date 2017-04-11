@@ -2,7 +2,8 @@
 
 Voici comment vous connecter sur Mac Osx et Windows en réseau à Recalbox en SFTP avec le logiciel Cyberduck.
 
-Vous pourrez ainsi avoir accès, par exemple, au fichier `/boot/config.txt` (attention sous WIN il faut utiliser uniquement "Notepad++" et pas le bloc-note pour éditer les fichiers, sous OSX "Textedit" parfaitement l'affaire).  
+Vous pourrez ainsi avoir accès, par exemple, au fichier `/boot/config.txt`
+Attention sous WIN il faut utiliser uniquement "Notepad++" et pas le bloc-note (qui fera tout planter) pour éditer les fichiers, sous OSX "Textedit" fera parfaitement l'affaire.  
 
 **Cyberduck** est un logiciel gratuit sur Mac et Windows de transfert de fichiers.
 Il gère de nombreux protocoles : FTP, FTP-SSL, SFTP, WebDAV, Swift, S3, Google Cloud Storage, Windows Azure Storage, Dropbox, Google Drive, Backblaze B2 Cloud Storage, Backspace Cloud Files.
