@@ -54,7 +54,7 @@ Et entrez :
 
 `mount -o remount,rw /boot`
 
-Voilà, vous pouvez modifier le fichier `config.txt`, je vous conseille de faire une sauvegarde du fichier d’origine sur votre ordinateur.   
+Voilà, vous pouvez modifier le fichier `config.txt`, je vous conseille de faire une sauvegarde du fichier d’origine sur votre ordinateur avant de l'éditer avec Textedit sur Osx et Notepad++ sur Win (surtout pas wordpress, ça plantera tout le système).   
 -> Au prochain redémarrage de la Recalbox les droits repasseront en lecture seule.
   
   
