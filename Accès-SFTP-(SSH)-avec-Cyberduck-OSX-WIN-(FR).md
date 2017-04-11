@@ -23,7 +23,7 @@ Ensuite ouvrez Cyberduck et faîtes « ouvrir une connexion »
 - Dans le champ « serveur » rentrez l’adresse ip de votre raspberry
 - nom d’utilisateur : root
 - mot de passe : recalboxroot
-Cliquez ensuite sur le bouton « connecter ».   
+Cliquez ensuite sur le bouton « connecter » et autorisez les empreintes inconnues.   
  
 ![OSX](http://i.imgur.com/8u6bNOe.png)  
 ![WIN](http://i.imgur.com/Vp4KGmz.png)  
