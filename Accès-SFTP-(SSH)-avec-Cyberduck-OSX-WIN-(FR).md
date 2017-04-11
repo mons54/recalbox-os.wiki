@@ -26,7 +26,7 @@ Ensuite ouvrez Cyberduck et faîtes « ouvrir une connexion »
 Cliquez ensuite sur le bouton « connecter » et autorisez les empreintes inconnues.   
  
 ![OSX](http://i.imgur.com/8u6bNOe.png)  
-![WIN](http://i.imgur.com/HKqlM5m.png)  
+![WIN](http://i.imgur.com/cSd2vH7.png)  
   
 Ensuite pour sauver la configuration dans un signet :   
     
