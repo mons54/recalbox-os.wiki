@@ -1,4 +1,4 @@
-### Connexion réseau SSH avec Cyberduck
+### Accès SFTP (SSH) avec Cyberduck OSX/WIN (FR)
 
 Voici comment vous connecter sur Mac Osx et Windows en réseau à Recalbox avec le logiciel Cyberduck.
 
