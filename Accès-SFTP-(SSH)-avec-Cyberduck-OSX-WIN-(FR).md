@@ -7,11 +7,11 @@ Vous pourrez ainsi avoir accès, par exemple, au fichier `/boot/config.txt` .
 **Cyberduck** est un logiciel gratuit sur Mac et Windows de transfert de fichiers.
 Il gère de nombreux protocoles : FTP, FTP-SSL, SFTP, WebDAV, Swift, S3, Google Cloud Storage, Windows Azure Storage, Dropbox, Google Drive, Backblaze B2 Cloud Storage, Backspace Cloud Files.
 
-Pour commencer, téléchargez Cyberduck à l’adresse suivante : https://cyberduck.io/
+Commencez par télécharger Cyberduck à l’adresse suivante : https://cyberduck.io/
 
 Ensuite il faut que votre Raspberry soit connecté à votre réseau local.
 
-Vous pouvez trouver l’adresse ip de votre raspberry via le menu « options réseau », (l'adresse exacte est requise, le nom de réseau ne suffit pas).  
+Vous pouvez trouver l’adresse ip de votre raspberry via le menu « options réseau », l'adresse ip est requise (le nom de réseau ne suffit pas).  
    
 ![text alternatif](http://i.imgur.com/j6JPi37.png.jpg)   
     
