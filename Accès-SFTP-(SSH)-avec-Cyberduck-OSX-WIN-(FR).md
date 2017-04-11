@@ -44,7 +44,7 @@ Le dossier partagé de recalbox dans `/recalbox/share/`
  __________________________________________________________
 
 ### **Mettre les droits en écriture sur la carte SD** 
-Pour les bidouilleurs avertis, vous pouvez passer les droits de la SD en écriture, permettant ainsi de modifier le fameux fichier `config.txt`.   
+Pour les utilisateurs expérimentés, vous pouvez passer les droits de la SD en écriture, permettant ainsi de modifier le fameux fichier `config.txt`.   
 Dans Cyberduck dans le menu "aller" utilisez l’option envoyer une commande   
    
 ![OSX](http://i.imgur.com/1KWkCrH.png)  
