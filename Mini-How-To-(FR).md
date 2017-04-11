@@ -70,7 +70,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Editer le fichier config.txt | Editer le fichier config.txt (FR)]]
 - [[Accès root via Terminal | accès root sur-Terminal- (FR)]]
 - [[Accès réseau via WinSCP | acces-via-WinSCP-(FR)]]
-- [[Accès réseau avec Cyberduck pour utilisateurs MacOS X |acces-via-cyberduck-(FR)]]
+- [[Accès SFTP (SSH) avec Cyberduck OSX/WIN (FR) |Accès-SFTP-(SSH)-avec-Cyberduck-OSX-WIN-(FR)]]
 - [[Montage automatique de l'USB à la place de la partition share | Auto-montage-de-usb-en-place-du-part-partitionnement (FR)]]
 - [[Ajoutez votre propre script de démarrage | Ajouter-votre-propre-script-au-demarrage (FR)]]
 - [[Passer l'écran de démarrage noobs | Passer l'écran de démarrage noobs (FR)]]
