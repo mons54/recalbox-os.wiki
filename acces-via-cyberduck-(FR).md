@@ -1,10 +1,10 @@
 ### Connexion réseau SSH avec Cyberduck
 
-Voici comment vous connecter sur Mac Osx et Windows en réseau à Recalbox avec le logiciel Cyberduck.
+Voici comment vous connecter sur Mac Osx via le réseau à Recalbox avec le logiciel Cyberduck.
 
-Vous pourrez ainsi avoir accès facilement au fichier `/boot/config.txt` sur lequel se porte notre exemple.  
+Vous pourrez ainsi avoir accès facilement aux différents fichiers de configuration comme par exemple `/boot/config.txt`.  
 
-Si vous êtes un habitué des outils du shell, passez votre chemin ce wiki concerne l'utilisateur moyen Windows ou  plus particulièrement Mac (vu que Winscp n'existe pas sur Osx). Malgré que les captures d'écran aient été faites sur mac, le tutoriel est aussi valable pour les utilisateurs windows étant donné les différences minimes entres les deux versions du logiciel.
+Si vous êtes un habitué des outils du shell, ce tutoriel n'est pas fait pour vous , il s'adresse aux utilisateurs de MacOS qui ont besoin d'une interface graphique.   
 
 **Cyberduck** est un logiciel gratuit sur Mac et Windows de transfert de fichiers.
 Il gère de nombreux protocoles : FTP, FTP-SSL, SFTP, WebDAV, Swift, S3, Google Cloud Storage, Windows Azure Storage, Dropbox, Google Drive, Backblaze B2 Cloud Storage, Backspace Cloud Files.
@@ -17,8 +17,6 @@ Vous pouvez trouver l’adresse ip de votre raspberry via le menu « options r�
    
 ![text alternatif](http://i.imgur.com/j6JPi37.png.jpg)   
     
-
-Chez moi l’ip est automatiquement réglée sur "192.168.1.16"
 
 Ensuite ouvrez Cyberduck et faîtes « ouvrir une connexion »
 - Comme protocole au lieu de FTP mettez SFTP et dans le champ « port » mettez « 22 »
@@ -45,12 +43,12 @@ Le dossier partagé de recalbox dans `/recalbox/share/`
  __________________________________________________________
 
 ### **Mettre les droits en écriture sur la carte SD** 
-Pour les bidouilleurs avertis, vous pouvez passer les droits de la SD en écriture, permettant ainsi de modifier le fameux fichier `config.txt`.   
+Vous devez passer les droits de la SD en écriture, pour modifier le fameux fichier `config.txt`.   
 Dans Cyberduck dans le menu "aller" utilisez l’option envoyer une commande   
    
 ![text alternatif](http://i.imgur.com/1KWkCrH.png)
 
-Et entrez :   
+Et entrer :   
 
 `mount -o remount,rw /boot`
 
