@@ -11,7 +11,7 @@ Pour commencer, téléchargez Cyberduck à l’adresse suivante : https://cyberd
 
 Ensuite il faut que votre Raspberry soit connecté à votre réseau local.
 
-Vous pouvez trouver l’adresse ip de votre raspberry via le menu « options réseau », (l'adresse exacte est requise, le nom de réseau ne suffira pas).  
+Vous pouvez trouver l’adresse ip de votre raspberry via le menu « options réseau », (l'adresse exacte est requise, le nom de réseau ne suffit pas).  
    
 ![text alternatif](http://i.imgur.com/j6JPi37.png.jpg)   
     
@@ -26,17 +26,17 @@ Ensuite ouvrez Cyberduck et faîtes « ouvrir une connexion »
 Cliquez ensuite sur le bouton « connecter » et autorisez les empreintes inconnues.   
  
 ![OSX](http://i.imgur.com/8u6bNOe.png)  
-![WIN](http://i.imgur.com/iC90kEX.png)  
+![WIN](http://i.imgur.com/HKqlM5m.png)  
   
 Ensuite pour sauver la configuration dans un signet :   
     
 ![OSX](http://i.imgur.com/ePuP7Ez.png)   
-![WIN](http://i.imgur.com/dwyIpJO.png)     
+![WIN](http://i.imgur.com/jXIraxP.png)     
 
 profitez-en pour le renommer avant de fermer la fenêtre :   
 
 ![OSX](http://i.imgur.com/WexZz6G.png) 
-![WIN](http://i.imgur.com/vJcPf3A.png)   
+![WIN](http://i.imgur.com/VZJvcG3.png)   
 Voilà, votre signet est sauvegardé.       
      
 Le dossier config.txt se trouve dans `/boot/`
