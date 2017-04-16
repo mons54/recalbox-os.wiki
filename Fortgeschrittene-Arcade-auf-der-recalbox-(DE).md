@@ -80,7 +80,7 @@ In der neuesten Version von **_recalbox_** stehen 4 verschiedene Systeme (MAME, 
  * BIOS 6/6  
 
 **_recalbox_** _(seit v3.3.0-b15)_
-* Benutzte FBA ROM – Set Version: **FBA 0.2.97.37** welche auf MAME 0.167(November 2015) basiert.
+* Benutzte FBA ROM – Set Version: **FBA 0.2.97.38** welche auf MAME 0.175 basiert.
 * Du findest das Änderungsprotokoll hier: [fbalpha Changelog](http://www.fbalpha.com/view/227/)
 * Eine Liste aller kompatiblen Spiele für deine **_recalbox_** kannst du finden unter [/libretro/libretro-fba/blob/master/gamelist.txt](https://github.com/libretro/libretro-fba/blob/master/gamelist.txt)
 * Die .dat - Datei mit den ROM Checksummen der Spiele für ClrMamePro findest du hier: [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat](https://raw.githubusercontent.com/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat)
