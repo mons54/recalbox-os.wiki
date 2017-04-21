@@ -7,7 +7,7 @@
 **recalboxOS** utilise plusieurs éléments existants, comme [EmulationStation2](https://github.com/Aloshi/EmulationStation) en tant qu'interface, [piFBA](https://github.com/digitalLumberjack/pifba) et [RetroArch](https://github.com/libretro/RetroArch) comme émulateurs, [Raspberry Pi NOOBS](https://github.com/raspberrypi/noobs) comme système d'installation/recovery.
 
 **recalboxOS** peut être décrit avec un mot : FACILE. Nous voulons fournir un système qui soit le plus convivial et intuitif possible. Pas besoin de modifier une multitude de fichiers de configuration ou de se connecter en SSH. Il suffit d'installer le système et de jouer.  
-La configuration de l'OS se fait via un fichier unique, nommé `recalbox.conf`. Ce dernier permet une configuration fine de tous les émulateurs !
+La configuration de l'OS se fait via un fichier unique, nommé `recalbox.conf`. Ce dernier permet une configuration fine de tous les émulateurs!
 
 ### CARACTÉRISTIQUES ###
 
