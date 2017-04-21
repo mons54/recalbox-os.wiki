@@ -1,14 +1,14 @@
-Welcome to the recalbox-os wiki! : [[English Wiki|Home-(EN)]]
+Welcome to the recalboxOS wiki! : [[English Wiki|Home-(EN)]]
 
-Bienvenue sur le wiki de recalboxOS ! : [[Wiki Français|Home-(FR)]]
+Bienvenue sur le wiki de recalboxOS! : [[Wiki Français|Home-(FR)]]
 
-Bem-vindo ao wiki do recalbox-os ! : [[Português Wiki|Home-(PT)]]
+Bem-vindo ao wiki do recalboxOS! : [[Português Wiki|Home-(PT)]]
 
 Willkommen im recalboxOS Wiki! : [[Wiki Deutsch|Home-(DE)]]
 
-¡Bienvenido al wiki de recalbox-os! : [[Wiki español|Home-(ES)]]
+¡Bienvenido al wiki de recalboxOS! : [[Wiki español|Home-(ES)]]
 
-Benvenuti nella wiki di recalbox-os! : [[Wiki italiana|Home-(IT)]]
+Benvenuti nella wiki di recalboxOS! : [[Wiki italiana|Home-(IT)]]
 
 
 
