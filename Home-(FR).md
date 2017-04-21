@@ -19,7 +19,7 @@ La configuration de l'OS se fait via un fichier unique, nommé `recalbox.conf`. 
 - Accès via le réseau aux répertoires des roms, captures d'écran et sauvegardes des parties.
 - Configuration de votre contrôleur de jeu directement depuis l'interface : une fois la configuration effectuée, elle sera compatible avec tous les émulateurs.
 - Musiques de fond sur l'interface.
-- Support intégré des manette PS3, Xbox360, 8BitDo et Bluetooth (associez une manette, et jouez !).
+- Support intégré des manette PS3, Xbox360, 8BitDo et Bluetooth (associez une manette, et jouez!).
 - Support en Français, Anglais, Espagnol, Allemand, Italien, Portugais et peut-être d'autres à venir si vous participez.
 - Interface basée sur EmulationStation2 développé par Aloshi.
 - Version de FBA optimisée avec support de 4 joueurs.
