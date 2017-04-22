@@ -149,7 +149,7 @@ This is a project led by several members of the community to share all the Perip
 | Device | Status | Last tested version | Comment
 | :--------------: | :--------------: | :--------------: | :--------------: |
 | Asus USB-BT400 Bluetooth 4.0 | :white_check_mark: |  | Only works after a lot of messing around with Broadcom firmware - doesn't work 'out of the box'. |
-| AZiO USB-BT401 Bluetooth 4.0 | :white_check_mark: | | 
+| AZiO BTD-V401 Bluetooth 4.0 | :white_check_mark: | | 
 | AZiO BTD-V201 USB 2.0 Micro Bluetooth Adapter | :white_check_mark: | | 
 | BCM2046B1 | :white_check_mark: | | 
 | Belkin Mini Bluetooth v4.0 Adapter | :white_check_mark: | | 
