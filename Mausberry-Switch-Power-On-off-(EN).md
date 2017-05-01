@@ -59,7 +59,7 @@ You can also follow this link: [Know IP network (EN)] (https://github.com/recalb
 4. Copy the contents of the **setup.sh** annex 
 5. Save your work > `Ctrl + X` 
 6. Create a **S99maus** file > `nano S99maus`
-7. Copy the contents of the **setup.sh** annex > `nano S99maus`
+7. Copy the contents of the **Script: S99maus** annex > `nano S99maus`
 8. Save your work > `Ctrl + X` 
 9. You have to temporaliy switch the system that is in read-only mode in read/write mode. To perform this, execute the following command : `mount -o remount, rw /` The system will return in read-only mode at the next reboot
 10. Run the setup.sh script > `bash setup.sh`
