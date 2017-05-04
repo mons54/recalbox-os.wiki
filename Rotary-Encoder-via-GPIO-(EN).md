@@ -1,4 +1,3 @@
-## Rotary Encoder via GPIO (EN)
 (This brief guide and python script is adapted from [savetheclocktower’s project](https://gist.github.com/savetheclocktower/9b5f67c20f6c04e65ed88f2e594d43c1) found on GitHub.)
 
 ## Purpose
@@ -31,7 +30,7 @@ The script below works as the following: it listens on the specified pins, and w
 *(3) Create/Edit your volume-monitor.py script in /recalbox/scripts via nano:*
                     `nano /recalbox/scripts/volume-monitor.py`
 
-*(4) Copy the script into the file by copy and pasting the following, then using ctrl+x to save the file:* 
+*(4) Copy and Paste the script from below, into the file, then save the file by ctrl+x:* 
       
 `This is a note for Substring or others. Please make one of those nice script boxes here with the contents of the monitor-volume script from savetheclocktower’s GitHub. BUT!!!!!! Change line one from #!/usr/bin/env python3 to: #!/usr/bin/env python2, and change line #25 from from queue import Queue to from multiprocessing import Queue`
     
