@@ -1,35 +1,25 @@
-Rotary Encoder via GPIO (EN)
+## Rotary Encoder via GPIO (EN)
 (This brief guide and python script is adapted from [savetheclocktower’s project](https://gist.github.com/savetheclocktower/9b5f67c20f6c04e65ed88f2e594d43c1) found on GitHub.)
 
-Purpose
+## Purpose
 
 This script is meant for whom that want a physical hardware volume knob on a Recalbox project, such as arcade machines. This script is useful for arcade cabinets with speakers that don't have their own hardware volume knob, or would have difficulty moving the speaker control knob near the user. 
 
 This script utilizes a standard 5 pin rotary encoder and has been tested on the encoder from [Adafruit](https://www.adafruit.com/products/377). 5 wires are required for this rotary encoder: three for the knob part (A, B, and ground), and two for the button part (common and ground). Here’s a [reference](https://ms-iot.github.io/content/images/PinMappings/RP2_Pinout.png) for the Raspberry pi’s GPIO pins. 
 
-Description
-BCM #
-Board #
-knob A
-GPIO 26
-37
-knob B
-GPIO 19
-35
-knob ground
-ground pin below GPIO 26
-39
-button common
-GPIO 13
-33
-button ground
-ground pin opposite GPIO 13
-34
+
+| Description   | BCM #                       | Board # |
+|---------------|-----------------------------|---------|
+| knob A        | GPIO 26                     | 37      |
+| knob B        | GPIO 19                     | 35      |
+| knob ground   | ground pin below GPIO 26    | 39      |
+| button common | GPIO 13                     | 33      |
+| button ground | ground pin opposite GPIO 13 | 34      |
 
 You can use whichever pins you want; just update the volume-monitor.sh script if you change them. If you lack the push button in your rotary encoder then leave pins unoccupied.
 
 
-Volume daemon
+## Volume daemon
 
 The script below works as the following: it listens on the specified pins, and when the knob is turned one way or another, it uses the states of the A and B pins to figure out whether the knob was turned to the left or to the right. That way it knows whether to increase or decrease the system volume in response, which it does with the command-line program amixer.
 
