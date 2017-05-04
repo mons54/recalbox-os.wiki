@@ -23,5 +23,5 @@ Once in your backup directory, extract and compress your SD card with this comma
 <br>
 **To restore** your backup, plug your SD card formated in FAT32 in your PC and use this command ::
 
-`gunzip ./recalbox-20150411-sdb.img.gz | sudo dd of=/dev/sdX`   
+`gunzip -c ./recalbox-20150411-sdb.img.gz | sudo dd of=/dev/sdX`   
 (where /dev/sdX is you SD card)
