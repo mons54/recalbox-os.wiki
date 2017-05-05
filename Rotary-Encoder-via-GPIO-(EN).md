@@ -52,3 +52,7 @@ The script below works as the following: it listens on the specified pins, and w
 *(10) Enjoy your new hardware volume control.*
 
 `This is a note for Substring or others. I tried to make this guide to not use the change directory (ie: cd command), or any other unnecessary commands, so it's as simple as “copy, paste, enter” all the way through. Please test on your recalbox to make sure this guide works as I have written it. If not, please make the modifications needed. Also, please convert bolded sections and other, “it’s meant to be terminal commands” to the write formating in the mini how-to guide. Thank you.`
+
+## Script Tweaks
+
+ect ect ect (I will fill this in)
