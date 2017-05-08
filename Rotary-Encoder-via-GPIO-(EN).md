@@ -379,8 +379,26 @@ EVENT.clear()
 
 *(10) Enjoy your new hardware volume control.*
 
-`This is a note for Substring or others. I tried to make this guide to not use the change directory (ie: cd command), or any other unnecessary commands, so it's as simple as “copy, paste, enter” all the way through. Please test on your recalbox to make sure this guide works as I have written it. If not, please make the modifications needed. Also, please convert bolded sections and other, “it’s meant to be terminal commands” to the write formating in the mini how-to guide. Thank you.`
 
 ## Script Tweaks
+(will write up)
+# The two pins that the encoder uses (BCM numbering).
+GPIO_A = 26   
+GPIO_B = 19
 
-ect ect ect (I will fill this in)
+# The pin that the knob's button is hooked up to. If you have no button, set
+# this to None.
+GPIO_BUTTON = 13 
+
+
+# The default max is less than 100 to prevent distortion. The default min is
+# greater than zero because if your system is like mine, sound gets
+# completely inaudible _long_ before 0%. If you've got a hardware amp or
+# serious speakers or something, your results will vary.
+VOLUME_MIN = 60
+VOLUME_MAX = 96
+
+VOLUME_INCREMENT = 1
+
+
+I need independent verification that is guide works, please test.
