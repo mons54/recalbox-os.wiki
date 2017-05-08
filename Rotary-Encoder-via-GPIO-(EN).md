@@ -31,8 +31,6 @@ The script below works as the following: it listens on the specified pins, and w
                     `nano /recalbox/scripts/volume-monitor.py`
 
 *(4) Copy and Paste the script from below, into the file, then save the file by ctrl+x:* 
-      
-`This is a note for Substring or others. Please make one of those nice script boxes here with the contents of the monitor-volume script from savetheclocktower’s GitHub. BUT!!!!!! Change line one from #!/usr/bin/env python3 to: #!/usr/bin/env python2, and change line #25 from from queue import Queue to from multiprocessing import Queue`
 
 ```python
 #!/usr/bin/env python2
