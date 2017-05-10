@@ -381,24 +381,31 @@ EVENT.clear()
 
 
 ## Script Tweaks
-(will write up)
-# The two pins that the encoder uses (BCM numbering).
-GPIO_A = 26   
-GPIO_B = 19
 
-# The pin that the knob's button is hooked up to. If you have no button, set
-# this to None.
-GPIO_BUTTON = 13 
+*These tweaks can all be found under the Settings heading in the Volume-monitor.py script*
+
+*If you want to change the default two pins that the encoder uses, then edit the following lines in the script. Make sure to use the BCM numbering codes. See [reference](https://ms-iot.github.io/content/images/PinMappings/RP2_Pinout.png) for BCM numbers.*
+
+`GPIO_A = 26`
+
+`GPIO_B = 19`
 
 
-# The default max is less than 100 to prevent distortion. The default min is
-# greater than zero because if your system is like mine, sound gets
-# completely inaudible _long_ before 0%. If you've got a hardware amp or
-# serious speakers or something, your results will vary.
-VOLUME_MIN = 60
-VOLUME_MAX = 96
+*If you want to change the pin that the knob's button is hooked up to, then edit the following corresponding line in the script below.  Make sure to use the BCM numbering codes. If you have no button, set this to None.*
 
-VOLUME_INCREMENT = 1
+`GPIO_BUTTON = 13`
+
+
+*If you want to change the range (ie: min & max) that the script modulates the raspberrypi volume, then edit the corresponding line in the script below. The numbers are expressed as percentages. The default max is less than 100 to prevent distortion. The default min is greater than zero because if your system is like mine, sound gets completely inaudible _long_ before 0%. If you've got a hardware amp or serious speakers or something, your results will vary.*
+
+`VOLUME_MIN = 60`
+
+`VOLUME_MAX = 96`
+
+
+*If you want the volume of your system to change more rapidly and be more sensitive, then edit the corresponding line in the script below. The default setting is 1, change to 2 to double the rate of volume change.
+
+`VOLUME_INCREMENT = 1`
 
 
 I need independent verification that is guide works, please test.
