@@ -15,7 +15,7 @@ This script utilizes a standard 5 pin rotary encoder and has been tested on the 
 | button common | GPIO 13                     | 33      |
 | button ground | ground pin opposite GPIO 13 | 34      |
 
-You can use whichever pins you want; just update the volume-monitor.sh script if you change them. If you lack the push button in your rotary encoder then leave pins unoccupied.
+You can use whichever pins you want; just update the volume-monitor.sh script if you change them. If you lack the push button in your rotary encoder then leave pins unoccupied. Any ground pin can be used, these pins are just suggested due to proximity.
 
 
 ## Volume daemon
