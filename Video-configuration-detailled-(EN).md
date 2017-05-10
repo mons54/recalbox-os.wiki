@@ -52,7 +52,7 @@ hdmi_group=1
 hdmi_mode=4
 ```
 Take NOTE :
-- # gets removed, the technical term for this is "uncommented".  A line starting with a # is a comment, and not a command
+- The sign '#' gets removed, the technical term for this is "uncommented".  A line starting with a # is a comment, and not a command
 - hdmi_group=1 means CEA
 - hdmi_mode=4 means 720p
 
