@@ -403,7 +403,7 @@ EVENT.clear()
 `VOLUME_MAX = 96`
 
 
-*If you want the volume of your system to change more rapidly and be more sensitive, then edit the corresponding line in the script below. The default setting is 1, change to 2 to double the rate of volume change.
+*If you want the volume of your system to change more rapidly and be more sensitive, then edit the corresponding line in the script below. The default setting is 1, change to 2 to double the rate of volume change.*
 
 `VOLUME_INCREMENT = 1`
 
