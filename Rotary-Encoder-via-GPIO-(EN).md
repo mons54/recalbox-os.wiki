@@ -408,4 +408,8 @@ EVENT.clear()
 `VOLUME_INCREMENT = 1`
 
 
+## How to Uninstall Script
+(will be written)
+
 ## Credits
+(will be written)
