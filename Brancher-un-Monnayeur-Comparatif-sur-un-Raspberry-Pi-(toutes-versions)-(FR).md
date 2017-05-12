@@ -6,7 +6,7 @@ version Amazon 👍
 
 https://www.amazon.fr/gp/product/B018VEURLS/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1
 
-Aussi, sachez qu'en aucun cas je ne fais de publicité pour les enseignes ci dessous, ce ne sont juste que des exemples.
+Aussi, sachez qu'en aucun cas je ne fais de publicité pour les enseignes ci dessus, ce ne sont juste que des exemples.
 
 Enfin je ne saurai être tenu responsable en cas de problème.
 
@@ -15,7 +15,7 @@ Enfin je ne saurai être tenu responsable en cas de problème.
 Le monnayeur comparateur fonctionne par comparaison entre la pièce insérée et la pièce dite « témoin » installée en permanence dans le monnayeur.
 Le monnayeur analyse la signature électronique de la pièce insérée et la compare avec la signature électronique de la pièce témoin. 
 Si la pièce insérée a une signature proche de la pièce témoin, la pièce est acceptée→ sinon la pièce est refusée.→
-Lorsqu'une pièce est acceptée, le monnayeur génère une impulsion électrique à destination Raspberry.
+Lorsqu'une pièce est acceptée, le monnayeur génère une impulsion électrique à destination du Raspberry pi.
 
 Cette impulsion est reconnue par Recalbox (Touche Select) et un crédit de jeu est alors octroyé au joueur.
 
