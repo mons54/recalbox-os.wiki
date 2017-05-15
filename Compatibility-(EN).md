@@ -53,6 +53,7 @@ This is a project led by several members of the community to share all the Perip
 | MadCatz wireless FightPad for PlayStation 3 (with 2.4GHz RF USB dongle) | :white_check_mark: | | 
 | NGS Maverick PS3/PC | :white_check_mark: | | 
 | Official Wii Classic Controller Pro w/ Mayflash USB Converter | :white_check_mark: | | 
+| Orange Controller (Big Ben BB5033, with 2.4GHz RF USB dongle) | :white_check_mark: | v4.0.2 | | 
 | PlayStation 3 Afterglow Wireless Controller (with 2.4GHz RF USB dongle) | :white_check_mark: | | 
 | PlayStation 3 BigBen interactive BB4259 | :white_check_mark: | | 
 | PlayStation 3 BigBen interactive BB4401 | :white_check_mark: | | 
