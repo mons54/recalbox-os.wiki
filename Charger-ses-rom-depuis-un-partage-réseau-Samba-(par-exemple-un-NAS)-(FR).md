@@ -1,6 +1,6 @@
 Pour pouvoir stocker ses Roms sur un NAS et donc pouvoir en stocker beaucoup plus que sur une carte SD, je me suis permis de compiler des astuces trouvé sur le forum (merci à @nesousx, @kevean, @FunkyBeef et @Acris pour vos solutions !)
 
-**Obligatoire** Le NAS et la Pi doivent être connectés en ethernet.
+**Obligatoire** Le NAS et la Pi doivent être connectés en ethernet!
 
 **Tout d'abord le NAS** _(testé sur un Synology, mais le fonctionnement est identique un peu partout)_ : 
 * Créez un répertoire partagé (appelons le "/roms/")
