@@ -82,7 +82,7 @@ The file Config.in describes the packages and how to select it in buildroot (des
 
 The file <package>.mk describes how to build the package (download, extract, configure, make, make install steps)
 
-## output/build
+## output/dl
 This directory contains the downloaded sources. One by package to build.
 You can run make source to download all the sources without building.
 
