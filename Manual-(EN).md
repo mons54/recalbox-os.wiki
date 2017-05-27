@@ -69,9 +69,12 @@ To power on the recalbox, just plug the micro USB power cable in.
 
 Many controllers work out of the box, but if you want to configure directly an USB controller, plug in a USB keyboard and see [Add an usb controller](#configurecontrollers)
 
-To shut down the system : push on the start button and choose “QUIT” and “SHUTDOWN SYSTEM”. _(Shortcut: Press "Select" for shut down only menu)_  
+To shut down the system: 
 
-You can then unplug the power cable. _(Best Practice: wait for green/orange light on PI to stop flashing)_
+* In the system screen press **START** and choose “QUIT” then “SHUTDOWN SYSTEM”. 
+_(Shortcut: Press **SELECT** to show the shut down only menu)_  
+* Wait for green/orange light on PI to stop flashing _(, so that you don't trash the SD card.)_
+* Unplug the power cable. 
 
 ## <a name='configuration'></a>II - Configuration
 
