@@ -344,6 +344,7 @@ You can access all recalbox shared folders :
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2-350px.jpg)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/recalbox-network2.jpg)
 
+ALTERNATIVE: You can open recalbox in your webbrowser at **http://recalbox/** or using the actual ip, for example **http://192.168.1.30**. There you can see the system status, configure recalbox and also upload ROMs and BIOS.
 
 ### <a name='network-add'></a>A - Add your games
 Just copy the files in the corresponding folder. You can use either *.zip* files or uncompressed roms.
