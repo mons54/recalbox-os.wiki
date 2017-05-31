@@ -180,7 +180,8 @@ This is a project led by several members of the community to share all the Perip
 | LogiLink BT0006A | :x: | | 
 | Logilink BT0007A | :white_check_mark: | | _Warning, with official PS3 DS3 sixaxis controllers, the bluetooth capture distance seems to be small_
 | Nano USB to Bluetooth Dongle V2.0 (dynamode) | :x: | | 
-| ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) | :white_check_mark: | | 
+| ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) | :white_check_mark: | |
+| ORICO BTA-403 USB Bluetooth 4.0 | :white_check_mark: | raspberry pi 3 | Tested with ps3 controller cechzc2ua1
 | Plugable Technologies USB-BT4LE | :white_check_mark: | | 
 | Sitecom CN-512 v1 001 | :white_check_mark: | | 
 | Sitecom CN-516 | :white_check_mark: | raspberry pi 3. V 4.0.2| Tested with 8bitdo zero controller. 
