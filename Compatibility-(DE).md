@@ -62,6 +62,7 @@ Dies ist ein Projekt, dass von mehreren Mitgliedern der Community geleitet wird,
 - Xiaomi Controller : :white_check_mark: (muss nach jeder Trennung neu verbunden werden (Pairing))
 - Freebox Controller : :white_check_mark: (Analog Modus)
 - Snakebyte blu:con (mit Bluetooth Dongle):  :x:
+- SteelSeries Stratus XL (Bluetooth) :x:
 
 ### Arcade Sticks
 - 8BITDO FC30 / NES30 Arcade Joystick (USB only) : :white_check_mark:
