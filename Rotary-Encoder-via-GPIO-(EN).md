@@ -410,6 +410,7 @@ EVENT.clear()
 
 ## How to Uninstall Script
 *Repeat the above Steps #7 and #8, but either delete the added line in Step#8 or commenting it out by adding a hash, such the line reads like below*
+
 `#python /recalbox/scripts/volume-monitor.py`      
 
 ## Credits
