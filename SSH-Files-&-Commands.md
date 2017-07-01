@@ -24,6 +24,7 @@
     reboot
 
 **Take a Screenshot**
+
     raspi2png
 
 It will take a screenshot and create a file under /share/system.
@@ -37,7 +38,7 @@ You can also add -f filename.png
 Then divide the result by 1000 to get the temperature in Celcius.
 ***
 
-##Files
+## Files
 RPi specific configuration, like, the overscan settings, overclocking, default video mode etc...
 
     nano /boot/config.txt  
