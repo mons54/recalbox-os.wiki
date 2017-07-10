@@ -10,7 +10,8 @@ This is a project led by several members of the community to share all the Perip
 | Energizer 8GB Micro Sd Card Class 10 UHS-I | :white_check_mark: |  
 | Kingston SDC10/32GBSP Micro SD SDHC/SDXC Class 10 UHS-I 32Go | :x: |  
 | Kingston MicroSD (Class 4) - 8GB | :white_check_mark: | Recalbox 4/RPi 2B| 7,21GB / 4GB free for games   
-| Kingston SDC10/16GB Micro SD HC | :x: |  
+| Kingston SDC10/16GB Micro SD HC | :x: | 
+| Kingston SDC10G2/16GB | :white_check_mark: |  
 | Lexar 633x UHC-i 16 GB | :x: | 
 | PNY Elite microSDXC CARD 128GB | :white_check_mark: | v4.0 final | 106gb |     
 | QUMOX 64GB MICRO SD MEMORY CARD CLASS 10 UHS-I | :white_check_mark: |   
