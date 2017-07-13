@@ -20,6 +20,8 @@ Sur RPI B+, RPI2 et RPi3 vous devez connecter vos boutons en suivant ce pinout :
 
 ![rpi2 pinout](https://www.dropbox.com/s/cxxl8fghke7xo4j/mk_joystick_arcade_GPIOsb%2B-hk-V2.jpg?raw=1)
 
+**NB: le bas de l'image correspond au côté du Pi où se trouvent les ports USB.**
+
 Vous pouvez connecter vos boutons **directement à la masse** étant donné que le pilote active les _gpio internal pullups_.  
 
 
