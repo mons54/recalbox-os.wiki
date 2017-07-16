@@ -20,6 +20,8 @@ On RPI B+, RPI2 and RPi3 you must connect your buttons as specified by this pino
 
 ![rpi2 pinout](https://www.dropbox.com/s/cxxl8fghke7xo4j/mk_joystick_arcade_GPIOsb%2B-hk-V2.jpg?raw=1)
 
+**NB: The bottom of the picture is where are USB ports on the Pi.**
+
 You can connect you button **directly to the ground** as the driver enable _gpio internal pullups_.
 
 
