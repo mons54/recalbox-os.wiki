@@ -21,7 +21,8 @@ and
 `tvservice -m CEA`  
 
 <br>
-Commands will return something like that :   
+Commands will return something like that:
+
 ```
 [root@RECALBOX ~]# tvservice -m DMT
 Group DMT has 16 modes:
@@ -42,7 +43,9 @@ Group DMT has 16 modes:
   (prefer) mode 57: 1680x1050 @ 60Hz 16:10, clock:119MHz progressive 
            mode 58: 1680x1050 @ 60Hz 16:10, clock:146MHz progressive 
 ```
-and  
+
+and
+
 ```
 [root@RECALBOX ~]# tvservice -m CEA
 Group CEA has 5 modes:
