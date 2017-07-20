@@ -23,7 +23,8 @@ Die Knöpfe kannst du **direkt auf Ground (GND)** verdrahten, da der Treiber _gp
   
 Wie bereits weiter oben erwähnt, funktioniert diese Pinbelegung beim RPi B nicht. 
   
-##Konfiguration
+## Konfiguration
+
 Damit deine GPIO-Controller auch ordungsgemäss funktionieren, musst du deinen Treiber in der [[recalbox.conf|recalbox.conf-(DE)]] aktivieren. Dazu musst du folgende Zeile auf 1 setzen: 
   
  `controllers.gpio.enabled=1`  
