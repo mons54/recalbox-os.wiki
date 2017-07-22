@@ -67,7 +67,7 @@ Now EmulationStation runs in fullscreen, your hand is thrilling to test a game .
 **Pro tip** : Feeling lucky, do you want to spare your monitor from one screen resolution change? Then set `global.videomode=default`, recalbox won't change the screen resolution before launching an emulator. But beware : it can have a massive impact on performance. Stretching a picture from the native emulator resolution to 1080p can be quite CPU intensive and slow down emulation. I don't recommend setting to default if your monitor can display higher than CEA 4
 
 # Per emulator video mode
-Last but not least, the video mode can be set especially for whichever emulator you want. For example, if you read through `recalbox.conf`, you will notice `n64.videomode=DMT 4 HDMI` which means we override the global.videomode for N46 emulation.
+Last but not least, the video mode can be set especially for whichever emulator you want. For example, if you read through `recalbox.conf`, you will notice `n64.videomode=DMT 4 HDMI` which means we override the global.videomode for N64 emulation.
 
 I hope this guide helped you to understand how screen resolution is managed on the Pi and Recalbox. Feel free to ask your questions on the forum or IRC
 
