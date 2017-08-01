@@ -237,6 +237,7 @@ hdmi_mode=87
  
 dtparam=spi=on
 dtoverlay=waveshare35a:rotate=270,speed=27000000
+# speed=27000000,fps=60 for better FPS
 ```
 After getting the binary, verify the file has the executable right. In doubt just run : 
 ```
@@ -303,3 +304,4 @@ A working 3,5 screen with FPS issues in video :
 [![Waveshare 3,5" resistif TFT](http://img.youtube.com/vi/HJXQAEaVhKE/0.jpg)](http://www.youtube.com/watch?v=HJXQAEaVhKE)
 
 https://youtu.be/HJXQAEaVhKE
+
