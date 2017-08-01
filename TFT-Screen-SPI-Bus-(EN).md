@@ -237,7 +237,7 @@ hdmi_mode=87
  
 dtparam=spi=on
 dtoverlay=waveshare35a:rotate=270,speed=27000000
-# speed=41000000,fps=60 for better FPS
+# speed=41000000,fps=60 for better FPS, but the colors will look a little weird.
 ```
 After getting the binary, verify the file has the executable right. In doubt just run : 
 ```
