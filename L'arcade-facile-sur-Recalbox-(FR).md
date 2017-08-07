@@ -69,7 +69,7 @@ Les full romsets sont le seul moyen sûr d'éviter les prises de tête !
 
 Vous n'êtes plus qu'à quelques minutes avant de jouer à des jeux d'arcade excellents sur votre Recalbox.
 
-###Copie des BIOS/drivers
+### Copie des BIOS/drivers
 
 Tout d'abord nous allons copier les fichiers BIOS/drivers de nos romsets, contrairement aux BIOS des autres consoles ceux ci ne se copient pas dans le répertoire bios mais dans le répertoire des roms :
 
