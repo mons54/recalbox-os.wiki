@@ -133,7 +133,7 @@ This is a project led by several members of the community to share all the Perip
 |[4nes4snes](http://www.raphnet.net/electronique/4nes4snes/index_en.php)| :white_check_mark: | 3.3.0 |
 | SFC/USB | :white_check_mark: | 4.0.0 | [Vendor](http://www.ebay.fr/itm/252576734267?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT) | 
 | Sony Playstation(R)3 controller | :white_check_mark: | 4.0.0 | [Vendor](http://www.ebay.fr/itm/290808748135?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT) | 
-|PSP 1000 - 3000 with FuSa Gamepad and MiniUSB cable   | :white_check_mark: | 4.0.0-dev | May not charge your PSP | 
+|PSP 1000 - 3000 with FuSa Gamepad and MiniUSB cable   | :white_check_mark: | 4.0.0| The Pi may not charge your PSP | 
  
 ### ENCODER USB
 | Device | Status | Last tested version | Comment
