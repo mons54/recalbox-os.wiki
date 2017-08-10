@@ -43,6 +43,7 @@ This is a project led by several members of the community to share all the Perip
 | CSL – USB Wireless Gamepad (Modell 2016) | :white_check_mark: | | 
 | CronusMAX Adapter (Xbox360 Out) | :white_check_mark: | v3.3beta17 | 
 | Freebox controller | :white_check_mark: | | analogique mode
+| Hori Pokénn Tournament for Wii U | :white_check_mark: | v4.0.2 | 
 | iBuffalo SNES Classic USB Gamepad | :white_check_mark: | | The 2 Special Button "Turbo" and "Clear" works well
 | Konix PS3/PC | :white_check_mark: | | 
 | Logitech Rumblepad 2 USB | :white_check_mark: | | 
