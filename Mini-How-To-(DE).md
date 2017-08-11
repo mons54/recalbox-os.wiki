@@ -110,6 +110,7 @@ Die folgenden Tipps erscheinen nicht in der offiziellen Anleitung, da sie für d
 - [[Nützliche Linux-Befehle|Nützliche-Linux-Befehle-(DE)]]
 - [[recalbox für ein Bartop oder Arcade Cab konfigurieren|recalbox-für-ein-Bartop-oder-Arcade-Cab-konfigurieren-(DE)]]
 - [[Start / Stop Button zu deiner recalbox hinzufügen|Start-/-Stop-Button-zu-deiner-recalbox-hinzufügen-(DE)]]
+- [[Beispiel einer temperaturgeregelten Lüftersteuerung|Temperaturgeregelte-Lüftersteuerung-(DE)]]
 - [[Mausberry-Switch-Power-An-Aus|Mausberry-Switch-Power-An-Aus-(DE)]]
 - [[Kunstwerke schnell scrapen mit Fullscrape|Kunstwerke-schnell-scrapen-mit-Fullscrape-(DE)]]
 - [[Wie installiere ich eine ext4-share-Partition auf einem Mac|Wie-installiere-ich-eine-ext4-share-Partition-auf-einem-Mac-(DE)]]
