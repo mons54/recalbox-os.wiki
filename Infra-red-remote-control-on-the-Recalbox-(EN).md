@@ -18,12 +18,12 @@ For example, i got mine here :
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/tsop.jpg)
 
 ## B - Jumpers female/female
-To plug easyly your IR receiver, you need 3 jumpers. You can get them at the same place you get your IR receiver for some cents.
+To plug easily your IR receiver, you need 3 jumpers. You can get them at the same place you get your IR receiver for some cents.
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/jumpers.jpg)
 
 ## C - Schema
-To plug the IR and the jumpers, use the following schema :
+To plug the IR and the jumpers, use the following schema:
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/schema.png)
 
