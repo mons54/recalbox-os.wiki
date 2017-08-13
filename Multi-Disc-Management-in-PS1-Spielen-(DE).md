@@ -32,13 +32,13 @@ Das Spiel wird dann auf der nächsten CD gestartet.
 
 Alternativ
 
-Öffne das Retroarch Menü (standardmässig Hotkey + B)
-Wähle Quick Menü aus und danach core disk option
-Werfe die virtuelle CD aus indem du disk cycle tray status auswählst
-Drücke Steuerkreuz Rechts auf Disk Index und wähle die gewünschte CD aus
-Gehe auf disk cycle tray status (Diskfach wieder schließen)
-Kehre einen Menüpunkt zurück
-Wähle Resume, jetzt sollte die neue Disk geladen werden.
+- Öffne das Retroarch Menü (standardmässig Hotkey + B)
+- Wähle Quick Menü aus und danach core disk option
+- Werfe die virtuelle CD aus indem du disk cycle tray status auswählst
+- Drücke Steuerkreuz Rechts auf Disk Index und wähle die gewünschte CD aus
+- Gehe auf disk cycle tray status (Diskfach wieder schließen)
+- Kehre einen Menüpunkt zurück
+- Wähle Resume, jetzt sollte die neue Disk geladen werden.
 
 Bei Problemen kann dir der folgende Thread im **_recalbox_** Forum helfen (Französisch): [https://forum.recalbox.com/topic/482/roms-playstation-et-nombre-de-jeux](https://forum.recalbox.com/topic/482/roms-playstation-et-nombre-de-jeux)
 
