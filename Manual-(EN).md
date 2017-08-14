@@ -237,7 +237,6 @@ More info on [[Shaders configuration|Shaders-configuration-(EN)]] page.
 
 You can also switch *shaders* in-game using your controller. Use the [Special commands](#duringgame-special) Hotkey + R2 or Hotkey + L2 to see the next or previous shader.
 
-You can alose
 
 
 #### <a name='es-settings-controllers'></a>3 - CONTROLLER SETTINGS
