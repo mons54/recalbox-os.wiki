@@ -1,4 +1,4 @@
-Seit _**recalboxOS**_ 4.0.0 ist das System nur lesbar (read-only).
+Ab ***recalbox 4.0.0*** ist das System nur lesbar (read-only).
 
 Um trotzdem Änderungen am System machen zu können, gibt man via [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-Zugriff-auf-dem-Terminal-%28DE%29) folgendes ein:
 
