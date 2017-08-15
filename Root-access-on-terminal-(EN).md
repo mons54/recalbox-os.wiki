@@ -3,7 +3,7 @@ In order to get a terminal with root access on the recalbox, you have two option
 **SSH**  
   
 * On a Mac you can use the internal terminal
-* On Windows you can use [MobaXTerm](http://mobaxterm.mobatek.net/) or [PuTTy](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+* On Windows you can use [PuTTy](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) (Recommended terminal) or [MobaXTerm](http://mobaxterm.mobatek.net/)
 * For Linux systems you can use the internal shell resp. terminal.  
 Type: `ssh root@your_recalbox_ip`  
 
