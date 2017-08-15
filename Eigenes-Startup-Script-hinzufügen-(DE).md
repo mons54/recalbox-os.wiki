@@ -12,7 +12,7 @@ Die Start-Methode eines Scripts wird beim Start ausgeführt, die Stop-Methode be
 * Wechsle in das Verzeichnis `/etc/init.d` mit dem Befehl `cd /etc/init.d`
   
 * Führe den Befehl `ls` aus um die vorhandenen Skripte zu sehen.
-* Erzeuge ein neues Script mit `nano S99MeinSkript.py`(Du kannst natürlich eine andere Nummer, Namen oder Typ (.py, .sh, etc.) benutzen) und bearbeite es so wie du es wünschst. Du kannst die folgende Script-Sktruktur verwenden, welche die beiden Methoden "Start" und "Stop" enthält:  
+* Erzeuge ein neues Script mit `nano S99MeinSkript.py`(Du kannst natürlich eine andere Nummer, Namen oder Typ (.py, .sh, etc.) benutzen) und bearbeite es so wie du es wünschst. Du kannst die folgende Script-Sktruktur verwenden, welche bereits die Methoden "Start", "Stop" und "Restart / Reload" enthält:  
   
 `#!/bin/bash`
     
@@ -31,7 +31,7 @@ Die Start-Methode eines Scripts wird beim Start ausgeführt, die Stop-Methode be
   
     exit $?  
   
-* Wenn dein Skript fertig ist, speichere es mit `CTRL + X`.
+* Wenn dein Skript fertig ist, speichere und schliesse es mit `STRG + X`.
 * Dein Skript muss jetzt noch ausführbar gemacht werden mit dem Befehl `chmod +x S99MeinSkript.py` (Oder wie dein Script heisst).
 * Jetzt kannst du einen Neustart durchführen oder das Script selber starten mit `/etc/init.d/S99MeinSkript start`
 * Fertig :)
