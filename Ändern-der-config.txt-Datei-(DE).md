@@ -13,7 +13,7 @@ Befehl: `mount -o remount, rw /boot`
 * Am besten benutzt du `nano`, um die Datei zu bearbeiten:  
 Befehl: `nano /boot/config.txt`
 
-* Jetzt noch mit „STRG+X“ speichern und schliessen. Danach das System neu starten.
+* Jetzt noch mit "STRG + X" speichern und schliessen. Danach das System neu starten.
 
 
 **Noobs**
