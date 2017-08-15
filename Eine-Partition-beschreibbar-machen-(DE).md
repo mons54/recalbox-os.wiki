@@ -2,9 +2,9 @@ Ab ***recalbox 4.0.0*** ist das System nur lesbar (read-only).
 
 Um trotzdem Änderungen am System machen zu können, gibt man via [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-Zugriff-auf-dem-Terminal-%28DE%29) folgendes ein:
 
-Für die Boot-Partition: `mount -o remount,rw /boot`
+* Für die Boot-Partition: `mount -o remount,rw /boot`
 
-Für die System-Partition: `mount -o remount,rw /`
+* Für die System-Partition: `mount -o remount,rw /`
 
 
 Beim nächsten Neustart ist das System erneut nur lesbar (read-only).
