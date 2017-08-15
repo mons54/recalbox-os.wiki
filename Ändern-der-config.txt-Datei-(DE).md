@@ -18,4 +18,4 @@ Befehl: `nano /boot/config.txt`
 
 **Noobs**
 
-Schließt eine USB-Tastatur an und drückt die Umschalttaste während ***recalbox*** startet, um so in das Recovery-Menü zu gelangen. Anschließend drückt man die Taste „E“ für das Einstellungs-Menü und nimmt die Änderungen vor. Sprache und Tastaturlayout kann man mit „l“ und „k“ wechseln.
+Schliesse eine USB-Tastatur an und drücke die Umschalttaste während ***recalbox*** startet, um so in das Recovery-Menü zu gelangen. Anschließend drücke die Taste „E“ für das Einstellungs-Menü und nimm die Änderungen vor. Sprache und Tastaturlayout können mit „l“ und „k“ gewechselt werden.
