@@ -1,21 +1,16 @@
-Since version 4.0.0, the system partition was modified to limit corruption of your microSD.
-Therefore, the following partitions are accessible only in reading:    
+Since ***recalbox 4.0.0*** the system is read-only to limit SD corruption.  
+  
+To make any changes to the system, enter the following via [SSH](https://github.com/recalbox/recalbox-os/wiki/Root-Zugriff-auf-dem-Terminal-%28DE%29):  
+  
+* For the boot partition: `mount -o remount,rw /boot`  
+  
+* For the system partition: `mount -o remount,rw /`  
+
+The next time you restart, the system is read-only again.
 
 
-You may need to modify files in 2 partitions recalboxOS 
- boot partition  `/boot`    
-system partition `/  `  
+### With WinSCP:
 
-`mount -o remount,rw /boot`   
-ou   
-`mount -o remount,rw /`   
-
-Partition will be given read-only on the next system restart.   
-
-
-###Winscp in console
-
-Clicksur Console icon then enter the command to write the partition.   
-<a href="http://www.zimagez.com/zimage/winscp01.php" target="_blank" title="Visionner l'image"><img src="http://www.zimagez.com/miniature/winscp01.png" alt="Visionner l'image" /></a>   
+![winscp_60p](https://github.com/lackyluuk/recalbox-os/blob/master/wiki/images/WinSCP.PNG)
    
 
