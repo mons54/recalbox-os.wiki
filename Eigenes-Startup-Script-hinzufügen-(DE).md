@@ -18,11 +18,14 @@ Die Start-Methode eines Scripts wird beim Start ausgeführt, die Stop-Methode be
     
     case "$1" in 
        start)  
-	        ;;  
+            Add your startup code here!  
+            ;;  
        stop)  
-	        ;;  
+            Add your shutdown code here!  
+            ;;  
        restart|reload)  
-	        ;;  
+            Add your restart / reload code here!  
+            ;;  
        *)  
     esac  
   
