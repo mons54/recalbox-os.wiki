@@ -66,7 +66,7 @@ Das System wird laufend durch neue Emulatoren erweitert (je nach Rechenleistung 
 - FBA-Optimierte Version mit Unterstützung für bis zu 4 Spieler
 - GPIO Treiber für Arcade, original NES, SNES, Megadrive, PSX oder XinMo Controller
 - Lieblingsspiele als Favoriten abspeichern.
-- [Miroof's Virtual Gamepad] (https://github.com/miroof/node-virtual-gamepads) Unterstützung (Smartphone als Controller benutzen)
+- [Miroof's Virtual Gamepad](https://github.com/miroof/node-virtual-gamepads) Unterstützung (Smartphone als Controller benutzen)
 
 
 Nächster Schritt: [[Installation|Installation-(DE)]]
