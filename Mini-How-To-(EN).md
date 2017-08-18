@@ -41,6 +41,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
 - [[Connect your recalbox to a DVI screen|Connect-your-recalbox-to-a-DVI-screen-(EN)]]
 - [[Connect your recalbox to a CRT with HDMI/GPIO|Connect-your-recalbox-to-a-CRT-with-HDMI-GPIO-(EN)]]
+- [[Connect an I2C CLCD Display to your recalbox (EN)]]
 - [[Set image size with overscan|Overscan-settings-(EN)]]
 - [[Kodi on recalbox|Kodi-on-recalbox-(EN)]]
 - [[Plug any infrared remote control|Infra-red-remote-control-on-the-Recalbox-(EN)]]
