@@ -17,6 +17,7 @@ https://github.com/Universal-Rom-Tools/Universal-XML-Scraper
 
 # sselph's scraper
 https://github.com/sselph/scraper
+Tip: Use [fastscraper](https://github.com/paradadf/recaltools/tree/master/fastscraper) with it!
 
 # mamescraper
 https://github.com/pdrb/mamescraper
