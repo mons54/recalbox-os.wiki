@@ -4,12 +4,12 @@ Usually in ***recalbox*** these commands are sent via the **Hotkey** function fr
   
 Remember this works only with **RetroArch / emulators which are part of libretro**.
   
-##Enable
+## Enable
 But these commands can also be sent to RetroArch via the command line or GPIO pins. For these you have to enable the option **network commands** in the RetroArch menu or change the following line in `retroarch.cfg`: 
 * `network_cmd_enable = «true»` 
    
-##Send a command via GPIO
-###Application examples:
+## Send a command via GPIO
+### Application examples:
 You are using an existing retro game console case (NES, N64, etc.) and you want to use the original reset button to reset the current game you play and not to reset the whole hardware (Raspberry Pi, etc.).  
 The following script shows how to send the network command **RESET** to RetroArch via the GPIO pins 5 and 6 to reset the current game.  
   
@@ -46,7 +46,7 @@ And do **NOT** forget: ***recalbox*** has already built-in options to reset, sta
   
 https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-%28EN%29  
 
-##Commands
+## Commands
 The following commands are supported by RetroArch:  
 * FAST_FORWARD  
 * FAST_FORWARD_HOLD  
@@ -79,7 +79,7 @@ The following commands are supported by RetroArch:
 * GRAB_MOUSE_TOGGLE  
 * MENU_TOGGLE  
 
-##Send a command via the command line
+## Send a command via the command line
 You can also send network commands via the command line in Linux. The following shows how to do this:  
 * ` echo -n "QUIT" | nc -u -w1 127.0.0.1 55355` 
    
