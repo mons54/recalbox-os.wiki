@@ -1,6 +1,6 @@
 Es ist sehr einfach, deine ROMs, Benutzerdaten etc. auf einem externen Speichermedium zu speichern.  
   
-#Einleitung
+# Einleitung
 * Du musst ein Speichermedium (USB-Stick, HDD mit externer Stromversorgung, etc.) benutzen, welches in einem der folgenden Dateiformaten formatiert ist: **FAT32**, **EXT4** oder **NTFS**. Die Transferraten können bei NTFS niedriger sein als bei den anderen.  
   
 * Stelle sicher, dass dein gewähltes Dateiformat mit deinem Computerbetriebssystem kompatibel ist.  
@@ -11,12 +11,12 @@ _**Dieser Vorgang wird dein Gerät nicht formatieren, sondern erzeugt nur neue D
 ***
 
 
-#Optional: Synchronisiere dein USB-Speichermedium mit deiner SD-Karte
+# Optional: Synchronisiere dein USB-Speichermedium mit deiner SD-Karte
 ***recalbox*** kann dein USB-Speichermedium mit deiner bereits vorhandenen SD-Karte synchronisieren. Dieser Schritt ist optional, sollte jedoch durchgeführt werden wenn du bis jetzt deine Daten auf einer SD-Karte gespeichert hast. Denn sobald du dein USB-Speichermedium als _share_-Partition eingestellt hast, ist der _share_-Ordner der SD-Karte nicht mehr sichtbar.  
   
 Wenn du nicht synchronisieren willst, so kannst du mit dem Kapitel **Konfiguration** weiterfahren.  
 
-##Synchronisation
+## Synchronisation
 
 **1.** Starte deine ***recalbox***  
   
@@ -57,7 +57,7 @@ Jetzt ist dein USB-Speichermedium eine Kopie der Daten deiner SD-Karte. Du kanns
 ***
 
   
-#Konfiguriere deine _recalbox_ um das Speichermedium zu benutzen
+# Konfiguriere deine _recalbox_ um das Speichermedium zu benutzen
 
 **1.** Schliesse dein USB-Speichermedium an und starte deine ***recalbox***  
   
