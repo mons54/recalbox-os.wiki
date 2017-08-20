@@ -1,6 +1,7 @@
 
-This is a project led by several members of the community to share all the Peripherals that work "plug and play", and peripherals that do not work.  
-**Feel free to add or edit this page to create a compatibility database for RecalboxOS !**
+This is a project led by several members of the community to share all the peripherals that work "plug and play", and peripherals that do not work.  
+  
+**Feel free to add or edit this page to create a compatibility database for RecalboxOS!**
 
 ***
 ### SD CARDS
@@ -21,6 +22,7 @@ This is a project led by several members of the community to share all the Perip
 | Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :white_check_mark: | v3.3beta17 |  
 | SanDisk Extreme Plus microSDHC | :white_check_mark: |   
 | SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: | 
+| SanDisk Ultra MicroSDXC 200GB(UHS-I Grade 1 Class 10) | :white_check_mark: | 
 | SanDisk Ultra Plus 64GB UHS-1 Class 10 | :white_check_mark: |    
 | SanDisk Ultra Series class 10 | :white_check_mark: |     
 | SanDisk Extreme Pro U3 64GB | :white_check_mark: | v4.2 |  
