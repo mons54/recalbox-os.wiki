@@ -22,10 +22,10 @@ This is a project led by several members of the community to share all the perip
 | Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :white_check_mark: | v3.3beta17 |  
 | SanDisk Extreme Plus microSDHC | :white_check_mark: |   
 | SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: | 
-| SanDisk Ultra MicroSDXC 200GB(UHS-I Grade 1 Class 10) | :white_check_mark: | 
+| SanDisk Ultra MicroSDXC 200GB (UHS-I Grade 1 Class 10) | :white_check_mark: | Recalbox 4.0.2/RPi 3B | 178GB free for ROMs
 | SanDisk Ultra Plus 64GB UHS-1 Class 10 | :white_check_mark: |    
 | SanDisk Ultra Series class 10 | :white_check_mark: |     
-| SanDisk Extreme Pro U3 64GB | :white_check_mark: | v4.2 |  
+| SanDisk Extreme Pro U3 64GB | :white_check_mark: |  
 | Transcend 8GB & 32GB class 10 | :white_check_mark: |    
 | Transcend 32GB (TS32GUSDU1PE) UHS-1 Class 10| :white_check_mark: |     
 | Transcend Premium 300x class 10 | :x: |     
