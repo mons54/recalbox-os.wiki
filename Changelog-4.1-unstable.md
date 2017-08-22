@@ -51,7 +51,6 @@
 - New PSP emulator : PPSSPP (not full speed)
 - New Dreamcast emulator : reicast
 - New Apple 2 emulator : lineapple-pie
-- New Comodore c64 emulator : vice
 - New DOS emulator : DosBox
 - New N64 emulator : libretro GLupeN64
 - New ColecoVision emulator : libretro bluemsx
@@ -63,7 +62,6 @@
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_psp.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_dc.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_apple2.png)
-![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_c64.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_dosbox.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/theme_coleco.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_glupen64.png)
@@ -77,6 +75,7 @@
 - Changed button name icon (for X B Y A ) to button position icon
 - Added an option to show hidden games
 - Added custom favorites icons for each system
+- New scraper : ScreenScraper
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/virtual_keyboard.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_osk.png)
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/changelog/es_ratio.png)
