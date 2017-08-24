@@ -186,67 +186,68 @@ par
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/customremote.png)
 
 Déplacer ensuite le fichier vers via `mv /tmp/custom.conf /recalbox/share/system/.config/lirc/lircd.conf`
+afin de remplacer le fichier lircd.conf par votre fichier
 
 Redémarrer votre recalbox ou relancer le service via la commande : `/etc/init.d/S25lircd restart`
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/keeprestart.png)
 
-### 4. Check custom remote event
-Type the command `irw`
+### 4. Vérifier que le paramétrage fonctionne
+Taper la commande `irw`
 
-Each time your press a button on the remote, you will see a line with the name of the button.
+A chaque fois que vous appuyez sur une touche, vous devriez voir une apparaitre ligne avec le nom de la touche.
 
-Press ctrl+c to quit.
+ctrl+c pour quitter.
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irw.png)
 
-Now start Kodi and check it works ;-)
+Lancer Kodi et vérifiez le fonctionnement ;-)
 
-# III - Advanced configuration
+# III - Configuration avancée
 ## A - Lircmap.xml
-You can customize the remote mapping by editing this file :
+Vous pouvez personnaliser le paramétrage des touches des télécommandes en éditant le fichier :
 
 /recalbox/share/system/.kodi/userdata/Lircmap.xml
 
-**Warning:** if you have removed manually the ~/.kodi directory and restart kodi without restarting the recalbox, you will not get the recalbox kodi customizations including the Lircmap.xml.
+**ATTENION:** si vous avez effacer manuellement le dossier ~/.kodi et relancer kodi sans avoir au préalable redémarrer votre recalbox, vous ne verrez pas les customisations kodi ni le fichier Lircmap.xml.
 
-Consider copying /recalbox/share_init/system/.kodi/userdata/Lircmap.xml to /recalbox/share/system/.kodi/userdata/Lircmap.xml.
+Considérez la copie de /recalbox/share_init/system/.kodi/userdata/Lircmap.xml vers /recalbox/share/system/.kodi/userdata/Lircmap.xml.
 
 ## B - remote.xml
-You can edit the mapping between buttons and kodi action in this file :
+Vous pouvez modifier la définition des touches et des actions dans le fichier :
 
 /recalbox/share/system/.kodi/userdata/keymaps/remote.xml
 
-## C - EXIT / STOP
-About the fact that "Back" doesn't stop a film in Kodi :
+## C - QUITTER / STOP
+A propos du fait que le bouton retour ne stop pas un film dans Kodi :
 
-If you don't like the default Kodi behavior or have only 1 button on your remote,
+Si vous n'aimez pas ce comportement dans kodi ou parceque vous n'avez qu'un bouton unique Stop / Retour sur votre télécommande,
 
-you can replace in the file remote.xml and in the section "&lt;FullscreenVideo&gt;", "&lt;back&gt;Back&lt;/back&gt;" by "&lt;back&gt;Stop&lt;/back&gt;"
+Vous pouvez modifier dans le fichier remote.xml la section "&lt;FullscreenVideo&gt;", "&lt;back&gt;Back&lt;/back&gt;" par "&lt;back&gt;Stop&lt;/back&gt;"
 
-## D - VOLUME UP/DOWN
-This point is more for cec remote.
+## D - VOLUME HAUT/BAS
+Ce point concerne les télécommandes CEC.
 
-If your cec remote doesn't transfer the volume up/down, you can use some other key by replacing for example in the remote.xml in the global section :
+Si votre télécommande CEC ne transfère pas les ordres des volumes, vous pouvez utiliser d'autres touches en remplaçant par exemple dans remote.xml dans la section global :
 
       <skipplus>SkipNext</skipplus>
       <skipminus>SkipPrevious</skipminus>
-by
+par
 
       <skipplus>VolumeUp</skipplus>
       <skipminus>VolumeDown</skipminus>
 
-## E - PAUSE on OK
-I personnaly use the Refocus skin.
-To make pause easier, mainly when using an Apple remote, you can :
-modify the following file
+## E - PAUSE sur OK
+J'utilise personnellement la skin Refocus.
+Pour rendre la pause plus facile, principalement sur une téléfcommande Apple
+vous pouvez modifier le fichier :
 
 ~/.kodi/addons/skin.refocus/720p/VideoOSD.xml
 
-by replacing
+en remplaçant
 
       <defaultcontrol always="true">700</defaultcontrol>
 
-by
+par
 
       <defaultcontrol always="true">705</defaultcontrol>
