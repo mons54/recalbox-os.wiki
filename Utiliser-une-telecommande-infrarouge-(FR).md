@@ -83,7 +83,7 @@ Appuyez sur Ctrl+c pour quitterit.
 
 ### 2. Enregistrer votre télécommande
 
-Lancez la commande : `irrecord -H default /tmp/custom.conf`
+Lancez la commande : `irrecord -H /recalbox/share/custom.conf`
 
 Appuyez sur entrée pour continuer.
 
@@ -95,7 +95,7 @@ Maintenant presser les touches de votre télécomande aléatoirement jusqu'à af
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord2.png)
 
 
-Définissez un nom pour votre télécommande.
+Définissez un nom pour votre télécommande (ex : customremote).
 
 ![](http://i.imgur.com/ChPgJAx.png)
 
@@ -173,22 +173,10 @@ Si vous voulez recommencer, effacer le fichier de configuration via la commande 
 
 ### 3. Fichier de configuration
 
-Editez le fichier en lançant la commande : `nano /tmp/custom.conf`
-
-Remplacer
-
- name  /tmp/custom.conf
-
-par
-
- name  customremote
-
-![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/customremote.png)
-
-Déplacer ensuite le fichier vers via `mv /tmp/custom.conf /recalbox/share/system/.config/lirc/lircd.conf`
+Déplacer ensuite le fichier vers via `mv /recalbox/share/custom.conf /recalbox/share/system/.config/lirc/lircd.conf`
 afin de remplacer le fichier lircd.conf par votre fichier
 
-Redémarrer votre recalbox ou relancer le service via la commande : `/etc/init.d/S25lircd restart`
+Redémarrer votre recalbox ou relancer le service lircd via la commande : `/etc/init.d/S25lircd restart`
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/keeprestart.png)
 
