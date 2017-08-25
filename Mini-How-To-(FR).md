@@ -29,7 +29,8 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Configuration boutons ATARI ST | ATARI-ST (FR)]]
 - [[Migration des données scrap v3.0.0 vers 4.0.0| deplacer-scrap data-3.0.0-vers-4.0.0-(FR)]]
 - [[Pixel Perfect mode |Pixel-Perfect-(FR)]]
-- [[Convertir sauvegarde gme en srm|gme-to-srm-(FR)]]   
+- [[Convertir sauvegarde gme en srm|gme-to-srm-(FR)]]
+- [[N64 : Textures haute résolution (FR)]] 
     
 #### Emulateurs
 - [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
