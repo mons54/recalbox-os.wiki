@@ -30,6 +30,7 @@ Pour ce guide nous utiliserons Better Rename (MAC OSX).
 ![](https://cloud.githubusercontent.com/assets/21189571/24708984/d29d0af6-1a18-11e7-83cc-fc455245b885.png)
 
 - En haut à gauche cliquez sur l'icone de dossier et sélectionnez votre rom (pour notre exemple, nous utiliserons Mario Kart 64)
+
 ![](https://cloud.githubusercontent.com/assets/21189571/24709113/2c9691d0-1a19-11e7-8704-d9217ebf926a.png)
 
 - Ici vous pouvez éditer le nom interne de la rom
