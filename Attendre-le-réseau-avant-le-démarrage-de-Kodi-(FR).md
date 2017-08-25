@@ -18,7 +18,7 @@ Décommenter les lignes et modifier les valeurs selon vos besoins en supprimant 
 
 _kodi.network.waitmode_
 * **required** - Utiliser cette option afin de forcer kodi à ne pas pouvoir se lancer avant d'avoir pu joindre l'adresse ip indiquée.
-* **wish** - Utilise un compte à rebouts plutot que l'option de devoir pinger une machine avant de démarrer.
+* **wish** - Utilise un compte à rebours plutot que l'option de devoir pinger une machine avant de démarrer.
 
 _kodi.network.waittime_
 * Temps en seconde à attendre avant que le démarrage de kodi échoue (lorsque "required" est renseigné) ou continue son démarrage (lorsque wish est renseigné)
