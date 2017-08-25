@@ -30,7 +30,8 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Migration des données scrap v3.0.0 vers 4.0.0| deplacer-scrap data-3.0.0-vers-4.0.0-(FR)]]
 - [[Pixel Perfect mode |Pixel-Perfect-(FR)]]
 - [[Convertir sauvegarde gme en srm|gme-to-srm-(FR)]]
-- [[N64 : Textures haute résolution (FR)]] 
+- [[N64 : Textures haute résolution (FR)]]
+- [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu [FR]]
     
 #### Emulateurs
 - [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
