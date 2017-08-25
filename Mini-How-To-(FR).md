@@ -31,7 +31,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Pixel Perfect mode |Pixel-Perfect-(FR)]]
 - [[Convertir sauvegarde gme en srm|gme-to-srm-(FR)]]
 - [[N64 : Textures haute résolution (FR)]]
-- [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu [FR]]
+- [[N64 : Plusieurs pack de textures haute résolution différents sur le même jeu (FR)]]
     
 #### Emulateurs
 - [[Comment remapping son contrôleur sous FBA | Remapping controller FBA]]
