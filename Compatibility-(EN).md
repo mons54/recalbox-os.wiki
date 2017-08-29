@@ -78,6 +78,7 @@ This is a project led by several members of the community to share all the perip
 | Speedlink Strike FX - PS3 (USB cable) | :x: | v4.0.0 - rpi2B|
 | Speedlink Torid Wireless Gamepad | :white_check_mark: | v4.0.0 - rpi3 | | Comes with nano receiver 
 | SteelSeries Free Mobile Wireless | :white_check_mark: | v4.0.0 - rpi3B | require a bluetooth dongle
+| SteelSeries Stratus | :x: |  | Bluetooth can be "paired" but is not detected afterwards
 | Subsonic Bluetooth Controller PS3 | :white_check_mark: | | (gasia driver) see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
 | Thrustmaster T-Wireless | :white_check_mark: | | 
 | VZTEC USB Double Shock Controller Game Pad Joystick VZ-GA6002 | :white_check_mark: | v4.0.0-beta3 | 
