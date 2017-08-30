@@ -271,6 +271,7 @@ Y → Guardar instantánea
 X → Cargar instantánea  
 Start → Salir  
 B → Menú  
+A → Reiniciar partida  
 Arriba → Ranura de instantánea anterior  
 Abajo → Siguiente ranura de instantánea  
 L1 → Captura de pantalla  
