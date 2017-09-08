@@ -235,3 +235,12 @@ This is a project led by several members of the community to share all the perip
 | :--------------: | :--------------: | :--------------: | :--------------: |
 ||||
  
+### TFT Screen SPI Bus
+| Device | Size | Status | Comment|
+| :--------------: | :--------------: | :--------------: | :--------------: |
+||||
+
+### TFT Screen DPI Bus
+| Device | Size | Status | Comment|
+| :--------------: | :--------------: | :--------------: | :--------------: |
+||||
