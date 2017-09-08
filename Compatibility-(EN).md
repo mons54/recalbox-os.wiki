@@ -233,7 +233,7 @@ This is a project led by several members of the community to share all the perip
 ### TFT HDMI
 | Device | Size | Resolution | Status | Comment|
 | :--------------: | :--------------: | :--------------: | :--------------: |:--------------: |
-|| 5" | 800x480 |:white_check_mark:|[banggod](https://www.banggood.com/5-Inch-800-x-480-HDMI-TFT-LCD-Touch-Screen-For-Raspberry-PI-2-Model-B-B-A-B-p-1023438.html)
+|| 5" | 800x480 |:white_check_mark:|[banggood](https://www.banggood.com/5-Inch-800-x-480-HDMI-TFT-LCD-Touch-Screen-For-Raspberry-PI-2-Model-B-B-A-B-p-1023438.html)
 
  
 ### TFT Screen SPI Bus
