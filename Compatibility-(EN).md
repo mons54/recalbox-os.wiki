@@ -231,16 +231,18 @@ This is a project led by several members of the community to share all the perip
 | AmazonBasics Hub USB 3.0 4 ports | :x: | [amazon.fr](https://www.amazon.fr/gp/product/B00E0NHKEM/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)|
 
 ### TFT HDMI
-| Device | Size | Status | Comment|
-| :--------------: | :--------------: | :--------------: | :--------------: |
-||||
+| Device | Size | Resolution | Status | Comment|
+| :--------------: | :--------------: | :--------------: | :--------------: |:--------------: |
+|| 5" | 800x480 |:white_check_mark:|[banggod](https://www.banggood.com/5-Inch-800-x-480-HDMI-TFT-LCD-Touch-Screen-For-Raspberry-PI-2-Model-B-B-A-B-p-1023438.html)
+
  
 ### TFT Screen SPI Bus
-| Device | Size | Status | Comment|
-| :--------------: | :--------------: | :--------------: | :--------------: |
-||||
+| Device | Size | Resolution | Status | Comment|
+| :--------------: | :--------------: | :--------------: | :--------------: |:--------------: |
+|||||
+
 
 ### TFT Screen DPI Bus
-| Device | Size | Status | Comment|
-| :--------------: | :--------------: | :--------------: | :--------------: |
-||||
+| Device | Size | Resolution | Status | Comment|
+| :--------------: | :--------------: | :--------------: | :--------------: |:--------------: |
+|||||
