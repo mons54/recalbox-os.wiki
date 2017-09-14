@@ -4,7 +4,7 @@ Die Webseite [retroachievements.org](http://www.retroachievements.org) bietet He
 Diese Heraufsforderungsfunktionalität wurde Stück für Stück zu RetroArch hinzugefügt.
   
 ##Account erstellen
-[Registriere](http://retroachievements.org/createaccount.php) dich auf [retroachievements.org](http://www.retroachivements.org).  
+[Registriere](http://retroachievements.org/createaccount.php) dich auf [retroachievements.org](http://www.retroachievements.org).  
 Merke dir unbedingt deinen Nickname (Benutzername) sowie dein Passwort. Diese Angaben werden später gebraucht um RetroAchievements in RetroArch zu konfigurieren.  
 
 ##Account-Aktivierung in EmulationStation unter ***recalbox*** 4.0.0
