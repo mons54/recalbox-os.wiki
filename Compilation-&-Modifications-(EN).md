@@ -52,7 +52,7 @@ If you installed recalbox-buildroot dependencies, just clone and compile the rec
 ```
 git clone https://github.com/recalbox/recalbox-rescue
 cd recalbox-rescue
-git checkout dual
+git checkout -b dual
 lupdate -no-obsolete recovery/recovery.pro
 ./BUILDME.sh
 ```
