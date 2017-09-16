@@ -39,7 +39,7 @@ And use make to compile the system
 make
 ```
 
-_Notice_: "make" allocates a lot of disk space. Make sure that you have at least 20 GB of free disk space.
+_Notice_: "make" allocates a lot of disk space. Make sure that you have at least 25 GB of free disk space.
 
 At the end of the compilation, you will have 3 things to remind :  
 - the file output/images/recalbox/root.tar.xz is the archive of your root filesystem.
