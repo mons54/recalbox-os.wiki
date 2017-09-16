@@ -354,7 +354,7 @@ Just copy the files in the corresponding folder. You can use either *.zip* files
 To refresh the game library, go to the **Menu**, then **Games Settings** then **Update Games Lists**
 
 Don’t hesitate to talk about your favorite games in the recalbox forum !
-http://blog.recalbox.fr/forums/
+https://forum.recalbox.com/
 
 ### <a name='network-arcade'></a>B - Arcade games
 If you want to add arcade games on your recalbox, you should read the mini how to [[Easy Arcade on Recalbox|Easy-Arcade-on-Recalbox-(EN)]] and learn how to [[check your roms version|Check-your-roms-version-with-clrmamepro-(EN)]].   
