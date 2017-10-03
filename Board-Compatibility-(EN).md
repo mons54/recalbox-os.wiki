@@ -65,7 +65,7 @@ see the legend below
 | Gamepad : xinmo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :question: | :question: | :question: |
 | Boot animation (omxplayer) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: | :x: |
 | Linux Kernel (Hardware support) | 4.4 | 4.4 | 4.4 | 4.4 | 3.10 | 3.14 | 4.5 | 4.5 |
-| Internal bluetooth | N/A | N/A | N/A | :x: | N/A | N/A | N/A | N/A |
+| Internal bluetooth | N/A | N/A | N/A | :white_check_mark: | N/A | N/A | N/A | N/A |
 | Internal IR | N/A | N/A | N/A | N/A | N/A | :white_check_mark: | N/A | N/A |
 | High temperatures issues | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | HDMI CEC (kodi remote control) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: *2 | :white_check_mark: | N/A | N/A |
