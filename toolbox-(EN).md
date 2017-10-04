@@ -6,6 +6,9 @@ Mac OS users, if you have linux equivalent, edit this page to add
 
 * [SDFormatter] (https://www.sdcard.org/downloads/formatter_4/): soft to format SD/SDHC/SDXC   
 * [Minitool Partition wizard free](http://www.partitionwizard.com/free-partition-manager.html): format software
+
+### Burn a .img:
+* [Etcher](https://etcher.io/): cross-platform tool to burn .img to a SD card
 * [WIN32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) : create image iso of your microSD  card  
     
 ### Unzip the archive :   
