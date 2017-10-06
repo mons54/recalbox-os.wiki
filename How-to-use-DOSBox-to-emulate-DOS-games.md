@@ -50,8 +50,8 @@ and that will give us in our dosbox.bat on recalbox side :
 imgmount d .\cd\wackyw~1.iso -t cdrom
 c: 
 cd WACKY
-WW.EXE
 pause
+WW.EXE
 ```
 
 ## Explanations :
@@ -61,7 +61,7 @@ pause
 - imagmount path is simplified but we have to convert the longer-than-8-chars name of the iso to a standard DOS name (that is eight characters total with the last two changed to ~1 - ~2 and ~3 etc. if you have several long filenames starting alike)
 - Long names are not supported in .cue files either so you may have to rename some .cue/.bin files manually and edot the .cue file to set the correct new name for the bin in it
 - @ww is changed to WW.EXE (just the executable file of the game)
-- pause command allow you to pause the screen and easily debug DOS instructions, you can remove it after everything works fine
+- pause command allow you to pause the screen and easily debug DOS instructions, you can remove it after everything works fine (don't put it after the main executable call or you'll see nothing, I know, I've been there ;) )
 
 That's it !
 Some games may use a bat file launcher wich you can adapt too, put its instruction after those of `dosbox.cfg`'s `[autoexec]` if the original game uses both files.
