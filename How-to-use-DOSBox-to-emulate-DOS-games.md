@@ -11,7 +11,7 @@ CAT.EXE
 - And that's it for the basic way, juste reboot or refresh your gamelist to play
 - To exit the emulator, enter ctrl+F9 with your keyboard
 
-#Advanced rundown
+# Advanced rundown
 
 It is possible to add a custom dosbox.cfg in your game folder alongside the dosbox.bat file you already created, this will allow you to fine tweaks DOSBOX launch configuration to have a better experience with some games.
 You can either copy a dosbox.conf file from \recalbox\share\system\configs\dosbox\dosbox.conf (be aware that the extension in the game folder must be cfg not conf) or use the following one : https://pastebin.com/13xrJdkw
@@ -21,7 +21,7 @@ Even better this file can be created from inside your game by pressing ctrl+F1 a
 
 Some parameters from dosbox.cfg can also simply be put at the beginning of your dosbox.bat if you don't want to use the dosbox.cfg file but be aware that some of them won't work, everything graphics seems to work, but the mapperfile parameters doesn't work for instance.
 
-#Converting a game to be used on Recalbox
+# Converting a game to be used on Recalbox
 
 Let's start from a game already converted for DOSBox use, like when bought on GOG or games from the excellent ExoDOS collection. The first step is to copy the content of the game folder.
 
@@ -52,7 +52,7 @@ WW.EXE
 pause
 ```
 
-##Explanations :
+## Explanations :
 - As we saw, C: is already mounted by Recalbox DOSBox, so no need for that
 - Paths are converted knowing that '.' is also set by Recalbox DOSBox to the game folder so this simplify configuration a lot and your game won't be linked to a folder (you can put in a subfolder)
 - exit is removed because Recalbox DOSBox takes care of that too
