@@ -36,7 +36,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[N64 : no sound on jack outpout|N64 : no-sound-jack-output-(EN)]]
 - [[N64 : return to Emulationstation (3.3.x)|N64 : return-to-ES-(EN)]]
 - [[Create custom config and inputs for emulators|How-to-use-custom-config-for-emulators-(EN)]]
-- https://github.com/recalbox/recalbox-os/wiki/How-to-use-DOSBox-to-emulate-DOS-games
+- [[How to use DOSBox to emulate DOS games|How-to-use-DOSBox-to-emulate-DOS-games]]
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
