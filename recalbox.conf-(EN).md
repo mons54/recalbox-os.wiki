@@ -29,7 +29,7 @@ The **;** at line start means the line is disabled. Remove the **;** to enable t
 - **B - Network**
   - set hostname
   - set wifi ssid and key
-  - set until 3 different wifi network (system will use the first that works)
+  - set up to 3 different wifi networks (system will use the first that works)
   - enable / disable samba
   - enable / disable virtual-gamepads
   - enable / disable ssh
