@@ -228,7 +228,7 @@ Die **rewind** Einstellung erlaubt es Dir, die Zeit in Spielen zurückzuspulen.
 Die **auto save/load** Option erlaubt es Dir einen Spielstand automatisch zu sichern, sobald Du ein Spiel verlässt und diesen Spielstand automatisch wieder herzustellen, wenn Du dieses Spiel wieder startest. Sobald das Spiel gestartet ist und der Spielstand geladen, benutze die [Spezialfunktion] (#duringgame-special) **Spiel Beenden**, um zum Hauptbildschirm von diesem Spiel zurückzukehren. Du kannst sie im Emulator aktivieren in [[recalbox.conf|recalbox.conf-(EN)]]
 
 Ebenso einfach kannst Du auch *Shaders* für Deine Systeme konfigurieren. Die **shader set** Konfiguration beinhaltet die Shader Sets die für _**recalbox**_ verfügbar sind. Die **scanlines** Shaders aktivieren Abtastlinien auf allen Systemen, damit es das Aussehen von einem CRT-Fernseher bekommt. Die **retro** Shaders sind ein Satz der besten Shaders, ausgewählt von der Community, welche Dir das möglichst authentischste Spielerlebnis bieten !  
-Weitere Informationen auf [[Shaders configuration|Shaders-configuration-(EN)]] .  
+Weitere Informationen auf [[Shaders configuration|Shaders-configuration-(DE)]] .  
 
 Du kannst auch *Shaders* mit Deinem Controller im laufendem Spiel wechseln. Benutze die [Spezialfunktionen](#duringgame-special) Hotkey + R2 oder Hotkey + L2 um den nächsten oder vorherigen Shader zu sehen.
 
