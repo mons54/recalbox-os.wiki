@@ -15,33 +15,44 @@ Ce fichier n'est pas écrasé lors des mises à jour de recalbox, mais le fichie
 ## I - Options disponibles
 
 - **A - Options Système**
- - activer / désactiver le démarrage automatique de recalbox-manager
- - activer / désactiver un pré-écran de chargement (à utiliser dans le cadre d'un montage de /share sur un NAS)
- - défini le style de menu pour emulationstation
- - cacher kodi dans emulationstation
- - lancer kodi au démarrage du système
- - attribuer le bouton X au démarrage de kodi
+  - définir la gestion d'alimentation
+  - activer / désactiver fbcp (framebuffer utilisé pour les écrans gpio/spi)
+  - activer / désactiver le démarrage automatique de recalbox-manager
+  - définir la version du recalbox-manager utilisée
+  - activer / désactiver l'option sécurité
+  - définir le mode vidéo de emulationstation
+  - définir le style de menu pour emulationstation
+  - définir les options de démarrage / affichage de emulationstation
+  - définir la gestion des raccourcis spéciaux en jeu
+  - cacher kodi dans emulationstation
+  - lancer kodi au démarrage du système
+  - attribuer le bouton X au démarrage de kodi
+  - définir le délai réseau de kodi
 - **B - Réseau**
- - définir le "hostname"
- - saisir la clé et SSID du wifi
+  - définir le "hostname"
+  - saisir la clé et SSID du wifi
+  - définir le slot wifi
+  - activer / désactiver le samba
+  - activer / désactiver virtual-gamepads
+  - activer / désactiver ssh
 - **C - Audio**
- - définir la sortie audio
- - définir le volume audio
- - activer / désactiver les musiques en arrière plan de es
+  - définir la sortie audio
+  - définir le volume audio
+  - activer / désactiver les musiques en arrière plan de es
 - **D - Manettes**
- - activer / désactiver les contrôleurs bluetooth
- - sélectionner le pilote PS3 
- - activer / désactiver xboxdrv
- - définir le nombre de manettes utilisant xboxdrv
- - activer / désactiver les contrôleurs sur gpio
- - activer / désactiver les contrôleurs via le pilote DB9 de marqs
- - activer / désactiver les contrôleurs via le pilote gamecon de marqs
+  - activer / désactiver les contrôleurs bluetooth
+  - sélectionner le pilote PS3 
+  - activer / désactiver les contrôleurs sur gpio
+  - activer / désactiver les contrôleurs via le pilote DB9 de marqs
+  - activer / désactiver les contrôleurs via le pilote gamecon de marqs
+  - activer / désactiver les contrôleurs xarcade
 - **F - Langue et clavier**
- - définir la langue
- - définir l'agencement du clavier
- - définir le fuseau horaire
+  - définir la langue
+  - définir l'agencement du clavier
+  - définir le fuseau horaire
 - **G - Mises à jour**
- - activer / désactiver de contrôle de présence des mises à jour
+  - activer / désactiver de contrôle de présence des mises à jour
+  - définir le type de mises à jour
 - **H - Configuration des émulateurs - détaillée ci-dessous**
 
 ### A - Configuration des émulateurs
@@ -49,29 +60,50 @@ Ce fichier n'est pas écrasé lors des mises à jour de recalbox, mais le fichie
 
 **Variables disponibles :**
 * **videomode** : défini le mode vidéo (utilisez tvservice pour obtenir les valeurs compatibles). Utilisez _default_ pour désactiver le switch videomode (pour les écrans crt)   
-exemple : `global.videomode=CEA 4 HDMI`
+exemple : `global.videomode=CEA 4 HDMI`  
+* **shaderset** : défini le set de shaders pour tous les émulateurs (none, retro, scanlines) voir [[shaders configuration|Shaders-configuration-(FR)]]  
+exemple : `global.shaderset=retro`  
+* **integerscale** : active / desactive l'option integerscale "pixel perfect" dans les jeux     
+exemple : `global.integerscale=0`  
 * **shaders** : défini le chemin vers le "shader" ou le "shader preset" (glsl ou glslp)  
-exemple : `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`
+exemple : `global.shaders=/recalbox/share_init/shaders/scanline.glslp`  
 * **ratio** : défini le ratio utilisé pour les jeux (_16/9_, _4/3_, _16/10_, _auto_ ou _custom_)  
-exemple : `global.ratio=16/9`
+exemple : `global.ratio=16/9`  
 * **smooth** : lissage des jeux  
-exemple : `global.smooth=0`
+exemple : `global.smooth=0`  
 * **rewind** : active / désactive le rembobinage en jeu (peut ralentir l'émulation)  
-exemple : `global.rewind=0`
+exemple : `global.rewind=1`  
+* **autosave** : active / désactive l'option permettant de sauvegarder / charger automatiquement lors du lancement / fermeture d'un jeu  
+exemple : `global.autosave=0`  
+* **retroachievements** : active / désactive les retroachievements en jeu  
+exemple : `global.retroachievements=0`  
+* **retroachievements hardcore mode** : active / désactive le mode hardcore de retroachievements en jeu (désactivation du rembobinage et des savestates)      
+exemple : `global.retroachievements.hardcore=0`  
+* **retroachievements username** : défini votre nom d'utilisateur retroachievements  
+exemple : `global.retroachievements.username=`  
+* **retroachievements password** : défini votre mot de passe retroachievements  
+exemple : `global.retroachievements.password=`  
 * **inputdriver** : force le pilote "input" utilisé dans retroarch (auto, sdl2, udev)  
 exemple : `global.inputdriver=auto`
 
 La configuration par défaut : 
 ```
 global.videomode=CEA 4 HDMI
+global.shaderset=none
+global.integerscale=0
 global.shaders=
 global.ratio=auto
 global.smooth=1
-global.rewind=0
+global.rewind=1
+global.autosave=0
+global.retroachievements=0
+global.retroachievements.hardcore=0
+global.retroachievements.username=
+global.retroachievements.password=
 global.inputdriver=auto
 ```
 Si vous souhaitez activer le lissage des jeux pour tous les émulateurs, définissez `global.smooth=1`.  
-Si vous souhaitez ajouter des scanlines pour tous les émulateurs, définissez `global.shaders=/recalbox/share/shaders/shaders_glsl/scanline.glsl`.
+Si vous souhaitez ajouter des scanlines pour tous les émulateurs, définissez `global.shaders=/recalbox/share_init/shaders/scanline.glslp`.
 
 
 #### 2 - Configuration spécifique pour chaque émulateur
@@ -79,85 +111,125 @@ Chaque émulateur peut être configuré de manière indépendante. Utilisez le n
 
 **Systèmes disponibles :**
 
-_snes_
-_, nes_
-_, n64_
-_, gba_
-_, gb_
-_, gbc_
-_, fds_
-_, virtualboy_
-_, sg1000_
-_, mastersystem_
-_, megadrive_
-_, gamegear_
-_, sega32x_
-_, segacd_
-_, neogeo_
-_, mame_
-_, fba_
-_, fbalibretro_
-_, ngp_
-_, gw_
-_, vectrex_
-_, lynx_
-_, lutro_
-_, wswan_
-_, pcengine_
-_, atari2600_
-_, atari7800_
-_, msx_
-_, prboom_
-_, psx_
+ _snes_
+ _, nes_
+ _, n64_
+ _, gba_
+ _, gb_
+ _, gbc_
+ _, fds_
+ _, gamecube_
+ _, wii_
+ _, virtualboy_
+ _, sg1000_
+ _, mastersystem_
+ _, megadrive_
+ _, gamegear_
+ _, sega32x_
+ _, segacd_
+ _, dreamcast_
+ _, neogeo_
+ _, mame_
+ _, fba_
+ _, fba_libretro_
+ _, ngp_
+ _, ngpc_
+ _, gw_
+ _, vectrex_
+ _, lynx_
+ _, lutro_
+ _, wswan_
+ _, wswanc_
+ _, pcengine_
+ _, pcenginecd_
+ _, supergrafx_
+ _, atari2600_
+ _, atari7800_
+ _, atarist_
+ _, apple2_
+ _, amstradcpc_
+ _, c64_
+ _, colecovision_
+ _, msx_
+ _, msx1_
+ _, msx2_
+ _, dos_
+ _, scummvm_
+ _, o2em_
+ _, zxspectrum_
+ _, zx81_
+ _, prboom_
+ _, cavestory_
+ _, psx_
+ _, psp_
+ _, moonlight_
+  
 
 **Liste des cores libretro de chaque système :**  
 
-* **snes :** pocketsnes - snes9x_next - catsfc  
-* **nes / fds :** fceumm - fceunext - nestopia  
-* **n64 :** mupen64plus  
-* **gb/gbc :** gambatte - tgbdual  
-* **gba :** gpsp - mgba - meteor   
-* **virtualboy :** vb  
-* **megadrive / mastersystem / gamegear / sega32x / segacd / sg1000 :** genesisplusgx - picodrive  
-* **neogeo :** imame4all - fba  
-* **mame :** imame4all - mame2003
-* **fbalibretro :** fba  
-* **ngp :** mednafen_ngp  
-* **gw :** gw  
-* **vectrex :** vecx  
-* **lynx :** mednafen_lynx  
-* **lutro :** lutro  
-* **wswan :** mednafen_wswan  
-* **pcengine :** mednafen_supergrafx - pce  
-* **atari2600 :** stella  
-* **atari7800 :** prosystem  
-* **msx :** fmsx - bluemsx  
-* **prboom :** prboom  
-* **psx :** pcsx_rearmed  
-* **cavestory :** nxengine  
+  * **snes :** pocketsnes - snes9x_next - catsfc - snes9x  
+ * **nes / fds :** fceumm - fceunext - nestopia  
+ * **n64 :** mupen64plus  - glupen64  
+ * **gamecube / wii :** dolphin  
+ * **gb / gbc :** gambatte - tgbdual  
+ * **gba :** gpsp - mgba - meteor  
+ * **virtualboy :** vb  
+ * **megadrive / mastersystem / gamegear / sega32x / segacd / sg1000 :** genesisplusgx - picodrive  
+ * **dreamcast :** reicast  
+ * **neogeo :** imame4all - mame2003 - fba  
+ * **mame :** imame4all - mame2003  
+ * **fba_libretro :** fba   
+ * **ngp / ngpc :** mednafen_ngp  
+ * **gw :** gw  
+ * **vectrex :** vecx  
+ * **lynx :** mednafen_lynx  
+ * **lutro :** lutro  
+ * **wswan / wswanc :** mednafen_wswan  
+ * **pcengine / pcenginecd /supergrafx :** mednafen_supergrafx - pce  
+ * **atari2600 :** stella  
+ * **atari7800 :** prosystem   
+ * **atarist :** hatari  
+ * **c64 :** vice  
+ * **amstradcpc :** cap32  
+ * **apple2 :** lineapple  
+ * **zx81 :** zx81  
+ * **zxspectrum :** fuse  
+ * **o2em :** o2em  
+ * **colecovision :** bluemsx  
+ * **dos :** dosbox  
+ * **scummvm :** scummvm  
+ * **msx / msx1 / msx2:** bluemsx - fmsx  
+ * **prboom :** prboom  
+ * **psx :** pcsx_rearmed  
+ * **psp :** ppsspp  
+ * **cavestory :** nxengine  
+ * **moonlight :** moonlight   
 
 **Variables disponibles :**
 * **videomode** : défini le mode vidéo (utilisez tvservice pour obtenir les valeurs compatibles).  
-exemple : `snes.videomode=CEA 4 HDMI`
+exemple : `snes.videomode=CEA 4 HDMI`  
+* **integerscale** : active / désactive integerscale "pixel perfect" in games  
+exemple : `snes.integerscale=0  
 * **shaders** : défini le chemin vers le "shader" ou le "shader preset" (glsl ou glslp)  
-exemple : `snes.shaders=/recalbox/share/shaders/shaders_glsl/snes.glsl`
+exemple : `snes.shaders=/recalbox/share_init/shaders/scanline.glslp`  
 * **ratio** : défini le ratio utilisé pour les jeux (_16/9_, _4/3_, _16/10_, _auto_ ou _custom_)  
-exemple : `snes.ratio=4/3`
+exemple : `snes.ratio=4/3`  
 * **smooth** : lissage des jeux  
-exemple : `snes.smooth=0`
+exemple : `snes.smooth=0`  
 * **rewind** : active / désactive le rembobinage en jeu (peut ralentir l'émulation)  
-exemple : `snes.rewind=1`
+exemple : `snes.rewind=1`  
+* **autosave** : active / désactive autosave/load in games during game's exit/start  
+exemple : `global.autosave=0`  
 * **core** : défini le core utilisé pour l'émulation (les cores libretro sont localisés dans /usr/lib/libretro)  
-exemple : `snes.core=snes9x_next`
+exemple : `snes.core=snes9x_next`  
 * **emulator** : défini l'émulateur utilisé pour l'émulation (les émulateurs sont : retorarch, fba2x, mupen64)  
-exemple : `neogeo.emulator=fba2x`
+exemple : `neogeo.emulator=fba2x`  
 * **configfile** : force le chargement de votre propre fichier de configuration. Recalbox n'automatisera pas la configuration de l'émulateur.  
-exemple : `snes.configfile=/path/to/my/configfile.cfg`
+exemple : `snes.configfile=/path/to/my/configfile.cfg`  
 
 
 
-## II - Le fichier recalbox.conf par défaut pour rpi2
-
+## II - Le fichier recalbox.conf par défaut pour rpi3  
 ```
 # System Variable
 # You can configure your recalbox from here
@@ -171,21 +243,54 @@ exemple : `snes.configfile=/path/to/my/configfile.cfg`
 ;system.power.switch=MAUSBERRY           # http://mausberry-circuits.myshopify.com/pages/setup
 ;system.power.switch=REMOTEPIBOARD_2003  # http://www.msldigital.com/pages/support-for-remotepi-board-2013
 ;system.power.switch=REMOTEPIBOARD_2005  # http://www.msldigital.com/pages/support-for-remotepi-board-plus-2015
+;system.power.switch=WITTYPI             # http://www.uugear.com/witty-pi-realtime-clock-power-management-for-raspberry-pi
 ;system.power.switch=PIN56ONOFF          # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
 ;system.power.switch=PIN56PUSH           # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
 ;system.power.switch=PIN356ONOFFRESET    # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
+;system.power.switch=PIN356PUSHRESET     # https://github.com/recalbox/recalbox-os/wiki/Add-a-start-stop-button-to-your-recalbox-(EN)
+
+## fbcp FrameBuffer Copy Program
+## For small TFT screen on GPIO and SPI
+## See https://github.com/recalbox/recalbox-os/wiki/Utility---Use-of-fbcp-for-small-TFT-screen-%28EN%29 for details
+## Needed for Waveshare 3.2" 3.5" TFT screen, 2.8" Adafruit screen
+## See https://github.com/recalbox/recalbox-os/wiki/TFT-Screen-SPI-Bus-%28EN%29
+## for support and configuration details needed by /boot/config.txt
+system.fbcp.enabled=0
 
 ## Recalbox Manager (http manager)
 system.manager.enabled=1
+## 1 or 2, depending on the manager version you wish
+system.manager.version=2
+
+## Recalbox security
+# enforce security
+#   samba password required
+#   disable virtual gamepads
+system.security.enabled=0
 
 ## Recalbox API (REST)
 system.api.enabled=0
 
-## EmulationStation menu style 
-## default -> default all options menu
-## none -> no menu except the game search menu
-## bartop -> less menu, only needed for bartops
-system.es.menu=default
+## Allow a specific resolution for ES only from the command : tvservice -m [MODE]
+## Leave commented for the default usual behaviour
+;system.es.videomode=CEA 4 HDMI
+
+## EmulationStation
+### menu style
+### default -> default all options menu
+### none -> no menu except the game search menu
+### bartop -> less menu, only needed for bartops
+emulationstation.menu=default
+### Select a system to show on boot (use rom directory name) (string)
+emulationstation.selectedsystem=favorites
+### Show the gamelist of the first or selected system on boot (0,1)
+emulationstation.bootongamelist=0
+### Disable system view ES will boot and show ONLY the first or selected system (0,1)
+emulationstation.hidesystemview=0
+### Parse Gamelists only. Show only games listed in gamelist.xml files (0,1)
+emulationstation.gamelistonly=0
+### Force basicgameList view to be displayed, even if your game systems are scraped (0,1)
+emulationstation.forcebasicgamelistview=0
 
 ## Emulator special keys
 ## default -> default all special keys
@@ -218,8 +323,19 @@ wifi.enabled=0
 ## Wifi SSID (string)
 ;wifi.ssid=new ssid
 ## Wifi KEY (string)
+## after rebooting the recalbox, the "new key" is replace by a hidden value "enc:xxxxx"
+## you can edit the "enc:xxxxx" value to replace by a clear value, it will be updated again at the following reboot
 ## Escape your special chars (# ; $) with a backslash : $ => \$
 ;wifi.key=new key
+
+# secondary wifi (not configurable via the user interface)
+;wifi2.ssid=new ssid
+;wifi2.key=new key
+
+# third wifi (not configurable via the user interface)
+;wifi3.ssid=new ssid
+;wifi3.key=new key
+
 ## Samba share
 system.samba.enabled=1
 ### Virtual Gamepads
@@ -246,19 +362,14 @@ controllers.bluetooth.enabled=1
 # -------------- D1 - PS3 Controllers ------------ #
 ##Enable PS3 controllers support
 controllers.ps3.enabled=1
-## Choose an driver between official, shanwan and gasia if you have dualshock clones (official,shanwan,gasia)
-controllers.ps3.driver=official
+## Choose a driver between bluez, official and shanwan
+## bluez -> bluez 5 + kernel drivers, support official and shanwan sisaxis
+## official -> sixad drivers, support official and gasia sisaxis
+## shanwan -> shanwan drivers, support official and shanwan sisaxis
+controllers.ps3.driver=bluez
 
 
-# ------------ D2 - XBOX Controllers ------------ #
-## Xbox controllers are already supported, but xboxdrv can solve some compatibility issues 
-## Enable xboxdrv driver, disable this if you enabled ps3 controllers (0,1)
-controllers.xboxdrv.enabled=0
-## Set the amount of controllers to use with xboxdrv (0..4)
-controllers.xboxdrv.nbcontrols=2
-
-
-# ------------ D3 - GPIO Controllers ------------ #
+# ------------ D2 - GPIO Controllers ------------ #
 ## GPIO Controllers
 ## enable controllers on GPIO with mk_arcarde_joystick_rpi (0,1)
 controllers.gpio.enabled=0
@@ -297,7 +408,7 @@ system.language=en_US
 # ------------ G - UPDATES ------------ #
 ## Automatically check for updates at start (0,1)
 updates.enabled=1
-# default : stable ; set to beta to get the next version currently being tested. set to unstable at your own risk to get the development version.
+# Update type : default to stable
 updates.type=stable
 
 
@@ -340,6 +451,7 @@ global.autosave=0
 ## Set your www.retroachievements.org username/password
 ## Escape your special chars (# ; $) with a backslash : $ => \$
 global.retroachievements=0
+global.retroachievements.hardcore=0
 global.retroachievements.username=
 global.retroachievements.password=
 
@@ -365,7 +477,7 @@ global.inputdriver=auto
 ## If you do not want recalboxOS to generate the configuration for the emulator : 
 ;snes.configfile=/path/to/my/configfile.cfg
 
-## Default cores for RPi2
+## Default cores for RPi3
 snes.core=snes9x_next
 gba.core=mgba
 mame.core=mame078
@@ -384,6 +496,12 @@ n64.videomode=DMT 4 HDMI
 ## If you are using a CRT screen, please change the setting above with this one : 
 # n64.videomode=default
 
+## Dreamcast emulator
+## Like N64, such a CPU intensive emulator needs a small resolution
+## Consider DMT 4 HDMI (640*480) or DMT 9 HDMI (800*600). If you have a black screen on dreamcast, try DMT 9 HDMI here
+dreamcast.videomode=DMT 4 HDMI
+
 ## Configurations generated by Recalbox
 
 ```
+
