@@ -71,6 +71,6 @@ Some games may use a bat file launcher wich you can adapt too, put its instructi
 
 **Joystick is moving by itself :** try modifying `timed=false` to `timed=true`
 
-**d-pad is not usable on xbox60 controller through the mapper :** yeah, it is usable in the mapper, but it doesn't seem to work in-game, I know mate :(
+**D-pad is not usable on xbox60 controller through the mapper :** yeah, it is usable in the mapper, but it doesn't seem to work in-game, I know mate :(
 
-**how an i set my joystick's deadzone** sadly it doesn't seem to be possible in standard dosbox at the moment
+**How an i set my joystick's deadzone** sadly it doesn't seem to be possible in standard dosbox at the moment
