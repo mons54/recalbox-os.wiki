@@ -69,6 +69,6 @@ For some games there maybe a bat file launcher wich you can convert too, put its
 
 **Image isn't in the right ratio :** for older games, you may have to adjust the `aspect=false` parameter to `aspect=true` to get the correct 4/3 ratio. Be aware that on newer games this may lead to performance problems
 
-**Joystick is moving by itself :** try modifying timed=false to timed=true
+**Joystick is moving by itself :** try modifying `timed=false` to `timed=true`
 
 **d-pad is not usable on xbox60 controller through the mapper :** yeah, it is usable in the mapper, but it doesn't seem to work in-game
