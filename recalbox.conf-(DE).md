@@ -15,10 +15,20 @@ Diese Datei wird bei einer racalbox Aktualisierung nicht überschrieben. Aber re
 
 ## I - Verfügbare Einstellungen
 
-- **A - Kodi**
- - hide kodi in emulationstation (Kodi in EmulationStation verstecken)
- - start kodi on system startup (Kodi beim Systemstart starten)
- - avoid x button to start kodi (vermeide den X Button um Kodi zu starten)
+- **A - System Options**
+  - set system power switch option
+  - enable / disable fbcp
+  - enable / disable recalbox-manager auto start
+  - set recalbox-manager version
+  - enable / disable security
+  - set emulationstation video mode
+  - set menu style for emulationstation
+  - set emulationstation boot/display options
+  - set emulators special keys
+  - hide kodi in emulationstation
+  - start kodi on system startup
+  - avoid x button to start kodi
+  - set kodi network delay
 - **B - Network**
  - set hostname (Netzwerknamen festlegen)
  - set wifi ssid and key (Wifi (SSID) und Passwort (Schlüssel) festlegen)
