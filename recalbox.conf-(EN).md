@@ -10,8 +10,6 @@ You can edit the file by either :
 
 The **;** at line start means the line is disabled. Remove the **;** to enable the line.
 
-This file is not overwritten while updating recalbox. But the `/recalbox/share/system/recalbox.conf.template` is, so you will find all new options in it after the update. Be sure to update your `recalbox.conf` after an update.
-
 ## I - Available options
 
 - **A - System Options**
@@ -31,7 +29,7 @@ This file is not overwritten while updating recalbox. But the `/recalbox/share/s
 - **B - Network**
   - set hostname
   - set wifi ssid and key
-  - set your wifi "slot"
+  - set until 3 different wifi network (system will use the first that works)
   - enable / disable samba
   - enable / disable virtual-gamepads
   - enable / disable ssh
