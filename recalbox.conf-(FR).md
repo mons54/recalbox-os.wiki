@@ -10,8 +10,6 @@ Pour l'éditer vous pouvez utiliser soit :
 
 Le **;** au début d'une ligne, signifie que celle-ci est désactivée. Retirez le **;** pour activer l'option associée à la ligne.
 
-Ce fichier n'est pas écrasé lors des mises à jour de recalbox, mais le fichier `/recalbox/share/system/recalbox.conf.template`, lui l'est. Vous trouverez, après une mise à jour, les nouvelles options dans ce fichier. Pensez donc à mettre à jour votre `recalbox.conf` après une mise à jour du système.
-
 ## I - Options disponibles
 
 - **A - Options Système**
@@ -31,7 +29,7 @@ Ce fichier n'est pas écrasé lors des mises à jour de recalbox, mais le fichie
 - **B - Réseau**
   - définir le "hostname"
   - saisir la clé et SSID du wifi
-  - définir le slot wifi
+  - définir jusqu'à 3 réseaux wifi (le system se connectera au premier qui sera disponible)
   - activer / désactiver le samba
   - activer / désactiver virtual-gamepads
   - activer / désactiver ssh
