@@ -1,9 +1,10 @@
 ## Einleitung 
 
-Das recalboxOS hat ein fortgeschrittenes Konfigurations-Werkzeug names `recalbox.conf` und erlaubt Dir einige Einstellungen zu verändern, die sonst nicht in EmulationStation verfügabr sind.  
+Die recalbox verfügt über ein fortgeschrittenes Konfigurationswerkzeug namens `recalbox.conf`, mit dem Du einige Optionen, die in EmulationStation nicht verfügbar sind, ändern kannst.
+ 
 
-Du kannst diese Datei bearbeiten : 
-- Benutze die network shared Ordner von recalbox. Die Datei befindet sich im Verzeichnis **`system`** dieses beinhaltet **`recalbox.conf`**
+Du kannst diese Datei auch bearbeiten : 
+- Benutze die im Netzwerk freigegebenen Ordner von recalbox. Die Datei befindet sich im Verzeichnis **`system`** dieses beinhaltet **`recalbox.conf`**
 - Du kannst Dich [[als root Benutzer verbinden|Root-access-on-terminal-(DE)]] und die Datei im System bearbeiten in `/recalbox/share/system/recalbox.conf` 
 
 **Windows Benutzer** : Du musst eine richtiges Textbearbeitungs-Programm benutzen, wie z.B. **NotePad++**. Der Standard Windows Text Editor würde ungültige Zeichen in die Datei einfügen. 
