@@ -74,4 +74,6 @@ Some games may use a bat file launcher wich you can adapt too, put its instructi
 
 **D-pad is not usable on xbox60 controller through the mapper :** yeah, it is usable in the mapper, but it doesn't seem to work in-game, I know mate :(
 
-**How an i set my joystick's deadzone** sadly it doesn't seem to be possible in standard dosbox at the moment
+**How an i set my joystick's deadzone :** sadly it doesn't seem to be possible in standard dosbox at the moment
+
+**CD Not Found / CD Driver not present :** you likely forgot to rename cd files with non-dos names (see adv.r rundown)
