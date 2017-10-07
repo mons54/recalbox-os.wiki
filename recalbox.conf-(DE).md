@@ -65,31 +65,31 @@ Das **;** bei Zeilenbeginn bedeutet, dass diese Zeile deaktiviert ist. Lösche *
 Du kannst Emulatoren in `recalbox.conf` feintunen. Die globalen Einstellungen überschreiben die aller Emulatoren.
 
 **Verfügbare Variablen :**
-* **videomode** : Lege den Videomodus fest (Nutze `tvservice`, um kompatible Werte zu erfahren). Wähle _default_, um das Umschalten des Videomodus' zu deaktivieren (für Röhrenbildschirme)
+* **videomode** : Lege den Videomodus fest (Nutze `tvservice`, um kompatible Werte zu erfahren). Wähle _default_, um das Umschalten des Videomodus' zu deaktivieren (für Röhrenbildschirme)      
 Beispiel : `global.videomode=CEA 4 HDMI`
-* **shaderset** : Wähle ein Shader-Set für alle Emulatoren (none, retro, scanlines) siehe [[Shader konfigurieren|Shaders-configuration-(DE)]]
+* **shaderset** : Wähle ein Shader-Set für alle Emulatoren (none, retro, scanlines) siehe [[Shader konfigurieren|Shaders-configuration-(DE)]]      
 Beispiel : `global.shaderset=retro`
-* **integerscale** : Aktiviere integerscale (ganzzahlige Skalierung) "pixel perfect" in Spielen
+* **integerscale** : Aktiviere integerscale (ganzzahlige Skalierung) "pixel perfect" in Spielen     
 Beispiel : `global.integerscale=0`
-* **shaders** : Lege einen absoluten Pfad zu einem Shader oder Shaderpreset (glsl or glslp) fest
+* **shaders** : Lege einen absoluten Pfad zu einem Shader oder Shaderpreset (glsl or glslp) fest     
 Beispiel : `global.shaders=/recalbox/share_init/shaders/scanline.glslp`
-* **ratio** : Lege das Seitenverhältnis (_16/9_, _4/3_, _16/10_, _auto_ or _custom_) für Spiele fest
+* **ratio** : Lege das Seitenverhältnis (_16/9_, _4/3_, _16/10_, _auto_ or _custom_) für Spiele fest     
 Beispiel : `global.ratio=16/9`
-* **smooth** : Glättungsfilter für Spiele
+* **smooth** : Glättungsfilter für Spiele     
 Beispiel : `global.smooth=0`
-* **rewind** : Zurückspulen in Spielen aktivieren (kann Emulatoren verlangsamen)
+* **rewind** : Zurückspulen in Spielen aktivieren (kann Emulatoren verlangsamen)     
 Beispiel : `global.rewind=1`
-* **autosave** : Aktiviere automatisches Speichern/Laden von Savestates während dem Starten/Beenden von Spielen
+* **autosave** : Aktiviere automatisches Speichern/Laden von Savestates während dem Starten/Beenden von Spielen     
 Beispiel : `global.autosave=0`
-* **retroachievements** : Aktiviere retroachievements in Spielen
+* **retroachievements** : Aktiviere retroachievements in Spielen     
 Beispiel : `global.retroachievements=0`
-* **retroachievements hardcore mode** : Aktiviere den hardcore Modus von retroachievements in Spielen (deaktiviert Zurückspulen and Savestates)
+* **retroachievements hardcore mode** : Aktiviere den hardcore Modus von retroachievements in Spielen (deaktiviert Zurückspulen and Savestates)     
 Beispiel : `global.retroachievements.hardcore=0`
-* **retroachievements username** : Lege deinen retroachievements Nutzernamen fest
+* **retroachievements username** : Lege deinen retroachievements Nutzernamen fest     
 Beispiel : `global.retroachievements.username=`
-* **retroachievements password** : Lege dein retroachievements Passwort fest
+* **retroachievements password** : Lege dein retroachievements Passwort fest     
 Beispiel : `global.retroachievements.password=`
-* **inputdriver** : Erzwinge Eingabetreiber für retroarch (auto, sdl2, udev)
+* **inputdriver** : Erzwinge Eingabetreiber für retroarch (auto, sdl2, udev)     
 Beispiel : `global.inputdriver=auto`
 
 Die Standardkonfiguration : 
@@ -211,37 +211,37 @@ _, moonlight_
 * **moonlight :** moonlight   
 
 **Verfügbare Variablen :**
-* **retroachievements** : Aktiviere retroachievements in Spielen
-example : `global.retroachievements=0`  
+* **retroachievements** : Aktiviere retroachievements in Spielen     
+Beispiel : `global.retroachievements=0`  
 * **retroachievements hardcore mode** : Aktiviere den hardcore Modus von retroachievements in Spielen (deaktiviert Zurückspulen and Savestates)  
-example : `global.retroachievements.hardcore=0`  
-* **retroachievements username** : Lege Deinen retroachievements Nutzernamen fest
-example : `global.retroachievements.username=`  
-* **retroachievements password** : Lege Dein retroachievements Passwort fest
-example : `global.retroachievements.password=`  
+Beispiel : `global.retroachievements.hardcore=0`  
+* **retroachievements username** : Lege Deinen retroachievements Nutzernamen fest     
+Beispiel : `global.retroachievements.username=`  
+* **retroachievements password** : Lege Dein retroachievements Passwort fest     
+Beispiel : `global.retroachievements.password=`  
 * **inputdriver** : Erzwinge Eingabetreiber für retroarch (auto, sdl2, udev)   
-example : `global.inputdriver=auto`  
+Beispiel : `global.inputdriver=auto`  
 
-* **videomode** : Lege den Videomodus fest (Nutze `tvservice` um kompatible Werte zu erfahren).
-example : `snes.videomode=CEA 4 HDMI`
-* **integerscale** : Aktiviere integerscale (ganzzahlige Skalierung) "pixel perfect" in Spielen
-example : `snes.integerscale=0`
-* **shaders** : Lege einen absoluten Pfad zu einem Shader oder Shaderpreset (glsl or glslp) fest
-example : `snes.shaders=/recalbox/share_init/shaders/scanline.glslp`
-* **ratio** : Lege das Seitenverhältnis (_16/9_, _4/3_, _16/10_, _auto_ or _custom_) für Spiele fest
-example : `snes.ratio=4/3`
-* **smooth** : Glättungsfilter für Spiele
-example : `snes.smooth=0`
-* **rewind** : Zurückspulen in Spielen aktivieren (kann Emulatoren verlangsamen)
-example : `snes.rewind=1`
-* **autosave** : Aktiviere automatisches Speichern/Laden von Savestates während dem Starten/Beenden von Spielen
-example : `snes.autosave=0`
-* **core** : Wähle den Core für die Emulation (die libretro-Cores liegen in /usr/lib/libretro)
-example : `snes.core=snes9x_next`
-* **emulator** : Wähle den Emulator für die Emulation (Emulatoren sind retroarch, fba2x, mupen64)
-example : `neogeo.emulator=fba2x`
-* **configfile** : Erzwinge, dass Deine eigene Konfigurationsdatei geladen wird. Recalbox wird die Konfiguration des Emulators dann nicht automatisch vornehmen.
-example : `snes.configfile=/path/to/my/configfile.cfg`
+* **videomode** : Lege den Videomodus fest (Nutze `tvservice` um kompatible Werte zu erfahren).     
+Beispiel : `snes.videomode=CEA 4 HDMI`
+* **integerscale** : Aktiviere integerscale (ganzzahlige Skalierung) "pixel perfect" in Spielen     
+Beispiel : `snes.integerscale=0`
+* **shaders** : Lege einen absoluten Pfad zu einem Shader oder Shaderpreset (glsl or glslp) fest     
+Beispiel : `snes.shaders=/recalbox/share_init/shaders/scanline.glslp`
+* **ratio** : Lege das Seitenverhältnis (_16/9_, _4/3_, _16/10_, _auto_ or _custom_) für Spiele fest     
+Beispiel : `snes.ratio=4/3`
+* **smooth** : Glättungsfilter für Spiele     
+Beispiel : `snes.smooth=0`
+* **rewind** : Zurückspulen in Spielen aktivieren (kann Emulatoren verlangsamen)     
+Beispiel : `snes.rewind=1`
+* **autosave** : Aktiviere automatisches Speichern/Laden von Savestates während dem Starten/Beenden von Spielen     
+Beispiel : `snes.autosave=0`
+* **core** : Wähle den Core für die Emulation (die libretro-Cores liegen in /usr/lib/libretro)     
+Beispiel : `snes.core=snes9x_next`
+* **emulator** : Wähle den Emulator für die Emulation (Emulatoren sind retroarch, fba2x, mupen64)     
+Beispiel : `neogeo.emulator=fba2x`
+* **configfile** : Erzwinge, dass Deine eigene Konfigurationsdatei geladen wird. Recalbox wird die Konfiguration des Emulators dann nicht automatisch vornehmen.     
+Beispiel : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 
