@@ -53,8 +53,8 @@ The **;** at line start means the line is disabled. Remove the **;** to enable t
   - set update type
 - **H - EMULATOR CONFIGURATION - detailed below**
 
-### A - Emulator configuration
-#### 1 - Global configuration
+## II - Emulator configuration
+### 1 - Global configuration
 You can fine tune emulators in recalbox.conf. The global variable set the preferences for all emulators.
 
 **Available variables :**
@@ -105,7 +105,7 @@ If you want to enable smoothing for all emulators, set `global.smooth=1`.
 If you want to add a scanline shader for all all emulators, set `global.shaders=/recalbox/share_init/shaders/scanline.glslp`.
 
 
-#### 2 - Specific emulator configuration
+### 2 - Specific emulator configuration
 Each emulator can be configured here. Just use the name of the system and set variables.
 
 **Available systems :**
@@ -227,7 +227,7 @@ example : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 
-## II - The default recalbox.conf for rpi3
+## III - The default recalbox.conf for rpi3
 
 ```
 # System Variable
