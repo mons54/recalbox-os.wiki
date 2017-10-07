@@ -53,8 +53,8 @@ Le **;** au début d'une ligne, signifie que celle-ci est désactivée. Retirez 
   - définir le type de mises à jour
 - **H - Configuration des émulateurs - détaillée ci-dessous**
 
-### A - Configuration des émulateurs
-#### 1 - Configuration globale
+## II - Configuration des émulateurs
+### 1 - Configuration globale
 
 **Variables disponibles :**
 * **videomode** : défini le mode vidéo (utilisez tvservice pour obtenir les valeurs compatibles). Utilisez _default_ pour désactiver le switch videomode (pour les écrans crt)   
@@ -104,7 +104,7 @@ Si vous souhaitez activer le lissage des jeux pour tous les émulateurs, défini
 Si vous souhaitez ajouter des scanlines pour tous les émulateurs, définissez `global.shaders=/recalbox/share_init/shaders/scanline.glslp`.
 
 
-#### 2 - Configuration spécifique pour chaque émulateur
+### 2 - Configuration spécifique pour chaque émulateur
 Chaque émulateur peut être configuré de manière indépendante. Utilisez le nom du système et définissez les variables.
 
 **Systèmes disponibles :**
@@ -227,7 +227,7 @@ exemple : `snes.configfile=/path/to/my/configfile.cfg`
 
 
 
-## II - Le fichier recalbox.conf par défaut pour rpi3  
+## III - Le fichier recalbox.conf par défaut pour rpi3  
 ```
 # System Variable
 # You can configure your recalbox from here
