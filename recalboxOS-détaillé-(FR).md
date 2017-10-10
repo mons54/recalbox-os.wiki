@@ -20,7 +20,7 @@ Basé sur l'impressionnant NOOBS de la team rpi, le projet recal-box permet d'in
 -**recalbox-emulationstation** : https://github.com/digitalLumberjack/recalbox-emulationstation/tree/recalbox-buildroot
 Basé sur le formidable EmulationStation 2, développé par Aloshi, l'interface a été légèrement modifiée afin d'intégrer des musiques de fond au format ogg, une sélection de la langue, un support des mises à jours en ligne et la configuration des contrôleurs de jeu.
 
-Si vous voulez aller plus loin, et apprendre comment compiler et modifier **recalboxOS**, sautez à Compilation & Modifications (lien à rajouter)
+Si vous voulez aller plus loin, et apprendre comment compiler et modifier **recalboxOS**, sautez à  [Compilation & Modifications](https://github.com/recalbox/recalbox-os/wiki/Compilation-%26-Modifications-%28FR%29)
 
 ## Partitions
 
