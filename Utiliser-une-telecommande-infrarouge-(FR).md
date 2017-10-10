@@ -2,7 +2,7 @@ La Recalbox peut être controllé via n'importe quelle télécommande Infra roug
 
 Cette fonctionnalité est pour Kodi..
 
-Cela vous coutera environ 2€ et est très simple à mettre en place.The cost is about 2€ and it is quite simple to do.
+Cela vous coutera environ 2€ et est très simple à mettre en place.
 
 **ATTENTION**: Nécéssite la version 4.0.0 de recalbox ou plus
 
