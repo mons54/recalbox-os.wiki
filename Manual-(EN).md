@@ -1,5 +1,5 @@
-# recalbox 4.X
-## Manual v1.4.0
+# Recalbox 4.1
+## Manual v1.5.0
 
 ![](http://blog.recalbox.com/wp-content/uploads/2015/01/retrobox-etiquette.png)
 
@@ -55,11 +55,13 @@ It runs on a micro computer called the Raspberry Pi, and uses a batch of optimiz
 
 ## <a name='first-use'></a>I - First use
 The necessary package :
-- A raspberry PI 1, 2 or 3
-- 16GB or more SD/microSD card
-- HDMI cable
-- a micro USB power cable **> 1.5AMP**
-- a USB or a Bluetooth* controller (*_and Bluetooth>USB dongle_)
+
+|   Category   |   Raspberry 0/0w/1/2/3   |   Odroid C2   |   Odroid XU4   |   PC (32 or 64 bits)   |
+|--------------|--------------------------|---------------|----------------|------------------------|
+|   Storage    | 8GB+ µSD card (pi1: SD)  | 8GB+ µSD card | 8GB+ µSD card  | 8GB+ USB stick or Hard drive |
+| Power Supply | Good quality µUSB **2.5A** | Good quality µUSB **2.5A** | Use the official Odroid power supply | Standard PC power supply|
+|   Video      | HDMI cable, HDMI2VGA,HDMI2DVI| HDMI cable | HDMI cable    | HDMI, VGA (and probably DVI and DP) |
+| Controllers  | USB or bluetooth         | USB or bluetooth | USB or bluetooth | USB or bluetooth |
 
 See **[recalbox.com/diy](http://www.recalbox.com/diyrecalbox)** for more information on the first install.
 
@@ -110,15 +112,7 @@ For more info about HOTKEY actions like saving/loading see the [Special commands
 #### <a name='xboxcontrollers'></a>2 - XBox 360 controllers
 
 **Note:** XBox 360 Wireless controllers need specific wireless receiver hardware.  
-
-If you have a XBox 360 wired or wireless controller, please activate the `xboxdrv` option in [recalbox.conf](https://github.com/digitalLumberjack/recalbox-os/wiki/recalbox.conf-%28EN%29) to have the best out-of-box-support for your controller. 
-
-The easiest way to adjust the recalbox.conf file is to navigate to the recalbox web frontend via a webbrowser (f.e. http://192.168.1.100) and make the following changes in the configuration tab:
-
-* First de-select the PS3 controller(default) change `controllers.ps3.enabled=1` to `controllers.ps3.enabled=0`
-* Then change the xBox settings from `controllers.xboxdrv.enabled=0` to `controllers.xboxdrv.enabled=1`
-
-Then reboot with your controller or wireless receiver plugged in. (It is recommended to "wake up" the controllers before starting the PI")
+Since 4.1, the Xbox configuration doesn't require you to enable any specific driver. It works just out of the box and can even be used along with DualShock pads (which was not the case in 4.0).
 
 Remember that the configuration of the controllers in recalbox is based on the SNES buttons assignment : 
 
@@ -263,8 +257,8 @@ You can configure this directly from your wifi using [[recalbox.conf|recalbox.co
 
 B → Select  
 A → Back  
-Y → Switch Favorite  
-X → Launch Kodi  
+Y → Switch Favorite on the roms list, contextual help in a menu
+X → Launch Kodi
 Start → Menu  
 Select → Options (reboot menu on systems screen)  
 R → Next Page   
