@@ -84,7 +84,7 @@ This is a project led by several members of the community to share all the perip
 | Thrustmaster T-Wireless | :white_check_mark: | | 
 | VZTEC USB Double Shock Controller Game Pad Joystick VZ-GA6002 | :white_check_mark: | v4.0.0-beta3 | 
 | Wii U Pro Controller (With bluetooth dongle) | :white_check_mark: | | 
-| XBox One (USB only) | :x: | | 
+| XBox One (USB only) | :white_check_mark:  | v4.1 | 
 | XBox360 USB | :white_check_mark: | v3.3beta17 | 
 | XBox360 Wireless | :white_check_mark: | v3.3beta17 & v4.0.0-dev | 
 | Xbox controller from original Xbox with USB modification| :white_check_mark: | | 
