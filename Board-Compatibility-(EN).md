@@ -81,4 +81,4 @@ see the legend below
 
 *2 : on tv hdmi 1 only
 
-*3 : requires an OpenGL >=3.1 GPU (glxinfo | grep "OpenGL version string:")
+*3 : requires an OpenGL >=3.1 GPU (DISPLAY=:0.0 glxinfo | grep "OpenGL version string:")
