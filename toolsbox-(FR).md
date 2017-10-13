@@ -7,7 +7,7 @@ Utilisateurs de MacOS, linux si vous avez des équivalents, éditer cette page p
 * [SDFormatter] (https://www.sdcard.org/downloads/formatter_4/): logiciel pour formater SD/SDHC/SDXC   
 * [Minitool Partition wizard free](http://www.partitionwizard.com/free-partition-manager.html): logiciel permettant de formater dans différents formats   
 * [WIN32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) : permet de créer une image de votre microSD    
-* [Etcher](https://etcher.io]: permet de flasher un fichier `.img` sur un périphérique de stockage (carte microsd/disque dur)
+* [Etcher](https://etcher.io): permet de flasher un fichier `.img` sur un périphérique de stockage (carte microsd/disque dur)
     
 ### Utilitaires pour décompresser vos archives :   
    
