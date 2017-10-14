@@ -31,6 +31,7 @@ Start `bluetoothctl` then type the following commands :
 ```
 agent on
 default-agent
+power on
 scan on
 ```
 
