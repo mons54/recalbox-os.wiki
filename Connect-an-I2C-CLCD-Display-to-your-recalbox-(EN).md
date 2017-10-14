@@ -13,7 +13,6 @@ Connection of the I2c to a raspberry pi 3
 <img src="http://i.imgur.com/NKswbgr.png">
 
 #### Activate I2C inside recalbox
-
 * Edit /etc/modules.conf
 * Add at the end of the file
 ```
@@ -22,12 +21,19 @@ i2c-dev
 ```
 
 * Edit the /boot/config.txt
+* add following lines in it:
+```
+#Activate I2C
+dtparam=i2c1=on
+dtparam=i2c_arm=on
+```
+
+* Edit the /boot/cmdline.txt
 add at **the end of line**
 ```
 bcm2708.vc_i2c_override=1
 ```
 *  reboot your recalbox
-
 
 #### Check I2C address 
 You should check your I2C address of 16x2 CLCD as this device can have different adress (like 0x27 or 0x3f).
