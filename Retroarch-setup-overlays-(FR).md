@@ -32,7 +32,7 @@ Bien souvent vous aurez à forcer les viewports.
 
 Ce dont vous avez besoin :
 - créez le répertoire `overlays`  
-- ajoutez y vos `.png` + `systemName_overlay.zip.cfg` dans le répertoire `/recalbox/share/system/configs/retroarch/overlays`  
+- ajoutez y vos `.png` + `systemName_overlay.cfg` dans le répertoire `/recalbox/share/system/configs/retroarch/overlays`  
 - ajoutez votre `systemName.cfg` dans le répertoire `/recalbox/share/system/configs/retroarch`   
 
 **Voyons ensemble un exemple de base**  
