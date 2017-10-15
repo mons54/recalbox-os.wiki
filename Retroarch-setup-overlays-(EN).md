@@ -31,21 +31,21 @@ Most of times you'd force the viewports.
 
 What you need :
 - create the `overlays` folder  
-- add there your `.png` + `systemName_overlay.zip.cfg` inside `/recalbox.local/share/system/configs/retroarch/overlays` folder
-- add your `systemName.cfg` inside `/recalbox.local/share/system/configs/retroarch` folder
+- add there your `.png` + `systemName_overlay.cfg` inside `/recalbox/share/system/configs/retroarch/overlays` folder
+- add your `systemName.cfg` inside `/recalbox/share/system/configs/retroarch` folder
 
 **So here is the basic info through an example**
 
 - System : psx
 
-Folder : /recalbox.local/share/system/configs/retroarch  
-File : /recalbox.local/share/system/configs/retroarch/**psx.cfg**  
+Folder : /recalbox/share/system/configs/retroarch  
+File : /recalbox/share/system/configs/retroarch/**psx.cfg**  
 ```
-input_overlay = /recalbox.local/share/system/configs/retroarch/overlays/psx_overlay.cfg
+input_overlay = /recalbox/share/system/configs/retroarch/overlays/psx_overlay.cfg
 ```
 
-Folder : /recalbox.local/share/system/configs/retroarch/overlays  
-Files : /recalbox.local/share/system/configs/retroarch/overlays/**psx_overlay.cfg** :  
+Folder : /recalbox/share/system/configs/retroarch/overlays  
+Files : /recalbox/share/system/configs/retroarch/overlays/**psx_overlay.cfg** :  
 ```
 overlays = 1
 overlay0_overlay = psx.png
