@@ -28,26 +28,26 @@ Nous venons de voir les prérequis de base. Vous pouvez bien entendu ajouter des
 Bien souvent vous aurez à forcer les viewports.  
 
 
-### Overlays by system:
+### Overlays par systèmes:
 
 Ce dont vous avez besoin :
 - créez le répertoire `overlays`  
-- ajoutez y vos `.png` + `systemName_overlay.zip.cfg` dans le répertoire `/recalbox.local/share/system/configs/retroarch/overlays`  
-- ajoutez votre `systemName.cfg` dans le répertoire `/recalbox.local/share/system/configs/retroarch`   
+- ajoutez y vos `.png` + `systemName_overlay.zip.cfg` dans le répertoire `/recalbox/share/system/configs/retroarch/overlays`  
+- ajoutez votre `systemName.cfg` dans le répertoire `/recalbox/share/system/configs/retroarch`   
 
 **Voyons ensemble un exemple de base**  
 
 
 - Système : psx
 
-Répertoire : /recalbox.local/share/system/configs/retroarch  
-Fichier : /recalbox.local/share/system/configs/retroarch/**psx.cfg**  
+Répertoire : /recalbox/share/system/configs/retroarch  
+Fichier : /recalbox/share/system/configs/retroarch/**psx.cfg**  
 ```
-input_overlay = /recalbox.local/share/system/configs/retroarch/overlays/psx_overlay.cfg
+input_overlay = /recalbox/share/system/configs/retroarch/overlays/psx_overlay.cfg
 ```
 
-Répertoire : /recalbox.local/share/system/configs/retroarch/overlays  
-Fichier : /recalbox.local/share/system/configs/retroarch/overlays/**psx_overlay.cfg** :  
+Répertoire : /recalbox/share/system/configs/retroarch/overlays  
+Fichier : /recalbox/share/system/configs/retroarch/overlays/**psx_overlay.cfg** :  
 ```
 overlays = 1
 overlay0_overlay = psx.png
