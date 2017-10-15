@@ -22,7 +22,7 @@ overlay0_overlay = ddragon.png
 overlay0_full_screen = true
 overlay0_descs = 0
 ```
-So see the link : recalbox will look for overlays/<system>/<rom.extension>.cfg which itself refers to another .cfg (the file doesn't need to be named like the rom, up to you to customize the input_overlay parameter). Same goes for the overlay name.  
+So see the link : recalbox will look for `overlays/<system>/<rom.extension>.cfg` which itself refers to another .cfg (the file doesn't need to be named like the rom, up to you to customize the input_overlay parameter). Same goes for the overlay name.  
 
 These are the very minimum requirements. You can of course add some custom retroarch parameters to `ddragon.zip.cfg`   
 Most of times you'd force the viewports.  
@@ -52,7 +52,7 @@ overlay0_overlay = psx.png
 overlay0_full_screen = true
 overlay0_descs = 0
 ```
-So see the link : recalbox will look for retroarch/<systemName>.cfg which itself refers to another .cfg (the file doesn't need to be named like the `systemName_overlay`, up to you to customize the input_overlay parameter). Same goes for the overlay name.
+So see the link : recalbox will look for `retroarch/<systemName>.cfg` which itself refers to another .cfg (the file doesn't need to be named like the `systemName_overlay`, up to you to customize the input_overlay parameter). Same goes for the overlay name.
 
 These are the very minimum requirements. You can of course add some custom retroarch parameters to `psx_overlay.cfg`   
 Most of times you'd force the viewports.
