@@ -1,4 +1,4 @@
-### Overlays par jeux:
+### Overlays par jeu:
 
 Ce dont vous avez besoin :
 - créez un répertoire `overlays` + un sous répertoire avec le même nom que le système
@@ -28,7 +28,7 @@ Nous venons de voir les prérequis de base. Vous pouvez bien entendu ajouter des
 Bien souvent vous aurez à forcer les viewports.  
 
 
-### Overlays par systèmes:
+### Overlays par système:
 
 Ce dont vous avez besoin :
 - créez le répertoire `overlays`  
