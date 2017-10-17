@@ -1,4 +1,4 @@
-### Version 4.1 (still in development)
+### Version 4.1 - Stable  
 
 see the legend below
 
