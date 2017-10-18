@@ -13,6 +13,7 @@
 - [[Mini How-To|Mini-How-To-(EN)]]
 - [[Peripheral Compatibility|Compatibility-(EN)]]
 - [[Board Compatibility|Board-Compatibility-(EN)]]
+- [[PC Compatibility list|PC-compatibility-(EN)]]
 - [[Security|Security-(EN)]]
 - [[Credits|Credits-(EN)]]
 
