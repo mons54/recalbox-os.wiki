@@ -84,6 +84,12 @@ _Recalbox (depuis la v3.3.0-b15)_
 * Vous pouvez trouver la liste des jeux compatibles sur la RecalBox [/libretro/libretro-fba/blob/master/gamelist.txt](https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_libretro_gamelist.txt)
 * Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat](https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat)
 
+_Recalbox (depuis la v4.1)_
+* Il utilise le set de rom FBA version : *FBA 0.2.97.39* qui est basé sur le set MAME 0.175
+* Vous pouvez trouver le changelog de FBA à l'emplacement suivant [fbalpha changelog](https://www.fbalpha.com/view/235/)
+* Vous pouvez trouver la liste des jeux compatibles sur la RecalBox [/libretro/libretro-fba/blob/master/gamelist.txt](https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_libretro_gamelist.txt)
+* Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat](https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat)
+
 
 ##### Neogeo (simulé)    
 Le système Neogeo n'est pas un émulateur en soit.   
