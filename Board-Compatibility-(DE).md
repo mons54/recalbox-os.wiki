@@ -1,4 +1,4 @@
-### Version 4.1 (noch in Bearbeitung)
+### Version 4.1
 
 ![YouTube Logo](http://fs5.directupload.net/images/170124/s77vqacz.png) [Die Performance/Leistung einzelner Konsolen als Videos.](http://bit.ly/2gPe5wx)
 
