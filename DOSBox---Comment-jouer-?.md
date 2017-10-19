@@ -51,3 +51,32 @@ cd source
 install
 pause
 ```
+Lancé à nouveau le jeu depuis EmulationStation, cette exécution vous mène au programme d'installation. Parfois similaire à la présentation du "setup" classique, il a une option supplémentaire proposant l'installation. Tout comme le "setup", il n'y a rien d'universel ou de standard, il faut donc s'adapter. Mais les intitulés, bien que souvent anglophone, sont généralement clairs.
+Lors du processus d'installation, un chemin vous sera demandé. Assurez-vous qu'il soit renseigné comme suivant : 
+```dos
+c:\cible
+```
+Le nom "cible" est un exemple (il faut ici écho au nom "source" précédemment utilisé), vous pouvez le remplacer par ce que vous souhaitez, mais dans cette documentation nous partirons sur le principe qu'il s'appelle "cible".
+Une fois l'installation terminé, procédé à la configuration du son si elle vous est proposée.
+Ensuite, quitter le programme d'installation. Vous arrivez sur le prompt provoqué par "pause", encore une fois cela vous permet de relever les éventuelles erreurs renvoyées. Appuyer sur une touche pour revenir à EmulationStation.
+
+Ensuite, process est similaire au cas de figure précédent si ce n'est qu'il faut ajouter l'accès au répertoire "cible" en plus.
+
+Donc pour configurer le son, si ça n'a pas déjà été fait et avec l'exemple d'un fichier nommé "setup", votre fichier "dosbox.bat" doit ressembler à cela : 
+```dos
+cd cible
+setup
+pause
+```
+Lancé de nouveau l'entrée, et procédé comme indiqué dans le cas de figure précédent.
+
+Ensuite, une fois toute installation/configuration OK, vous pouvez procéder au lancement du jeu en lui même.
+Votre fichier "dosbox.bat" doit alors contenir les lignes suivantes : 
+```dos
+cd cible
+s2
+pause
+```
+Et, normalement, le tour est joué ;-).
+NB : le répertoire "source" n'est parfois plus utile après installation, ce genre d'installation étant faites à l'époque pour simplement copier le contenu de la disquette sur disque dur pour se passer du support amovible. A tester.
+## Le jeu nécessitant une installation et un support CD
