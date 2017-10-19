@@ -1,18 +1,21 @@
 # PC Model
-| Name               | Status             | Recalbox version |
-| :----------------- | :----------------: | :--------------: |
-|                    |                    |                  |
+| Name               | Status             | Recalbox version | Notes                                  | 
+| :----------------- | :----------------: | :--------------: | :------------------------------------: |
+| Intel NUC7i3BNK    | :white_check_mark: | 4.1              | BIOS 0036:OK / BIOS 0052:No temp probe |
 
 (no reference yet, please specify for example `Intel NUC blablabla`, and do not forget to fill the CPU ad GPU table)
 
 # CPU
 
-| Name               | Status             | Recalbox version |
-| :----------------- | :----------------: | :--------------: |
-| Intel core i5-6500 | :white_check_mark: | 4.1              |
+| Name                | Status             | Recalbox version |
+| :-----------------: | :----------------: | :--------------: |
+| Intel core i5-6500  | :white_check_mark: | 4.1              |
+| Intel core i3-7100U | :white_check_mark: | 4.1              |
 
 # GPU
 
-| Name               | Status             | Recalbox version |
-| :----------------- | :--------------:   | :--------------: |
-| GTX-750            | :white_check_mark: | 4.1              |
+| Name                           | Status             | Recalbox version |
+| :----------------------------: | :--------------:   | :--------------: |
+| GTX-750                        | :white_check_mark: | 4.1              |
+| Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1              |
+
