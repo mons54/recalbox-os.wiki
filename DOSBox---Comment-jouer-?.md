@@ -78,5 +78,21 @@ s2
 pause
 ```
 Et, normalement, le tour est joué ;-).
+
 NB : le répertoire "source" n'est parfois plus utile après installation, ce genre d'installation étant faites à l'époque pour simplement copier le contenu de la disquette sur disque dur pour se passer du support amovible. A tester.
 ## Le jeu nécessitant une installation et un support CD
+Ce dernier cas de figure a de nombreux point commun avec le cas précédent, avec deux différences majeures : 
+- il va être nécessaire de "monter" le CD sur un lecteur CD virtuel (pas de panique, en une ligne de commande ce sera fait ;-) );
+- en règle général il sera nécessaire de conserver le montage du CD afin de faire fonctionner le jeu ou, à minima, de bénéficier de contenu supplémentaires "in game" tel que des cinématiques et/ou des musiques.
+
+Donc, dans un premier temps, nous allons créer un répertoire "source_cd" en racine de notre répertoire suffixé ".pc". Ce dernier va recevoir le ou les fichiers image CD (bin, cue, iso, img, ...).
+
+Par rapport au cas précédent (un jeu sur support CD nécessitant toujours une installation), la différence majeure est donc le montage de l'image CD sur un lecteur CD virtuel. La ligne de commande utilisée pour cela va lgèrement varié en fonction du format de l'image CD. Quelques exemples : 
+* format bin/cue : 
+* format iso : 
+* format img : 
+* format fichier/dossier directe (là, le montage n'est pas indispensable, sauf pour profiter d'éventuels contenus supplémentaire) : 
+
+A l'exception de cette ligne de montage, le reste est identique au cas de figure précédent. Il faut simplement ajouté la ligne "mount ..." en début de fichier "dosbox.bat" de manière systématique puis procéder à l'installation, la configuration, puis le lancement du jeu.
+
+NB : une fois qu'un jeu est fonctionnel, vous pouvez retirer l'instruction "pause" afin d'éviter de subir le prompt de temporisation à chaque sortie du jeu.
