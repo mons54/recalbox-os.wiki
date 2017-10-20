@@ -7,6 +7,17 @@ This mode display a resolution of **640x480**.
 We defined this resolution by default, because RPI2 can't emulate N64 at a higher resolution with a good framerate.   
 So **640x480** is the **resolution max** to use on recalbox.   
 
+Warning: if your screen can't change resolution (ex: official Pi touchscreen), you'll have black borders around the picture as it won't be stretched to fit the screen. In such case, you need to set `n64.videomode=default` and edit `/recalbox/share/system/configs/mupen64/mupen64plus.cfg` to change the output resolution to the native one of your screen (here 800x480):
+```ini
+[Video-General]
+# Use fullscreen mode if True, or windowed mode if False
+Fullscreen = False
+# Width of output window or fullscreen width
+ScreenWidth = 800
+# Height of output window or fullscreen height
+ScreenHeight = 480
+```
+
 But, every screens don't have the same video mode compatibility.   
 So, when you try to start a N64 game, you may have a black screen with a return to Emulationstation.   
 In this case, you must determine which video modes are compatible with your own screen.   
