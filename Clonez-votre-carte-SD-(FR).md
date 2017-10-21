@@ -15,7 +15,7 @@ Une fois dans ton dossier de sauvegarde (backup), extrait et compresse ta carte 
 
 
 `sudo dd if=/dev/sdX | gzip -9 > ./recalbox-20150411-sdb.img.gz`   
-(la lettre X doit être remplacéE par la lettre déterminéE à la première étape.)
+(la lettre X doit être remplacée par la lettre déterminée à la première étape.)
 <br>
 <br>
 <br>
