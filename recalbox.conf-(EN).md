@@ -102,7 +102,7 @@ global.retroachievements.password=
 global.inputdriver=auto
 ```
 If you want to enable smoothing for all emulators, set `global.smooth=1`.  
-If you want to add a scanline shader for all all emulators, set `global.shaders=/recalbox/share_init/shaders/scanline.glslp`.
+If you want to add a scanline shader for all emulators, set `global.shaders=/recalbox/share_init/shaders/scanline.glslp`.
 
 
 ### 2 - Specific emulator configuration
