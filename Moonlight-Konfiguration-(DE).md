@@ -44,7 +44,7 @@ Nun bist du bereit, deine ***recalbox*** für das Gamestreaming vorzubereiten:
 2. Einloggen als root-Benutzer (siehe [hier]( https://github.com/recalbox/recalbox-os/wiki/Root-Zugriff-auf-dem-Terminal-(DE)))  
 3. Navigiere zu Moonlight: `cd /recalbox/scripts/moonlight`  
 4. Stelle sicher, dass nur dein GameStream-kompatibler Computer im Netzwerk vorhanden ist  
-5. Führe `./Moonlight.sh` pair aus und tippe die erhaltene Zahl in deinen PC ein  
+5. Führe `./Moonlight.sh pair` aus und tippe die erhaltene Zahl in deinen PC ein  
 6. Sobald dein Computer und deine ***recalbox*** gepaart sind, führe `./Moonlight.sh init` aus um die Datenlinks zu deinen ROMs herzustellen. Diese Daten werden von EmulationStation und Scraper benutzt um die ROMs anzuzeigen.  
 7. Starte EmulationStation neu und geniesse Moonlight!  
   
