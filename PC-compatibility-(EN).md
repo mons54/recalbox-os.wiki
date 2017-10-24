@@ -1,7 +1,8 @@
 # PC Model
-| Name               | Status             | Recalbox version | Notes                                  | 
-| :----------------- | :----------------: | :--------------: | :------------------------------------: |
-| Intel NUC7i3BNK    | :white_check_mark: | 4.1              | BIOS 0036:OK / BIOS 0052:No temp probe |
+| Name                  | Status             | Recalbox version | Notes                                        | 
+| :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
+| Intel NUC7i3BNK       | :white_check_mark: | 4.1              | BIOS 0036:OK / BIOS 0052:No temp probe       |
+| Taichi Z270 + I5 7500 | :white_check_mark: | 4.1              | Environ 60i/s sur toutes les consoles en X64 |
 
 (no reference yet, please specify for example `Intel NUC blablabla`, and do not forget to fill the CPU ad GPU table)
 
