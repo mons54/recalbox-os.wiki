@@ -68,12 +68,16 @@ Some games may use a bat file launcher wich you can adapt too, put its instructi
 
 # Troubleshooting
 
-**Image isn't in the right ratio :** for older games, you may have to adjust the `aspect=false` parameter to `aspect=true` to get the correct 4/3 ratio. Be aware that on newer games this may lead to performance problems
+**Image isn't in the right ratio :** For older games, you may have to adjust the `aspect=false` parameter to `aspect=true` to get the correct 4/3 ratio. Be aware that on newer games this may lead to performance problems
 
-**Joystick is moving by itself :** try modifying `timed=false` to `timed=true`
+**Joystick is moving by itself :** Try modifying `timed=false` to `timed=true`. Can be caused by deadzone too and sadly there is no way to configure deadzone on joystick in DOSBox at the moment
 
 **D-pad is not usable on xbox60 controller through the mapper :** yeah, it is usable in the mapper, but it doesn't seem to work in-game, I know mate :(
 
-**How an i set my joystick's deadzone :** sadly it doesn't seem to be possible in standard dosbox at the moment
+**How an i set my joystick's deadzone :** Sadly it doesn't seem to be possible in standard dosbox at the moment
 
 **CD Not Found / CD Driver not present :** you likely forgot to rename cd files with non-dos names (see adv. rundown)
+
+**I can get mount a or mount d to work :** contrary to imgmount, mount is not able to use 'virtual' path from inside the dosbox machine, so for the mount command to work, you need to only use a real local path from the recalbox file system. Given that '.' is set to the root / directory when DOSBox is launched you have to specify the full absolute path
+
+** The mapper is bugged, it erases my configuration or mix buttons** You're likely victim of the `buttonwrap` parameter in your dosbox.cfg conf file. When set to true, its wraps buttons with an upper id than the number of joystick buttons emulated, restarting to 0 (5 will be rewrapped to 0, 6 to 1, etc...) . Set it to false and everything should be fine
