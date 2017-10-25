@@ -41,7 +41,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[N64 - Retour sous Emulationstation (recalbox 3.3.x)|N64-retour-sous-ES-(FR)]]
 - [[Créer une configuration custom par emulateur|Créer-une-configuration-custom-par-emulateur-(FR)]]
 - [[Retroarch : Configurer des overlays (4.1)|Retroarch-setup-overlays-(FR)]]
-- https://github.com/recalbox/recalbox-os/wiki/Comment-utiliser-DOSBox-pour-%C3%A9muler-des-jeux-DOS
+- [[Comment utiliser DOSBox pour émuler des jeux DOS|Comment utiliser DOSBox pour émuler des jeux DOS]]
 
 #### Audio / Vidéo
 - [[Connectez votre recalbox à un écran CRT en utilisant le composite | Connectez-votre-recalbox à un CRT-avec-composite- (FR)]]
