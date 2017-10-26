@@ -67,14 +67,17 @@ Prenons l'exemple de la gamegear:
 
 - Définir dans les options de Emulationstation le ratio sur `custom`.    
 `GAMES SETTINGS / GAME RATIO = CUSTOM`   
+
 ![ratio_custom](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/overlays/overlays_2.png)
+
 - Lancer un jeu, puis ouvrir le menu retroarch avec `Hotkey+B`.  
 - Activer l'option permettant d'afficher l'overlay dans le menu retroarch. Aller dans le menu `settings/onscreen_display/onscreen_overlay`, puis modifier l'option suivante:   
-`hide_overlay_in_menu = on -> hide_overlay_in_menu = off`  
+`hide_overlay_in_menu = on` ->  `off`  
 - Aller dans le menu `settings/video`:
     - définir l'aspect ratio sur `custom`
     - ajuster les valeurs de `custom aspect ratio width` et `custom aspect ratio height` pour caler l'image dans l'overlay.   
     - notez ces 2 valeurs.  
+
 ![custom_viewports](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/overlays/overlays_1.png)
 
 - Quitter le menu retroarch ainsi que le jeu **sans rien sauvegarder**.   
