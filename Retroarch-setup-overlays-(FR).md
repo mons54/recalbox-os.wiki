@@ -13,7 +13,7 @@ Répertoire : /recalbox/share/overlays/**mame**
 Fichiers :  
 - /recalbox/share/overlays/mame/ddragon.zip.cfg :
 ```
-input_overlay = /recalbox/share/overlays/mame/ddragon.cfg
+input_overlay = "/recalbox/share/overlays/mame/ddragon.cfg"
 ```
 - /recalbox/share/overlays/mame/**ddragon**.cfg :
 ```
@@ -43,7 +43,7 @@ Ce dont vous avez besoin :
 Répertoire : /recalbox/share/system/configs/retroarch  
 Fichier : /recalbox/share/system/configs/retroarch/**psx.cfg**  
 ```
-input_overlay = /recalbox/share/system/configs/retroarch/overlays/psx_overlay.cfg
+input_overlay = "/recalbox/share/system/configs/retroarch/overlays/psx_overlay.cfg"
 ```
 
 Répertoire : /recalbox/share/system/configs/retroarch/overlays  
@@ -58,3 +58,46 @@ Regardez attentivement le lien : Recalbox recherche un fichier `retroarch/<syste
 
 Nous venons de voir les prérequis de base. Vous pouvez bien entendu ajouter des paramètres personnalisés dans le fichier `psx_overlay.cfg`   
 Bien souvent vous aurez à forcer les viewports.
+
+### Viewports personnalisés:  
+
+Une fois les overlays par système définis, afin de caler correctement l'image du jeu dans les overlays, nous allons voir comment définir des viewports personnalisés pour chaque système.   
+
+Prenons l'exemple de la gamegear:   
+
+- Définir dans les options de Emulationstation le ratio sur `custom`.    
+`GAMES SETTINGS / GAME RATIO = CUSTOM`   
+
+![ratio_custom](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/overlays/overlays_2.png)
+
+- Lancer un jeu, puis ouvrir le menu retroarch avec `Hotkey+B`.  
+- Activer l'option permettant d'afficher l'overlay dans le menu retroarch. Aller dans le menu `settings/onscreen_display/onscreen_overlay`, puis modifier l'option suivante:   
+`hide_overlay_in_menu = on` ->  `off`  
+- Aller dans le menu `settings/video`:
+    - définir l'aspect ratio sur `custom`
+    - ajuster les valeurs de `custom aspect ratio width` et `custom aspect ratio height` pour caler l'image dans l'overlay.   
+    - notez ces 2 valeurs.  
+
+![custom_viewports](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/overlays/overlays_1.png)
+
+- Quitter le menu retroarch ainsi que le jeu **sans rien sauvegarder**.   
+- Editer le fichier `/recalbox/share/system/configs/retroarch/gamegear.cfg` préalablement créé.
+    - ajouter les valeurs définies lors de l'étape précédente:   
+
+    ```
+    custom_viewport_width = 992
+    custom_viewport_height = 720
+    aspect_ratio_index = 22
+    ```
+
+Notre fichier contient donc les informations suivantes:   
+```
+input_overlay = "/recalbox/share/system/configs/retroarch/overlays/gamegear.cfg"
+custom_viewport_width = 992
+custom_viewport_height = 720
+aspect_ratio_index = 22
+```
+
+- Sauvegarder et quitter.   
+- Lancer un jeu pour contrôler et tester.   
+- Have fun.   

@@ -43,7 +43,7 @@ You're done ! Don't worry about the errors ! Now your USB key is the copy of you
 During this reboot, recalboxOS will create on your USB device, a new folder called `recalbox` which will contain the `/share` partition of your recalbox.
 
 * So to add your roms files, user data (save games, scrapes data, bios files etc...), you have to poweroff your recalbox. Then unplug your USB device from it, and plug it on your PC.
-Now you have just to copy/paste all your file directly from your from computer to your USB device without using your local network to transfer files.
+Now you have just to copy/paste all your file directly from your computer to your USB device without using your local network to transfer files.
 Once done, replug your USB device to your recalbox, power it on, and play.
 
 With this method, system (on SD card) and share (on USB device) partitions are separated.

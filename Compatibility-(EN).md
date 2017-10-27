@@ -37,7 +37,7 @@ This is a project led by several members of the community to share all the perip
 ### Pad Controller
 | Device | Status | Last tested version | Comment
 | :--------------: | :--------------: | :--------------: | :--------------: |
-| 8BITDO pad collection | :white_check_mark: | | see [[8bitdo on recalbox|8bitdo on recalbox (EN)]]
+| 8BITDO pad collection | :white_check_mark: | | see [8bitdo on recalbox](https://github.com/recalbox/recalbox-os/wiki/8bitdo-on-recalbox-(EN))|
 | Akishop PS360+ | :white_check_mark: | | 
 | Bigben Pad Luxe PS3 | :white_check_mark: | |
 | Bowink Wireless Bluetooth Controllers | :white_check_mark: | v4.0.2 | Select "Shanwan" in config | 
@@ -63,8 +63,8 @@ This is a project led by several members of the community to share all the perip
 | PlayStation 3 BigBen interactive BB4259 | :white_check_mark: | | 
 | PlayStation 3 BigBen interactive BB4401 | :white_check_mark: | | 
 | PlayStation 3 DualShock 3 (With bluetooth dongle) | :white_check_mark: | | 
-| PlayStation 3 GASIA Clone | :white_check_mark: | | see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
-| PlayStation 3 ShanwWan Clone | :white_check_mark: | | see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
+| PlayStation 3 GASIA Clone | :white_check_mark: | | see [PS3 controllers](https://github.com/recalbox/recalbox-os/wiki/PS3-controllers-drivers-(EN))|
+| PlayStation 3 ShanwWan Clone | :white_check_mark: | | see [PS3 controllers](https://github.com/recalbox/recalbox-os/wiki/PS3-controllers-drivers-(EN))|
 | PlayStation 3 Sixaxis (With bluetooth dongle) | :white_check_mark: | | 
 | PlayStation 3 Rock Candy (With bluetooth dongle) | :white_check_mark: | | 
 | PlayStation 4 DualShock 4 (USB) | :white_check_mark: | v3.3beta17 | see [blacklist audio module](https://github.com/recalbox/recalbox-os/wiki/PS4-controllers-blacklist-audio-(EN))|
