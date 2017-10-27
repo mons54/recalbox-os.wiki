@@ -13,7 +13,7 @@ Répertoire : /recalbox/share/overlays/**mame**
 Fichiers :  
 - /recalbox/share/overlays/mame/ddragon.zip.cfg :
 ```
-input_overlay = /recalbox/share/overlays/mame/ddragon.cfg
+input_overlay = "/recalbox/share/overlays/mame/ddragon.cfg"
 ```
 - /recalbox/share/overlays/mame/**ddragon**.cfg :
 ```
@@ -43,7 +43,7 @@ Ce dont vous avez besoin :
 Répertoire : /recalbox/share/system/configs/retroarch  
 Fichier : /recalbox/share/system/configs/retroarch/**psx.cfg**  
 ```
-input_overlay = /recalbox/share/system/configs/retroarch/overlays/psx_overlay.cfg
+input_overlay = "/recalbox/share/system/configs/retroarch/overlays/psx_overlay.cfg"
 ```
 
 Répertoire : /recalbox/share/system/configs/retroarch/overlays  
