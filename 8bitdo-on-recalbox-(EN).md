@@ -32,12 +32,20 @@ If you have pairing issues with your 8 Bitdo controller:
 5. Push the Select button for about 3 seconds
 6. Add your new controller in Emulation Station
 
-* Method B:
+* Method B if you have a Pair button (Pro series):
 1. Switch the controller On
 2. Hold the Start button for more than 8 seconds to reset the controller
 3. Switch the controller Off
 4. Switch the controller On by holding another button or not (refer to the table above)
 5. Push the Pair button for about 1 second
+6. Add your new controller in Emulation Station
+
+* Method B if you don't have any Pair button (standard series):
+1. Switch the controller On
+2. Hold the Start button for more than 8 seconds to reset the controller
+3. Switch the controller Off
+4. Switch the controller On by holding another button or not (refer to the table above)
+5. Push the Select button for about 3 seconds
 6. Add your new controller in Emulation Station
 
 You can find advanced documentation here:
