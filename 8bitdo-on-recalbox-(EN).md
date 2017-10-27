@@ -13,3 +13,21 @@ List of supported ![8bitdo](http://www.8bitdo.com/images/logo.png) controllers :
 | [Zero](http://www.8bitdo.com/zero/)      | n/a | :x: | :white_check_mark: | START + R
 
 [[Firmware] 8Bitdo's Beta Version Of Firmware & App For Test](http://forum.8bitdo.com/forum.php?mod=viewthread&tid=1179)
+
+If you have pairing issues with your 8 Bitdo controller:
+
+* Method A:
+1. Switch the controller On
+2. To delete the previous pairing information, hold the Pair button for more than 3 seconds.  When both LED lights have flashed once, the controller can be connected to other devices
+3. Switch the controller Off
+4. Switch the controller On by holding another button or not (refer to the table above)
+5. Push the Pair button for about 1 second
+6. Add your new controller in Emulation Station
+
+* Method B:
+1. Switch the controller On
+2. Hold the Start button for more than 8 seconds to reset the controller
+3. Switch the controller Off
+4. Switch the controller On by holding another button or not (refer to the table above)
+5. Push the Pair button for about 1 second
+6. Add your new controller in Emulation Station
