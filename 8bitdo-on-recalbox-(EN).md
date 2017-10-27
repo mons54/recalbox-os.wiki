@@ -29,7 +29,7 @@ If you have pairing issues with your 8 Bitdo controller:
 2. To delete the previous pairing information, hold the Select button for more than 3 seconds.  When both LED lights have flashed once, the controller can be connected to other devices
 3. Switch the controller Off
 4. Switch the controller On by holding another button or not (refer to the table above)
-5. Push the Pair button for about 1 second
+5. Push the Select button for about 3 seconds
 6. Add your new controller in Emulation Station
 
 * Method B:
