@@ -1,4 +1,4 @@
-### A - Overlays par jeu:
+# A - Overlays par jeu:
 
 Ce dont vous avez besoin :
 - créez un répertoire `overlays` + un sous répertoire avec le même nom que le système
@@ -29,7 +29,7 @@ Bien souvent vous aurez à forcer les viewports.
 Point abordé en section C du wiki.   
 
 
-### B - Overlays par système:
+# B - Overlays par système:
 
 Ce dont vous avez besoin :
 - créez le répertoire `overlays`  
@@ -71,7 +71,7 @@ Bien souvent vous aurez à forcer les viewports.
 Point abordé en section C du wiki.   
 
 
-### C - Viewports personnalisés:  
+# C - Viewports personnalisés:  
 
 Une fois les overlays par système définis, afin de caler correctement l'image du jeu dans les overlays, nous allons voir comment définir des viewports personnalisés pour chaque système.   
 Dans la suite de ce wiki, nous allons prendre la gamegear comme exemple et voir 2 situations différentes.   
@@ -135,7 +135,7 @@ custom_viewport_height = "720"
   - Lancer un jeu pour contrôler et tester.   
   - Have fun.   
 
-## 2 - Cas N°2: **sans** l'option Integer Scale:   
+## 3 - Cas N°2: **sans** l'option Integer Scale:   
 
 Sans l'option Integer Scale d'activée nous pourrons jouer sur tous les réglages afin de faire correspondre le viewport avec la fenêtre d'affichage de l'overlay au pixel près, quelque soit l'overlay.   
 Mais cela ce fera sûrement au détriment du respect du ratio d'origine du système émulé.   Si vous modifiez trop le ratio d'origine, vous déformerez l'image et vous n'aurez donc plus des pixels "perfect" ainsi que des scanlines alignées.   
