@@ -7,7 +7,7 @@ Premièrement récupérez le fichier .dat correspondant à l'émulateur que vous
 
 - piFBA : https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/fba_029671_od_release_10_working_roms.dat
 - iMame4All : https://raw.githubusercontent.com/digitalLumberjack/recalbox-os/master/wiki/dat/imame4all.dat    
-- Fba 0.2.97.37 : https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat   
+- Fba 0.2.97.39 : https://raw.githubusercontent.com/recalbox/recalbox-buildroot/master/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/clrmamepro/FB%20Alpha%20v0.2.97.39.dat   
 - Mame 2003 : https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/mame/clrmamepro/mame2003/mame2003.dat   
 
 Télécharger ClrmamePro : 
