@@ -13,14 +13,14 @@ Folder : /recalbox/share/overlays/**mame**
 Files :  
 - /recalbox/share/overlays/mame/ddragon.zip.cfg :
 ```
-input_overlay = /recalbox/share/overlays/mame/ddragon.cfg
+input_overlay = "/recalbox/share/overlays/mame/ddragon.cfg"
 ```
 - /recalbox/share/overlays/mame/**ddragon**.cfg :
 ```
-overlays = 1
-overlay0_overlay = ddragon.png
-overlay0_full_screen = true
-overlay0_descs = 0
+overlays = "1"
+overlay0_overlay = "ddragon.png"
+overlay0_full_screen = "true"
+overlay0_descs = "0"
 ```
 So see the link : recalbox will look for `overlays/<system>/<rom.extension>.cfg` which itself refers to another .cfg (the file doesn't need to be named like the rom, up to you to customize the input_overlay parameter). Same goes for the overlay name.  
 
@@ -41,16 +41,16 @@ What you need :
 Folder : /recalbox/share/system/configs/retroarch  
 File : /recalbox/share/system/configs/retroarch/**psx.cfg**  
 ```
-input_overlay = /recalbox/share/system/configs/retroarch/overlays/psx_overlay.cfg
+input_overlay = "/recalbox/share/system/configs/retroarch/overlays/psx_overlay.cfg"
 ```
 
 Folder : /recalbox/share/system/configs/retroarch/overlays  
 Files : /recalbox/share/system/configs/retroarch/overlays/**psx_overlay.cfg** :  
 ```
-overlays = 1
-overlay0_overlay = psx.png
-overlay0_full_screen = true
-overlay0_descs = 0
+overlays = "1"
+overlay0_overlay = "psx.png"
+overlay0_full_screen = "true"
+overlay0_descs = "0"
 ```
 So see the link : recalbox will look for `retroarch/<systemName>.cfg` which itself refers to another .cfg (the file doesn't need to be named like the `systemName_overlay`, up to you to customize the input_overlay parameter). Same goes for the overlay name.
 
@@ -83,17 +83,17 @@ Let's take the gamegear as example:
     - add defined values from the previous step:   
 
     ```
-    custom_viewport_width = 992
-    custom_viewport_height = 720
-    aspect_ratio_index = 22
+    custom_viewport_width = "992"
+    custom_viewport_height = "720"
+    aspect_ratio_index = "22"
     ```
 
 Our file contains these informations:   
 ```
 input_overlay = "/recalbox/share/system/configs/retroarch/overlays/gamegear.cfg"
-custom_viewport_width = 992
-custom_viewport_height = 720
-aspect_ratio_index = 22
+custom_viewport_width = "992"
+custom_viewport_height = "720"
+aspect_ratio_index = "22"
 ```
 
 - Save your file and exit.   
