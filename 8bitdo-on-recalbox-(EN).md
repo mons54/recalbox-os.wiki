@@ -1,4 +1,4 @@
-[8bitdo](http://support.8bitdo.com/images/Logo-black.svg)
+![8bitdo](http://support.8bitdo.com/images/Logo-black.svg)
 
 ### List of supported controllers
 
