@@ -13,4 +13,4 @@ Go in **Settings** and set the rom path to your roms directory.
 
 Finally, use the **Scanner** to scan your roms directory, and check the logs to see missing files.
 
-> You can find good steep by steep tutorial on google or on youtube if you want.
+> You can find a good step by step tutorial on google or on youtube if you want.
