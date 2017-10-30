@@ -3,7 +3,7 @@
 ### List of supported controllers
 
 | Controller  | Minimum firmware  | USB | Bluetooth | Start Mode | Bluetooth pairing | Bluetooth pairing reset | Factory reset |
-| :------------ | :--------------- | :-----: | :----: | :----: | :---------------: | :---------------------: |
+| :------------ | :--------------- | :-----: | :----: | :----: | :---------------: | :---------------------: | :---------------: |
 | [NES30](http://www.nes30.com/)      | [2.62](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | START + R | Hold Select for 3 seconds | Hold Select for 3 seconds | Hold Select for 8 seconds |
 | [FC30](http://www.fc30.com/)      | [2.62](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | START + R | Hold Select for 3 seconds | Hold Select for 3 seconds | Hold Select for 8 seconds |
 | [NES30 PRO](http://www.8bitdo.com/nes30pro/)      | [1.62](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | POWER | Hold Pair for 1 second | Hold Pair for 3 seconds | Hold Start for 8 seconds |
