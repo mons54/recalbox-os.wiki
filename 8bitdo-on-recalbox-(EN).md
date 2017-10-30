@@ -1,4 +1,4 @@
-List of supported ![8bitdo](http://www.8bitdo.com/images/logo.png) controllers :
+List of supported ![8bitdo](http://support.8bitdo.com/images/Logo-black.svg) controllers :
 
 | Controller  | Minimum firmware  | USB | Bluetooth | Start Mode | Bluetooth pairing | Bluetooth pairing reset |
 | :------------ | :--------------- | :-----: | :----: | :----: | :---------------: | :---------------------: |
