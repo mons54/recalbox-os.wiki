@@ -72,7 +72,7 @@ You must find 1 line starting by lirc_rpi.
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/lsmod.png)
 
 Then, run the following command :
-`mode2 -d /dev/lirc0 -r -m`
+`mode2 -d /dev/lirc0 -m`
 
 Each time you press a key on any remote control in the direction of the Recalbox, it will display numbers.
 Press Ctrl+c to quit.
