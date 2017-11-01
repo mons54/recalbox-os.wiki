@@ -1,7 +1,11 @@
+Attention si tu veux cloner vers une autre carte SD! 2 cartes SD de fabricants différents, sensées être de même capacité, ne feront pas exactement la même taille. Tu risques donc de ne pas pouvoir restaurer ta sauvegarde sur une carte SD de marque différente, sauf si celle-ci a une taille supérieure à celle de départ.
+
 **Pour cloner** ta carte SD et avoir un backup complet de ta recalbox tu peux utiliser ces logiciels  :
 
 - **Windows** : [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/) avec la fonction READ
+
 - **MacOS x** : ApplePi-Baker
+
 - **Linux** : Utilise la commande DD  dans un terminal (plus d'informations plus loin)
 
 <br>
