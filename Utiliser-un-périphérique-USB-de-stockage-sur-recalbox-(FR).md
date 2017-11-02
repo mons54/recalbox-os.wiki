@@ -19,7 +19,7 @@ Parfois, après avoir sélectionné le périphérique dans Emulation Station, pu
 
 Vous pouvez ce que vous pouvez faire:
 
-1. `Connectez-vous en ssh`
+1. [Connectez-vous en ssh](https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29)
 2. Tapez ces commandes:
 ```
 mount -o remount, rw /boot
