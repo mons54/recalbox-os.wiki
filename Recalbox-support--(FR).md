@@ -27,4 +27,11 @@ Récupérer l'archive sur votre PC puis l'uploader vers un hébergeur de fichier
 * [dl.free.fr](http://dl.free.fr/)
 * [zippyshare](http://www.zippyshare.com/)   
 
+### Via recalbox-manager   
+   
+Ouvrir votre navigateur internet :    
+sous windows //recalbox/help ou //ip_recalbox/help    
+Sous Mac //recalbox.local/help
+Un lien sera automatiquement uploadé et un lien vous sera donner.   
+    
 Poste le lien dans votre sujet en cours sur le forum ou dans l'issue que vous avez ouverte.   
