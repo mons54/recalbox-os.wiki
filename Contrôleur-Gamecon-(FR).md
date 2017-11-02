@@ -62,7 +62,7 @@ Les GPIOXX sont les PIN de données indépendantes. Voir la section 3 pour selec
 | GPIOXX               | 1 (Data)                 |
 | P1-06 (GND)          | 4 (ground)               |
 
-Les GPIOXX sont les PIN de données indépendantes. Voir la section 3 pour selectionner le bon GPIO à utiliser.
+Les GPIOXX sont les PIN de données indépendantes. Voir la section 3 pour sélectionner le bon GPIO à utiliser.
 
 ![](http://www.geocities.ws/digitan000/Hardware/22/pinout.gif)
 
@@ -87,7 +87,8 @@ Par exemple, si une manete SNES est connectée au GPIO4 et une manette N64 sur l
 
 **NOTE**: 
 * pad1 & pad2 sont uniquement utilisés avec une carte rev.1
-* pad5 & pad6 sont uniquemnet utilisés avec une carte rev.2
+* pad5 & pad6 sont uniquement utilisés avec une carte rev.2
+* les manettes PSX/PS2 nécessitent une résistance pullup. Les pad5(GPIO2) et pad6(GPIO3) ont cette résistance intégrée.
 
 Donc si vous avez une carte rev.2, pad1 & pad2 doivent être paramétré à 0.
 
