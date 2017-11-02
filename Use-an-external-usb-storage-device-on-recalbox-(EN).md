@@ -49,9 +49,7 @@ Once done, replug your USB device to your recalbox, power it on, and play.
 With this method, system (on SD card) and share (on USB device) partitions are separated.
 So if you have to reinstall your system, you'll keep your user data. You'll have just to select your USB device in the recalbox, and your recalbox will be ready to play.
 
----
-
-## What to do if Recalbox still doesn't see my hard drive ?
+# What to do if Recalbox still doesn't see my hard drive ?
 
 Sometimes, after you've selected your device within Emulation Station and rebooted, Recalbox isn't able to create the file system on this drive. In this case, it still uses the file system from the SD card. This happens with some hard drives which are slow to initialize.
 
