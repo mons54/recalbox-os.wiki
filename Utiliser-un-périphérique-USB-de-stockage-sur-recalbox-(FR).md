@@ -15,7 +15,7 @@ Avec cette méthode, le système (sur la carte sd) et la partition share (sur le
 
 ## Que faire si après le redémarrage Recalbox ne voit toujours pas le disque dur ?
 
-Parfois, après avoir sélectionné le périphérique dans Emulation Station, puis redémarré, Recalbox ne parvient pas à créerle système de fichiers sur celui-ci. Il continue alors d'utiliser les fichiers de la carte SD. Cela se produit notamment avec certains disques durs assez lents à s'initialiser.
+Parfois, après avoir sélectionné le périphérique dans Emulation Station, puis redémarré, Recalbox ne parvient pas à créer le système de fichiers sur celui-ci. Il continue alors d'utiliser les fichiers de la carte SD. Cela se produit notamment avec certains disques durs assez lents à s'initialiser.
 
 Vous pouvez ce que vous pouvez faire:
 
