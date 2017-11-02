@@ -81,11 +81,17 @@ Press Ctrl+c to quit.
 
 ### 2. Record your remote
 
-Type the following command : `irrecord -H default /tmp/custom.conf`
+Type the following command : `irrecord -H default`
 
 Press enter to continue.
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord1.png)
+
+Press enter to continue.
+
+Enter `customremote` as remote name.  
+
+![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/irrecord1_2.png)
 
 Press enter to continue.
 
@@ -158,23 +164,11 @@ When all the buttons are registered, press enter to continue and press an arbitr
 
 At the end, the program is automatically closed.
 
-If you want to restart, remove the file by running : `rm /tmp/custom.conf` and restart the irrecord.
+If you want to restart, remove the file by running : `rm ~/customremote.lircd.conf` and restart the irrecord.
 
 ### 3. Configuration file
 
-Edit the file by running the command : `nano /tmp/custom.conf`
-
-Replace
-
- name  /tmp/custom.conf
-
-by
-
- name  customremote
-
-![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/ir/customremote.png)
-
-Keep the file by running: `mv /tmp/custom.conf /recalbox/share/system/.config/lirc/lircd.conf`
+Keep the file by running: `mv ~/customremote.lircd.conf /recalbox/share/system/.config/lirc/lircd.conf`
 
 Restart your Recalbox or just run the following command : `/etc/init.d/S25lircd restart`
 
