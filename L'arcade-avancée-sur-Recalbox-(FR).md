@@ -4,6 +4,18 @@ Cette page est la suite de [[L'arcade facile pour Recalbox|L'arcade facile sur R
 Vous pouvez trouver ici la liste des jeux mame les plus importants et leur état de fonctionnement sur mame et fba_libretro :
 [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit#gid=131171669&vpid=A179)
 
+## Non-merged, split romset
+
+Imaginons un jeu dont le parent ne fonctionne pas, mais un clone oui sous mame2003
+
+* en split, faut le zip du parent et celui du clone, donc dans la liste, les 2 jeux vont apparaître, mais un seul va fonctionner
+
+* en non-merged, faut juste le zip du clone, donc un seul jeu apparait dans la liste et il est fonctionnel
+
+* en merged, je sais pas si MAME le gere, mais si oui, il y aura le parent et tous les clones qui vont apparaitre dans la liste, mais un seul jeu fonctionnel
+
+donc on voit bien que le plus interessant c'est le romset non-merged
+
 ## ClrMamePro
 
 Pour vérifier la compatibilité de vos jeux, vous pouvez utiliser clrmamepro et le [[tutoriel correspondant|Vérifier la version de vos roms avec clrmamepro (FR)]].
