@@ -14,5 +14,5 @@ Recalbox les supporte par défaut les manettes officielles. Mais si vous posséd
 
 <br>
 <br>
-Pour déterminer quel type de clone vous possédez (GASIA ou SHANWAN), vous pouvez brancher en USB votre manette, puis utiliser la [commande dmesg](https://github.com/recalbox/recalbox-os/wiki/D%C3%A9pannage-dmesg-output--%28FR%29).   
+Pour déterminer quel type de clone vous possédez (GASIA ou SHANWAN), vous pouvez brancher en USB votre manette, puis utiliser la [[commande dmesg|Dépannage-dmesg-output--(FR)]].   
 Vous devriez alors voir le type de manette que vous possèdez.
