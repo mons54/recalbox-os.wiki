@@ -13,5 +13,5 @@ The recalbox support the official controllers by default. But if you have a GASI
 
 <br>
 <br>
-To determine what kind of clone you have (GASIA or SHANWAN), you can plug in USB your controller then use [dmesg command](https://github.com/recalbox/recalbox-os/wiki/Troubleshooting-dmesg-output-%28EN%29).  
+To determine what kind of clone you have (GASIA or SHANWAN), you can plug in USB your controller then use [[dmesg command|Troubleshooting-dmesg-output-(EN)]].  
 You should see the controller's name.
