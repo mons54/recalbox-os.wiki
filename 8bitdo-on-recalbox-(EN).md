@@ -7,7 +7,7 @@
 | [NES30](http://www.nes30.com/)      | [2.62](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | START + R | Hold Select for 3 seconds | Hold Select for 3 seconds | Hold Select for 8 seconds |
 | [FC30](http://www.fc30.com/)      | [2.62](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | START + R | Hold Select for 3 seconds | Hold Select for 3 seconds | Hold Select for 8 seconds |
 | [NES30 PRO](http://www.8bitdo.com/nes30pro/)      | [1.62 / 4.01](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | POWER | Hold Pair for 1 second | Hold Pair for 3 seconds | Hold Start for 8 seconds |
-| [FC30 PRO](http://www.8bitdo.com/fc30pro/)      | [1.62](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | POWER + X | Hold Pair for 1 second | Hold Pair for 3 seconds | Hold Start for 8 seconds |
+| [FC30 PRO](http://www.8bitdo.com/fc30pro/)      | [1.62 / 4.01](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | POWER + X | Hold Pair for 1 second | Hold Pair for 3 seconds | Hold Start for 8 seconds |
 | [SNES30](http://www.8bitdo.com/snes30/)      | [2.62](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | START + R | Hold Select for 3 seconds | Hold Select for 3 seconds |  Hold Select for 8 seconds |
 | [SFC30](http://www.8bitdo.com/sfc30/)      | [2.70](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | START | Hold Select for 3 seconds | Hold Select for 3 seconds |  Hold Select for 8 seconds |
 | [NES Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.41](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | HOME | Hold Select for 3 seconds | Hold Select for 3 seconds | -- |
