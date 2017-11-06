@@ -83,7 +83,7 @@ Si vous mettez à jour Recalbox, un nouveau S31emulationstation sera créé. Ain
 Depuis la version 4.1 de Recalbox, le chargement des Roms depuis un partage réseau est grandement simplifié.
 Il est maintenant possible d'indiquer au système que le contenu du dossier **/recalbox/share** doit être monté depuis un partage réseau, sans qu'il soit nécessaire de modifier des fichiers système ou des scripts de démarrage.
 
-depuis un terminal ou depuis une connexion SSH ([Voir le Tuto pour se connecter en SSH](https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29))
+Depuis un terminal ou depuis une connexion SSH ([Voir le Tuto pour se connecter en SSH](https://github.com/recalbox/recalbox-os/wiki/acc%C3%A8s-root-sur-Terminal--%28FR%29))
 
 Passez le système de fichiers en mode "lecture/écriture" (il est en "lecture uniquement" par défaut). Cette modification restera active jusqu'au prochain redémarrage de la Recalbox :
 ```
