@@ -12,6 +12,8 @@ _You can do the same thing on a PC, the problem is you need to turn on your PC t
 
 **Now on Recalbox** 
 
+# Recalbox version <= 4.0.x
+
 With a terminal or via SSH ([See the Tuto](https://github.com/recalbox/recalbox-os/wiki/Network-access-with-WinSCP-%28EN%29))
 
 For V4.0.0 only: Before editing fstab write this: 
@@ -74,3 +76,42 @@ Tadaa, you have all your roms from the NAS.
 Warning : 
 
 If you update Recalbox, a new S31emulationstation will be created. So restart from : Now edit **S31emulationstation**
+
+# Recalbox version >= 4.1
+
+Starting from Recalbox version 4.1, loading Roms from a network share is greatly simplified.
+It is now possible to tell the system that the contents of the file **/recalbox/share** must be mounted from a network share without the need to modify system files or startup scripts.
+
+From a terminal or an SSH connection [[See the tutorial to connect in SSH|Root-access-on-terminal-(EN)]]
+
+Set the filesystem in "read/write" mode (it's "read only" by default). This change will remain active until the next reboot of Recalbox :
+```
+mount -o remount,rw /boot
+```
+
+Now, edit the file **/boot/recalbox-boot.conf** with your favorite editor (**nano**, **vi**)
+
+Replace the line :
+```
+sharedevice=INTERNAL
+```
+with the line :
+```
+sharedevice=NETWORK
+```
+to tell the Recalbox that the contents of the folder **/recalbox/share** must be mounted from a network share (not from the SD card)
+
+It is now necessary to specify login information to the NAS. For that, two possible options :
+* basic commands : `sharenetwork_<nfs|smb><[0-9]>=<SHARE|ROMS|SAVES|BIOS>@<NAS>:<shared folder>:<options>`
+* advanced commands : `sharenetwork_cmd<[0-9]>=<command to execute>`
+
+Example :
+```
+sharenetwork_smb1=ROMS@192.168.0.1:recalbox/roms:username=recalbox,password=recalbox
+sharenetwork_smb2=SAVES@192.168.0.1:recalbox/saves:username=recalbox,password=recalbox
+```
+
+Other example, with advanced commands :
+```
+sharenetwork_cmd1=mount -o port=2049,nolock,proto=tcp 192.168.0.1:/Documents/recalbox /recalbox/share
+```
