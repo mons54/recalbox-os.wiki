@@ -26,3 +26,5 @@
 You can find advanced documentation here:
 * [FC30 Pro](http://jp.8bitdo.com/sfc30/manual.html)
 * [SFC30](http://jp.8bitdo.com/sfc30/manual.html)
+
+You can find many drivers here: http://download.8bitdo.com/Firmware/
