@@ -25,7 +25,7 @@ The script below works as the following: it listens on the specified pins, and w
 *(1) To install the script into your recalbox: First you need to connect to your recalbox via [ssh](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29).*
 
 *(2) Remount partition on read-write:* 
-                    `mount -o remount, rw /boot`
+                    `mount -o remount, rw /recalbox`
 
 *(3) Create/Edit your volume-monitor.py script in /recalbox/scripts via nano:*
                     `nano /recalbox/scripts/volume-monitor.py`
@@ -384,6 +384,8 @@ EVENT.clear()
 
 *These tweaks can all be found under the Settings heading in the Volume-monitor.py script*
 
+*TIP!  Make sure to wait 3 seconds after the emulation station menu comes up BEFORE touching the rotary encoder. Turning the encoder early can make the script hang and the encoder become unresponsive.
+
 *If you want to change the default two pins that the encoder uses, then edit the following lines in the script. Make sure to use the BCM numbering codes. See [reference](https://ms-iot.github.io/content/images/PinMappings/RP2_Pinout.png) for BCM numbers.*
 
 `GPIO_A = 26`
@@ -414,4 +416,4 @@ EVENT.clear()
 `#python /recalbox/scripts/volume-monitor.py`      
 
 ## Credits
-(will be written)
+I would like to thank Substring the assistance on making this guide and modification to Recalbox possible. I would also like to thank the rest of the Recalbox dev's for making this wonderful project available. And I would like to thank savetheclocktower for the original project's code and for assisting with the conversion to Python2.
