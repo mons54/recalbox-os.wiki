@@ -58,7 +58,7 @@
 - [[Reportar errores|Reportar-errores-(ES)]]
 - [[Traducción|Traducción-(ES)]]
 - [[Mini COMO|Mini-COMO-(ES)]]
-- [[Periféricos compatibles|Periféricos-compatibles-(ES)]]
+- [[Periféricos compatibles|Compatibility-(EN)]]
 - [[Créditos|Créditos-(ES)]]
 
 **Português**
