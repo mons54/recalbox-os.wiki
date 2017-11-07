@@ -41,7 +41,7 @@
 - [[Veröffentlichungen|Releases-(DE)]]
 - [[Fehler melden|Bug report-(DE)]]
 - [[Mini How-To|Mini-How-To-(DE)]]
-- [[Peripherie - Kompatibilität|Compatibility-(DE)]]
+- [[Peripherie - Kompatibilität|Compatibility-(EN)]]
 - [[System - Kompatibilität|Board-Compatibility-(DE)]] - V4.1
 - [[Sicherheit|Security-(DE)]]
 - [[Credits|Credits-(DE)]]
@@ -71,7 +71,7 @@
 - [[Compilação & Modificações|Compilação-e-Modificações-(PT)]]
 - [[Reportar bugs|Reportar-bugs-(PT)]]
 - [[Tradução|Tradução-(PT)]]
-- [[Periféricos Compatíveis|Periféricos-Compatíveis-(PT)]]
+- [[Periféricos Compatíveis|Compatibility-(EN)]]
 - [[Créditos|Créditos-(PT)]]
 
 **Italiano**
