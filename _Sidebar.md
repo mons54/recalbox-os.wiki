@@ -84,5 +84,5 @@
 - [[Segnalare Errori|Segnalare Errori-(IT)]]
 - [[Traduzioni|Traduzioni-(IT)]]
 - [[Mini-Guida How-To|Mini-Guida How-To-(IT)]]
-- [[Periferiche compatibili|Periferiche compatibili-(IT)]]  
+- [[Periferiche compatibili|Compatibility-(EN)]]  
 - [[Crediti|Crediti-(IT)]]
