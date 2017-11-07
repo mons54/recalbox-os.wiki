@@ -416,4 +416,4 @@ EVENT.clear()
 `#python /recalbox/scripts/volume-monitor.py`      
 
 ## Credits
-I would like to thank Substring the assistance on making this guide and modification to Recalbox possible. I would also like to thank the rest of the Recalbox dev's for making this wonderful project available. And I would like to thank savetheclocktower for the original project's code and for assisting with the conversion to Python2.
+I would like to thank Substring for the assistance in making this guide and modification to Recalbox possible. I would also like to thank the rest of the Recalbox dev's for making this wonderful project available. And I would like to thank savetheclocktower for the original project's code and for assisting with the conversion to Python2. If this guide helps you, please post about it in the forum and alert me by using @dh04000 in your message. Thanks.
