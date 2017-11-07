@@ -55,7 +55,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Configure your small TFT screen on DPI Bus|TFT-Screen-DPI-Bus-(EN)]]
 - [[Configure your cathodic screen on DPI Bus|Cathodic-Screen-DPI-Bus-(EN)]]
 - [[Analog Audio Output on Pi Zero|Analog-Audio-Pi-Zero-(EN)]]
-- [[Volume Control for Arcade Machines(Work in Progress)|Rotary-Encoder-via-GPIO-(EN)]]
+- [[Rotary Encoder via GPIO (EN)(Digital Volume Control)|Rotary-Encoder-via-GPIO-(EN)]]
 
 #### Controllers
 - [[PS3 controllers|PS3-controllers-drivers-(EN)]]
