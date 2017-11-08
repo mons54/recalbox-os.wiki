@@ -8,11 +8,23 @@ ScummVM is a program which allows you to run certain classic graphical point-and
 
 ### How do I play SCUMM Games in Recalbox?
 
-For each game, you must create a an file named from the short name of the game and with the extension scummvm. Short game names can be found at <http://scummvm.org/compatibility/>
+To add a Scummvm game, create a folder with the name of the game followed by the ".scummvm" extension and copy files of the game in it. In this folder, you will have to add a single file, named [gameshortname].scummvm
 
-For example, to play The Secret of Monkey Island, first you must find the game on the compatibility page on scummvm.org and look up the game on the chart. Here, the short name is "monkey". Therefore, you must create the file monkey.scummvm and place it in the game directory. 
+You can find short names for all supported games at http://scummvm.org/compatibility/
 
-Finally, upload the directory to the scummvm ROM folder on recalbox.
+For example, you can copy the game "Broken Sword" in the directory "Broken Sword 1.scummvm" under the scummvm directory. In this folder create a file named sword1.scummvm
+
+```
+scummvm
+|- Broken Sword 1.scummvm
+|  |- sword1.scummvm
+|  |- ... other files of the game
+```
+
+The name of your directory will be displayed as the name of the game in Recalbox menu. Selecting it will start the game.
+
+You can quit the game and get Scummvm options by using the *Ctrl* + *F5* shortcut.
 
 ### Are all SCUMM Games compatible?
 Please see the [Compatibility List](<http://scummvm.org/compatibility/>) on the ScummVM website that contains an up to date list of which games work, and how well they work.
+
