@@ -355,13 +355,20 @@ If you want to add arcade games on your recalbox, you should read the mini how t
 Then you can also enable the [[Neogeo Unibios|Use-Neogeo-Unibios-(EN)]] to have more options with your games.
 
 ### <a name='network-scummvm'></a>C - Scummvm games
-When you add a Scummvm game, it must be in an uncompressed folder. In this folder, you will have to add a single file, named [gameshortname].scummvm
+When you add a Scummvm game, create a folder with the name of the game followed by the ".scummvm" extension and copy files of the game in it. In this folder, you will have to add a single file, named [gameshortname].scummvm
 
-You can find shortnames for all supported games at http://scummvm.org/compatibility/
+You can find short names for all supported games at http://scummvm.org/compatibility/
 
-For example, if you copied the folder "Broken Sword 1" in the scummvm directory. In this folder create a file named sword1.scummvm
+For example, you can copy the game "Broken Sword" in the directory "Broken Sword 1.scummvm" under the scummvm directory. In this folder create a file named sword1.scummvm
 
-Your game will appear in the frontend, and you will be able to change it's metadata if you want to display a good name. 
+```
+scummvm
+|- Broken Sword 1.scummvm
+|  |- sword1.scummvm
+|  |- ... other files of the game
+```
+
+The name of your directory will be displayed as the name of the game in Recalbox menu. Selecting it will start the game.
 
 You can quit the game and get Scummvm options by using the *Ctrl* + *F5* shortcut.
 
