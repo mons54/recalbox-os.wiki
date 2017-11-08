@@ -103,7 +103,7 @@ This is a project led by several members of the community to share all the perip
 | Hori Fighting Commander | :white_check_mark: | v4.0.2 | 
 | iNNEXT IN-Y-D002-024 | :white_check_mark: | v4.0.2 |
 | KONIX KX-CT-PC | :white_check_mark: | v4.0.2 |
-| Moga Pro | :white_check_mark: | v4.1 / 17.11.02 |
+| Moga Pro | :white_check_mark: | v17.11.02 |
 
 ### Arcade Stick
 | Device | Status | Last tested version | Comment
