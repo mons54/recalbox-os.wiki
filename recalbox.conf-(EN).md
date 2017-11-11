@@ -180,7 +180,7 @@ _, moonlight_
 * **ngp / ngpc :** mednafen_ngp  
 * **gw :** gw  
 * **vectrex :** vecx  
-* **lynx :** mednafen_lynx  
+* **lynx :** handy - mednafen_lynx  
 * **lutro :** lutro  
 * **wswan / wswanc :** mednafen_wswan  
 * **pcengine / pcenginecd /supergrafx :** mednafen_supergrafx - pce  
@@ -198,7 +198,7 @@ _, moonlight_
 * **scummvm :** scummvm  
 * **msx / msx1 / msx2:** bluemsx - fmsx  
 * **prboom :** prboom  
-* **psx :** pcsx_rearmed  
+* **psx :** pcsx_rearmed - mednafen_psx   
 * **psp :** ppsspp  
 * **cavestory :** nxengine  
 * **moonlight :** moonlight   
