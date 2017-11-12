@@ -1,3 +1,5 @@
+# Convertir iso track wav bin en bin cue
+
 Les jeux SegaCD ou PSX peuvent être sous différents formats : 
 
 * iso+cue accompagné par des fichiers tracks au format wav, bin
@@ -75,9 +77,7 @@ Patientez.
 
 Une fois la conversion terminée, tu peux démonter le lecteur virutel (clic droit sur l icone dans daemon tools puis démonter)   
 
-### Astuce   
-
-Créer une fichier cue manquant pour votre unique fichier bin
+# Créer une fichier cue manquant pour votre unique fichier bin
 
 Exemple : r-type.bin   
     
