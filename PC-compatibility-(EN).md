@@ -1,10 +1,13 @@
+Please specify the brand and the specific model, if it's an assembled PC just specify the CPU and GPU.
+Don't hesitate to add details about overall performances you have with your configuration in the "notes" section.
+
+If you had any problem or any comment, put it in the note section too.
+
 # PC Model
 | Name                  | Status             | Recalbox version | Notes                                        | 
 | :-------------------- | :----------------: | :--------------: | :------------------------------------------: |
 | Intel NUC7i3BNK       | :white_check_mark: | 4.1              | BIOS 0036:OK / BIOS 0052:No temp probe       |
 | Taichi Z270 + I5 7500 | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
-
-Please specify the brand and the specific model, if it's an assembled PC just specify the CPU and GPU.
 
 # CPU
 
