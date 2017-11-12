@@ -12,13 +12,15 @@
 | :-----------------: | :----------------: | :--------------: | :------------------------------------------: |
 | Intel core i5-6500  | :white_check_mark: | 4.1              |                                              |
 | Intel core i3-7100U | :white_check_mark: | 4.1              |                                              |
-| Intel core I5-7500  | :white_check_mark: | 4.1              | Environ 60i/s sur toutes les consoles en X64 |
+| Intel core I5-7500  | :white_check_mark: | 4.1              | Environ 60 FPS sur toutes les consoles en x64 |
 | AMD X2 4850B        | :white_check_mark: | 4.1              |  |
+| Intel Core i5 4750S | :white_check_mark: | 4.1              | Environ 60 FPS sur toutes les consoles en x64 |
 
 # GPU
 
 | Name                           | Status             | Recalbox version | Notes                                        |
 | :----------------------------: | :--------------:   | :--------------: | :------------------------------------------: |
-| GTX-750                        | :white_check_mark: | 4.1              |                                              |
+| NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
 | Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1              |                                              |
-| Intel® HD Graphics 630         | :white_check_mark: | 4.1              | Environ 60i/s sur toutes les consoles en X64 |
+| Intel® HD Graphics 630         | :white_check_mark: | 4.1              | Environ 60 FPS sur toutes les consoles en x64 |
+| Intel® HD Graphics 4600        | :white_check_mark: | 4.1              | Environ 60 FPS sur toutes les consoles en x64 |
