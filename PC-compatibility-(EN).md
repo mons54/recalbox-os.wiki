@@ -25,6 +25,7 @@ If you had any problem or any comment, put it in the note section too.
 
 | Name                           | Status             | Recalbox version | Notes                                        |
 | :----------------------------: | :--------------:   | :--------------: | :------------------------------------------: |
+| AMD Radeon HD 4890 1Go         | :white_check_mark: | 4.1              |
 | NVIDIA GeForce GTX 750         | :white_check_mark: | 4.1              |                                              |
 | Intel® Iris™ Plus Graphics 620 | :white_check_mark: | 4.1              |                                              |
 | Intel® HD Graphics 630         | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
