@@ -218,6 +218,7 @@ This is a project led by several members of the community to share all the perip
 | Hercules HWNUm-300 | :x: | | |
 | Lindy 52213 Dongle USB 3.0 WiFi Bluetooth | :white_check_mark: | | |
 | Netgear WIFI USB N300 Nano WNA3100M | :white_check_mark: | | |
+| Netis WF2122 USB WiFi 11n 300M 2 antenas 5dB | :white_check_mark: | | v4.1 | [amazon.fr](https://www.amazon.fr/NETIS-Netis-WF2122-antennes-socle/dp/B00ZIJOEQY/ref=sr_1_1?ie=UTF8&qid=1511089924&sr=8-1&keywords=netis+wf2122&dpID=41jUfpVdx4L&preST=_SY300_QL70_&dpSrc=srch)
 | Ourlink | :white_check_mark: | RTl8192cu | | [adafruit](http://www.adafruit.com/product/1012)
 | Ralink Wi-fi 802.11n with Antenna | :white_check_mark: | RT5370 | |
 | Tenda W311Ma Wireless N150 Mini High Gain USB Adapter | :white_check_mark: | | |
