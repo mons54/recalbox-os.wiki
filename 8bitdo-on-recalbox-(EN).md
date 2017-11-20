@@ -12,7 +12,7 @@
 | [SFC30](http://www.8bitdo.com/sfc30/)      | [2.70](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | START | Hold Select for 3 seconds | Hold Select for 3 seconds |  Hold Select for 8 seconds |
 | [NES Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.41](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | HOME | Hold Select for 3 seconds | Hold Select for 3 seconds | -- |
 | [FC30 Joystick](http://www.8bitdo.com/fc30joystick/)      | [1.42](http://support.8bitdo.com/) | :white_check_mark: | :white_check_mark: | HOME | Hold Select for 3 seconds | Hold Select for 3 seconds | -- |
-| [Zero](http://www.8bitdo.com/zero/)      | n/a | :x: | :white_check_mark: | START + R | Hold Select for 3 seconds | Hold Select for 3 seconds | Hold Select for 8 seconds |
+| [Zero](http://www.8bitdo.com/zero/)      | n/a | :x: | :white_check_mark: | START + R1 | Hold Select for 3 seconds | Hold Select for 3 seconds | Hold Select for 8 seconds |
 
 * FW = Firmware
 * min = minimum
