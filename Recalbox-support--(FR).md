@@ -30,8 +30,8 @@ Récupérer l'archive sur votre PC puis l'uploader vers un hébergeur de fichier
 ### Via recalbox-manager   
    
 Ouvrir votre navigateur internet :    
-sous windows //recalbox/help ou //ip_recalbox/help    
-Sous Mac //recalbox.local/help
+Sous Windows [http://recalbox/help](http://recalbox/help) ou [http://ip_recalbox/help](http://ip_recalbox/help)    
+Sous Mac / Linux [http://recalbox.local/help](http://recalbox.local/help)
 Un lien sera automatiquement uploadé et un lien vous sera donner.   
     
 Poste le lien dans votre sujet en cours sur le forum ou dans l'issue que vous avez ouverte.   
