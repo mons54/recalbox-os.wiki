@@ -1,6 +1,6 @@
-## Einleitung (**_recalbox_** 3.3.0b17)
+## Einleitung (**Recalbox** 4.1)
 
-Diese Seite ist Neulingen gewidmet, um ihnen den Einstieg für das Spielen von Arcade – Games auf der **_recalbox_** zu erleichtern.
+Diese Seite ist Neulingen gewidmet, um ihnen den Einstieg für das Spielen von Arcade – Games auf der Recalbox zu erleichtern.
 
 Arcade war lange Zeit das Komplizierteste in der Welt der Emulation aufgrund der sehr eigenen Arbeitsweise: Arcade – Maschinen benutzen nicht alle dieselbe Hardware. Darum müssen alle Spiele unabhängig voneinander emuliert werden.
 Stell dir vor du willst fünf verschiedene Arcade – Games spielen. Du müsstest dazu fünf verschiedene Hardware – Emulatoren benutzen, wobei für das Spielen von fünf verschiedenen SNES – Games lediglich ein einziger SNES – Emulator benötigt wird.
@@ -11,7 +11,7 @@ Genau aus diesem Grund wurde MAME entwickelt: MAME ist eine Art Meta – Emulato
 
 ### Allgemeine MAME Grundsätze
 
-Es gibt lediglich zwei Hauptgrundsätze die man wissen muss um ein gutes Verständnis für die Benutzung von MAME auf der **_recalbox_** zu haben: _ROM – Sets_ und _BIOS / Treiber_ – Dateien.
+Es gibt lediglich zwei Hauptgrundsätze die man wissen muss um ein gutes Verständnis für die Benutzung von MAME auf der Recalbox zu haben: _ROM – Sets_ und _BIOS / Treiber_ – Dateien.
 
 ### ROM - Sets
 
@@ -32,9 +32,9 @@ Hast du verschiedene Unterordner für die Spiele erstellt (z.B. nach Genre oder 
 Wo sind diese BIOS/Treiber–Dateien zu finden? Das ist sehr einfach: Sie sind alle im ROM-Set inbegriffen.
 Falls nun ein Spiel nicht startet oder sofort wieder zum EmulationStation Bildschirm zurückkehrt, ist es möglich, dass einfach die BIOS/Treiber–Datei fehlt. Einfach die zum Spiel zugehörige Datei suchen und in den entsprechenden Ordner kopieren.
 
-## Arcade – Emulation auf der **_recalbox_**
+## Arcade – Emulation auf der Recalbox
 
-Wie die [[Fortgeschrittene Arcade auf der recalbox|Fortgeschrittene-Arcade-auf-der-recalbox-(DE)]] Wikiseite für **_recalbox_** erklärt, sind verschiedene Arcade – Emulatoren im **_recalboxOS_** inbegriffen.
+Wie die [[Fortgeschrittene Arcade auf der recalbox|Fortgeschrittene-Arcade-auf-der-recalbox-(DE)]] Wikiseite für Recalbox erklärt, sind verschiedene Arcade – Emulatoren im **_recalboxOS_** inbegriffen.
 Bereits zwei von ihnen reicht, um die Mehrheit aller Arcade – Spiele auf dem Raspberry Pi zu benutzen.
 Diese zwei Systeme sind:
 
@@ -44,21 +44,21 @@ Diese zwei Systeme sind:
 
 * FBA_libretro
   * FBA ist eine Art von alternativer Version von MAME (Es werden weniger Arcade–Maschinen emuliert), verfolgt jedoch exakt die gleichen Grundsätze welche bereits erwähnt wurden.
-  * _MAME/ROM–Set Version:_ 0.175 (Aktuelle FBA-Version in ***recalbox***: 0.2.97.38)
-  * _Ordner für die ROMs:_ fba_libretro
+  * MAME/ROM–Set Version: FBA 0.2.97.39 das entspricht Mame 0.175
+  * Ordner für die ROMs: fba_libretro
 
-Gewisse Spiele auf der **_recalbox_** funktionieren nur mit MAME, andere wiederum nur mit FBA_libretro.
+Gewisse Spiele funktionieren nur mit MAME, andere wiederum nur mit FBA_libretro.
 
 Benutze als Richtlinie bitte das [BestArcade4Recalbox] (https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) Dokument, um den richtigen Emulator für jedes Spiel zu erhalten.
 
-## Lass uns **_recalbox_** konfigurieren
+## Lass uns Recalbox konfigurieren
 Lade dir zuerst die ganzen ROM–Sets für beide Emulatoren herunter: ROM–Set 0.78 für MAME und ROM–Set 0.175 für FBA_libretro.  
 Falls du die benötigten Versionen der ROM – Sets nicht finden kannst, so kannst du eine höhere (neuere) Version herunterladen und mit der folgenden Anleitung “bereinigen”: https://github.com/recalbox/recalbox-os/wiki/Pr%C3%BCfen-von-ROM-Versionen-mit-clrmamepro-%28DE%29   
 
 Du kannst auch alle Spiele einzeln herunterladen, da ganze ROM – Sets ziemlich gross sind. Jedoch ist es nicht einfach einzelne Spiele zu finden und sicher sein, dass diese auch in der richtigen Version sind.
 Deshalb die Empfehlung nur ganze ROM–Sets herunterzuladen um Kopfschmerzen zu vermeiden.   
 
-Nun bist du nur noch wenige Schritte davon entfernt, hervorragende Arcade–Games auf deiner **_recalbox_** zu spielen.
+Nun bist du nur noch wenige Schritte davon entfernt, hervorragende Arcade–Games auf deiner Recalbox zu spielen.
 
 ### Kopieren von BIOS/Treibern
 Zuerst müssen wir noch die BIOS/Treiber–Dateinen von den ROM–Sets kopieren. Im Gegensatz zu anderen Systemen dürfen diese nicht in den BIOS–Ordner kopiert werden sondern in den ROM–Ordner in dem auch die Spiele selber liegen.
@@ -67,7 +67,7 @@ Zuerst müssen wir noch die BIOS/Treiber–Dateinen von den ROM–Sets kopieren.
    
 _acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.zip, megatech.zip, neogeo.zip, nss.zip, pgm.zip, playch10.zip, skns.zip, stvbios.zip, taitofx1.zip, tps.zip_
 
-* In deinem FBA_libretro 0.175–Set findest du die folgenden BIOS/Treiber–Dateien. Kopiere sie in den FBA_libretro ROM – Ordner. Es kann sein, dass du nur die zwei folgenden benötigst:   
+* In deinem FBA_libretro 0.175–Set (0.2.97.39) findest du die folgenden BIOS/Treiber–Dateien. Kopiere sie in den FBA_libretro ROM – Ordner. Es kann sein, dass du nur die zwei folgenden benötigst:   
    
 _neogeo.zip_ and _pgm.zip_
 
@@ -83,6 +83,5 @@ _neogeo.zip_ and _pgm.zip_
 ## Weitere Tipps
 
 * Wenn du die BIOS–Dateien in EmultationStation verbergen willst, bearbeite die Metadaten davon im Menü (Select). 
-(Dies funktioniert im Moment leider nicht mehr in der Version 4.0.0: Benenne die BIOS – Dateien mit einer .ZIP–Endung (In Grossbuchstaben) und entferne die Benutzung von .ZIP–Dateien für die betroffenen Arcade – Systeme in es_system.cfg.
 * Erinnerung: Wenn du Unterordner in deinen ROM – Ordner benutzen willst, kopiere die BIOS/Treiber – Dateien in jeden Unterordner und verschiebe dein Spiel dann ebenfalls in den Unterordner.
 * Weitere Infos gibt es hier: [[Fortgeschrittene Arcade auf der recalbox | Fortgeschrittene-Arcade-auf-der-recalbox-(DE)]]
