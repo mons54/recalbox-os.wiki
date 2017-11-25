@@ -161,47 +161,47 @@ This is a project led by several members of the community to share all the perip
 | Ultra Slim Rii | :x: | 4.0.5 | 
 
 ### Bluetooth Dongle
-| Device | Status | Last tested version | Comment
-| :--------------: | :--------------: | :--------------: | :--------------: |
-| Asus USB-BT400 Bluetooth 4.0 | :white_check_mark: |  | Only works after a lot of messing around with Broadcom firmware - doesn't work 'out of the box'. |
-| AZiO BTD-V401 Bluetooth 4.0 | :white_check_mark: | | 
-| AZiO BTD-V201 USB 2.0 Micro Bluetooth Adapter | :white_check_mark: | | 
-| BCM2046B1 | :white_check_mark: | | 
-| Belkin Mini Bluetooth v4.0 Adapter | :white_check_mark: | | 
-| BigTec BIG121 | :x: | | 
-| Billionton USBBT02-B-DX | :white_check_mark: | | 
-| Cambridge Silicon Radio ‪Bluetooth | :white_check_mark: |v4.0.0 - rpi2B| 
-| CLiPtec USB Bluetooth Dongle Ver. 4.0 + EDR RZB939 | :white_check_mark: | | 
-| CSL - V4.0 USB nano Adaptateur Bluetooth avec DEL Class 4.0 | :white_check_mark: | | 
-| CSR Ltd Bluetooth Dongle (HCI mode) | :x: | | 
-| D-Link DBT-122 Dongle Bluetooth 1.2 | :white_check_mark: | | 
-| Digitus Adapter tiny USB Bluetooth V 4.0 | :white_check_mark: | |
-| Dongle Bluegiga Technologies BLED112-V1 4.0 0dBm | :x: | | 
-| EMTEC USB Bluetooth dongle 100m | :white_check_mark: | | 
-| Energy Sistem 1550T | :white_check_mark: | | 
-| Essentiel B Micro dongle bluetooth 2.0 | :x: | | 
-| ESSENTIEL B Bluetooth  USB Bluetooth 4.0 | :white_check_mark: | | 
-| Generic Bluetooth 4.0 dongle / adapter. USB 2.0 | :white_check_mark: | | [lien sur amazon.fr](http://www.amazon.fr/gp/product/B00PXYH3J4?psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00)
-| ieGeek® Mini USB Bluetooth CSR V4.0 Dongle Dual Mode | :white_check_mark: | | 
-| IOGEAR Bluetooth 4.0 USB Micro Adapter (GBU521) | :white_check_mark: | | 
-| Inateck (BTA-BC4B6) Bluetooth 4.0+EDR | :white_check_mark: | | 
-| Inateck USB Bluetooth 4.0 (B00N2E3ZHG) | :white_check_mark: | | 
-| IT Works (DONGLE BT-150) USB Bluetooth 4.0 | :white_check_mark: | | 
-| Lindy 52213 Dongle USB 3.0 WiFi Bluetooth | :white_check_mark: | | 
-| LogiLink BT0006A | :x: | | 
-| Logilink BT0007A | :white_check_mark: | | _Warning, with official PS3 DS3 sixaxis controllers, the bluetooth capture distance seems to be small_
-| Nano USB to Bluetooth Dongle V2.0 (dynamode) | :x: | | 
-| ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) | :white_check_mark: | |
-| ORICO BTA-403 USB Bluetooth 4.0 | :white_check_mark: | raspberry pi 3 | Tested with ps3 controller cechzc2ua1
-| Plugable Technologies USB-BT4LE | :white_check_mark: | | 
-| Sitecom CN-512 v1 001 | :white_check_mark: | | 
-| Sitecom CN-516 | :white_check_mark: | raspberry pi 3. V 4.0.2| Tested with 8bitdo zero controller. 
-| SoundBot SB340 | :white_check_mark: | | 
-| Trendnet TBW-102UB | :white_check_mark: | | 
-| Trendnet TBW-107UB | :white_check_mark: | 4.0.0-beta4 | latency problem detected 
-| Trust Ultra Small Bluetooth 2 USB Adapter 10m BT-2400p (15542) | :white_check_mark: | 4.0.0-beta | 
-| Trust nano Bluetooth universal 4.0 Adapter | :white_check_mark: | | 
-| VIVANCO USB Bluetooth Dongle v4.0 (30447) | :white_check_mark: | |
+| Device | Status | Linux Kernel | Last tested version | Comment
+| :--------------: | :--------------:| :--------------: | :--------------: | :--------------: |
+| Asus USB-BT400 Bluetooth 4.0 | :white_check_mark: | |  | Only works after a lot of messing around with Broadcom firmware - doesn't work 'out of the box'. |
+| AZiO BTD-V401 Bluetooth 4.0 | :white_check_mark: | |  | 
+| AZiO BTD-V201 USB 2.0 Micro Bluetooth Adapter | :white_check_mark: | |  | 
+| BCM2046B1 | :white_check_mark: | |  | 
+| Belkin Mini Bluetooth v4.0 Adapter | :white_check_mark: | 4.0+ |  | Doesn't work on XU4 Recalbox at the moment because of the 3.10 Kernel
+| BigTec BIG121 | :x: | |  | 
+| Billionton USBBT02-B-DX | :white_check_mark: | |  | 
+| Cambridge Silicon Radio ‪Bluetooth | :white_check_mark: | 3.0+ | v4.0.0 - rpi2B| 
+| CLiPtec USB Bluetooth Dongle Ver. 4.0 + EDR RZB939 | :white_check_mark:| |  | 
+| CSL - V4.0 USB nano Adaptateur Bluetooth avec DEL Class 4.0 | :white_check_mark: | |  | 
+| CSR Ltd Bluetooth Dongle (HCI mode) | :x: | |  | 
+| D-Link DBT-122 Dongle Bluetooth 1.2 | :white_check_mark: | |  | 
+| Digitus Adapter tiny USB Bluetooth V 4.0 | :white_check_mark: | |  |
+| Dongle Bluegiga Technologies BLED112-V1 4.0 0dBm | :x: | |  | 
+| EMTEC USB Bluetooth dongle 100m | :white_check_mark: | |  | 
+| Energy Sistem 1550T | :white_check_mark: | |  | 
+| Essentiel B Micro dongle bluetooth 2.0 | :x: | |  | 
+| ESSENTIEL B Bluetooth  USB Bluetooth 4.0 | :white_check_mark: | |  | 
+| Generic Bluetooth 4.0 dongle / adapter. USB 2.0 | :white_check_mark: | |  | [lien sur amazon.fr](http://www.amazon.fr/gp/product/B00PXYH3J4?psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00)
+| ieGeek® Mini USB Bluetooth CSR V4.0 Dongle Dual Mode | :white_check_mark: | |  | 
+| IOGEAR Bluetooth 4.0 USB Micro Adapter (GBU521) | :white_check_mark: | |  | 
+| Inateck (BTA-BC4B6) Bluetooth 4.0+EDR | :white_check_mark: | |  | 
+| Inateck USB Bluetooth 4.0 (B00N2E3ZHG) | :white_check_mark: | |  | 
+| IT Works (DONGLE BT-150) USB Bluetooth 4.0 | :white_check_mark: | |  | 
+| Lindy 52213 Dongle USB 3.0 WiFi Bluetooth | :white_check_mark: | |  | 
+| LogiLink BT0006A | :x: | |  | 
+| Logilink BT0007A | :white_check_mark: | |  | _Warning, with official PS3 DS3 sixaxis controllers, the bluetooth capture distance seems to be small_
+| Nano USB to Bluetooth Dongle V2.0 (dynamode) | :x: | |  | 
+| ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) | :white_check_mark: | |  |
+| ORICO BTA-403 USB Bluetooth 4.0 | :white_check_mark: | |  raspberry pi 3 | Tested with ps3 controller cechzc2ua1
+| Plugable Technologies USB-BT4LE | :white_check_mark: | |  | 
+| Sitecom CN-512 v1 001 | :white_check_mark: | |  | 
+| Sitecom CN-516 | :white_check_mark: | |  raspberry pi 3. V 4.0.2| Tested with 8bitdo zero controller. 
+| SoundBot SB340 | :white_check_mark: | |  | 
+| Trendnet TBW-102UB | :white_check_mark: | |  | 
+| Trendnet TBW-107UB | :white_check_mark: | |  4.0.0-beta4 | latency problem detected 
+| Trust Ultra Small Bluetooth 2 USB Adapter 10m BT-2400p (15542) | :white_check_mark: | |  4.0.0-beta | 
+| Trust nano Bluetooth universal 4.0 Adapter | :white_check_mark: | |  | 
+| VIVANCO USB Bluetooth Dongle v4.0 (30447) | :white_check_mark: | |  |
 
 
 ### Wifi Dongle
