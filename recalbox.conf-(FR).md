@@ -24,6 +24,7 @@ Le **;** au début d'une ligne, signifie que celle-ci est désactivée. Retirez 
   - définir la gestion des raccourcis spéciaux en jeu
   - cacher kodi dans emulationstation
   - lancer kodi au démarrage du système
+  - définir le mode vidéo de kodi
   - attribuer le bouton X au démarrage de kodi
   - définir le délai réseau de kodi
 - **B - Réseau**
@@ -302,6 +303,10 @@ kodi.enabled=1
 kodi.atstartup=0
 ## set x button shortcut (0,1)
 kodi.xbutton=1
+
+## Allow a specific resolution for Kodi only from the command : tvservice -m [MODE]
+## By default is using the default resolution of your screen
+kodi.videomode=default
 
 ## Kodi can wait for a network component before starting
 ## waithost is the ip or hostname that must answer to a ping to validate the availability
