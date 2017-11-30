@@ -193,6 +193,7 @@ This is a project led by several members of the community to share all the perip
 | Nano USB to Bluetooth Dongle V2.0 (dynamode) | :x: | |  | 
 | ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) | :white_check_mark: | |  |
 | ORICO BTA-403 USB Bluetooth 4.0 | :white_check_mark: | |  raspberry pi 3 | Tested with ps3 controller cechzc2ua1
+| PANRICH PBT06H | :white_check_mark: |  | |
 | Plugable Technologies USB-BT4LE | :white_check_mark: | |  | 
 | Sitecom CN-512 v1 001 | :white_check_mark: | |  | 
 | Sitecom CN-516 | :white_check_mark: | |  raspberry pi 3. V 4.0.2| Tested with 8bitdo zero controller. 
@@ -220,7 +221,6 @@ This is a project led by several members of the community to share all the perip
 | Netgear WIFI USB N300 Nano WNA3100M | :white_check_mark: | | |
 | Netis WF2122 USB WiFi 11n 300M 2 antenas 5dB | :white_check_mark: | | v4.1 | [amazon.fr](https://www.amazon.fr/NETIS-Netis-WF2122-antennes-socle/dp/B00ZIJOEQY/ref=sr_1_1?ie=UTF8&qid=1511089924&sr=8-1&keywords=netis+wf2122&dpID=41jUfpVdx4L&preST=_SY300_QL70_&dpSrc=srch)
 | Ourlink | :white_check_mark: | RTl8192cu | | [adafruit](http://www.adafruit.com/product/1012)
-| PANRICH PBT06H | :white_check_mark: |  | |
 | Ralink Wi-fi 802.11n with Antenna | :white_check_mark: | RT5370 | |
 | Tenda W311Ma Wireless N150 Mini High Gain USB Adapter | :white_check_mark: | | |
 | TP-LINK TL-WN822N 300Mbps High Gain Wireless USB Adapter | :white_check_mark: | | v4.0.0-dev |
