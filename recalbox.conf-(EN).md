@@ -3,10 +3,14 @@
 The recalbox has an advanced configuration tool named `recalbox.conf` that allows you to modify some options not available in emulationstation.  
 
 You can edit the file by either : 
+- The simplest way is via the webmanager. The webmanager can be reached as follows:     
+Windows: `http://recalbox/` or enter the IP address.    
+Linux/Mac: `http://recalbox.local/` or enter the IP address.     
+Now go on the left side to `recalbox.conf`      
 - Use the network shared folders on the recalbox. The file is available in a directory named **`system`** that contains **`recalbox.conf`**
 - You can [[connect as root|Root-access-on-terminal-(EN)]] and edit the file on the system at `/recalbox/share/system/recalbox.conf`  
 
-**For Windows users** : You must use a real text editor software program, like **NotePad++**. The default windows text editor inserts bad characters in the file. 
+**For Windows users** : If you dont use the option via the webmanager, you must use a real text editor software program, like **NotePad++**. The default windows text editor inserts bad characters in the file. 
 
 The **;** at line start means the line is disabled. Remove the **;** to enable the line.
 
