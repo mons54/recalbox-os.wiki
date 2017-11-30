@@ -2,7 +2,11 @@
 
 Deine Recalbox verfügt über ein fortgeschrittenes Konfigurationswerkzeug namens `recalbox.conf`, mit dem Du einige Optionen, die in EmulationStation nicht verfügbar sind, ändern kannst.
 
-Du kannst diese Datei bearbeiten, indem Du eine der beiden Möglichkeiten nutzt: 
+Du kannst diese Datei bearbeiten, indem Du eine der unten angegebenen Möglichkeiten nutzt: 
+- Die einfachste Methode ist über den Webmanager. Den Webmanager erreicht man wie folgt:     
+Windows Nutzer: `http://recalbox/` oder die IP Adresse eingeben.     
+Linux/Mac Nutzer: `http://recalbox.local/` oder die IP Adresse eingeben.        
+Anschließend auf recalbox.conf drücken.      
 - Benutze die im Netzwerk freigegebenen Ordner von Recalbox. Die Datei befindet sich im Verzeichnis **`system`** dieses beinhaltet **`recalbox.conf`**
 - Du kannst Dich [[als root Benutzer verbinden|Root-access-on-terminal-(DE)]] und die Datei im System in `/recalbox/share/system/recalbox.conf` bearbeiten
 
