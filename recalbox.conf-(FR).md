@@ -3,10 +3,14 @@
 Recalbox possède un outil de configuration avancée nommé `recalbox.conf`qui vous permet de modifier des options qui ne sont pas disponibles dans emulationstation.
 
 Pour l'éditer vous pouvez utiliser soit : 
+- le moyen le plus simple est d'utiliser le webmanager. Ce dernier est accessible via :  
+Windows: `http://recalbox/` ou saisissez votre adresse IP.   
+Linux/Mac: `http://recalbox.local/` ou saisissez votre adresse IP.   
+Dans le menu du gauche, allez maintenant dans `recalbox.conf`   
 - Les dossiers de recalbox partagés sur le réseau local. Le fichier **`recalbox.conf`** est disponible dans le répertoire nommé **`system`**.
 - Un [[accès root|accès-root-sur-Terminal--(FR)]] et éditer le fichier présent dans le système à l'emplacement `/recalbox/share/system/recalbox.conf`.
 
-**Pour les utilisateurs de Windows** : Vous devez utiliser un vrai éditeur de texte, comme **NotePad++**. L'éditeur de texte présent par défaut dans Windows insert de mauvais caractères dans le fichier, le rendant illisible par le système.
+**Pour les utilisateurs de Windows** : Si vous n'utilisez pas l'option via le webmanager, vous devez utiliser un vrai éditeur de texte, comme **NotePad++**. L'éditeur de texte présent par défaut dans Windows insert de mauvais caractères dans le fichier, le rendant illisible par le système.
 
 Le **;** au début d'une ligne, signifie que celle-ci est désactivée. Retirez le **;** pour activer l'option associée à la ligne.
 
