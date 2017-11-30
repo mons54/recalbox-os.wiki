@@ -25,6 +25,7 @@ The **;** at line start means the line is disabled. Remove the **;** to enable t
   - hide kodi in emulationstation
   - start kodi on system startup
   - avoid x button to start kodi
+  - set kodi video mode
   - set kodi network delay
 - **B - Network**
   - set hostname
@@ -303,6 +304,10 @@ kodi.enabled=1
 kodi.atstartup=0
 ## set x button shortcut (0,1)
 kodi.xbutton=1
+
+## Allow a specific resolution for Kodi only from the command : tvservice -m [MODE]
+## By default is using the default resolution of your screen
+kodi.videomode=default
 
 ## Kodi can wait for a network component before starting
 ## waithost is the ip or hostname that must answer to a ping to validate the availability
