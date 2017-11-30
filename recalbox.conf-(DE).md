@@ -10,7 +10,7 @@ Anschließend auf recalbox.conf drücken.
 - Benutze die im Netzwerk freigegebenen Ordner von Recalbox. Die Datei befindet sich im Verzeichnis **`system`** dieses beinhaltet **`recalbox.conf`**
 - Du kannst Dich [[als root Benutzer verbinden|Root-access-on-terminal-(DE)]] und die Datei im System in `/recalbox/share/system/recalbox.conf` bearbeiten
 
-**Windows Benutzer** : Du musst eine richtiges Textbearbeitungs-Programm benutzen, wie z.B. **NotePad++**. Der Standard Windows Text Editor würde ungültige Zeichen in die Datei einfügen. 
+**Windows Benutzer** : Falls du nicht über den Webmanager gehst, musst du ein richtiges Textbearbeitungs-Programm benutzen, wie z.B. **NotePad++**. Der Standard Windows Text Editor würde ungültige Zeichen in die Datei einfügen. 
 
 Das **;** bei Zeilenbeginn bedeutet, dass diese Zeile deaktiviert ist. Lösche **;** um die Zeile zu aktivieren.
 
