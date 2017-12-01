@@ -18,7 +18,7 @@ system.rpi.gpio=enable
 ```
 
 2. Edit `/recalbox/share/system/configs/retroarch/retroarchcustom.cfg` and add this line:
-`network_cmd_enable = "true"`
+`network_cmd_enable = true`
 
 3. Configure `/recalbox/share/system/configs/rpi-gpio.ini` (see available commands below)
 
