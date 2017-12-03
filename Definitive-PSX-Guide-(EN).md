@@ -9,7 +9,7 @@ Advantages:
 
 Disadvantages:
 * The .sbi files can not be used in multi-disk games.
-* Can not change to a patched disk (with LibCrypt protection fix).
+* Can not swap to a patched disk (with LibCrypt protection fix).
 * It takes time to change all multi-disk games to eboot.pbp.
 
 ## PCSX-reARMed mode
