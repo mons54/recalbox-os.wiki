@@ -28,7 +28,8 @@ Therefore, games with LibCrypt protection and multi-disk are a pain in this two 
 
 ## Definitive mode
 For this mode it is necessary to add the .m3u extension to the PSX part in "/recalbox/share_init/system/.emulationstation/es_systems.cfg" (please developers, add this in the next version, thanks). For this, you can use a virtual machine with Ubuntu (for example) and connect the sd to modify the file. The modified line would look something like this:
-<extension>.m3u .img .IMG .pbp .PBP .bin .BIN .cue .CUE .iso .ISO</extension>
+
+`<extension>.m3u .img .IMG .pbp .PBP .bin .BIN .cue .CUE .iso .ISO</extension>`
 
 Once this is done, you only need to create an .m3u file for each multi-disk game. This file will contain the names of the .cue files. For example:
 
