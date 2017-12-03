@@ -36,7 +36,9 @@ Once this is done, you only need to create an .m3u file for each multi-disk game
 ![m3u](https://i.imgur.com/Is91Q27.png)
 
 The final aspect would be this:
+
 ![psx folder](https://i.imgur.com/2kdtwoz.png)
+
 As you can see, there are .cue/.bin/.sbi per disk and a .m3u per multi-disk game.
 
 Advantages:
@@ -56,11 +58,22 @@ Disadvantages:
 * Example: Disk eject toggle (right-analog up), Disk next (right-analog right) and Disk prev (right-analog left).
 * Now in game you can press Hotkey+"key" to eject disk, swap disk and insert disk (and reset game if it's necessary).
 
+# Multi-track games
+Some games have several tracks per disk. This means that the .cue file need several entries (one per track).
+
+Multi-track .cue example:
+
+![Multi track cue](https://i.imgur.com/beUnV7Q.png)
+
+The final aspect would be this:
+
+![Multi-track game](https://i.imgur.com/CGpKEUb.png)
+
 # Glossary
 * .ape: compressed file for .wav file.
 * .bin: game data and music tracks.
 * .ccd/.img/.sub: CloneCD files. You have to transform in .cue/.bin (with IsoBuster for example).
-* .cue: file where the disc tracks are defined. One per .bin.
+* .cue: file where the disc tracks are defined. One per data .bin.
 * .ecm: compressed file for .bin file.
 * .pbp: PSP file for PSX games.
 * .ppf: patch file for games with LibCrypt protection.
