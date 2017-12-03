@@ -6,6 +6,7 @@ Package all the disks in a single file eboot.pbp. You can change disc from the R
 
 Advantages:
 * Controller shortcuts can be used to swap disk.
+
 Disadvantages:
 * The .sbi files can not be used in multi-disk games.
 * Can not change to a patched disk (with LibCrypt protection fix).
@@ -16,6 +17,7 @@ The following disk is searched from the Retroarch menu.
 
 Advantages:
 * Your games are in .bin/.cue format.
+
 Disadvantages:
 * This does not work currently.
 * It's ugly and slow.
@@ -40,6 +42,7 @@ Advantages:
 * Your games are in .bin/.cue format.
 * Controller shortcuts can be used to swap disk.
 * The .sbi files can be used.
+
 Disadvantages:
 * You have to change es_systems.cfg file (only once).
 * You have to hide the .cue files in Recalbox menu.
