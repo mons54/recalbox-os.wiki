@@ -6,6 +6,7 @@ Package all the disks in a single file eboot.pbp. You can change disc on the Ret
 
 Advantages:
 * Controller shortcuts can be used to swap disk.
+* There is a save file for all disks.
 
 Disadvantages:
 * The .sbi files can not be used in multi-disk games.
@@ -45,6 +46,7 @@ Advantages:
 * Your games are in .bin/.cue format.
 * Controller shortcuts can be used to swap disk.
 * The .sbi files can be used.
+* There is a save file for all disks.
 
 Disadvantages:
 * You have to change es_systems.cfg file (only once).
