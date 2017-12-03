@@ -64,9 +64,9 @@ Disadvantages:
 * .wav: music track file. You have to rename to .bin.
 
 # Interesting links
-[ECM-APE Guide](https://www.epforums.org/showthread.php?57757-ECM-And-APE-Guide)
-[PSX game list](https://psxdatacenter.com/pal_list.html)
-[.sbi files](http://psxdatacenter.com/sbifiles.html)
-[.cue maker](http://nielsbuus.dk/pg/psx_cue_maker/)
+* [ECM-APE Guide](https://www.epforums.org/showthread.php?57757-ECM-And-APE-Guide)
+* [PSX game list](https://psxdatacenter.com/pal_list.html)
+* [.sbi files](http://psxdatacenter.com/sbifiles.html)
+* [.cue maker](http://nielsbuus.dk/pg/psx_cue_maker/)
 
 To be continued...
