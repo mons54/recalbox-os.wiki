@@ -2,7 +2,7 @@
 First of all we will see the different possibilities offered by Recalbox to swap disks.
 
 ## PSP mode
-Package all the disks in a single file eboot.pbp. You can change disc from the Retroarch menu.
+Package all the disks in a single file eboot.pbp. You can change disc on the Retroarch menu.
 
 Advantages:
 * Controller shortcuts can be used to swap disk.
@@ -13,7 +13,7 @@ Disadvantages:
 * It takes time to change all multi-disk games to eboot.pbp.
 
 ## PCSX-reARMed mode
-The following disk is searched from the Retroarch menu.
+The following disk is searched on the Retroarch menu through file system.
 
 Advantages:
 * Your games are in .bin/.cue format.
@@ -27,7 +27,7 @@ Disadvantages:
 Therefore, games with LibCrypt protection and multi-disk are a pain in this two modes.
 
 ## Definitive mode
-For this mode it is necessary to add the .m3u extension to the PSX part in "/recalbox/share_init/system/.emulationstation/es_systems.cfg" (please developers, add this in the next version, thanks). For this, you can use a virtual machine with Ubuntu (for example) and connect the sd to modify the file. The modified line would look something like this:
+For this mode it is necessary to add the .m3u extension to the PSX part in "/recalbox/share_init/system/.emulationstation/es_systems.cfg" (developers please, add this in the next version, thanks). For this, you can use a virtual machine with Ubuntu (for example) and plug the sd to modify the file. The modified line would look something like this:
 
 `<extension>.m3u .img .IMG .pbp .PBP .bin .BIN .cue .CUE .iso .ISO</extension>`
 
