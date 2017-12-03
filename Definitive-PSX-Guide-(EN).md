@@ -37,7 +37,7 @@ Once this is done, you only need to create an .m3u file for each multi-disk game
 
 The final aspect would be this:
 
-![psx folder](https://i.imgur.com/2kdtwoz.png)
+![psx folder](https://i.imgur.com/QlMnJAm.png)
 
 As you can see, there are .cue/.bin/.sbi per disk and a .m3u per multi-disk game.
 
