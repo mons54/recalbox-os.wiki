@@ -38,6 +38,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Create custom config and inputs for emulators|How-to-use-custom-config-for-emulators-(EN)]]
 - [[How to use DOSBox to emulate DOS games|How-to-use-DOSBox-to-emulate-DOS-games]]
 - [[Retroarch : Setup overlays (4.1)|Retroarch-setup-overlays-(EN)]]
+- [[PSX : Definitive PSX Guide|Definitive-PSX-Guide-(EN)]]
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
