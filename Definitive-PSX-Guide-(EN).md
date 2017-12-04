@@ -71,6 +71,10 @@ The final aspect would be this:
 
 ![Multi-track game](https://i.imgur.com/CGpKEUb.png)
 
+# FAQ
+## What do I do with .ecm and .ape files?
+You have to unzip them. See this [guide](https://www.epforums.org/showthread.php?57757-ECM-And-APE-Guide).
+
 # Glossary
 * .ape: compressed file for .wav file.
 * .bin: game data and music tracks.
