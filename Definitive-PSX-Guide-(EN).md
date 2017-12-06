@@ -74,6 +74,8 @@ The final aspect would be this:
 # FAQ
 ## What do I do with .ecm and .ape files?
 You have to unzip them. See this [guide](https://www.epforums.org/showthread.php?57757-ECM-And-APE-Guide).
+## How do I enable the Dualshock (analogs)?
+In game, go to RetroArch menu (Hotkey+A) and in Quick menu go to Options. There select _analog_ in **Pad 1 Type** option (the same for every pad you want). If Ape Escape menu doesn't work, check the .sbi file.
 
 # Glossary
 * .ape: compressed file for .wav file.
@@ -83,7 +85,7 @@ You have to unzip them. See this [guide](https://www.epforums.org/showthread.php
 * .ecm: compressed file for .bin file.
 * .pbp: PSP file for PSX games.
 * .ppf: patch file for games with LibCrypt protection.
-* .sbi: file that contains the protection information and that are needed to run protected games in emulators.
+* .sbi: file that contains the protection information and that are needed to run protected games in emulators. They must have the same name that .cue file.
 * .wav: music track file. You have to rename to .bin.
 
 # Interesting links
