@@ -23,6 +23,7 @@ This is a project led by several members of the community to share all the perip
 | SanDisk Extreme Plus microSDHC | :white_check_mark: |   
 | SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: | 
 | SanDisk Ultra MicroSDXC 200GB (UHS-I Grade 1 Class 10) | :white_check_mark: | Recalbox 4.0.2/RPi 3B | 178GB free for ROMs
+| SanDisk Ultra MicroSDHC 32GB UHS-I | :white_check_mark: | Recalbox 4.1.0/RPi 3B | 27.1GB free for ROMs
 | SanDisk Ultra Plus 64GB UHS-1 Class 10 | :white_check_mark: |    
 | SanDisk Ultra Series class 10 | :white_check_mark: |     
 | SanDisk Extreme Pro U3 64GB | :white_check_mark: |  
