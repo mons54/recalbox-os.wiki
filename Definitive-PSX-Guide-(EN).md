@@ -75,7 +75,7 @@ The final aspect would be this:
 ## What do I do with .ecm and .ape files?
 You have to unzip them. See this [guide](https://www.epforums.org/showthread.php?57757-ECM-And-APE-Guide).
 ## How do I enable the Dualshock (analogs)?
-In game, go to RetroArch menu (Hotkey+A) and in Quick menu go to Options. There select _analog_ in **Pad 1 Type** option (the same for every pad you want). If Ape Escape menu doesn't work, check the .sbi file.
+In game, go to RetroArch menu (Hotkey+A) and in Quick menu go to Options. There select _analog_ in **Pad 1 Type** option (the same for every pad you want). If Ape Escape (PAL version) menu doesn't work, check the .sbi file.
 
 # Glossary
 * .ape: compressed file for .wav file.
