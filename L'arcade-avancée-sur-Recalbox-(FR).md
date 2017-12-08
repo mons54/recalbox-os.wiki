@@ -4,17 +4,17 @@ Cette page est la suite de [[L'arcade facile pour Recalbox|L'arcade facile sur R
 Vous pouvez trouver ici la liste des jeux mame les plus importants et leur état de fonctionnement sur mame et fba_libretro :
 [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit#gid=131171669&vpid=A179)
 
-## Non-merged, split et merged romset
+## Type de romset : non-merged, split et merged
 
-Imaginons un jeu dont le parent ne fonctionne pas, mais un clone oui sous mame2003
+Il existe trois types de romset :
 
-* en split, faut le zip du parent et celui du clone, donc dans la liste, les 2 jeux vont apparaître, mais un seul va fonctionner
+* en split, les fichiers en communs entre parents et clones ne sont que dans le zip parent. pour utiliser un clone ilf faut donc avoir les deux roms parent et clone
 
-* en non-merged, faut juste le zip du clone, donc un seul jeu apparaît dans la liste et il est fonctionnel
+* en non-merged, tous les fichiers nécessaires pour le clone sont dans le zip de celui-ci
 
-* en merged, si MAME le gère (je ne crois pas), mais si oui, il y aura le parent et tous les clones qui vont apparaître dans la liste, mais un seul jeu fonctionnel
+* en merged, parent et clone sont fusionnés dans le même zip
 
-donc on voit bien que le plus intéressant c'est le romset non-merged
+Le plus intéressant est donc le romset non-merged
 
 ## ClrMamePro
 
@@ -97,10 +97,10 @@ _Recalbox (depuis la v3.3.0-b15)_
 * Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat](https://raw.githubusercontent.com/recalbox/recalbox-buildroot/rb-4.0.X/board/recalbox/fsoverlay/recalbox/share_init/roms/fba_libretro/fba_0.2.97.37.dat)
 
 _Recalbox (depuis la v4.1)_
-* Il utilise le set de rom FBA version : **FBA 0.2.97.39** qui est basé sur le set MAME 0.175
-* Vous pouvez trouver le changelog de FBA à l'emplacement suivant [fbalpha changelog](https://www.fbalpha.com/view/235/)
+* Il utilise le set de rom FBA version : **FBA 0.2.97.42** qui est basé sur le set MAME 0.187
+* Vous pouvez trouver le changelog de FBA à l'emplacement suivant [fbalpha changelog](https://www.fbalpha.com/view/238/)
 * Vous pouvez trouver la liste des jeux compatibles sur la RecalBox [/libretro/libretro-fba/blob/master/gamelist.txt](https://gitlab.com/recalbox/recalbox/blob/master/package/recalbox-romfs/recalbox-romfs-fba_libretro/roms/fba_libretro/clrmamepro/fba_libretro_gamelist.txt)
-* Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.37.dat](https://gitlab.com/recalbox/recalbox/blob/master/package/recalbox-romfs/recalbox-romfs-fba_libretro/roms/fba_libretro/clrmamepro/FB%20Alpha%20v0.2.97.39.dat)
+* Vous trouverez le fichier .dat pour vérifier les roms avec clrmamepro à l'emplacement suivant [/recalbox/recalbox-os/master/wiki/dat/fba_0.2.97.42.dat](https://gitlab.com/recalbox/recalbox/blob/master/package/recalbox-romfs/recalbox-romfs-fba_libretro/roms/fba_libretro/clrmamepro/FB%20Alpha%20v0.2.97.42.dat)
 
 
 ##### Neogeo (simulé)    
