@@ -88,7 +88,7 @@ _acpsx.zip, cpzn1.zip, cpzn2.zip, cvs.zip, decocass.zip, konamigx.zip, megaplay.
 
 * Now check the [BestArcade4Recalbox](https://docs.google.com/spreadsheets/d/1F5tBguhRxpj1AQcnDWF6AVSx4av_Gm3cDQedQB7IECk/edit?usp=sharing) document and locate which system is the best for the game you want to play :
   * if it's in the mame tab, copy the game rom file from your complete 0.78 romset to the mame roms folders
-  * if it's in the fba_libretro tab, copy the game from your complete 0.187 romset (or any other close to that) into the fba_libretro rom folders
+  * if it's in the fba_libretro tab, copy the game from your complete FBA 0.2.97.42 (mame 0.187) romset (or any other close to that) into the fba_libretro rom folders
   * if it's in the 'not found or not working' tab, well guess what ?
 
 * PLAY ! (or not)
