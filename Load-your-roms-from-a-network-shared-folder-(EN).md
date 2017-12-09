@@ -115,3 +115,24 @@ Other example, with advanced commands :
 ```
 sharenetwork_cmd1=mount -o port=2049,nolock,proto=tcp 192.168.0.1:/Documents/recalbox /recalbox/share
 ```
+
+For SMB v2 or higher add ",vers=2.0" / ",vers=2.1" etc, i.e:
+```
+sharenetwork_smb1=ROMS@192.168.0.1:recalbox/roms:username=recalbox,password=recalbox,vers=2.0
+sharenetwork_smb2=SAVES@192.168.0.1:recalbox/saves:username=recalbox,password=recalbox,vers=2.0
+```
+
+SMB Windows support:
+
+1.0: Win 2k/XP/Server 2003/Server 2003 R2
+2.0: Vista SP1/Server 2008
+2.1: Win7/Server 2008 R2
+3.0: Win8/Server 2012 (w10?)
+3.02: Win8.1/Server2012 (w10?)
+
+It's highly recommended that you remove SMB v1 support from your Windows machine:
+
+[http://www.zdnet.com/article/windows-10-tip-stop-using-the-horribly-insecure-smbv1-protocol/](http://www.zdnet.com/article/windows-10-tip-stop-using-the-horribly-insecure-smbv1-protocol/)
+[https://www.howtogeek.com/321072/how-to-disable-smbv1-and-protect-your-windows-pc-from-attack/](https://www.howtogeek.com/321072/how-to-disable-smbv1-and-protect-your-windows-pc-from-attack/)
+[https://www.spamtitan.com/blog/stop-smbv1-ransomware-attacks/](https://www.spamtitan.com/blog/stop-smbv1-ransomware-attacks/)
+[https://www.bostonhelpdesk.com/disabling-smbv1-one-defense-against-wanna-cry-ransomware/](https://www.bostonhelpdesk.com/disabling-smbv1-one-defense-against-wanna-cry-ransomware/)
