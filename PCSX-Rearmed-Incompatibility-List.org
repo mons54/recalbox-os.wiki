@@ -1,9 +1,0 @@
-* Introduction
-Cette page a pour but de référencer les jeux PSX qui posent soucis avec l'émulateur PCSX Rearmed qui est intégré à Recalbox
-
-* Liste
-
-|Jeu|Région|Jouable|Type de problème|Description du problème|Work-around|
-|Crash Bash|PAL|Oui|Graphique|Le menu pause et le menu de fin de partie sont invisibles. Il n'est donc pas possible de pouvoir sélectionner l'option voulue (rejouer, quitter, changer de niveau, ...)|Connaître / écrire l'ordre du menu|
-|Crash Team Racing|PAL|Oui|Graphique|Des problèmes d'affichage existent sur les décors des niveaux tels que "Parc Coco" ou "Stade Glissage"). Également, le menu pause (arrière plan) présente un problème d'affichage.|n/a|
-|Driver|PAL-F|Oui|Menu|L'option "réessayer" du menu quitte l'émulateur au lieu de redémarrer la mission.|Toujours revenir au menu pour redémarrer une mission.|
