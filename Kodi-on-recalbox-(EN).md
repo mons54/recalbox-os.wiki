@@ -13,6 +13,7 @@ Notes:
 * Not all features and Add-Ons are available to PI version of KODI, but most are.
 * The first time and each time you start KODI it will do some background updates or checks. This may lead to some inconsistent or delayed use of certain features. Usually just waiting a moment, will clear those up. The more addons you have the longer this may take and some may be changed in settings to not be automatic. 
 * Current Recalbox version of KODI is "Helix"
+* Check here for SMB v2+ support: [SMB v2 on KODI](https://discourse.osmc.tv/t/kodi-and-smbv1/37441/5)
 
 # OPTIONS:
 
