@@ -131,7 +131,7 @@ SMB Windows support:
 * 2.1: Win7/Server 2008 R2
 * 3.0: Win8/Server 2012
 * 3.02: Win8.1/Server 2012
-* 3.10: Win10/Server 2016
+* 3.11: Win10/Server 2016
 
 **It's highly recommended that you remove SMB v1 support from your Windows machine:**
 
