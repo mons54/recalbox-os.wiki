@@ -130,9 +130,9 @@ SMB Windows support:
 * 3.0: Win8/Server 2012 (w10?)
 * 3.02: Win8.1/Server2012 (w10?)
 
-It's highly recommended that you remove SMB v1 support from your Windows machine:
+**It's highly recommended that you remove SMB v1 support from your Windows machine:**
 
-[http://www.zdnet.com/article/windows-10-tip-stop-using-the-horribly-insecure-smbv1-protocol/](http://www.zdnet.com/article/windows-10-tip-stop-using-the-horribly-insecure-smbv1-protocol/)
-[https://www.howtogeek.com/321072/how-to-disable-smbv1-and-protect-your-windows-pc-from-attack/](https://www.howtogeek.com/321072/how-to-disable-smbv1-and-protect-your-windows-pc-from-attack/)
-[https://www.spamtitan.com/blog/stop-smbv1-ransomware-attacks/](https://www.spamtitan.com/blog/stop-smbv1-ransomware-attacks/)
-[https://www.bostonhelpdesk.com/disabling-smbv1-one-defense-against-wanna-cry-ransomware/](https://www.bostonhelpdesk.com/disabling-smbv1-one-defense-against-wanna-cry-ransomware/)
+* [http://www.zdnet.com/article/windows-10-tip-stop-using-the-horribly-insecure-smbv1-protocol/](http://www.zdnet.com/article/windows-10-tip-stop-using-the-horribly-insecure-smbv1-protocol/)
+* [https://www.howtogeek.com/321072/how-to-disable-smbv1-and-protect-your-windows-pc-from-attack/](https://www.howtogeek.com/321072/how-to-disable-smbv1-and-protect-your-windows-pc-from-attack/)
+* [https://www.spamtitan.com/blog/stop-smbv1-ransomware-attacks/](https://www.spamtitan.com/blog/stop-smbv1-ransomware-attacks/)
+* [https://www.bostonhelpdesk.com/disabling-smbv1-one-defense-against-wanna-cry-ransomware/](https://www.bostonhelpdesk.com/disabling-smbv1-one-defense-against-wanna-cry-ransomware/)
