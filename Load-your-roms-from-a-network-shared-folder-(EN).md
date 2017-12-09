@@ -116,7 +116,9 @@ Other example, with advanced commands :
 sharenetwork_cmd1=mount -o port=2049,nolock,proto=tcp 192.168.0.1:/Documents/recalbox /recalbox/share
 ```
 
-# SMB v2 or higher support: add ",vers=2.0" / ",vers=2.1" etc, i.e:
+# SMB v2 or higher support:
+
+Add ",vers=2.0" / ",vers=2.1" etc, i.e:
 ```
 sharenetwork_smb1=ROMS@192.168.0.1:recalbox/roms:username=recalbox,password=recalbox,vers=2.0
 sharenetwork_smb2=SAVES@192.168.0.1:recalbox/saves:username=recalbox,password=recalbox,vers=2.0
