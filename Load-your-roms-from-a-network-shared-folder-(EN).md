@@ -130,8 +130,8 @@ SMB Windows support:
 * 2.0: Vista SP1/Server 2008
 * 2.1: Win7/Server 2008 R2
 * 3.0: Win8/Server 2012
-* 3.0.2: Win8.1/Server 2012
-* 3.1.1: Win10/Server 2016
+* 3.02: Win8.1/Server 2012
+_* 3.11: Win10/Server 2016 (doesn't work as of RecalBox 4.1/Dec 2017)_
 
 **It's highly recommended that you remove SMB v1 support from your Windows machine:**
 
