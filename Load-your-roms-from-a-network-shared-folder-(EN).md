@@ -129,8 +129,9 @@ SMB Windows support:
 * 1.0: Win 2k/XP/Server 2003/Server 2003 R2
 * 2.0: Vista SP1/Server 2008
 * 2.1: Win7/Server 2008 R2
-* 3.0: Win8/Server 2012 (w10?)
-* 3.02: Win8.1/Server2012 (w10?)
+* 3.0: Win8/Server 2012
+* 3.02: Win8.1/Server 2012
+* 3.10: Win10/Server 2016
 
 **It's highly recommended that you remove SMB v1 support from your Windows machine:**
 
