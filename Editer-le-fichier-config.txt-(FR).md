@@ -1,4 +1,4 @@
-[Passer la partition de boot en écriture](https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-(FR))
+Tout d'abord, [passez la partition de boot en écriture](https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-(FR))
 
 Il y a deux façons de modifier le fichier config.txt:
 - **SSH**  
