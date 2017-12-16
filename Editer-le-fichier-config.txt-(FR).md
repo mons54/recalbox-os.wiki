@@ -10,4 +10,4 @@ Ensuite, appuyez sur "e" pour obtenir le menu édition, et vous pourrez effectue
 Vous pouvez changer la langue du clavier en appuyant sur "l" et "k".
 
 - **Partition**   
-[Passer la partition de boot en écriture](https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-(FR)) uniquement en version 4.0.0
+[Passer la partition de boot en écriture](https://github.com/recalbox/recalbox-os/wiki/partition-en-ecriture-(FR))
