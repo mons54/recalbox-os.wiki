@@ -2,7 +2,7 @@ Tout d'abord, [passez la partition de boot en écriture](https://github.com/reca
 
 Il y a deux façons de modifier le fichier config.txt:
 - **SSH**  
-[Se connecter avec ssh] (https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) et utiliser nano pour éditer le fichier /boot/config.txt
+[Se connecter avec ssh](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) et utiliser nano pour éditer le fichier /boot/config.txt
 
  `nano /boot/config.txt`
 
