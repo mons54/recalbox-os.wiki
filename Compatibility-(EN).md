@@ -59,7 +59,7 @@ This is a project led by several members of the community to share all the perip
 | MadCatz wireless FightPad for PlayStation 3 (with 2.4GHz RF USB dongle) | :white_check_mark: | | 
 | NGS Maverick PS3/PC | :white_check_mark: | | 
 | Official Wii Classic Controller Pro w/ Mayflash USB Converter | :white_check_mark: | | 
-| Orange Controller (Big Ben BB5033, with 2.4GHz RF USB dongle) | :white_check_mark: | v4.0.2 | [Vendor](https://boutique.orange.fr/accessoires/Manette-GAMER-de-jeu-fil), L2 and R2 don't work ! | 
+| Orange Controller (Big Ben BB5033, with 2.4GHz RF USB dongle) | :white_check_mark: | v17.11.10.2 | [Vendor](https://boutique.orange.fr/accessoires/Manette-GAMER-de-jeu-fil) | 
 | PlayStation 3 Afterglow Wireless Controller (with 2.4GHz RF USB dongle) | :white_check_mark: | | 
 | PlayStation 3 BigBen interactive BB4259 | :white_check_mark: | | 
 | PlayStation 3 BigBen interactive BB4401 | :white_check_mark: | | 
@@ -82,7 +82,7 @@ This is a project led by several members of the community to share all the perip
 | SteelSeries Free Mobile Wireless | :white_check_mark: | v4.0.0 - rpi3B | require a bluetooth dongle
 | SteelSeries Stratus | :x: |  | Bluetooth can be "paired" but is not detected afterwards
 | Subsonic Bluetooth Controller PS3 | :white_check_mark: | | (gasia driver) see [[PS3 controllers|PS3-controllers-drivers-(EN)]]
-| Thrustmaster T-Wireless | :white_check_mark: | | 
+| Thrustmaster T-Wireless | :white_check_mark: | v17.11.10.2 | 
 | VZTEC USB Double Shock Controller Game Pad Joystick VZ-GA6002 | :white_check_mark: | v4.0.0-beta3 | 
 | Wii U Pro Controller (With bluetooth dongle) | :white_check_mark: | | 
 | XBox One (USB only) | :white_check_mark:  | v4.1 | 
