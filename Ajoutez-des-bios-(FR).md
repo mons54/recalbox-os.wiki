@@ -61,7 +61,6 @@ aa95aea2563cd5ec0a0919b44cc17d47  MSX.ROM
 403cdea1cbd2bb24fae506941f8f655e  PAINTER.ROM
 279efd1eae0d358eecd4edc7d9adedf3  RS232.ROM
 
-
 - LYNX :
 fcd403db69f54290b51035d82f835e7b  lynxboot.img
 
@@ -80,6 +79,11 @@ e10c53c2f8b90bab96ead2d368858623 dc_boot.bin
    
 -Colecovision (recalbox 4.1.0)
 2c66f5911e5b42b8ebe113403548eee7 coleco.rom
+
+-Nintendo DS (Uniquement X86/X86_64) :
+df692a80a5b1bc90728bc3dfc76cd948  bios7.bin
+a392174eb3e572fed6447e956bde4b25  bios9.bin
+e45033d9b0fa6b0de071292bba7c9d13  firmware.bin
 
 ``` 
 
