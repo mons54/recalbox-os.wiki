@@ -72,6 +72,11 @@ b2a8570de2e850c5acf81cb80512d9f6  tos.img
 
 -ODYSSEY2/VIDEOPAC :
 562d5ebf9e030a40d6fabfc2f33139fd  o2rom.bin   
+
+-Nintendo DS (X86/X86_64) :
+df692a80a5b1bc90728bc3dfc76cd948  bios7.bin
+a392174eb3e572fed6447e956bde4b25  bios9.bin
+e45033d9b0fa6b0de071292bba7c9d13  firmware.bin
 ``` 
    
 NeoGeo:  
