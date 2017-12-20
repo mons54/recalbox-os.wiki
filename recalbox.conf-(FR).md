@@ -180,7 +180,7 @@ Chaque émulateur peut être configuré de manière indépendante. Utilisez le n
  * **megadrive / mastersystem / gamegear / sega32x / segacd / sg1000 :** genesisplusgx - picodrive  
  * **dreamcast :** reicast  
  * **neogeo :** imame4all - mame2003 - fba  
- * **mame :** imame4all - mame2003  
+ * **mame :** imame4all - mame2003 - mame2010   
  * **fba_libretro :** fba   
  * **ngp / ngpc :** mednafen_ngp  
  * **gw :** gw  
