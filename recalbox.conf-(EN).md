@@ -44,6 +44,7 @@ The **;** at line start means the line is disabled. Remove the **;** to enable t
   - enable / disable background music in es
 - **D - Controllers**
   - enable bluetooth controllers
+  - enable steam controllers
   - select ps3 driver
   - enable / disable controllers on gpio
   - enable / disable controllers on marqs DB9
@@ -384,6 +385,9 @@ controllers.gpio.enabled=0
 ## mk_gpio arguments, map=1 for one controller, map=1,2 for 2 (map=1,map=1,2)
 controllers.gpio.args=map=1,2
 
+# ------------ D3 - Steam Controllers ------------ #
+## Enable steam controller service
+controllers.steam.enabled=0
 
 ## DB9 Controllers
 ## Enable DB9 drivers for atari, megadrive, amiga controllers (0,1)
