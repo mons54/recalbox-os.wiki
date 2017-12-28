@@ -20,7 +20,7 @@ This is a project led by several members of the community to share all the perip
 | Samsung Evo MB-MP16DA/EU (UHS-I Grade 1 Class 10) | :x: |
 | Samsung Evo MB-MP32D (UHS-I Grade 1 Class 10) | :white_check_mark: |        
 | Samsung Evo MB-MP64DAEU (UHS-I Grade 1 Class 10) | :white_check_mark: | v3.3beta17 |  
-| Samsung Evo Select MB-ME32GA/AM (UHS-I Grade 1 Class 10) | :x: | Recalbox 17.12.02/RPi 3B |
+| Samsung Evo Select MB-ME32GA/AM (UHS-I Grade 1 Class 10) | :white_check_mark: | Recalbox 17.12.02/RPi 3B |
 | SanDisk Extreme Plus microSDHC | :white_check_mark: |   
 | SanDisk SDSQUNC MicroSDXC 128GB-GZFMA Class 10 | :white_check_mark: | 
 | SanDisk Ultra MicroSDXC 200GB (UHS-I Grade 1 Class 10) | :white_check_mark: | Recalbox 4.0.2/RPi 3B | 178GB free for ROMs
