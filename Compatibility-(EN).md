@@ -192,6 +192,7 @@ This is a project led by several members of the community to share all the perip
 | Lindy 52213 Dongle USB 3.0 WiFi Bluetooth | :white_check_mark: | |  | 
 | LogiLink BT0006A | :x: | |  | 
 | Logilink BT0007A | :white_check_mark: | |  | _Warning, with official PS3 DS3 sixaxis controllers, the bluetooth capture distance seems to be small_
+| Maxxtro Bluetooth 4.0 USB adapter micro| :white_check_mark: | |  |
 | Nano USB to Bluetooth Dongle V2.0 (dynamode) | :x: | |  | 
 | ORICO BTA-402 USB Bluetooth 4.0 Micro Adapter (Model X) | :white_check_mark: | |  |
 | ORICO BTA-403 USB Bluetooth 4.0 | :white_check_mark: | |  raspberry pi 3 | Tested with ps3 controller cechzc2ua1
