@@ -103,7 +103,7 @@ sharedevice=NETWORK
 afin d'indiquer à la Recalbox que le contenu du dossier **/recalbox/share** doit être monté depuis un partage réseau (et non depuis la carte SD)
 
 
-Il est maintenant nécessaire de spécifier les informations de connexion au NAS. Pour cela, deux options possibles :
+Il est maintenant nécessaire de spécifier, toujours dans le fichier `recalbox-boot.conf`, les informations de connexion au NAS. Pour cela, deux options possibles :
 * les commandes basiques : `sharenetwork_<nfs|smb><[0-9]>=<SHARE|ROMS|SAVES|BIOS>@<NAS>:<répertoire partagé>:<options>`
 * les commandes avancées : `sharenetwork_cmd<[0-9]>=<commande à exécuter>`
 
@@ -117,3 +117,5 @@ Autre exemple, avec les commandes avancées :
 ```
 sharenetwork_cmd1=mount -o port=2049,nolock,proto=tcp 192.168.0.1:/Documents/recalbox /recalbox/share
 ```
+
+**Attention** cela ne fonctionne pas si votre pi est connecté en wifi ! (pour le moment du moins)
