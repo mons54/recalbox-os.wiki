@@ -188,7 +188,7 @@ This is a project led by several members of the community to share all the perip
 | IOGEAR Bluetooth 4.0 USB Micro Adapter (GBU521) | :white_check_mark: | |  | 
 | Inateck (BTA-BC4B6) Bluetooth 4.0+EDR | :white_check_mark: | |  | 
 | Inateck USB Bluetooth 4.0 (B00N2E3ZHG) | :white_check_mark: | |  | 
-| Insignia USB Bluetooth Adapter NS-PCY5BMA2| :white_check_mark: | | Works on 4.1 with PS3 controller. (Found at bestbuy) | 
+| Insignia USB Bluetooth Adapter NS-PCY5BMA2| :white_check_mark: | |  | Works on 4.1 with PS3 controller. (Found at bestbuy)
 | IT Works (DONGLE BT-150) USB Bluetooth 4.0 | :white_check_mark: | |  | 
 | Lindy 52213 Dongle USB 3.0 WiFi Bluetooth | :white_check_mark: | |  | 
 | LogiLink BT0006A | :x: | |  | 
