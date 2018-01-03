@@ -6,7 +6,7 @@ Pour câbler le bouton au GPIO du Raspberry Pi, Connectez une broche au **GPIO3*
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/switch/button-wire.png)
 
 
-Enfin, vous devez actuver le support du bouton dans le [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29), en ajoutant une de ces lignes :  
+Enfin, vous devez activer le support du bouton dans le [recalbox.conf](https://github.com/recalbox/recalbox-os/wiki/recalbox.conf-%28EN%29), en ajoutant une de ces lignes :  
 - `system.power.switch=PIN56ONOFF` pour un bouton ON/OFF
 - `system.power.switch=PIN56PUSH` pour un bouton poussoir
 
