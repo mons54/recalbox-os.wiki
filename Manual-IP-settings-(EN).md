@@ -1,6 +1,8 @@
+### Recalbox 4.0
+
 In order to select a fixed ip for your recalbox, you will have to edit the file `/etc/network/interfaces`.   
   
-[Get a root access](https://github.com/digitalLumberjack/recalbox-os/wiki/Root-access-on-terminal-%28EN%29) and edit the file with :   
+[[Get a root access from Terminal | Root-access-on-terminal-(EN)]] and edit the file with :   
 `nano /etc/network/interfaces`  
 
 For a permanently solution you must edit the interfaces.base file. And before you can edit this file you must remount the file system as rw. So try this commands:  
@@ -45,3 +47,24 @@ Save the file.
 Now reload the settings with : `ifdown eth0 && ifup eth0`  
 
 THESE EDITS WILL BE OVERWRITTEN WITH EACH NEW UPDATE - You will have to repeat these tasks after each update.
+
+### Starting from Recalbox 4.1
+
+- [[Get a root access from Terminal | Root-access-on-terminal-(EN)]]
+
+- Type `connmanctl services` and note what is returned, for exemple: `*AO Wired ethernet_b827eb6462be_cable`
+
+- Then type:
+`cd`
+
+`export TERM=xterm`
+
+`nano custom.sh`
+
+```
+#!/bin/bash
+/usr/bin/connmanctl config ethernet_b827eb6462be_cable --ipv4 manual 192.168.1.181 255.255.255.0 192.168.1.1
+```
+Replace ethernet*** by the value you've got previously and the IP address you want to give.
+Then `Ctrl X` and `Y` then `Enter`
+Then type `chmod +x custom.sh` then `reboot` to restart your Recalbox.
