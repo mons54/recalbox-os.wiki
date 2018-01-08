@@ -105,7 +105,7 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Network not active before Kodi auto starts|Network not active before Kodi auto starts-(EN)]]
 - [[Blacklist RPI 3 wifi module|Blacklist-rpi3-wifi-module-(EN)]]
 - [[Emulator interactions via GPIO mapping|Emulator-interactions-via-GPIO-mapping-(EN)]]
-- [[Windows 10 Cannot access Recalbox from network share|Windows-10---Cannot-access-Recalbox-from-network-share]]
+- [[Windows 10 - cannot access Recalbox from network share|Windows-10---cannot-access-Recalbox-from-network-share]]
 
 #### Troubleshooting Information
 - [[dmesg output|Troubleshooting-dmesg-output-(EN)]]
