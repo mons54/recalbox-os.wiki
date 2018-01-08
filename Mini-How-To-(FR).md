@@ -100,6 +100,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 - [[Debugger WIFI | debug-wifi (FR)]]    
 - [[Attendre le réseau avant le démarrage de Kodi|Attendre le réseau avant le démarrage de Kodi (FR)]]
 - [[Blacklist wifi intégré du RPI 3|blacklist-wifi-rpi3-(FR)]]
+- [[Windows 10 - impossible d'accéder à Recalbox depuis le partage réseau|Windows-10---impossible-d'accéder-à-Recalbox-depuis-le-partage-réseau]]
 
 #### Informations de dépannage
 - [[Dmesg | Dépannage-dmesg-output- (FR)]]
