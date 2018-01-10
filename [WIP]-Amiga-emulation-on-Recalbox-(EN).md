@@ -36,20 +36,20 @@ WHD games
 
 WHD games are a little more tricky but it is not too complicated.
 
-##### Installation :
+### Installation :
 
 Unzip your WHDLoad game, delete the `.info` file at the same level than the folder, and copy only the folder to your roms folder (you can use subfolders if you like i.e. `/recalbox/share/roms/amiga1200/ShootEmUp)`
 
-##### Usage :
+### Usage :
 You need an `.uae` file at the same level than the folder with the same name, two solutions :
 - Create an empty one with same name as the folder
 - Use a custom one wich will allow you to tweak configuration of the emulator (see next paragraph)
 
 **By default I recommend first trying amiga1200 folder for any WHDL game, if some of them are too fast, you can try them in amiga600 folder**
 
-##### WHD games tweaking
+#### WHD games tweaking
 
-### .UAE file tweaking
+#### .UAE file tweaking
 In the uae file, you can define `;hardware`, `;controls` and `;graphics` blocks to replace the standard configuration of the emulator
 
 **Each custom configuration parts of your .uae file will only be used if it starts with the right block name : `;hardware`, `;controls` or `;graphics`**
@@ -64,7 +64,7 @@ Examples of full custom uae files for both amiga600 and amiga1200 :
 Copy the one (corresponding to the amiga model you want to use) next to your WHDLgame folder and rename it exactly like your WHDL game folder (keep the `.uae` extension)
 i.e : if your game is a folder name `Rick Dangerous` your uae file should be named `Rick Dangerous.uae` and be at the same level than the folder
 
-### Startup-sequence tweaking (for experts only)
+#### Startup-sequence tweaking (for experts only)
 Standard generated launch sequence for WHDL games is `WHDload game.slave Preload` (in `WHDL/S/Startup-Sequence`)
 
 But some few WHDL games (like History Line : 1914-1918 ) may require additionnal parameters on launch or they simply crash
@@ -86,7 +86,7 @@ Here's a little list of games requiring those extra parameters.
 
 KNOWN BUGS
 ------------
-- WHD games using several slaves can have intros shown after game itself
+- WHDL games using several slaves can have intros shown after game itself
 - For some games your keyboard will need to be configured as US in `recalbox.conf` for some games to launch. Remember,  if you use an azerty keyboard, quitting the emulator will be done through CTRL and A
 - This solution uses the amiberry emulator, which issues are here : https://github.com/midwan/amiberry/issues
 
