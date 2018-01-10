@@ -49,7 +49,7 @@ You need an `.uae` file at the same level than the folder with the same name, tw
 
 ### WHD games tweaking
 
-##### .UAE file tweaking
+#### .UAE file tweaking
 In the uae file, you can define `;hardware`, `;controls` and `;graphics` blocks to replace the standard configuration of the emulator
 
 **Each custom configuration parts of your .uae file will only be used if it starts with the right block name : `;hardware`, `;controls` or `;graphics`**
@@ -64,7 +64,7 @@ Examples of full custom uae files for both amiga600 and amiga1200 :
 Copy the one (corresponding to the amiga model you want to use) next to your WHDLgame folder and rename it exactly like your WHDL game folder (keep the `.uae` extension)
 i.e : if your game is a folder name `Rick Dangerous` your uae file should be named `Rick Dangerous.uae` and be at the same level than the folder
 
-##### Startup-sequence tweaking (for experts only)
+#### Startup-sequence tweaking (for experts only)
 Standard generated launch sequence for WHDL games is `WHDload game.slave Preload` (in `WHDL/S/Startup-Sequence`)
 
 But some few WHDL games (like History Line : 1914-1918 ) may require additionnal parameters on launch or they simply crash
