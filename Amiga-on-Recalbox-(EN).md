@@ -54,7 +54,7 @@ In the uae file, you can define `;hardware`, `;controls` and `;graphics` blocks 
 
 This can allow you to play with two joysticks for instance, use very specific hardware configuration for some games that are a little special, or define a custom resolution
 
-You can also erase eveything in the uae file and default emulator configuration will then be used
+You can also erase everything in the uae file and default emulator configuration will then be used
 
 Examples of full custom uae files for both amiga600 and amiga1200 :
 [Custom UAEs](http://www100.zippyshare.com/v/1ttgYgks/file.html)
