@@ -40,7 +40,7 @@ Unzip your WHDLoad game, delete the `.info` file at the same level than the fold
 
 ### Usage :
 You need an `.uae` file at the same level than the folder with the same name, two solutions :
-- Create an empty one with same name as the folder
+- Create an empty one
 - Use a custom one wich will allow you to tweak configuration of the emulator (see next paragraph)
 
 **By default I recommend first trying amiga1200 folder for any WHDL game, if some of them are too fast, you can try them in amiga600 folder**
