@@ -1,90 +1,92 @@
-# AMIGA EMULATOR IS NOT YET INTEGRATED IN RECALBOX, THIS PAGE IS A WORK IN PROGRESS FOR THE FUTURE
+# L'AMIGA N'EST PAS ENCORE INTEGRE DANS RECALBOX, CETTE PAGE EST UN WORK IN PROGRESS
 
 BIOS
 ----
-To use the amiga emulator you'll need the following BIOS, rename them to the given name and copy the file to `/recalbox/share/bios`.
-It is critical to use the BIOS with the right MD5, otherwise the emulator might not start
+Pour utiliser l'émulateur amiga, vous aurez besoin des BIOS suivants, renommez les comme indiqué et copier les fichies dans `/recalbox/share/bios`.
+Il est crucial d'utiliser les BIOS avec le bon MD5, ou l'émulateur pourrait ne pas démarrer correctement.
 
-| MD5   | name to use   | for system   |
+| MD5   | nom du fichier à utiliser   | utilisé par le système   |
 | ---   | ---   | ---   |
-| 82a21c1890cae844b3df741f2762d48d    | kick13.rom      | ADF on Amiga 600   |
-| dc10d7bdd1b6f450773dfb558477c230    | kick20.rom      | WHDL on Amiga 600   |
-| 646773759326fbac3b2311fd8c8793ee    | kick31.rom      | ADF & WHDL on Amiga 1200   |
+| 82a21c1890cae844b3df741f2762d48d    | kick13.rom      | ADF sur Amiga 600   |
+| dc10d7bdd1b6f450773dfb558477c230    | kick20.rom      | WHDL sur Amiga 600   |
+| 646773759326fbac3b2311fd8c8793ee    | kick31.rom      | ADF & WHDL sur Amiga 1200   |
 
-Usage
+Utilisation
 -------
-Amiga emulation comes in two flavors : Amiga 600 and Amiga 1200. Some games can be very touchy so try to use the two systems if a game is not working
+L'émulation amiga est disponible pour deux machines : Amiga 600 and Amiga 1200. Certains jeux peuvent être exigeants concernant la machine sur laquelle ils fonctionnent, essayez les deux si un jeu ne fonctionne pas.
 
-Games can be used in either ADF disk format or in WHDLoad format, using in that case a complementary UAE file
+Les jeux peuvent être utilisés soit en format disquette ADF, soit en format WHDLoad, dans ce deuxième cas à travers un fichier supplémentaire UAE.
 
-Keyboard and mouse are somehow mandatory as many amiga games need custom key strokes to launch games
+Clavier et souris sont plus ou moins obligatoire, car de nombreux jeux amiga ont besoin des touches du clavier pour lancer le jeu.
 
-Special Commands
+Commandes spéciales
 -----------------
-- Enter GUI : Start or F12
-- Quit emulator : Hotkey or F12 then Q
+- Afficher le GUI : Start ou F12
+- Quitter l'émulateur : Hotkey oruF12 puis Q
 
-ADF games
----------
-Copy them to your amiga roms folder.
-Multi disks are automically loaded up to 4 for games using the standard naming "(Disk 1 of X)".
+Jeux au format ADF
+------------------
+Copier les dans votre répertoire amiga.
+Les jeux sur plusieurs disquettes sont automatiquement chargés jusqu'à quatre disques lorsque les fichiers utilisent des noms standards comme "(Disk 1 of X)".
 
-WHD games
+Jeux au format WHD
 ------------------------
 
-WHD games are a little more tricky but it is not too complicated.
+Les jeux au format WHD sont un peu plus complexes à utiliser mais ce n'est pas trop compliqué.
 
 ### Installation :
 
-Unzip your WHDLoad game, delete the `.info` file at the same level than the folder, and copy only the folder to your roms folder (you can use subfolders if you like i.e. `/recalbox/share/roms/amiga1200/ShootEmUp)`
+Dézippez votre jeu WHDLoad, effacez le fichier `.info` au même niveau que le répertoire du jeu et ne copiez que le répertoire sur votre Recalbox dans votre répertoire de roms amiga (vous pouvez utiliser des sous-répertoires comme `/recalbox/share/roms/amiga1200/ShootEmUp)`
 
-### Usage :
-You need an `.uae` file at the same level than the folder with the same name, two solutions :
-- Create an empty one with same name as the folder
-- Use a custom one wich will allow you to tweak configuration of the emulator (see next paragraph)
+### Utilisation :
+Vous devez crée un fichier `.uae` au même niveau que le répertoire du jeu avec le même nom que celui-ci, deux solutions :
+- Créez un fichier vide
+- Utilisez un fichier custom qui vous permettra de paramétrer le configuration de l'émulateur (cf paragraphe suivant)
 
-**By default I recommend first trying amiga1200 folder for any WHDL game, if some of them are too fast, you can try them in amiga600 folder**
+**Il est recommandé de d'abord essayer un jeu WHDL sur l'amiga1200, si certains d'entre eux sont trop rapides, vous pouvez ensuite les essayer avec l'amiga600**
 
-### WHD games tweaking
+### Paramétrage des jeux WHDL
 
-#### .UAE file tweaking
-In the uae file, you can define `;hardware`, `;controls` and `;graphics` blocks to replace the standard configuration of the emulator
+#### Paramétrer le fichier .UAE
+Dans le fichier uae, vous pouvez définir des blocks `;hardware`, `;controls` et `;graphics` pour replacer la configuration standard de l'émulateur
 
-**Each custom configuration parts of your .uae file will only be used if it starts with the right block name : `;hardware`, `;controls` or `;graphics`**
+**Chaque block de configuration custom de votre fichier .uae ne sera utilisé que s'il commence par le bon nom : `;hardware`, `;controls` or `;graphics`**
 
-This can allow you to play with two joysticks for instance, use very specific hardware configuration for some games that are a little special, or define a custom resolution
+Vous pouvez ainsi jouer avec deux joysticks par exemple, utiliser une configuration hardware très spécifique pour certains jeux seulement ou définir une résolution custom.
 
-You can also erase eveything in the uae file and default emulator configuration will then be used
+Vous pouvez également tout effacer  dans le fichier uae et la configuration par défaut sera alors utilisée
 
-Examples of full custom uae files for both amiga600 and amiga1200 :
+Exemples de fichiers uae customs pour l'amiga600 and amiga1200 :
 [Custom UAEs](http://www100.zippyshare.com/v/1ttgYgks/file.html)
- 
-Copy the one (corresponding to the amiga model you want to use) next to your WHDLgame folder and rename it exactly like your WHDL game folder (keep the `.uae` extension)
-i.e : if your game is a folder name `Rick Dangerous` your uae file should be named `Rick Dangerous.uae` and be at the same level than the folder
 
-#### Startup-sequence tweaking (for experts only)
-Standard generated launch sequence for WHDL games is `WHDload game.slave Preload` (in `WHDL/S/Startup-Sequence`)
+Copier le fichier correspondant au modèle d'amiga que vous voulez utiliser au même niveau que le dossier de votre jeu WHDL and renommez le exactement comme celui-ci (gardez l'extension `.uae`)
+exemple: si votre jeu est un répertoire nommé `Rick Dangerous`, votre fichier uae doit être nommé `Rick Dangerous.uae` 
+et être au même niveau que votre répertoire
 
-But some few WHDL games (like History Line : 1914-1918 ) may require additionnal parameters on launch or they simply crash
+#### Customiser le lancement du Startup-sequence (seulement pour les experts)
+Le lancement standard des jeux WHDL se fait par la commande `WHDload game.slave Preload` (dans `WHDL/S/Startup-Sequence`)
 
-You can add a second file (totally optional) containing those extra parameters, so you will have if we take History Line as example :
-- HistoryLine (folder of the WHDL game)
-- HistoryLine.uae (which can be empty or customized)
-- HistoryLine.whdl (optional, containing additional parameters here `CUSTOM1=1`)
+Mais certains rares jeux WHDL (comme History Line : 1914-1918 ) peuvent avoir besoin de certains paramètres supplémentaires pour se lancer faute de quoi ils crashent au lancement
 
-The game will then launch.
+Vous pouvez ajouter un second fichier (entièrement optionnel) contenant ces paramètres.
+Par exemple pour History Line, vous aurez :
+- HistoryLine (répertoir du jeu WHDL)
+- HistoryLine.uae (qui peut-être vide ou customisé)
+- HistoryLine.whdl (optionnel, contenant des paramètres supplémentaires ici juste `CUSTOM1=1`)
 
-Here's a little list of games requiring those extra parameters.
+Le jeu va alors se lancer.
 
-| Game   | extra parameter(s) / content of the file   |
+Voici une petite liste de jeux nécessitant des paramètres supplémentaires :
+
+| Jeu   | Paramètre(s) / Contenu du fichier   |
 | ---   | ---   |
-| HistoryLine 1914-1918    | `CUSTOM1=1` for intro, `CUSTOM1=2` for game    |
-| The Settlers / Die Siedlers    | `CUSTOM1=1` skips intro    |
+| HistoryLine 1914-1918    | `CUSTOM1=1` pour l'intro, `CUSTOM1=2` pour le jeu    |
+| The Settlers / Die Siedlers    | `CUSTOM1=1` supprime l'intro    |
 
 
-KNOWN BUGS
+BUGS CONNUS
 ------------
-- WHDL games using several slaves can have intros shown after game itself
-- For some games your keyboard will need to be configured as US in `recalbox.conf` for some games to launch. Remember,  if you use an azerty keyboard, quitting the emulator will be done through CTRL and A
-- This solution uses the amiberry emulator, which issues are here : https://github.com/midwan/amiberry/issues
+- Pour certains jeux WHDL utilisant plusieurs fichiers slaves, l'intro peut apparaitre après le jeu lui-même
+- Pour certains jeux, votre clavier devra être configuré comme US dans `recalbox.conf` pour pouvoir se lancer. Si vous utilisez un clavier azerty, quitter l'émulateur se fera alors avec F12 puis A
+- Cette solution utilise l'émulateur amiberry, dont vous pouvez trouver les issues ici : https://github.com/midwan/amiberry/issues
 
