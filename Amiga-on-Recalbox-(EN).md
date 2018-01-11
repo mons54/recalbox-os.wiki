@@ -59,8 +59,8 @@ You can also erase everything in the uae file and default emulator configuration
 Examples of full custom uae files for both amiga600 and amiga1200 :
 [Custom UAEs](http://www100.zippyshare.com/v/1ttgYgks/file.html)
  
-Copy the one (corresponding to the amiga model you want to use) next to your WHDLgame folder and rename it exactly like your WHDL game folder (keep the `.uae` extension)
-i.e : if your game is a folder name `Rick Dangerous` your uae file should be named `Rick Dangerous.uae` and be at the same level than the folder
+Copy the one (corresponding to the amiga model you want to use) next to your WHDL game folder and rename it exactly like your WHDL game folder (keep the `.uae` extension)
+i.e : if your game is a folder name `Rick Dangerous`, your uae file should be named `Rick Dangerous.uae` and be at the same level than the folder
 
 #### Startup-sequence tweaking (for experts only)
 Standard generated launch sequence for WHDL games is `WHDload game.slave Preload` (in `WHDL/S/Startup-Sequence`)
