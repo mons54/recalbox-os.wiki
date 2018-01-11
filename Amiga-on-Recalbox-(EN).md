@@ -45,7 +45,7 @@ You need an `.uae` file at the same level than the folder with the same name, tw
 
 **By default I recommend first trying amiga1200 folder for any WHDL game, if some of them are too fast, you can try them in amiga600 folder**
 
-### WHD games tweaking
+### WHDL games tweaking
 
 #### .UAE file tweaking
 In the uae file, you can define `;hardware`, `;controls` and `;graphics` blocks to replace the standard configuration of the emulator
