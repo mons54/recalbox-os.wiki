@@ -22,7 +22,6 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[Play multiplayers on SNES|Play-from-3-to-4-players-to-SNES-(EN)]]
 - [[Retroachievements |Configure-Retroachievements-(EN)]]    
 - [[Convert "iso+cue+track wav/bin" to "bin+cue" |Convert-iso-track-wav-bin-to-bin-cue-(EN)]]
-- [[ATARI ST buttons configuration|ATARI-ST-(EN)]]
 - [[Migrate your scrapes from v3 to v4 |Migrate-your-scraps-from-v3-to-v4-(EN)]]
 - [[Pixel Perfect mode |Pixel-Perfect-(EN)]]   
 - [[Convert *.gme save game psx to *.srm save game for retroarch|gme-to-srm-(EN)]]
@@ -39,6 +38,8 @@ The tricks beside do not appear in the Manual because they are not to be used by
 - [[How to use DOSBox to emulate DOS games|How-to-use-DOSBox-to-emulate-DOS-games]]
 - [[Retroarch : Setup overlays (4.1)|Retroarch-setup-overlays-(EN)]]
 - [[PSX : Definitive PSX Guide|Definitive-PSX-Guide-(EN)]]
+- [[Amiga on Recalbox (EN)]]
+- [[ATARI ST buttons configuration|ATARI-ST-(EN)]]
 
 #### Audio / Video
 - [[Connect your recalbox to a CRT with composite|Connect-your-recalbox-to-a-CRT-with-composite-(EN)]]
