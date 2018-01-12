@@ -50,6 +50,7 @@ ROMs
 | CronusMAX Adapter (Xbox360 Out) | :white_check_mark: | v3.3beta17 | 
 | Freebox controller | :white_check_mark: | | analogique mode
 | Gen Game S3 | :white_check_mark: | v4.0.2 | Works with cable, require a bluetooth dongle for bt mode
+| Gen Game S5 | :x: | 17.13.02 | Can be paired, but is acting weird in the configuration. Recognized as a keyboard, if both analog stick are pressed. In the configurations, it doubles the pressed button for every entry. Does not work in a game, just in the main menu
 | Hori Pokénn Tournament for Wii U | :white_check_mark: | v4.0.2 | 
 | iBuffalo SNES Classic USB Gamepad | :white_check_mark: | | The 2 Special Button "Turbo" and "Clear" works well
 | Konix PS3/PC | :white_check_mark: | | 
