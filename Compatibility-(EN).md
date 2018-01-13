@@ -123,7 +123,8 @@ ROMs
 | Mayflash PS2 PS3 PC USB Universal Arcade Fighting Stick | :white_check_mark: | | 
 | Mortal Kombat - Edition Ultimate PS3 | :x: | | 
 | PlayStation 3 HORI Real Arcade Pro. 3 | :white_check_mark: | | 
-| PlayStation 4 HORI Real Arcade Pro. V | :white_check_mark: | | 
+| PlayStation 4 HORI Real Arcade Pro. V | :white_check_mark: | |
+| PXN - 0082 | :white_check_mark: | |
 | Venom - Arcade Stick PS4, PS3 | :white_check_mark: | | 
 | XBOX 360 / PS3 / PC Arcade Stick Tournament Edition (round1&2) | :white_check_mark: | | 
 | XBOX 360/ PS3 /PC Arcade QanBa Q4 RAF | :white_check_mark: | | 
