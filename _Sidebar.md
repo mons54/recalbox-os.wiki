@@ -42,7 +42,7 @@
 - [[Fehler melden|Bug report-(DE)]]
 - [[Mini How-To|Mini-How-To-(DE)]]
 - [[Peripherie - Kompatibilität|Compatibility-(EN)]]
-- [[System - Kompatibilität|Board-Compatibility-(DE)]] - V4.1
+- [[System - Kompatibilität|Board-Compatibility-(EN)]] - V4.1
 - [[Sicherheit|Security-(DE)]]
 - [[Credits|Credits-(DE)]]
 
