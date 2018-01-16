@@ -95,7 +95,7 @@ ROMs
 | Xbox controller from original Xbox with USB modification| :white_check_mark: | | 
 | Xiaomi Controller | :white_check_mark: | | need to pair after every disconnect
 | Official Nintendo Wiimote | :white_check_mark: | v4.1  | 
-| Official Nintendo Wiimote Classic Controller | :white_check_mark: | v4.1 v | 
+| Official Nintendo Wiimote Classic Controller | :white_check_mark: | v4.1 | 
 | Official Nintendo Wii U Pro Controller | :white_check_mark: | v4.1 | 
 | Official Nintendo Switch Pro Controller | :white_check_mark: | v4.1 | LED`s always blinking
 | Zero Delay USB Encoder PC/PS3 controller | :white_check_mark: | v 3.3beta 17 & v4.0.0-dev
