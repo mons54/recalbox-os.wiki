@@ -22,6 +22,8 @@ If you had any problem or any comment, put it in the note section too.
 | Intel Core i7 2600K | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters 
 | Intel Pentium G2130 3.20GHZ | :white_check_mark: | 4.1              |  |
 | Intel Core i7-6770HQ | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
+| Intel Core i5 2400 3.10 GHz | :white_check_mark: | 4.1              | Work fine for all emulators execpt for gamecube's and wii's emulators (i think it need a graphic card)|
+
 
 # GPU
 
