@@ -9,7 +9,7 @@ If you had any problem or any comment, put it in the note section too.
 | Intel NUC7i3BNK       | :white_check_mark: | 4.1              | BIOS 0036:OK / BIOS 0052:No temp probe       |
 | Taichi Z270 + I5 7500 | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters |
 | Intel NUC6I7KYK       | :white_check_mark: | 4.1              | Around 60 FPS for all console on x64 version with defaults parameters, latest bios 0050, all hardware is ok: CPU Core i7-6770HQ, graphics Intel IRIS PRO 580 fully supported, wifi, bluetooth, sound, usbs, SSD SATA Samsung 1TB, all ok! |
-| Laptop MSI GP72M 7RDX-871XFR      | :white_check_mark: | 4.1              |  Around 60 FPS for all console on x64 version with defaults parameters, latest bios flashed, all hardware is ok: CPU Core i7-7700HQ, graphics Intel HD Graphics 630 fully supported, wifi, bluetooth, sound (on laptop speakers+headphones+HDMI), usbs, SSD SATA Samsung 1TB, all ok! Since it have a battery no interrupted game!|
+| Laptop 17.3" MSI GP72M 7RDX-871XFR      | :white_check_mark: | 4.1              |  Around 60 FPS for all console on x64 version with defaults parameters, latest bios flashed, all hardware is ok: CPU Core i7-7700HQ, graphics Intel HD Graphics 630 fully supported, wifi, bluetooth, sound (on laptop speakers+headphones+HDMI), usbs, SSD SATA Samsung 1TB, all ok! Since it have a battery no interrupted game!|
 
 # CPU
 
