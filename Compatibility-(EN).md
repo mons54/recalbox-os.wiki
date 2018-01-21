@@ -235,7 +235,7 @@ ROMs
 | TP-LINK TL-WN823N 300Mbps Wireless Mini USB Adapter | :x: | | v4.0.2 |
 | TP-Link TL-WN722N High Gain Wireless USB Adapter HW v1.0| :white_check_mark: | |v4.0.0 - rpi2B | [amazon.fr](https://www.amazon.fr/gp/product/B002SZEOLG/ref=ox_sc_act_title_3?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96)
 | TP-Link TL-WN722N High Gain Wireless USB Adapter HW v2.0 | :x: | |v4.1 - rpi3 | [amazon.fr](https://www.amazon.fr/gp/product/B002SZEOLG/ref=ox_sc_act_title_3?ie=UTF8&psc=1&smid=A1X6FK5RDHNB96)
-| TP-Link TL-WN725N Nano WiFi N 150 Mbps | :x: | | |
+| TP-Link TL-WN725N Nano WiFi N 150 Mbps | :white_check_mark: | |v4.1 - rpi2B|[amazon.fr](https://www.amazon.fr/gp/product/B008IFXQFU/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1)
 | Wi-key 150 | :white_check_mark: | | |
 | Wi-Pi Wifi Dongle | :white_check_mark: | | |
 
