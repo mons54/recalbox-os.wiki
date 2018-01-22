@@ -31,6 +31,10 @@ It will take a screenshot and create a file under /share/system.
 
 You can also add -f filename.png
 
+**Network Information**
+
+    ifconfig
+
 **Check the CPU Temperature**
 
     cat /sys/class/thermal/thermal_zone0/temp  
