@@ -17,7 +17,7 @@ Adding a custom `dosbox.cfg` in your game folder alongside `dosbox.bat` will all
 Either copy the `dosbox.conf` file from `\recalbox\share\system\configs\dosbox\dosbox.conf` (warning : extension in the game folder must be cfg not conf) or use the following one : https://pastebin.com/13xrJdkw
 
 Inside this file, the line `mapperfile=mapper.map` will allow you to use a `mapper.map` file to map any control to your gamepad, including mouse !
-It can be created from within your game by pressing ctrl+F1 at any time and will then be saved your `dosbox.cfg` and `dosbox.bat` files.
+It can be created from within your game by pressing ctrl+F1 at any time and will then be saved alongside your `dosbox.cfg` and `dosbox.bat` files.
 
 Some parameters from `dosbox.cfg` can also be put instead  at the beginning of your `dosbox.bat` if you don't want to use a custom `dosbox.cfg` but some of them won't work there, everything graphics seems to work, but mapperfile doesn't work for instance.
 
@@ -80,4 +80,4 @@ Some games may use a bat file launcher wich you can adapt too, put its instructi
 
 **I can get mount a or mount d to work :** contrary to imgmount, mount is not able to use 'virtual' path from inside the dosbox machine, so for the mount command to work, you need to only use a real local path from the recalbox file system. Given that '.' is set to the root / directory when DOSBox is launched you have to specify the full absolute path
 
-** The mapper is bugged, it erases my configuration or mix buttons** You're likely victim of the `buttonwrap` parameter in your dosbox.cfg conf file. When set to true, its wraps buttons with an upper id than the number of joystick buttons emulated, restarting to 0 (5 will be rewrapped to 0, 6 to 1, etc...) . Set it to false and everything should be fine
+**The mapper is bugged, it erases my configuration or mix buttons** You're likely victim of the `buttonwrap` parameter in your dosbox.cfg conf file. When set to true, its wraps buttons with an upper id than the number of joystick buttons emulated, restarting to 0 (5 will be rewrapped to 0, 6 to 1, etc...) . Set it to false and everything should be fine
