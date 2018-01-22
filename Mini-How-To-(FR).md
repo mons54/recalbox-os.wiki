@@ -96,7 +96,7 @@ N'oubliez pas d'ajouter la langue entre parenthèse a la fin du titre de votre p
 #### Réseau
 - [[Stockez vos Roms sur un NAS ou un partage réseau Samba | Charger-ses-rom-depuis-un-partage-réseau-Samba-(par-exemple-un-NAS)-(FR)]]
 - [[Montez le dossier share de recalbox à distance sur votre linux |Montez-le-dossier-share-de-recalbox-à-distance-sur-votre-linux-(FR)]]
-- [[Paramètres IP Manuel | Manuel-IP-Paramètres (FR)]]
+- [[Paramètres IP Manuel | Paramètres IP manuels (FR)]]
 - [[Connaitre l'IP sur son réseau | Know-IP-reseau (FR)]]
 - [[Debugger WIFI | debug-wifi (FR)]]    
 - [[Attendre le réseau avant le démarrage de Kodi|Attendre le réseau avant le démarrage de Kodi (FR)]]
