@@ -179,7 +179,7 @@ You can connect original controllers from PSOne, Nes, Snes, Megradrive and other
 
 
 #### <a name='virtualgamepads'></a>8 - Virtual Gamepads
-With Miroof's [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) you can add up to 4 controllers with your phones ! 
+With Miroof's [Virtual Gamepads](https://github.com/miroof/node-virtual-gamepads) you can add up to 4 controllers with your phones ! Virtual game pad is based on snes controller. 
 Just start your Internet Navigator on your phone, and type the recalbox IP followed by the communication port (port=8080). You can get the recalbox IP in the setting menu  [NETWORK SETTINGS](#user-content-6---network-settings)
 
 [![](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones-350px.png)](https://github.com/digitalLumberjack/recalbox-os/blob/master/wiki/images/virutalgamepad_touch_zones.png)
@@ -191,6 +191,7 @@ You have two ways to configure your recalbox. The frontend Emulationstation offe
 
 But if you want to fine tuning emulators one by one, you should have a look at **[[recalbox.conf|recalbox.conf-(EN)]]**
 
+Be aware N64 controller will need custom configuration. 
 
 ## <a name='es'></a>III - EmulationStation
 
