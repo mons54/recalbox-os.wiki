@@ -58,7 +58,7 @@ pause
 WW.EXE
 ```
 
-## Explicationss :
+## Explications :
 - C: est déjà monté par DOSBox (dans le répertoire du jeu), nous n'en avons pas besoin
 - '.' est également positionné par DOSBox sur le même répertoire, et en utilisant des chemins relatifs, votre jeu ne sera pas configuré en dur sur un répertoire (vous pourrez l'utiliser dans un sous-répertoire différent ou avec une autre distribution)
 - exit est supprimé car ceci est géré par DOSBox aussi
