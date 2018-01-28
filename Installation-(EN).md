@@ -18,10 +18,10 @@ So if you have this problem, you can try [minitool partition wizard ](http://www
 
 * The installation starts, **you'll have a recalbox in 5 minutes** ! 
 
-At the end of the install, the Emulationstation screen will show up, and you will have the pleasure to listen to the awesome Zelda theme !
+At the end of the install, the Emulationstation screen will show up, and you will have the pleasure to listen to the awesome Zelda theme!
 
 If you are on a RPi 1 model B or B+, you should **really** overclock your RPi to have best performance possible. Go in the **System Setting** menu and change your overclock settings.    
-I strongly recommend the highest overclock, "*EXTREM*" setting on all my RPi1, which may void your warranty but is unbelievably smoother in games than any other configuration.
+I strongly recommend the highest overclock, "*EXTREME*" setting on all my RPi1, which may void your warranty but is unbelievably smoother in games than any other configuration.
 
 # Burn on a sdcard or an usb key from an image file
 1) Download Win32DiskImager from https://sourceforge.net/projects/win32diskimager/files/latest/download
@@ -32,15 +32,15 @@ I strongly recommend the highest overclock, "*EXTREM*" setting on all my RPi1, w
 
 4) Extract recalbox.img.gz (gz is like zip, ie it's a compressed file)
 
-**Warning** : some browsers like Opera/Chrome/Safari take the liberty to unzip the file by themself and badly rename them. If the file is more than 1GB, it is already unzipped.
+**Warning** : some browsers like Opera, Chrome and Safari take the liberty to unzip the file automatically and badly rename the contents. If the file is more than 1GB, it is already unzipped.
 
-5) Insert a usb key or a sdcard on your computer
+5) Insert a USB flash drive or a SD card on your computer
 
 6) Select the image and the drive in Win32DiskImager.exe like on the following screenshot and click on Write
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/burn/Win32DiskImager.png)
 
-7) Once finished, go on your usb key/sdcard and check that it looks like this :
+7) Once finished, go on your USB flash drive/SD card and check that it looks like this:
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/burn/burn_drive.png)
 
