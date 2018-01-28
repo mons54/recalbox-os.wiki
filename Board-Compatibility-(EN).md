@@ -72,14 +72,14 @@ see the legend below
 | HDMI CEC (kodi remote control) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: *2 | :white_check_mark: | N/A | N/A |
 
 * :white_check_mark: Working
-* :last_quarter_moon: lower performances for some games on this board
+* :last_quarter_moon: Lower performances for some games on this board
 * :snail: Low performances but playable
 * :x: Not working or unplayable
-* :up: require overclocking
+* :up: Requires overclocking
 * :white_check_mark: > :last_quarter_moon: > :snail: > :x:
 
 *1 : imame4all - romset 0.37b5
 
-*2 : on tv hdmi 1 only
+*2 : On TV HDMI 1 only
 
-*3 : requires an OpenGL >=3.1 GPU (DISPLAY=:0.0 glxinfo | grep "OpenGL version string:")
+*3 : Requires an OpenGL >=3.1 GPU (DISPLAY=:0.0 glxinfo | grep "OpenGL version string:")
