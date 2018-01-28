@@ -23,7 +23,7 @@ At the end of the install, the Emulationstation screen will show up, and you wil
 If you are on a RPi 1 model B or B+, you should **really** overclock your RPi to have best performance possible. Go in the **System Setting** menu and change your overclock settings.    
 I strongly recommend the highest overclock, "*EXTREME*" setting on all my RPi1, which may void your warranty but is unbelievably smoother in games than any other configuration.
 
-# Burn on a sdcard or an usb key from an image file
+# Burn on a SD Card or a USB Flash drive from an image file.
 1) Download Win32DiskImager from https://sourceforge.net/projects/win32diskimager/files/latest/download
 
 2) Download an image in .img format once available
@@ -32,7 +32,7 @@ I strongly recommend the highest overclock, "*EXTREME*" setting on all my RPi1, 
 
 4) Extract recalbox.img.gz (gz is like zip, ie it's a compressed file)
 
-**Warning** : some browsers like Opera, Chrome and Safari take the liberty to unzip the file automatically and badly rename the contents. If the file is more than 1GB, it is already unzipped.
+**Warning**: Some browsers like Opera, Chrome and Safari take the liberty to unzip the file automatically and badly rename the contents. If the file is more than 1GB, it is already unzipped.
 
 5) Insert a USB flash drive or a SD card on your computer
 
@@ -40,7 +40,7 @@ I strongly recommend the highest overclock, "*EXTREME*" setting on all my RPi1, 
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/burn/Win32DiskImager.png)
 
-7) Once finished, go on your USB flash drive/SD card and check that it looks like this:
+7) Once finishaed, go on your USB flash drive/SD card and check that it looks like this:
 
 ![](https://raw.githubusercontent.com/wiki/recalbox/recalbox-os/images/burn/burn_drive.png)
 
