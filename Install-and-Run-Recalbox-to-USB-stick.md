@@ -12,7 +12,7 @@
 2. With the USB Drive inserted in the PC, select "Select Image"
 3. In the "Open" Dialogue Box, navigate to the location where recalbox.img is, select it and click "Open"
 4. If your USB Flash drive is the only drive available, it should automatically select it and skip to the 3rd step. Otherwise, select the USB drive you would like to use.
-5. Select "Flash". You may be prompted asking you if you would if you would allow Command Prompt to make changes to your system. Select "Yes".
+5. Select "Flash". You may be prompted asking you if you would if you would allow Command Proccessor to make changes to your system. Select "Yes".
 6. Etcher will begin to mount the image to your USB drive. It should take several minutes.
 7. Once this is done, you may close out of Etcher.  
 8. Restart windows and boot from the USB where Recalbox is installed.
