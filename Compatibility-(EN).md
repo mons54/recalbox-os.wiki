@@ -187,7 +187,7 @@ ROMs
 | Energy Sistem 1550T | :white_check_mark: | |  | 
 | Essentiel B Micro dongle bluetooth 2.0 | :x: | |  | 
 | ESSENTIEL B Bluetooth  USB Bluetooth 4.0 | :white_check_mark: | |  | 
-| Generic Bluetooth 4.0 dongle / adapter. USB 2.0 | :white_check_mark: | |  | [lien sur amazon.fr](http://www.amazon.fr/gp/product/B00PXYH3J4?psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00)
+| Generic Bluetooth 4.0 dongle / adapter. USB 2.0 | :white_check_mark: | |  | [amazon.fr link](http://www.amazon.fr/gp/product/B00PXYH3J4?psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00) Doesn't work on XU4 Recalbox at the moment because of the 3.10 Kernel
 | ieGeek® Mini USB Bluetooth CSR V4.0 Dongle Dual Mode | :white_check_mark: | |  | 
 | IOGEAR Bluetooth 4.0 USB Micro Adapter (GBU521) | :white_check_mark: | |  | 
 | Inateck (BTA-BC4B6) Bluetooth 4.0+EDR | :white_check_mark: | |  | 
