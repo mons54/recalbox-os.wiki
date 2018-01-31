@@ -12,7 +12,7 @@ f88354ec482be09aeccd76a97bb75868  32X_M_BIOS.BIN
 
 - Sega DREAMCAST :
 e10c53c2f8b90bab96ead2d368858623  dc_boot.bin
-23df18aa53c8b30784cd9a84e061d008  dc_flash.bin
+0a93f7940c455905bea6e392dfde92a4  dc_flash.bin
 optionnel:
 d552d8b577faa079e580659cd3517f86  dc_boot.bin (region free)
 74e3f69c2bb92bc1fc5d9a53dcf6ffe2  dc_flash.bin (region free)
@@ -85,6 +85,8 @@ df692a80a5b1bc90728bc3dfc76cd948  bios7.bin
 a392174eb3e572fed6447e956bde4b25  bios9.bin
 e45033d9b0fa6b0de071292bba7c9d13  firmware.bin
 
+- PANASONIC 3DO :
+51f2f43ae2f3508a14d9f56597e2d3ce  panafz10.bin
 ``` 
 
 - Néo-Géo : 
