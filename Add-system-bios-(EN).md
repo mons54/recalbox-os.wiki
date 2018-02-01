@@ -12,7 +12,7 @@ f88354ec482be09aeccd76a97bb75868  32X_M_BIOS.BIN
 
 - Sega DREAMCAST :
 e10c53c2f8b90bab96ead2d368858623  dc_boot.bin
-0a93f7940c455905bea6e392dfde92a4  dc_flash.bin
+d6e11a23f1fa01cddb5dfccf7e4cc8d7  dc_flash.bin
 optional:
 d552d8b577faa079e580659cd3517f86  dc_boot.bin (region free)
 74e3f69c2bb92bc1fc5d9a53dcf6ffe2  dc_flash.bin (region free)
