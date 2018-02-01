@@ -4,6 +4,7 @@ see the legend below
 
 | Software | RPI 0/1 | RPI 2 | RPI 3 | Odroid XU4 | Odroid C2 | PC (x86) | PC (x86_64) |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
+| 3DO | :x: | :x: | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
 | Advance Mame | :white_check_mark: | :white_check_mark:  | :white_check_mark: | :x: | :x: | :x: | :x: |
 | Amiga 1200 | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
 | Amiga 600 | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
