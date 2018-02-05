@@ -12,6 +12,8 @@ To add a Scummvm game, create a folder with the name of the game followed by the
 
 You can find short names for all supported games at http://scummvm.org/compatibility/
 
+Tip: Add the `Game Full Name` from the previous site inside [gameshortname].scummvm for the scraper to detect it easily.
+
 For example, you can copy the game "Broken Sword" in the directory "Broken Sword 1.scummvm" under the scummvm directory. In this folder create a file named sword1.scummvm
 
 ```
