@@ -84,7 +84,7 @@ Voici une petite liste de jeux nécessitant des paramètres supplémentaires :
 
 BUGS CONNUS
 ------------
-- Dans certains cas (deux joysticks branchés) l'émulateur peut ne pas réussir à détecter le bon joystick, dans ce cas essayer d'aller dans le menu 'Inputs' du GUI et changer le joystick utilisé en Port1
+- Dans certains cas (deux joysticks branchés, ...) l'émulateur peut ne pas réussir à détecter le bon joystick, dans ce cas essayer d'aller dans le menu 'Inputs' du GUI et changer le joystick utilisé en Port1
 - Pour certains jeux WHDL utilisant plusieurs fichiers slaves, l'intro peut apparaitre après le jeu lui-même
 - Pour certains jeux, votre clavier devra être configuré comme US dans `recalbox.conf` pour pouvoir se lancer. Si vous utilisez un clavier azerty, quitter l'émulateur se fera alors avec F12 puis A
 - Cette solution utilise l'émulateur amiberry, dont vous pouvez trouver les issues ici : https://github.com/midwan/amiberry/issues
