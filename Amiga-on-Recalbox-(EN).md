@@ -1,5 +1,3 @@
-# AMIGA EMULATOR IS NOT YET INTEGRATED IN RECALBOX, THIS PAGE IS A WORK IN PROGRESS FOR THE FUTURE
-
 BIOS
 ----
 To use the amiga emulator you'll need the following BIOS, rename them to the given name and copy the file to `/recalbox/share/bios`.
@@ -84,6 +82,7 @@ Here's a little list of games requiring those extra parameters.
 
 KNOWN BUGS
 ------------
+- In a few cases (two connected joysticks, ...) the emulator can fail to detect the correct joystick to use. If this is the case, go into the 'Inputs' menu of the GUI and try to change the joystick in Port1
 - WHDL games using several slaves can have intros shown after game itself
 - For some games your keyboard will need to be configured as US in `recalbox.conf` for some games to launch. Remember,  if you use an azerty keyboard, quitting the emulator will be done through F12 then A
 - This solution uses the amiberry emulator, which issues are here : https://github.com/midwan/amiberry/issues
