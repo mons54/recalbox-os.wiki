@@ -1,12 +1,13 @@
-### Version 4.1 - Stable  
+### Version 18.02.09 - Stable  
 
 see the legend below
 
 | Software | RPI 0/1 | RPI 2 | RPI 3 | Odroid XU4 | Odroid C2 | PC (x86) | PC (x86_64) |
 | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
+| 3DO | :x: | :x:  | :x: | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: |
 | Advance Mame | :white_check_mark: | :white_check_mark:  | :white_check_mark: | :x: | :x: | :x: | :x: |
-| Amiga 1200 | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
-| Amiga 600 | :x: | :x: | :x: | :x: | :x: | :x: | :x: |
+| Amiga 1200 | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: | :x: |
+| Amiga 600 | :x: | :white_check_mark: | :white_check_mark: | :x: | :x: | :x: | :x: |
 | Amstrad cpc | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Apple II | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x: | :white_check_mark: | :white_check_mark: |
 | Atari 2600 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -37,6 +38,7 @@ see the legend below
 | Neo Geo Pocket B&W | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Neo Geo Pocket Color | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | NES | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Nintendo DS | :x: | :x:  | :x: | :x: | :x: | :white_check_mark: | :white_check_mark: |
 | Nintendo 64 | :x: | :white_check_mark: :up: :last_quarter_moon: | :white_check_mark: :last_quarter_moon: | :white_check_mark: | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
 | Odyssey 2 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Dos | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
@@ -56,6 +58,7 @@ see the legend below
 | Wii | :x: | :x: | :x: | :x: | :x: | :x: | :white_check_mark: |
 | Wonderswan B&W | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Wonderswan Color | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| SHARP x68000 | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | ZX Spectrum | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | ZX81 | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Kodi | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
