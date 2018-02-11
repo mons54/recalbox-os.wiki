@@ -26,5 +26,13 @@ modify the name of the config file for something more easier to recall
 
 [See this page.](Custom controller mapping for specific system)
 
+#### Manual editing
+Since Recalbox 4.1, you can add some system specific and/or game specific configuration files. There is of course a precedence if a same setting appears in every config file. So **game > sytem > retroarch** which mean a setting existing in a game .cfg file will be the one used over a system or the default retroarch file.
+
+Here are the files you can edit (or create if they do not exist):
+* `~/configs/retroarch/<system>.cfg` where `<system>` is the system name as it appears in the `roms` folder. For example : `~/configs/retroarch/snes.cfg`.
+* `~/configs/retroarch/<system>/<romname>.cfg` where `<system>` is the system name as it appears in the `roms` folder, and `<romname>` is the exact rom name with file extension. For example : `~/configs/retroarch/snes/mario.zip`
+
+
 ### II - piFBA
 
