@@ -247,7 +247,7 @@ Para usar o save state pressione **Hotkey + Y**
 #### B - Comandos especiais
 Quando você está em um jogo, os comandos especiais são disponibilizados
 
-Aperte o hotkey mais um dos botões listados abaixo para executar os seguintes comandos: 
+Aperte o **hotkey** mais um dos botões listados abaixo para executar os seguintes comandos: 
 
         Y -> Salva um save state
         X -> Carrega um save state 
