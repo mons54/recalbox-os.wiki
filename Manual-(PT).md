@@ -210,16 +210,16 @@ Existe um bug conhecido no qual voce não consegue digitar todos os caracteres n
 
 #### C - Controles
 
-** Comandos da interface: **
-
-A --> Selecionar
-B --> Voltar
-Y --> Favoritos
-X --> Executa o Kodi
-Start --> Menu
-Select --> Opções
-R --> Página seguinte
-L --> Página anterior
+**Comandos da interface:**
+   
+          A -> Selecionar
+          B -> Voltar
+          Y -> Favoritos
+          X -> Executa o Kodi
+      Start -> Menu
+     Select -> Opções
+          R -> Página seguinte
+          L -> Página anterior
 
 Quando voce seleciona um sistema com o A, a tela mostrará todos os jogos disponíveis daquele sistema.
 
@@ -249,17 +249,17 @@ Quando você está em um jogo, os comandos especiais são disponibilizados
 
 Aperte o hotkey mais um dos botões listados abaixo para executar os seguintes comandos: 
 
-Y -> Salva um save state
-X -> Carrega um save state  
-Start -> Sair do jogo
-B -> Menu do RetroArch
-Up -> Muda para o slot de salvamento anterior (save state)
-Down -> Muda para o slot de salvamento seguinte (save state)
-L1 -> Screenshot  
-Right -> Acelera o jogo
-Left -> Retrocede o jogo (caso ativo)
-R2 -> Muda para o efeito de tela seguinte
-L2 -> Moda para o efeito de tela anterior
+        Y -> Salva um save state
+        X -> Carrega um save state 
+    Start -> Sair do jogo
+        B -> Menu do RetroArch
+       Up -> Muda para o slot de salvamento anterior (save state)
+     Down -> Muda para o slot de salvamento seguinte (save state)
+       L1 -> Screenshot  
+    Right -> Acelera o jogo
+     Left -> Retrocede o jogo (caso ativo)
+       R2 -> Muda para o efeito de tela seguinte
+       L2 -> Moda para o efeito de tela anterior
 
 No FBA e no Mame, apertar o Select adiciona um crédito. No Mame, se seu Hotkey é o Select, o comando para sair da emulação passará a ser R1 + Start (dessa forma o Select preservará a função de adicionar fichas).
 
