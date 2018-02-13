@@ -31,7 +31,7 @@ Since Recalbox 4.1, you can add some system specific and/or game specific config
 
 Here are the files you can edit (or create if they do not exist):
 * `~/configs/retroarch/<system>.cfg` where `<system>` is the system name as it appears in the `roms` folder. For example : `~/configs/retroarch/snes.cfg`.
-* `~/configs/retroarch/<system>/<romname>.cfg` where `<system>` is the system name as it appears in the `roms` folder, and `<romname>` is the exact rom name with file extension. For example : `~/configs/retroarch/snes/mario.zip`
+* `~/configs/retroarch/<system>/<romname>.cfg` where `<system>` is the system name as it appears in the `roms` folder, and `<romname>` is the exact rom name with file extension. For example : `~/configs/retroarch/snes/mario.zip.cfg`
 
 
 ### II - piFBA
