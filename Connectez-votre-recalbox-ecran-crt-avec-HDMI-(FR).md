@@ -124,7 +124,7 @@ dreamcast.videomode=hdmi_cvt 320 240 60 1 1 0 0
 ## Configuration du viewport Retroarch (garder le ratio d'origine, et caler l'image sur son écran)
 ### Configuration par système
 Lors du lancement d'un jeu, celui doit donc démarrer dans une résolution de 320 x 240 x 60 Hz pixels.
-Nous pouvons spécifier pour chaque système, la taille d'affichage réel, et le décalage si besoin.
+Nous pouvons spécifier pour chaque système, la taille d'affichage réelle, et le décalage si besoin.
 
 Ces fichiers de configuration sont à créer dans votre dossier partagé ```/system/configs/retroarch/```
 Ils devront contenir le nom du système (le même que dans le dossier roms), par exemple ```nes.cfg```, ou ```mastersystem.cfg```
