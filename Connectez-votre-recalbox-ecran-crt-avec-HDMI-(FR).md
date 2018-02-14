@@ -1,4 +1,4 @@
-_**IMPORTANT : Il est IMPÉRATIF de disposer de la version 4.1 UNSTABLE de Recalbox pour que ces modifications fonctionnent.**_
+_**IMPORTANT : Il est IMPÉRATIF de disposer de la version 4.1 STABLE de Recalbox pour que ces modifications fonctionnent.**_
 
 ***
 
