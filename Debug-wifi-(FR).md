@@ -75,8 +75,11 @@ Si votre Recalbox ne se connecte pas du tout à votre routeur wifi ou votre box,
 ## Cas n°2: panne aléatoire ou après (re)démarrage
 
 Si votre Recalbox parvient bien à se connecter au wifi après paramétrage, mais que vous rencontrez des difficultés lorsque vous l'éteignez et la rallumez, surtout depuis la mise à jour du 09/02/2018, notez qu'il est **impératif** d'éteindre correctement votre Recalbox. Cela signifie que vous devez passer par le menu d'Emulationstation pour arrêter le système avant de couper l'alimentation.
+
 Pour rappel, comme pour tout ordinateur, le fait de couper l'alimentation sans éteindre proprement Recalbox risque de corrompre les données.
+
 En ce qui concerne le wifi, nous avons fait une mise à jour permettant le montage réseau via wifi, et Recalbox a maintenant besoin de sauvegarder les informations wifi à l'extinction. C'est pourquoi il est capital de l'éteindre correctement.
+
 
 Si aucune de ses astuces ne fonctionnent ou que votre dongle wifi ne fait pas parti de la liste de compatibilité   
 merci de poster un [dmesg complet](https://github.com/recalbox/recalbox-os/wiki/D%C3%A9pannage-dmesg-output--%28FR%29) sur le forum en donnant les informations sur le modèle de votre dongle.
