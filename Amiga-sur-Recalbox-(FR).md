@@ -43,6 +43,8 @@ Vous devez crée un fichier `.uae` au même niveau que le répertoire du jeu ave
 
 **Il est recommandé de d'abord essayer un jeu WHDL sur l'amiga1200, si certains d'entre eux sont trop rapides, vous pouvez ensuite les essayer avec l'amiga600**
 
+Vous pouvez utiliser ce script pour générer massivement les fichiers uae : [UaeGenerator](http://www89.zippyshare.com/v/80w859p5/file.html)
+
 ### Paramétrage des jeux WHDL
 
 #### Paramétrer le fichier .UAE
