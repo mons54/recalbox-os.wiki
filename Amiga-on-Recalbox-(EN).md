@@ -43,6 +43,8 @@ You need an `.uae` file at the same level than the folder with the same name, tw
 
 **By default I recommend first trying amiga1200 folder for any WHDL game, if some of them are too fast, you can try them in amiga600 folder**
 
+You can use the following script to massively generate uae files : [UaeGenerator](http://www89.zippyshare.com/v/80w859p5/file.html)
+
 ### WHDL games tweaking
 
 #### .UAE file tweaking
