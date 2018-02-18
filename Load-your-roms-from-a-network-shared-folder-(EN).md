@@ -2,7 +2,7 @@ You can have your Roms on a NAS or a shared folder on your PC to have much more 
 This is a compilation of forum users (thanks to @nesousx, @kevean, @FunkyBeef and @Acris for your solutions !)
  
 **First on the NAS** _(tested on a Synology NAS, but it will be the same on other)_ : 
-* Create a shared folder (for exemple call it "/roms/")
+* Create a shared folder (for example call it "/roms/")
 * Create a user with write/read rights on this folder (or have a user who have it)
 * Recreate the same folder as the Roms recalbox folder (with SMB network, FTP, or with your little finger if you want ;) The aim is to have the exact same folder, one by emulator.
 
