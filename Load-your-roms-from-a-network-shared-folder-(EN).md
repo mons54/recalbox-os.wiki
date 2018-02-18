@@ -29,13 +29,13 @@ add this line (all on the same line, no carrier return):
 ```//IP_NAS/SHARED_FOLDER /recalbox/share/roms cifs user=XXX,password=YYY,uid=0,gid=0,rw 0 0```
 
 With : 
-* IP_NAS : the IP adress (_exemple : 192.168.0.1_)
-* SHARED_FOLDER : the folder you just make (_exemple roms_)
+* IP_NAS : the IP adress (_example : 192.168.0.1_)
+* SHARED_FOLDER : the folder you just make (_example roms_)
 * XXX : User name
 * YYY : User Password
 
 ```
-Exemple : 
+Example : 
 //192.168.0.1/roms /recalbox/share/roms cifs user=recalbox,password=recalbox,uid=0,gid=0,rw 0 0
 ```
 
