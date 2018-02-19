@@ -15,3 +15,7 @@ Explication officielle (en anglais): https://tech.nicolonsky.ch/windows-10-1709-
 Réparation rapide: Téléchargez et appliquez [ce patch](https://mega.nz/#!rUA3xDgI!a14w9TqQWinLriLANpk7BF_WkoNg8mw6fHloyPEZMPg)
 
 Ce patch va désactiver la sécurité sur les accès réseaux anonymes dans Windows pour rétablir l'accès à Recalbox.
+
+## Cas n° 3
+
+Aller dans tous les paramètres / applications / programmes et fonctionnalités / activer ou désactiver des fonctionnalités windows et cocher : support de partage de fichiers SMB 1.0/CIFS / client SMB1.0/CIFS... puis redémarrer Windows.
