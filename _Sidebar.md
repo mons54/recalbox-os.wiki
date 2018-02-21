@@ -26,7 +26,7 @@
 - [[Compilation & Modifications|Compilation-et-Modifications-(FR)]]
 - [[Signalement de bugs|Signalement de bugs-(FR)]]
 - [[Traduction|Traduction-(FR)]]
-- [[Mini How-To|Mini-How-To-(FR)]]
+- [[Mini tutoriels How-To|Mini tutoriels How-To-(FR)]]
 - [[Périphériques compatibles|Compatibility-(EN)]]
 - [[FAQ|FAQ]]
 - [[Sécurité|Sécurité-(FR)]]
