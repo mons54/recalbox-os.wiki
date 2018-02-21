@@ -22,6 +22,7 @@
 - [[Installation|Installation-(FR)]]
 - [[Notice|Notice-(FR)]]
 - [[recalbox.conf|recalbox.conf-(FR)]]
+- [[Emulateurs|Emulateurs-(FR)]]
 - [[recalboxOS détaillé|recalboxOS détaillé-(FR)]]
 - [[Compilation & Modifications|Compilation-et-Modifications-(FR)]]
 - [[Signalement de bugs|Signalement de bugs-(FR)]]
