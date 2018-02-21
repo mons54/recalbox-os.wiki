@@ -4,7 +4,7 @@ Nous tenons à remercier toutes les personnes qui contribuent à fournir des ém
 ## RetroArch
 RecalboxOS utilise [**RetroArch**](https://github.com/libretro/RetroArch), créé par [Twinaphex](https://github.com/twinaphex), comme interface pour les émulateurs.
 
-## Émulateurs
+## Emulateurs
 Voici la liste des émulateurs disponibles sur les systèmes RecalboxOS:
  - **Atari 2600** : [libretro-stella](https://github.com/libretro/stella-libretro)
  - **NES** : [libretro-fceu-next](https://github.com/libretro/fceu-next)
